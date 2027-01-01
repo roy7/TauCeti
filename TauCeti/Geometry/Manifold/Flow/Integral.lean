@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 public import TauCeti.Geometry.Manifold.Flow.Basic
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrals along trajectories and the transport equation

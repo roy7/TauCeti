@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.OrderOfVanishing.Basic
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
 public import TauCeti.RingTheory.Japanese
 import Mathlib.Data.ENat.BigOperators
 import Mathlib.FieldTheory.FinTrdeg
@@ -23,6 +23,12 @@ import TauCeti.RingTheory.Localization.AtPrime.Quotient
 import TauCeti.RingTheory.OrderOfVanishing.Basic
 import TauCeti.RingTheory.QuasiFinite.Basic
 import TauCeti.RingTheory.UniversallyJapanese
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import TauCeti.RingTheory.Length
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orders of vanishing on a singular curve as sums over places

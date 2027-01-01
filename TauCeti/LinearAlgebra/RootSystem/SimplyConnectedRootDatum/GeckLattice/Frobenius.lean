@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
-public import TauCeti.Algebra.CharP.Frobenius.Basic
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
+import TauCeti.Algebra.CharP.Frobenius.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Frobenius
-public import TauCeti.GroupTheory.FixedSubgroup
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.PointsFunctor
+import TauCeti.GroupTheory.FixedSubgroup
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.PointsFunctor
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Frobenius
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.GroupScheme
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Frobenius endomorphism of the points of the pinned Geck carrier

@@ -12,6 +12,8 @@ import Mathlib.Topology.Order.IsLUB
 import TauCeti.Analysis.InnerProductSpace.Laplacian.StrongMaximumPrinciple
 import TauCeti.Analysis.PDE.Harnack.Convergence
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Perron's method: the Perron solution is harmonic

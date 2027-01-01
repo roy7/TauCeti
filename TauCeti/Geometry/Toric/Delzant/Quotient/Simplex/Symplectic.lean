@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Simplex.Basic
+import TauCeti.Geometry.Toric.Delzant.Quotient.Simplex.Basic
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Analysis.Normed.MulAction
+public import TauCeti.Geometry.Toric.Delzant.Simplex
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Delzant quotient of the standard simplex is `(ℂPⁿ, 2π a ω_FS)`

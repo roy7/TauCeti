@@ -13,6 +13,9 @@ import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.Algebra.BigOperators.ZPow
 import Mathlib.Algebra.Group.Pointwise.Set.Basic
+import TauCeti.RingTheory.Derivation.Ideal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Differential translates in Waldschmidt's multiplicity argument

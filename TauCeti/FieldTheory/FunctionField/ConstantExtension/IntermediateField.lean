@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Intermediate extensions after extending constants

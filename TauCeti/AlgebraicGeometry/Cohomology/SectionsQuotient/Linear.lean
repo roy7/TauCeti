@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Basic
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Sections
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.RingTheory.Flat.Basic

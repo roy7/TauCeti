@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 public import TauCeti.Analysis.PDE.SeibergWitten.IteratedCovariantDeriv
 public import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension

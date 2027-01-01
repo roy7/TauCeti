@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.TorsionClass
 public import TauCeti.RingTheory.NovikovSeries.NonZeroDivisors
+public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The sign/monomial quotient for Novikov torsion

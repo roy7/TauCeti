@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.Topology.Sheaves.KSheaf.Basic
+import TauCeti.Topology.Sheaves.KSheaf.Basic
 import Mathlib.CategoryTheory.Limits.ConcreteCategory.Basic
 import TauCeti.Topology.Sets.Compacts
+public import Mathlib.Topology.Sheaves.KPresheaf
 
 /-!
 # Local vanishing for K-presheaves of modules

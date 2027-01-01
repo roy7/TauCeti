@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecificLimits.RegularizedInverse
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension.FinitePoints
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MultiplierLimit
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Lowering the nullity of an incidence operator by a zeroth-order term

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocallyFlat.Brown
-public import TauCeti.Topology.Schoenflies.Standard
+import TauCeti.Geometry.Manifold.LocallyFlat.Brown
+import TauCeti.Topology.Schoenflies.Standard
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Schoenflies.Disc
+import TauCeti.Topology.Schoenflies.Components
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+public import TauCeti.Analysis.InnerProductSpace.Hemisphere
 
 /-!
 # The generalized Schoenflies theorem for locally flat spheres

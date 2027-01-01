@@ -12,10 +12,16 @@ public import Mathlib.Topology.Algebra.Support
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Padic
 public import TauCeti.LinearAlgebra.End.Exp
 public import TauCeti.NumberTheory.Padics.UnitsCharacter
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Subrepresentation
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.NumberTheory.Padics.PadicNumbers
+import TauCeti.GroupTheory.SemidirectProduct
+public import Mathlib.RepresentationTheory.Intertwining
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Kirillov function spaces of the mirabolic group

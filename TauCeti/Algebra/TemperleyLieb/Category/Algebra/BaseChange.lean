@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.BaseChange
-public import TauCeti.Algebra.TemperleyLieb.Category.MarkovTrace
+import TauCeti.Algebra.TemperleyLieb.Category.MarkovTrace
+public import TauCeti.Algebra.TemperleyLieb.Category.Trace
+import TauCeti.Algebra.TemperleyLieb.Tower
+import TauCeti.Algebra.TemperleyLieb.Category.Presentation
 
 /-!
 # Coefficient change of the Temperley–Lieb diagram algebras

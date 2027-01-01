@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
 
 /-!
 # Restricting the scalars of diffeomorphisms

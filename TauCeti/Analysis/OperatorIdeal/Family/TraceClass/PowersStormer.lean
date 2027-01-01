@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Positive
+import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Positive
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.Normed.Operator.Compact.FunctionalCalculus
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+public import TauCeti.Analysis.OperatorIdeal.Nuclear.Basic
 
 /-!
 # The Powers–Størmer inequality

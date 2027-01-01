@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.ModelTheory.Types
-public import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.LanguageMap
 
 /-!
 # Saturation of first-order structures

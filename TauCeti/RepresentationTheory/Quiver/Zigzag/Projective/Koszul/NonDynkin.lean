@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.NonDynkin
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.Bipartite
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.NonKoszul
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.NonDynkin
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.Bipartite
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.NonKoszul
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Resolution
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Koszul resolutions of zigzag simples for non-Dynkin graphs and the Koszulity dichotomy

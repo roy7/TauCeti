@@ -5,10 +5,11 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
 import TauCeti.Combinatorics.DenseGraphLimits.Graphon.StandardBorelModel.Basic
 import TauCeti.MeasureTheory.Measure.UnitIntervalMap
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
 
 /-!
 # Reading a graphon on the unit interval

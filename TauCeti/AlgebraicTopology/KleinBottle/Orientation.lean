@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.KleinBottle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.KleinBottle
+public import TauCeti.Geometry.Manifold.Instances.KleinBottle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
+public import TauCeti.Geometry.Manifold.Orientation.Basic
 
 /-!
 # The Klein bottle is not orientable

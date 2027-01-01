@@ -7,9 +7,10 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
-public import TauCeti.Algebra.CharP.Frobenius.Finite
+import TauCeti.Algebra.CharP.Frobenius.Finite
 public import TauCeti.AlgebraicGeometry.Frobenius.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Finiteness of the absolute Frobenius

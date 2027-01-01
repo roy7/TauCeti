@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.RadicalQuotient
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 
 import TauCeti.Algebra.Module.Torsion.Basic
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Saturation
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.LinearAlgebra.LinearMap.Ker
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The isotropic quotient `δ^⊥ / ℤδ` of an integral lattice

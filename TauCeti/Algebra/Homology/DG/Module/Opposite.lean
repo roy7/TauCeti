@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DG.Algebra.Opposite
 public import TauCeti.Algebra.Homology.DG.Module.Right.Defs
 public import TauCeti.Algebra.Module.GradedModule.LeftToRight
+public import TauCeti.Algebra.Homology.DG.Module.Defs
 
 /-!
 # Left DG modules as right modules over the graded opposite

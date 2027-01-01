@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.ConstantOrbit
-public import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.FubiniStudy
+import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.ConstantOrbit
+import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.FubiniStudy
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+public import TauCeti.Geometry.Manifold.Morse.ComplexProjectiveSpace
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # All the capped generators of a small Morse Hamiltonian on complex projective space

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Curved.Opposite
 public import TauCeti.CategoryTheory.AInfinity.Curved.Basic
 public import TauCeti.CategoryTheory.AInfinity.Opposite
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
 
 /-!
 # The opposite of a curved A-infinity category

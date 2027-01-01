@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
 import TauCeti.Geometry.Symplectic.PolarCompatible
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer solutions in chart coordinates tamed by a constant form

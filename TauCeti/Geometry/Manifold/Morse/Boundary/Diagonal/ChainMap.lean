@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Topology.Closure
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The mod-two Morse diagonal is a chain map

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 
 /-!
 # Integrality under marked-row scalings of Weyl tensors

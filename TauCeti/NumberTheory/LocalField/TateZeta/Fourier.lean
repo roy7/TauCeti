@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
 public import TauCeti.NumberTheory.LocalField.TateZeta.Normalized
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Fourier transform of an eigendistribution

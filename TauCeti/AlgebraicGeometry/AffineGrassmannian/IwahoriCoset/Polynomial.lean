@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Polynomial.Preimage
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.IwahoriCoset.Basic
 import TauCeti.GroupTheory.QuotientGroup.Congr
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Polynomial representatives of Iwahori cosets

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Nerve.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Nerve.Basic
 public import TauCeti.AlgebraicTopology.Quasicategory.Stable
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 
 /-!
 # Pullback squares in the nerve of a category

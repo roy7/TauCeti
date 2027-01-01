@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import TauCeti.MeasureTheory.Measure.Dirac
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import TauCeti.Data.Finset.Update
 
 /-!
 # Dimer Boltzmann laws and dimer Gibbs measures

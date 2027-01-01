@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.RealRotation
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The angle of a plane rotation

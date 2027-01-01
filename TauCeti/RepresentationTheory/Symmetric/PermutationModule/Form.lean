@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.PermutationForm
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tabloid form on a Young permutation module

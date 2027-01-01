@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.FlatTrace
-public import TauCeti.Analysis.Sobolev.Trace.Extension
+import TauCeti.Analysis.Sobolev.Trace.Extension
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.SurfaceMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Restricting a half-space trace to the diameter of a half-disc

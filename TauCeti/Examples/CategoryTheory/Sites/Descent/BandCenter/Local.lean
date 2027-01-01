@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Local
+import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Local
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
 
 /-!
 # Checks for the local determination of central sections

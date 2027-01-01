@@ -9,7 +9,16 @@ import TauCeti.Algebra.Module.Dual.ProjectiveInjective
 import TauCeti.Algebra.Module.Opposite
 import TauCeti.RingTheory.Noetherian.LinearMap
 public import TauCeti.LinearAlgebra.Dual.RightAction
-public import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Injective.Dual
+public import Mathlib.RingTheory.Length
+public import Mathlib.Algebra.Module.Injective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Matlis dual of a module over an algebra

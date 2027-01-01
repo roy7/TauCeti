@@ -7,10 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.GradedAlgebra
-public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.MackeySubgroup
-public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.TrivialF2
-public import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Resolution
-public import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.PiResolution
+import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.MackeySubgroup
+import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.TrivialF2
+import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Resolution
+import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.PiResolution
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+public import TauCeti.RepresentationTheory.Induction.Mackey.Topology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The double-coset formula for the Evens norm

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Equivariant
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Equivariant
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Flag
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
 public import TauCeti.Data.Finset.Sort
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
 
 /-!
 # Projections of partial flag varieties of the general linear group

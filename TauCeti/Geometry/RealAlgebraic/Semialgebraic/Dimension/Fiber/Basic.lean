@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Projection
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Projection
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Basic
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite fibers and semialgebraic dimension

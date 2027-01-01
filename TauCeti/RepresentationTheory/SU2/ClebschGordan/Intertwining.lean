@@ -13,6 +13,7 @@ import TauCeti.RepresentationTheory.SU2.ClebschGordan.SpecialValues
 import TauCeti.RepresentationTheory.SU2.ClebschGordan.Symmetry
 import TauCeti.RepresentationTheory.SU2.MatrixElement.Infinitesimal
 import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct
 
 /-!
 # The coupled vectors transform as the standard basis

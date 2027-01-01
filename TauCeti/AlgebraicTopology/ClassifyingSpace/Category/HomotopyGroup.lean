@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
 public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Prod
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
 
 /-!
 # Homotopy groups of classifying spaces

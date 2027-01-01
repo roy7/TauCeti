@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CharacteristicSet
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocal elliptic regularity for complex-linear functionals

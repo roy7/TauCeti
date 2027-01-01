@@ -13,9 +13,9 @@ public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
 public import TauCeti.Algebra.Homology.Disk
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 /-!
 # Totally acyclic complexes and Gorenstein-projective objects in an abelian category

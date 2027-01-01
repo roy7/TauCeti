@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.Presentation
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FactorThrough
 import TauCeti.Combinatorics.PlanarMatching.Factorization
+import TauCeti.Combinatorics.PlanarMatching.Cut
 
 /-!
 # The augmentation is the coefficient of the identity diagram

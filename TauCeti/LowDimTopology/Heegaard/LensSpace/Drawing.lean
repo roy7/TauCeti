@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
 public import TauCeti.LowDimTopology.Heegaard.CurveSystem.FirstHomology
-public import TauCeti.LowDimTopology.Heegaard.CurveSystem.StraightCircle
+import TauCeti.LowDimTopology.Heegaard.CurveSystem.StraightCircle
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.StraightDiagram
 import Mathlib.Tactic.FieldSimp
 import TauCeti.Topology.Algebra.Module.Matrix.Scalar
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # The straight drawing of the lens space diagram

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Combinatorics.SimpleGraph.Metric
 import TauCeti.Combinatorics.SimpleGraph.Girth
 
 /-!

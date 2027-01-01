@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Lorentz
+import TauCeti.Geometry.Hyperbolic.Hyperboloid.Lorentz
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Hyperboloid
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Group
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski.Orthochronous
+public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Tangent
+public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Orthochronous
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lorentz transformations are isometries of hyperbolic space

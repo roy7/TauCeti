@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.ArtinAlgebra
+import TauCeti.Algebra.Module.Injective.Envelope.ArtinAlgebra
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+public import Mathlib.RingTheory.FiniteLength
+public import TauCeti.Order.Essential
 
 /-!
 # Finite length of costandards over Artin algebras

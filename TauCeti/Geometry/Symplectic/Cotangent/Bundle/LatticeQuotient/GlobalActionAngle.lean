@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.DevelopingMap
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.PeriodLattice
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.DevelopingMap
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.PeriodLattice
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Fibration
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Descent
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # No global action–angle coordinates on `T*B/Λ` over a non-injective developing map

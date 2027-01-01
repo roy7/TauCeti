@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.Double
 public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
-public import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
 import Mathlib.Algebra.Homology.HomologySequence
 import TauCeti.Algebra.Homology.HomologicalComplex.Double
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.Algebra.Homology.Subobject
+public import TauCeti.Algebra.Homology.SpectralSequence.Tower
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The cycle tower of the complex `ℤ →(×2) ℤ`

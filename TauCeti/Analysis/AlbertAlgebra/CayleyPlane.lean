@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlbertAlgebra.Compact.CayleyPlane
-public import TauCeti.Analysis.AlbertAlgebra.AutomorphismGroup
+import TauCeti.Analysis.AlbertAlgebra.AutomorphismGroup
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Analysis.AlbertAlgebra.Compact
+import TauCeti.Analysis.Normed.Module.FiniteDimension.LinearEquiv
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 
 /-!
 # The Cayley plane is compact

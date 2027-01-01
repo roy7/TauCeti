@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.OMinimal.Basic
-public import TauCeti.Topology.Order.NeighborhoodBasis
+import TauCeti.Topology.Order.NeighborhoodBasis
 import Mathlib.Topology.Homeomorph.Lemmas
+public import Mathlib.Topology.Order.Basic
 
 /-!
 # Topology of definable sets

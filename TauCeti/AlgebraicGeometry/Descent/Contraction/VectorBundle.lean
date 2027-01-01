@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.CategoryTheory.Adjunction.IsoUnit
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of vector bundles along a contraction

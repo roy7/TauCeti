@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Regular.Metric
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The scalar-part norm on real regular Clifford modules

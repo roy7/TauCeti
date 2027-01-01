@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Orbit
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.MeasureTheory.Function.Lp.Operator.Orbit
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import TauCeti.Topology.Instances.RealVectorSpace
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Integration of operator fields with integrable orbits

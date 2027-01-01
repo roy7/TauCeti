@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.MergeCount
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
 import TauCeti.Combinatorics.Young.Partitions
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The monomial expansion of the power sums

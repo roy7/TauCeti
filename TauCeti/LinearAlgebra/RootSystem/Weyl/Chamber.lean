@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl chambers of a base

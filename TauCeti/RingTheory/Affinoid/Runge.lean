@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.Subdomain.Laurent
-public import TauCeti.RingTheory.Affinoid.Subdomain.Preimage
+import TauCeti.RingTheory.Affinoid.Subdomain.Preimage
 
 import TauCeti.RingTheory.Affinoid.QuotientNorm
 import TauCeti.RingTheory.Affinoid.Restricted.Perturbation
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Runge immersions of affinoid spaces

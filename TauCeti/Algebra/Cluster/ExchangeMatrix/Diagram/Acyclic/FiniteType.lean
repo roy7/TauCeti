@@ -16,6 +16,25 @@ import TauCeti.LinearAlgebra.RootSystem.FiniteType.Components
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Reindex
 import Mathlib.Data.Fin.Tuple.Sort
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.FiniteType
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Orientation
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Mutation
+import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Components
+import TauCeti.Combinatorics.SimpleGraph.BranchComponents
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.SetTheory.Cardinal.Finite
 
 /-!
 # Acyclic 2-finite exchange diagrams are of finite type

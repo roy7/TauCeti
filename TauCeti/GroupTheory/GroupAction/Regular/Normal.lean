@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Primitive.Basic
-public import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+import TauCeti.GroupTheory.Sylow.Basic
+public import Mathlib.GroupTheory.GroupAction.Primitive
 
 /-!
 # Excluding regular normal subgroups of quasi-primitive groups

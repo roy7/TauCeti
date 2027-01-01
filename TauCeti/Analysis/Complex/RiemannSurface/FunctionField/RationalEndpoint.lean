@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Germ
 public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
 public import TauCeti.Analysis.Meromorphic.AtInfty
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Endpoint germs of rational functions on the Riemann sphere

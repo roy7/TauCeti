@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.AdjointAction.AdjointGroup
 public import TauCeti.Algebra.Lie.CartanInvolution.Basic
-public import TauCeti.Topology.Algebra.Lie.Automorphism
+import TauCeti.Topology.Algebra.Lie.Automorphism
 import TauCeti.Algebra.Lie.CartanInvolution.Conjugacy
 import TauCeti.Geometry.Lie.AutomorphismGroup
 import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Real
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adjoint group and a Cartan involution

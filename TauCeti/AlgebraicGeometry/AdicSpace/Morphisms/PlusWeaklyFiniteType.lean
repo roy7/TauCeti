@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.PlusWeak
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of adic spaces locally of +weakly finite type

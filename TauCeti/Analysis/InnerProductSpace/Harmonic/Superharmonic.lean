@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 import TauCeti.Topology.Instances.EReal
 import TauCeti.Topology.Instances.EReal.Affine
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Analysis.Normed.Module.Ball
 
 /-!
 # Superharmonic functions and their envelopes

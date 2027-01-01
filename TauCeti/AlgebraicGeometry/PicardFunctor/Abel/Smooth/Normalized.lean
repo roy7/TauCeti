@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Smooth.HighDegree
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Smooth.HighDegree
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smoothness of the normalized Abel–Jacobi maps

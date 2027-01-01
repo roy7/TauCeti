@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Polynomial.ContinuityOfRoots.RootGraph
-public import TauCeti.Geometry.Symplectic.Manifold.DiscFamilyCharge
-public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+import TauCeti.Geometry.Symplectic.Manifold.DiscFamilyCharge
+import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Geometry.Symplectic.Manifold.PositiveCohomologyAssignment
+import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # The charge divisor of a disc and its continuity along a family of discs

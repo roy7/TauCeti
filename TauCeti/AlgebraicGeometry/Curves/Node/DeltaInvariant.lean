@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.Blowup
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Pushforward
+import TauCeti.AlgebraicGeometry.Curves.Node.Blowup
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Pushforward
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Curves.Node.Conductor
 import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
@@ -15,6 +15,14 @@ import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
 import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import TauCeti.AlgebraicGeometry.Noetherian
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The `δ`-invariant of a nodal curve

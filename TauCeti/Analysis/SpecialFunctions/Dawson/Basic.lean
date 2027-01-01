@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
-public import TauCeti.Analysis.Complex.HasPrimitives.Basic
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.Complex.HasPrimitives.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Dawson's integral

@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Adjoint
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
 import TauCeti.Geometry.Lie.FundamentalVectorField.Adjoint
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth

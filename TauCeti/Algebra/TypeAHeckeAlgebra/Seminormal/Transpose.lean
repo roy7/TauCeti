@@ -9,6 +9,9 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Complement
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Data.Fin.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transposition of the seminormal representations

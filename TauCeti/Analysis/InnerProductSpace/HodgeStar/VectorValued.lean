@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Trace.Basic
-public import TauCeti.Analysis.InnerProductSpace.Comass
+import TauCeti.Analysis.InnerProductSpace.Comass
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Bilinear
 import TauCeti.LinearAlgebra.ExteriorPower.Square
 import TauCeti.Order.Hom.PowersetCard
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+public import TauCeti.Analysis.Normed.Module.Alternating.Dual
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # Vector-valued forms: Hodge star, pairing and self-duality

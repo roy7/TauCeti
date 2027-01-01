@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Unit.Complete
+import TauCeti.Probability.Process.SkorokhodSpace.Unit.Complete
 import TauCeti.Probability.Process.SkorokhodSpace.Complete
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
+public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 /-!
 # Checks: Billingsley's J1 metric is not complete

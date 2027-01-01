@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TwoSidedIdeal.Instances
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
-public import TauCeti.Analysis.Normed.Group.Star
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.Analysis.Normed.Group.Star
 public import TauCeti.RingTheory.TwoSidedIdeal.Basic
 public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import TauCeti.Topology.Algebra.NonUnitalStarAlgebra
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 
 /-!
 # Closed two-sided ideals in C⋆-algebras and full elements

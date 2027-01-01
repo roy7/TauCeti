@@ -13,6 +13,11 @@ import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.Instances.HalfLine
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The radial collar of a closed disc bundle

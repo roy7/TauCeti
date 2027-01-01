@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Potential
+import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Potential
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Capacity
 
 /-!
 # Existence of equilibrium measures

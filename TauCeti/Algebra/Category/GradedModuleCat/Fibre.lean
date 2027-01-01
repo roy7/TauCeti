@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Category.GradedModuleCat.ExtendScalars.Basic
 import TauCeti.Algebra.Category.GradedModuleCat.Reduction
 import TauCeti.Algebra.Category.GradedModuleCat.Projective
 import TauCeti.LinearAlgebra.Graded.Splitting
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+public import TauCeti.RingTheory.GradedAlgebra.Trivial
+public import Mathlib.LinearAlgebra.TensorProduct.Lift
 
 /-!
 # Extending a projective graded module from its fibre

@@ -10,15 +10,18 @@ public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Topology.Connected.Basic
 public import Mathlib.Topology.Instances.AddCircle.Defs
 public import TauCeti.Algebra.Module.Torsion.Free.Basic
-public import TauCeti.Analysis.Normed.Module.Connected
+import TauCeti.Analysis.Normed.Module.Connected
 public import TauCeti.Geometry.Manifold.Instances.NonzeroVectors
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
 public import TauCeti.Topology.Algebra.ConstMulAction
 public import TauCeti.Topology.Compactness.LocallyCompact
 import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 import Mathlib.Topology.Instances.ZMultiples
 import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Analysis.Normed.Module.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Hopf manifolds

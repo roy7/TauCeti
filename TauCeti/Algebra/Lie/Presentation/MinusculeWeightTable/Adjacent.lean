@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Basic
 public import TauCeti.GroupTheory.Commutator.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
 import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # Adjacent root strings and Heisenberg subgroups from a minuscule weight table

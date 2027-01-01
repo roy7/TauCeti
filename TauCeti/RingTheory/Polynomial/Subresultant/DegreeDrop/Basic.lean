@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Subresultant.Polynomial
-public import TauCeti.RingTheory.Polynomial.Reductum
+import TauCeti.RingTheory.Polynomial.Reductum
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 
 /-!

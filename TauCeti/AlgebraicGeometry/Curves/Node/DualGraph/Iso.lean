@@ -7,6 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Iso
 public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Blowup
+import TauCeti.AlgebraicGeometry.IrreducibleOfConnectedDomainStalk
+import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Transporting the dual graph of a prestable curve along an isomorphism

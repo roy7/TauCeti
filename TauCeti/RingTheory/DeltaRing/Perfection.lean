@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DeltaRing.Free
+import TauCeti.RingTheory.DeltaRing.Free
 public import TauCeti.RingTheory.DeltaRing.Pi
 public import TauCeti.RingTheory.DeltaRing.Subring
 

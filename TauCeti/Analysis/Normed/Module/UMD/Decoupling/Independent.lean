@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Decoupling
+import TauCeti.Analysis.Normed.Module.UMD.Decoupling
 import TauCeti.Probability.IdentDistrib.Product
 import TauCeti.Probability.Martingale.Difference.Independent
 import TauCeti.Probability.Martingale.Difference.Product
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Decoupling independent increments with coefficients using both pasts

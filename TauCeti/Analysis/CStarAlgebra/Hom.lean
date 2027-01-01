@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Hom
-public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
+import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
 public import Mathlib.Topology.MetricSpace.Equicontinuity
-public import TauCeti.Analysis.CStarAlgebra.Spectrum.Basic
-public import TauCeti.Analysis.Normed.Algebra.Spectrum
+import TauCeti.Analysis.CStarAlgebra.Spectrum.Basic
+import TauCeti.Analysis.Normed.Algebra.Spectrum
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Topology.UniformSpace.Equicontinuity.Cauchy
 import TauCeti.Topology.Algebra.PointwiseTopology.StarAlgHom
+public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 
 /-!
 # Topological properties of C⋆-algebra homomorphisms and equivalences

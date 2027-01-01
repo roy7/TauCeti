@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+import TauCeti.CategoryTheory.Monoidal.Mod.Basic
 public import Mathlib.CategoryTheory.Limits.Creates
+public import Mathlib.CategoryTheory.Monoidal.Mod
 
 /-!
 # Limits of internal module objects

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Shriek
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
-public import TauCeti.Geometry.Manifold.PontryaginThom.Point
+import TauCeti.Geometry.Manifold.PontryaginThom.Point
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Shriek maps of collapses onto a sphere

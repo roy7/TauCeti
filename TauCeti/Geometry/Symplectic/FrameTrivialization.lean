@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Defs
 public import TauCeti.Analysis.ODE.FrameTrivialization
-public import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Geometry.Symplectic.Duality
 public import Mathlib.Topology.Instances.AddCircle.Defs
 import Mathlib.Analysis.Calculus.Deriv.Mul
+public import TauCeti.Geometry.Symplectic.AlmostComplex
 
 /-!
 # Preservation of infinitesimal symplecticity under frame trivialization

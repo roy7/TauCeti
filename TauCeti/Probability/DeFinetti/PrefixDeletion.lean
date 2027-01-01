@@ -7,12 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.Contractability
 public import TauCeti.Probability.Process.PathLaw.ProcessShift
 import Mathlib.MeasureTheory.MeasurableSpace.Prod
 public import Mathlib.Probability.Independence.Conditional
 import TauCeti.Probability.Independence.Conditional
 import TauCeti.Probability.Process.Tail.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Prefix-deletion conditional-expectation identity (Kallenberg 1.3 input)

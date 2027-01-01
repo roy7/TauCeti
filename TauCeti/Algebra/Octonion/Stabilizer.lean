@@ -13,6 +13,7 @@ import Mathlib.GroupTheory.GroupAction.SubMulAction.OfFixingSubgroup
 import Mathlib.Tactic.FinCases
 import TauCeti.LinearAlgebra.Matrix.CrossProduct
 import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.MonoidHomEquiv
 
 /-!
 # The stabilizers of the split quadratic subalgebra of `𝕆`

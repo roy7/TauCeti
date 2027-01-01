@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Gibbs.Specification
 import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for specifications and Gibbs measures

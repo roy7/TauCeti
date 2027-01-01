@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Adjoint.Exponential
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Adjoint.Exponential
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Twist
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Adjoint.Perfect
 import TauCeti.Algebra.Lie.Current.AdjointLift.Center
 import TauCeti.Algebra.Subalgebra.Center.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Cotangent
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BaseChange
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 
 /-!
 # Loops of simply connected Chevalley groups fix the centre of the completed enveloping algebra

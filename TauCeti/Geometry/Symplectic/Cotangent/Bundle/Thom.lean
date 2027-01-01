@@ -5,19 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ConcreteCategory.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Cover.Character
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Orientation
+import TauCeti.CategoryTheory.ConcreteCategory.Basic
+import TauCeti.Geometry.Manifold.Orientation.Cover.Character
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Orientation
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
-public import TauCeti.Topology.VectorBundle.SphereBundle.Collar
-public import TauCeti.Topology.VectorBundle.Thom.DiscSpherePair
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.UniversalCover
+import TauCeti.Topology.VectorBundle.SphereBundle.Collar
+import TauCeti.Topology.VectorBundle.Thom.DiscSpherePair
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.UniversalCover
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+public import TauCeti.Topology.VectorBundle.Thom.Homology
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Thom isomorphism of the unit codisc bundle

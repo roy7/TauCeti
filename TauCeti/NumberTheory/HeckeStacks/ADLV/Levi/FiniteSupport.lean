@@ -6,16 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
-public import TauCeti.GroupTheory.Perm.Parabolic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+import TauCeti.GroupTheory.Perm.Parabolic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 public import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.Newton.Slopes
-public import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Levi.Fundamental
 import TauCeti.RingTheory.DiscreteValuationRing.Valuation
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+import Mathlib.Analysis.Normed.Field.Instances
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.Normed.Module.Completion
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Emptiness of affine Deligne–Lusztig sets of `GL_n` for proper finite support

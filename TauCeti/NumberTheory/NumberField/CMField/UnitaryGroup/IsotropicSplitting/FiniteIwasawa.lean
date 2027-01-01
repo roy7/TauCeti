@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Iwasawa
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralWitt
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Iwasawa
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralWitt
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.InvertibleTwo
+import TauCeti.NumberTheory.NumberField.Global.Adeles.InvertibleTwo
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic

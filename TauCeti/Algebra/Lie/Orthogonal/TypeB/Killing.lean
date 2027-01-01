@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.Killing
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Killing
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
 import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import Mathlib.Algebra.Lie.Killing
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The Killing form of the split odd orthogonal Lie algebra

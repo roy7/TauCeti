@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Continuous.OfCofinal
+import TauCeti.RingTheory.Huber.Continuous.OfCofinal
 public import TauCeti.RingTheory.Valuation.Coarsen
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+public import TauCeti.RingTheory.Huber.Basic
+public import TauCeti.RingTheory.Valuation.Continuous.Basic
 
 /-!
 # Continuity of a vertical generization

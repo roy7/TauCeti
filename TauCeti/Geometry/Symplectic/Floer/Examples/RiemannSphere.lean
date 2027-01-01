@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
 public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.Hurewicz
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Hurewicz
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Chern
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Hurewicz
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Chern
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
 public import TauCeti.Geometry.Symplectic.Floer.Laurent
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.Hurewicz
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # The period group of the Riemann sphere with its Fubini–Study form

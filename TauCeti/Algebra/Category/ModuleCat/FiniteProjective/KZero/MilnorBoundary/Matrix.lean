@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MoritaK1
 public import TauCeti.LinearAlgebra.Matrix.Defs
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
+public import TauCeti.Data.Matrix.Pullback
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
 
 /-!
 # The Milnor boundary commutes with matrix Morita invariance

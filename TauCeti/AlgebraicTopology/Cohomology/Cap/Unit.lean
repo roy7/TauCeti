@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
-public import TauCeti.CategoryTheory.Monoidal.Limits
+import TauCeti.CategoryTheory.Monoidal.Limits
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The unit law for the singular cap product

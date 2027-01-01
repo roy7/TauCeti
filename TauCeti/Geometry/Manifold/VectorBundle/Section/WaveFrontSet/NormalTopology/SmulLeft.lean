@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Normal
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Distribution.Restriction
 import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Inducing
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Smooth multiples in `𝓓'_Γ(M)`, and locality of continuity on the manifold

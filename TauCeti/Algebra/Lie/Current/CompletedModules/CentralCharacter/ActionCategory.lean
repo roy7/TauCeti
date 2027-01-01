@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.CentralCharacter.ActionCategory
 public import TauCeti.Algebra.Lie.Current.AdjointLift.CompletedCoordinate
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Twist
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Loops and coordinate changes on smooth modules with a varying central character

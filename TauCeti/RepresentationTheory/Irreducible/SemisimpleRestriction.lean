@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # An irreducibility criterion through a semisimple restriction

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 public import TauCeti.NumberTheory.HeckeRing.AntiInvolution
 public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
-public import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.NumberTheory.HeckeRing.Normalizer
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
 
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic

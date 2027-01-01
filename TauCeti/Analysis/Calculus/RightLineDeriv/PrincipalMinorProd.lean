@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.RightLineDeriv.Casimir
-public import TauCeti.Analysis.Matrix.PrincipalMinorProd
+import TauCeti.Analysis.Matrix.PrincipalMinorProd
 import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
 import Mathlib.Analysis.Calculus.Deriv.ZPow

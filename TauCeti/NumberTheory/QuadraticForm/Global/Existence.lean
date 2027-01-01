@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.CorrectionPlanes
+import TauCeti.NumberTheory.QuadraticForm.Global.CorrectionPlanes
 public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
-public import TauCeti.NumberTheory.QuadraticForm.Global.SummandExchange
+import TauCeti.NumberTheory.QuadraticForm.Global.SummandExchange
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Correcting a global form at finitely many places

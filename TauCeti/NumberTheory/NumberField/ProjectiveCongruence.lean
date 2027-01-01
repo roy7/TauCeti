@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
 import Mathlib.Algebra.Order.Interval.Set.Group
 import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.ComplexTrace
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.NumberTheory.NumberField.Ideal.Norm
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Torsion in projective principal congruence subgroups

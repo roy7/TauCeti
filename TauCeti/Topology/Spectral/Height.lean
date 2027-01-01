@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ENat.Basic
-public import TauCeti.Topology.Spectral.Visibility
+import TauCeti.Topology.Spectral.Visibility
 
 import Mathlib.Data.ENat.Lattice
 import TauCeti.Topology.LocallyClosed
+public import TauCeti.Topology.Spectral.InverseTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Visibility on the chromatic height chain

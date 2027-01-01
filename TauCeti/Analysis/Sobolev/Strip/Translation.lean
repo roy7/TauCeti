@@ -11,6 +11,8 @@ import Mathlib.Analysis.Calculus.DerivativeTest
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import TauCeti.Analysis.Calculus.ContDiff.Translation
 import TauCeti.MeasureTheory.Function.Lp.Translation
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Differentiating the translation action on `W^{1,p}` of the strip

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Fintype.Fiber.Basic
-public import TauCeti.NumberTheory.ArtinRepresentation.Semisimple
+import TauCeti.NumberTheory.ArtinRepresentation.Semisimple
 
 import TauCeti.RepresentationTheory.CharacterTable.Regrouping
 import TauCeti.RepresentationTheory.Rep.DirectSum.Decomposition
 import TauCeti.RepresentationTheory.Rep.DirectSum.Invariants
+public import TauCeti.NumberTheory.ArtinRepresentation.FiniteLevel
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RepresentationTheory.Rep.DirectSum.AsModule
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.RepresentationTheory.Invariants
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Irreducible decompositions of Artin representations

@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.FrobeniusAngle
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes.Finite
 import TauCeti.RepresentationTheory.SU2.Weyl.Angle
 import TauCeti.RepresentationTheory.SU2.Weyl.Criterion
+import TauCeti.RepresentationTheory.SU2.Weyl.Integration
+import TauCeti.RepresentationTheory.SU2.Completeness
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Weyl criterion for elliptic Frobenius angles

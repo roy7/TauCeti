@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
+import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 public import TauCeti.Geometry.Symplectic.Cotangent.InnerProduct
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Cotangent lifts of linear isomorphisms in global coordinates

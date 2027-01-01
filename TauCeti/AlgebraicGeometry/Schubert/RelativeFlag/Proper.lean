@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Forget
 
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 
 /-!
 # Properness of flag bundles and forgetful morphisms

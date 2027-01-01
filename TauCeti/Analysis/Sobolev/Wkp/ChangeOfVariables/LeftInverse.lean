@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Function.Lp.Precomposition
 
 /-!
 # Sobolev precomposition by a map with a differentiable left inverse

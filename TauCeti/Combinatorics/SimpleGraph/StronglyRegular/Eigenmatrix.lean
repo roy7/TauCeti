@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.AssociationScheme.Eigenmatrices
 public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Idempotents
 import Mathlib.Tactic.FinCases
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # The primitive idempotents and the eigenmatrix of a strongly regular graph

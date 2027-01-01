@@ -6,7 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.CountableJoin
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.WeakContractibility
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.WeakContractibility
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Weak contractibility of the countable join

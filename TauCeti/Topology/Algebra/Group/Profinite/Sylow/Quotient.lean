@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Order
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Order
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Containment
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+public import TauCeti.Topology.Algebra.Group.Profinite.Order
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Data.EReal.Inv
 
 /-!
 # `p`-cohomological dimension and kernels of order prime to `p`

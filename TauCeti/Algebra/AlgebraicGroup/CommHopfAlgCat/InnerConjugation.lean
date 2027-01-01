@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.InnerConjugation
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
+import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Inner conjugation in Hopf coordinates

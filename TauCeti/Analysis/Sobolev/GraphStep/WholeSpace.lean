@@ -15,6 +15,7 @@ import Mathlib.MeasureTheory.Measure.SeparableMeasure
 import TauCeti.Analysis.Convolution.Derivative
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Injective
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Whole-space Sobolev fields in `Lᵖ(μ; F)`

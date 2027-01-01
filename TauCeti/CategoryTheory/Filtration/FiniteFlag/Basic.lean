@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Filtration.Basic
 public import TauCeti.CategoryTheory.Exact.ExactStructure
 import TauCeti.Data.List.OfFn
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Finite flags with prescribed factors

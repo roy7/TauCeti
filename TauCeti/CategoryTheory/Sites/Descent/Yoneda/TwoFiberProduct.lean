@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
-public import TauCeti.CategoryTheory.Sites.Descent.Yoneda
+import TauCeti.CategoryTheory.Sites.Descent.Yoneda
+public import TauCeti.CategoryTheory.Sites.Descent.Discrete
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
 
 /-!
 # Thin fibres of strong transformations

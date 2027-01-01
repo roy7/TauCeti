@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.DualGenerators
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Generators
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Generators
 public import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Square
 
 /-!
 # Coefficients of the pure product pairings

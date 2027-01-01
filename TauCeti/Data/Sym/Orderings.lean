@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Data.Nat.Choose.Multinomial
+import TauCeti.Data.Nat.Choose.Multinomial
 public import TauCeti.Data.Sym.Basic
+public import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The number of orderings of an unordered tuple

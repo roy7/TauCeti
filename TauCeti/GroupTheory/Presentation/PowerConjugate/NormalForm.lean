@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Presentation.PowerConjugate.Basic
+import Mathlib.Algebra.Group.Subgroup.Finite
 
 /-!
 # Bounded normal forms from power-conjugate relations

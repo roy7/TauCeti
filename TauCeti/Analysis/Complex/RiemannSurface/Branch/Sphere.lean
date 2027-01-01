@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The branched-cover Euler formula over the Riemann sphere

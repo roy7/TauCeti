@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.UnitCube
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 

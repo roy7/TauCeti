@@ -6,11 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Radial.Polydisc
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Radial.Polydisc
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Radial.Basic
 
 /-!
 # The punctured closed disc is not quasi-compact

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Open restrictions of regular fibres

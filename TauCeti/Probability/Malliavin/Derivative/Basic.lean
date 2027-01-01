@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Function.ConditionalExpectation.AEMeasurable
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.L2Space.ToL2
 import TauCeti.Probability.Malliavin.Exponential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Malliavin derivative and the Sobolev space `𝔻^{1,2}`

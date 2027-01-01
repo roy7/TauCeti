@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.String.Directed
+import TauCeti.RepresentationTheory.Quiver.String.Directed
 public import TauCeti.RepresentationTheory.Quiver.Radical
+public import TauCeti.RepresentationTheory.Quiver.String.Basic
 
 /-!
 # Strings in truncated path algebras

@@ -12,6 +12,8 @@ import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Probability.Concentration.EntropyMethod.BoundedDifferences
 import TauCeti.Probability.Concentration.EntropyMethod.Herbst
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.MeasureTheory.Integral.Entropy.Exp
+import TauCeti.Probability.Moments.Basic
 
 /-!
 # Weakly self-bounding functions

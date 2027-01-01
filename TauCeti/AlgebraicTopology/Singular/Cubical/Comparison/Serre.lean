@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Comparison
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Comparison
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ArbitraryBase
 
 /-!

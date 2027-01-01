@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 public import Mathlib.CategoryTheory.Adjunction.Restrict
-public import TauCeti.CategoryTheory.Adjunction.Linear
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
+import TauCeti.CategoryTheory.Adjunction.Linear
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
 -- The universe lifts compare `R`-actions through `algebraMap` (`moduleRight`, `moduleLeft`) on
@@ -16,6 +16,7 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
 -- comparisons hold by unfolding these definitions.
 import all TauCeti.LinearAlgebra.TensorProduct.Balanced.Functor
 import all TauCeti.LinearAlgebra.TensorProduct.Balanced.HomRight
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.HomRight
 
 /-!
 # The tensor–Hom adjunction `- ⊗_A N ⊣ Hom_R(N, -)`

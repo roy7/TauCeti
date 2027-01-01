@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Covolume
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
 
 /-!
 # A cofinite Fuchsian group has finitely many cusp orbits

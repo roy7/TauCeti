@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Holomorphic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Holomorphic
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Analysis.Calculus.DSlope
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.FrameChange
@@ -17,6 +17,10 @@ import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.Geometry.Symplectic.JHolomorphic.Coincidence
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import TauCeti.Analysis.Calculus.DSlope.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The count of double points near a critical point of a holomorphic curve

@@ -5,13 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Weitzenbock
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.ChernNumber
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Weitzenbock
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.ChernNumber
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Adjoint
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Energy
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Energy bounds for the Seiberg–Witten equations

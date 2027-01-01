@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Opening.Basic
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.Bipartite
+import TauCeti.Examples.Combinatorics.CombinatorialMap.Bipartite
+public import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
 
 /-!
 # Examples of openings of labelled quadrangulations

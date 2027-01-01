@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Gal
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Galois
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Galois
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 
 /-!
 # Cyclotomic labels for infinite places

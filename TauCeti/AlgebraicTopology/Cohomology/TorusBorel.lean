@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Inclusion
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Inclusion
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
-public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Pi
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Pi
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Stabilization of the finite Borel constructions of a torus space

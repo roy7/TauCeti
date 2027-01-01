@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Complex.Structure
-public import TauCeti.Topology.VectorBundle.Projectivization.Realification.FiberMetric
+import TauCeti.Topology.VectorBundle.Projectivization.Realification.FiberMetric
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
+public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
+public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The second Stiefel–Whitney class of a bundle with a complex structure

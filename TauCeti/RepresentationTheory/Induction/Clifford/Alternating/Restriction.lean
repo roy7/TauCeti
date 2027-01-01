@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Basic
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Basic
 public import TauCeti.RepresentationTheory.Induction.LiesOver
 import TauCeti.RepresentationTheory.CharacterTable.Determined
 import TauCeti.RepresentationTheory.Induction.IndexTwo
 import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
 import TauCeti.GroupTheory.SpecificGroups.Alternating.Basic
+import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.GroupTheory.Perm.AlternatingCharacter
+public import TauCeti.RepresentationTheory.Induction.Restriction
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Restricting an induced alternating-group character

@@ -13,6 +13,7 @@ import Mathlib.Topology.Covering.Quotient
 import TauCeti.Analysis.Complex.Fuchsian.ProperAction
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.MetricSpace.Orbit.StabilizerBall.Quotient
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Local isometry of Fuchsian quotient projections

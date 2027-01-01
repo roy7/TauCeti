@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Power
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Power
 public import TauCeti.Geometry.Manifold.Instances.OpenBall.Basic
 
 public import Mathlib.Geometry.Manifold.Algebra.SMul
@@ -16,6 +16,7 @@ public import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The rotated disc as a complex manifold

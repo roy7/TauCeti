@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Torsion.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer
-public import TauCeti.Geometry.Manifold.GroupAction.GermKernel
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Torsion.Basic
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
 import Mathlib.Dynamics.FixedPoints.Topology
 import TauCeti.Geometry.Lie.Subgroup.Torus.Torsion
 import TauCeti.Topology.Algebra.GroupAction.Effective
+public import TauCeti.Geometry.Lie.FundamentalVectorField
 
 /-!
 # Effective actions of compact commutative Lie groups are generically locally free

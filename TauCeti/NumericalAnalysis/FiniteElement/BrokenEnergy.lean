@@ -8,6 +8,8 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Analysis.Convex.Topology
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Definiteness of the broken Dirichlet energy

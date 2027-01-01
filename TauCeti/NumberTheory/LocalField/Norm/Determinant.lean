@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Character
+import TauCeti.NumberTheory.LocalField.Norm.Character
 public import TauCeti.NumberTheory.LocalField.Unramified.Determinant
+public import TauCeti.RingTheory.Norm.Character
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm character of the determinant for an unramified quadratic extension

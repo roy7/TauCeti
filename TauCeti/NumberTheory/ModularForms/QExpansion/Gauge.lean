@@ -11,6 +11,8 @@ import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Changing the period and exponent of a Laurent expansion

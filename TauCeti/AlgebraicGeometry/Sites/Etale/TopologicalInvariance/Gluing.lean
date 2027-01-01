@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance
 import TauCeti.AlgebraicGeometry.Gluing.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
 
 /-!
 # Descending étale schemes along a universal homeomorphism is a local problem

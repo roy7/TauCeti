@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RingTheory.HochschildHomology.Bar.Resolution
+import TauCeti.RingTheory.HochschildHomology.Bar.Resolution
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.RingTheory.HochschildHomology.Bar.Construction
 
 /-!
 # Checks for the bar resolution

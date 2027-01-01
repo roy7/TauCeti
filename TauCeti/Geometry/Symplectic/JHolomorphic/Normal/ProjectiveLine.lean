@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Normal
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Sphere
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign of a line of complex projective space

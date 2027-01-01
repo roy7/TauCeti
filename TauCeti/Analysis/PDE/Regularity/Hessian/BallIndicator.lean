@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
@@ -14,6 +14,9 @@ import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.InnerProductSpace.Radial.Rescale
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+public import Mathlib.Analysis.Distribution.TestFunction
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Poisson's equation with the indicator of a ball as datum

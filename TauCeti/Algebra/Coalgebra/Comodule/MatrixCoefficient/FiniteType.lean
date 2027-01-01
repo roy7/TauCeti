@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
 import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 
 /-!
 # Finite comodules generating a finite-type algebra-coalgebra

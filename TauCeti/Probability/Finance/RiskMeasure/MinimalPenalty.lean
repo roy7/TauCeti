@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
 import TauCeti.Analysis.Convex.Subdifferential.Nonempty
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
 
 /-!
 # The minimal penalty and the dual representations of convex and coherent risk measures

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Flat
+import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Flat
 public import TauCeti.Algebra.TensorProduct.BaseChange
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 
@@ -16,6 +16,8 @@ import TauCeti.Algebra.Coalgebra.Comodule.Fixed.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.Flat.Extensions
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Scalar extension of comodule algebras and coinvariants

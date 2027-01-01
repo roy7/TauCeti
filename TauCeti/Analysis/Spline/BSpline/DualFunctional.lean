@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
-public import TauCeti.Analysis.Spline.BSpline.Integral
+import TauCeti.Analysis.Spline.BSpline.Integral
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.Calculus.Deriv.Polynomial
@@ -18,6 +18,9 @@ import TauCeti.Analysis.Spline.BSpline.PeanoKernel
 import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Basic
 import TauCeti.MeasureTheory.Function.Lp.Integral.BoundedSmul
 import TauCeti.Order.Fin.Basic
+public import TauCeti.Analysis.Spline.BSpline.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Local dual functionals and the coefficient bound for B-splines

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
-public import TauCeti.CategoryTheory.Preadditive.Mat
+import TauCeti.CategoryTheory.Preadditive.Mat
 import Mathlib.Algebra.Group.Submonoid.BigOperators
+public import Mathlib.CategoryTheory.Preadditive.Mat
 
 /-!
 # Morphism ideals in the additive envelope

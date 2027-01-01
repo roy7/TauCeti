@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
-public import TauCeti.Geometry.Manifold.Morse.Bott.Index.Basic
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+import TauCeti.Geometry.Manifold.Morse.Bott.Index.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.Topology.VectorBundle.Riemannian.FiniteDimensional
+public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import TauCeti.LinearAlgebra.BilinearForm.RelativeEigenspace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The positive and negative normal spaces of a critical submanifold

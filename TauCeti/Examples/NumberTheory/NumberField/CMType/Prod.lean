@@ -7,7 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
-public import TauCeti.NumberTheory.NumberField.CMType.Prod
+import TauCeti.NumberTheory.NumberField.CMType.Prod
+public import TauCeti.NumberTheory.NumberField.CMType.Basic
 
 /-!
 # CM types on `ℚ(i) × ℚ(√-3)`

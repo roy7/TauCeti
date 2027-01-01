@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Analysis.Convex.RegionBetween
+import TauCeti.Analysis.Convex.RegionBetween
 public import TauCeti.Analysis.Convex.SimplicialComplex.Restrict
 import TauCeti.Analysis.Convex.SimplicialComplex.Carrier
 import TauCeti.Data.Set.Prod
 import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
+public import TauCeti.Topology.Order.RegionBetween
+import TauCeti.Analysis.Convex.Intrinsic
 
 /-!
 # Triangulating rectilinear cells over a simplicial complex

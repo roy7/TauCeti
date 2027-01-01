@@ -11,6 +11,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.LinearAlgebra.Dimension.Monotone
 import TauCeti.LinearAlgebra.FiniteDimensional.Extension
 import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 
 /-!
 # The action of `GL(V)` on the partial flags of `V`

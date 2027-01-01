@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Analytic
-public import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
+import TauCeti.MeasureTheory.MeasurableSpace.Analytic
+import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
 public import Mathlib.Basic.Real.ENatENNReal
 public import Mathlib.Data.Set.Card
 public import Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
@@ -15,6 +15,8 @@ import Mathlib.Algebra.Order.Floor.Extended
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 import Mathlib.MeasureTheory.Measure.Count
 import TauCeti.MeasureTheory.MeasurableSpace.Graph
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 /-!
 # Measurable projection on an arbitrary measure space

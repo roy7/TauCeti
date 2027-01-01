@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.GeometricPoints
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.GeometricPoints
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Maximal
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.TitsSystem
 import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Normalizer
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normalizer
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Character
 
 /-!
 # The rational normalizer of the diagonal torus of `GLₙ` is the monomial subgroup

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.FirstBreak
-public import TauCeti.Analysis.Convex.Sequence.Envelope
+import TauCeti.Analysis.Convex.Sequence.Envelope
 
 /-!
 # Pointwise strict inequalities do not force a first break

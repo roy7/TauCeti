@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Degeneracy
 public import TauCeti.NumberTheory.ModularForms.Petersson.Orthogonal
-public import TauCeti.NumberTheory.ModularForms.Petersson.Trace
+import TauCeti.NumberTheory.ModularForms.Petersson.Trace
+public import TauCeti.Algebra.GroupWithZero.Divisibility
 
 /-!
 # The old and new subspaces of `S_k(Γ₁(N))`

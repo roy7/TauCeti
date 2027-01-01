@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.LinearSubst
+import Mathlib.NumberTheory.ModularForms.Cusps
 
 /-!
 # Evaluating modular symbols at the cusps

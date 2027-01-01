@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
 public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Data.Fintype.Card
 public import Mathlib.Data.Set.Finite.Basic

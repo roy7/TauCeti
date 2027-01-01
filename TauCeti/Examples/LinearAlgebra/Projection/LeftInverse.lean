@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Inductions
-public import TauCeti.Algebra.Polynomial.Expand
+import TauCeti.Algebra.Polynomial.Expand
 public import TauCeti.LinearAlgebra.Projection.LeftInverse
 import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Left inverses for which `id - φ` does not reach the kernel

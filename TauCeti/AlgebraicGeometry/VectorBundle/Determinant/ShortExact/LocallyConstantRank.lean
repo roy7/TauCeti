@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.LocallyConstantRank
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.LocallyConstantRank
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
 import TauCeti.AlgebraicGeometry.Modules.Clopen
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+public import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
 
 /-!
 # The determinant of an extension of vector bundles of locally constant rank

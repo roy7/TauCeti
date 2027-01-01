@@ -10,6 +10,7 @@ import TauCeti.Analysis.Distribution.Mass.Restriction
 import TauCeti.Analysis.SpecialFunctions.Integrability.Rpow
 import TauCeti.MeasureTheory.Covering.OneDim
 import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # The slicing inequality with a weight on the levels

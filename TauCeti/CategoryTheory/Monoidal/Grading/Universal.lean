@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PresentedGroup
-public import TauCeti.CategoryTheory.Semisimple.Basic
+import TauCeti.CategoryTheory.Semisimple.Basic
 public import TauCeti.CategoryTheory.Simple.Rigid
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The universal group of the fusion rules

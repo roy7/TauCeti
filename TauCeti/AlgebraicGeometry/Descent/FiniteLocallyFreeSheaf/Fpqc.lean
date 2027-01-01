@@ -6,9 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu, The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Basic
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
 public import TauCeti.CategoryTheory.Sites.Descent.ObjectProperty
 import Mathlib.AlgebraicGeometry.Morphisms.Basic
@@ -20,6 +20,7 @@ import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 import TauCeti.CategoryTheory.Sites.Descent.Pair
 import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-!
 # Fpqc descent of finite locally free and invertible sheaves

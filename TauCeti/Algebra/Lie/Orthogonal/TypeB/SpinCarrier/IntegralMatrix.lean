@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ClosedImmersion
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.SquareZeroCoroot
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.SquareZeroCoroot
+import TauCeti.LinearAlgebra.Matrix.Diagonal
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integral matrices of type-B spin generators

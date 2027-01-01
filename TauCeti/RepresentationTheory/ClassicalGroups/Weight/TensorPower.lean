@@ -9,9 +9,11 @@ module
 -- the commutation of the two.
 public import TauCeti.RepresentationTheory.ClassicalGroups.TensorPower.Basic
 -- The weight spaces of a representation with a basis of weight vectors.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
 -- The multiplicity vector `TauCeti.weightOfMultiset` of a multiset, and its torus character.
 public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Combinatorics
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
 
 /-!
 # The weights of a tensor power of the standard representation

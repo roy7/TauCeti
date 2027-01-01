@@ -10,6 +10,11 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Transve
 public import TauCeti.NumberTheory.Modular.Abelianization
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RankOne
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic transvections in `SL(2, ℤ)` and positive factorizations

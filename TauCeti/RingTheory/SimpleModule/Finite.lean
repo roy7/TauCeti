@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Exponent
-public import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.Algebra.Group.Exponent
+import TauCeti.RingTheory.SimpleModule.Basic
 -- Non-public: Cauchy's theorem `exists_prime_orderOf_dvd_card'`, in its additive form, supplies the
 -- element of prime order that pins the exponent, and is used only inside a proof.
 import Mathlib.GroupTheory.Perm.Cycle.Type
+public import Mathlib.LinearAlgebra.FreeModule.ModN
 
 /-!
 # A finite simple module is an elementary abelian `p`-group

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cellular.Jacobson
+import TauCeti.Algebra.Cellular.Jacobson
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The semisimple quotient of the type-A Hecke algebra

@@ -13,6 +13,7 @@ public import Mathlib.RingTheory.Ideal.Height
 import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 import TauCeti.RingTheory.CohenMacaulay.Codimension
 import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-!
 # The codimension of a morphism of formal schemes

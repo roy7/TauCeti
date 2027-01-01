@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Density
-public import TauCeti.Analysis.Sobolev.Wkp.Multiplication
+import TauCeti.Analysis.Sobolev.Wkp.Density
+import TauCeti.Analysis.Sobolev.Wkp.Multiplication
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Sobolev.GagliardoNirenberg.Basic
 import TauCeti.Analysis.Sobolev.Wkp.CompactSupport
 import TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication
 import TauCeti.Analysis.Sobolev.Wkp.LogConvex
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # `W^{k,p}(E) ∩ L^∞` is an algebra

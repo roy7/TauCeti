@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 public import TauCeti.Topology.Homotopy.MappingPath.Fiber
-public import TauCeti.Topology.Homotopy.OpenBoxLifting
+import TauCeti.Topology.Homotopy.OpenBoxLifting
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 
 /-!
 # The homotopy fibre of the fibre inclusion of a Hurewicz fibration

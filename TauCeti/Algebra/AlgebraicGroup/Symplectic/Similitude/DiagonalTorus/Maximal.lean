@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal.Centralizer
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.DiagonalTorus
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Iso
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
 
 /-!
 # The split maximal torus of `GSp₂ₘ`

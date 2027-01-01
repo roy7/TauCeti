@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Nielsen.Reduction
+import TauCeti.GroupTheory.FreeGroup.Nielsen.Reduction
+public import TauCeti.GroupTheory.FreeGroup.Nielsen.Step
+import TauCeti.GroupTheory.FreeGroup.Basic
 
 /-!
 # Nielsen's theorem

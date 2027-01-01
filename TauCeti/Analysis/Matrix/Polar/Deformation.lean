@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Polar
+import TauCeti.Analysis.Matrix.Exponential.Log
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 public import Mathlib.Topology.Homotopy.Basic
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Algebra.StrictPositivity
 
 /-!
 # Smooth polar deformation of the general linear group

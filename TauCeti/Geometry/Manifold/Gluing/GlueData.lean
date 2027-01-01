@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Topology.Gluing
 public import TauCeti.Geometry.Manifold.Gluing.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Manifold atlases on spaces glued from open pieces

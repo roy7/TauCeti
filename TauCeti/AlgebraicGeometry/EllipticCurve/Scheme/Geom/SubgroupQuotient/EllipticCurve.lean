@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotie
 import TauCeti.AlgebraicGeometry.AbelianScheme.DimensionOne
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Pointed
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.AbelianScheme
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The quotient of an elliptic curve as an elliptic curve

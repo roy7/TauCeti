@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.LocallyFlat.Concordance.Basic
-public import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
+import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth concordances are topological concordances

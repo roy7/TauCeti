@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DG.HomotopyCategory
-public import TauCeti.CategoryTheory.DG.Opposite.Basic
+import TauCeti.CategoryTheory.DG.Opposite.Basic
+public import Mathlib.CategoryTheory.Enriched.Opposite
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
 
 /-!
 # Cycles in opposite differential graded categories

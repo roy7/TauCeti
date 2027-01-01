@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
 public import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.DefiningEquation
+public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular defining equations for analytic submanifolds

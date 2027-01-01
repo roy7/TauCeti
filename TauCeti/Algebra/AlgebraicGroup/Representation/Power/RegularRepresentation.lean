@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.RepresentingPoint
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.TensorPower
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Inflation
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.TensorPower
+import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Inflation
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Restriction
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Trivial
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Projection
 
 /-!
 # The regular representation of a finite quotient

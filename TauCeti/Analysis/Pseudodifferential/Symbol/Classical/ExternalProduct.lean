@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Basic
+import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.ConicLift
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Map
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Map
 import TauCeti.Analysis.Pseudodifferential.FourierSchur
 
 /-!

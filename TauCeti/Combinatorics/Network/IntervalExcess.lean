@@ -7,6 +7,14 @@ module
 
 public import TauCeti.Algebra.BigOperators.Finset.Option
 public import TauCeti.Combinatorics.Network.Hoffman
+public import TauCeti.Combinatorics.Network.Flow
+public import TauCeti.Combinatorics.Network.Shift
+import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.AugmentingPath
+import TauCeti.Algebra.Order.Group.ZMultiples
+import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
 
 /-!
 # Interval excess as bounded circulation

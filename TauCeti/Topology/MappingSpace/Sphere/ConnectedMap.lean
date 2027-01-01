@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Loop
-public import TauCeti.Topology.MappingSpace.Sphere.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Loop
+import TauCeti.Topology.MappingSpace.Sphere.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import TauCeti.Topology.MappingSpace.Based
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Based sphere maps of `n`-connected maps

@@ -9,6 +9,7 @@ public import TauCeti.Data.DFinsupp.Basic
 public import TauCeti.RepresentationTheory.Coinduced.Invariants
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Invariants of smooth and compact induction

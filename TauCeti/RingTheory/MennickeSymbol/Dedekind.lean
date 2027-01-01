@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MennickeSymbol.Reciprocity
+import TauCeti.RingTheory.MennickeSymbol.Reciprocity
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.SupSpan
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.MennickeSymbol.Basic
 
 /-!
 # Mennicke symbols over a Dedekind domain

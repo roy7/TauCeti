@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.NonTorsionKernel
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.HomotopyGroup
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.HomotopyGroup
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The alternatives of Proposition 5.11 for real projective space

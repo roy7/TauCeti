@@ -13,6 +13,8 @@ import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ShortExact
 import TauCeti.Algebra.Group.Subgroup.Prod
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
 
 /-!
 # The block-scalar homomorphism `GL₂ → GSp₂ₘ`

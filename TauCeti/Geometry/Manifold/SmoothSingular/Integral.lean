@@ -14,6 +14,7 @@ import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.MeasureTheory.Integral.FullSimplex
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integration of differential forms over smooth singular simplices

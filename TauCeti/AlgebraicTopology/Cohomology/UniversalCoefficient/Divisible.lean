@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Injective.Torsion
-public import TauCeti.Algebra.Module.Torsion.Free.Quotient
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.Injective.Torsion
+import TauCeti.Algebra.Module.Torsion.Free.Quotient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Tensor
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.LinearAlgebra.Contraction
+import Mathlib.Logic.Equiv.PartialEquiv
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Extension of coefficients to a divisible torsion-free module

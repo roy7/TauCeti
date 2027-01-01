@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 public import Mathlib.Analysis.SpecialFunctions.Log.PosLog
-public import TauCeti.Analysis.Calculus.BumpFunction.LogLipschitz
+import TauCeti.Analysis.Calculus.BumpFunction.LogLipschitz
 import TauCeti.Analysis.Calculus.BumpFunction.SpaceTime
 public import TauCeti.Dynamics.Flow.TimeDependent
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
@@ -18,6 +18,7 @@ import TauCeti.Dynamics.Flow.Interval
 import TauCeti.Dynamics.Flow.TimeDependent.TestFunction
 import TauCeti.Analysis.SpecialFunctions.Log.PosLog
 import TauCeti.MeasureTheory.Integral.WeakContinuity
+public import TauCeti.Topology.MetricSpace.LogLipschitz
 
 /-!
 # The continuity equation with a log-Lipschitz velocity

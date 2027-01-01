@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Foata.Basic
-public import TauCeti.Combinatorics.Enumerative.WordsOfContent.Standardize
+import TauCeti.Combinatorics.Enumerative.WordsOfContent.Standardize
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Multinomial
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.GroupTheory.Perm.Rearrangement
+public import TauCeti.Combinatorics.Enumerative.WordsOfContent.Basic
+public import TauCeti.Combinatorics.Enumerative.SortAscents
 
 /-!
 # MacMahon's theorems on the words with given letters

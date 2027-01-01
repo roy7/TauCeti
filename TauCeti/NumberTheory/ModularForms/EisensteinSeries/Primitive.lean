@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.ConstantTerm
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.ConstantTerm
 import TauCeti.NumberTheory.ModularForms.QExpansion.BigO
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Complex.UpperHalfPlane.ResToImagAxis
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
+public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Primitive residue-class Eisenstein series and the cusps of `Γ(N)`

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Quotient
 public import TauCeti.Algebra.Module.GradedModule.Opposite
 import TauCeti.Algebra.Ring.NegOnePow
 

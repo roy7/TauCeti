@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Analysis.Calculus.Morse.Pi
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
+import TauCeti.Analysis.Calculus.Morse.Pi
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.IsManifold.Pi
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cosine Morse function on a torus

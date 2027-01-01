@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Cdf
-public import TauCeti.Probability.StochasticOrder.Basic
+import TauCeti.Probability.Distributions.Beta.Cdf
+import TauCeti.Probability.StochasticOrder.Basic
 import TauCeti.Probability.Distributions.Gamma.Beta
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Stochastic comparison of Beta laws

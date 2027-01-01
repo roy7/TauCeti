@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Prod
 public import TauCeti.Examples.AlgebraicTopology.Singular.Cubical.Interval
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Circle
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Topology.UnitInterval
+public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fundamental chain of the square

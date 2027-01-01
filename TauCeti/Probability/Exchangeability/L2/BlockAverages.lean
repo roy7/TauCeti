@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.BlockAverage.Measure
-public import TauCeti.Probability.Exchangeability.L2.Covariance
+import TauCeti.Probability.Process.BlockAverage.Measure
+import TauCeti.Probability.Exchangeability.L2.Covariance
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # Two-window L² bounds for block averages of a contractable sequence

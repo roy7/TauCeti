@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
-public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+import TauCeti.Algebra.HopfAlgebra.Subalgebra
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Approximation of commutative Hopf algebras by finite-type Hopf subalgebras

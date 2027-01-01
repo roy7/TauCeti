@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.Ring.Subring.Units
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Complex.Sqrt
-public import TauCeti.Analysis.Real.Sqrt
-public import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # The square root of a positive real number as a complex unit

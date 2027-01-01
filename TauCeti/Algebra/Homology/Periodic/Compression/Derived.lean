@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Localization
-public import TauCeti.Algebra.Homology.Periodic.Compression.Acyclic
+import TauCeti.Algebra.Homology.Periodic.Compression.Acyclic
 public import TauCeti.Algebra.Homology.Periodic.Compression.Periodicity
-public import TauCeti.Algebra.Homology.Periodic.Compression.Triangulated
+import TauCeti.Algebra.Homology.Periodic.Compression.Triangulated
 public import TauCeti.Algebra.Homology.Periodic.Derived
 
 /-!

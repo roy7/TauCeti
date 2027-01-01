@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
-public import TauCeti.Topology.CWComplex.Classical.Zero
+import TauCeti.Topology.CWComplex.Classical.Zero
 
 /-!
 # Cubical chains over the zero-skeleton

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.SuccessiveMinima
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
 import TauCeti.Algebra.Module.Primitive.Basic
 import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 
 /-!
 # Minkowski-reduced bases of integral lattices

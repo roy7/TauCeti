@@ -7,7 +7,9 @@ module
 
 public import Mathlib.RingTheory.Etale.Kaehler
 public import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
-public import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.Kaehler.Conormal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The conormal module of a section

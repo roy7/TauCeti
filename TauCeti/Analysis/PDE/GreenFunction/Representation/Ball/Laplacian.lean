@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.GreenFunction.Ball
-public import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+import TauCeti.Analysis.PDE.GreenFunction.Ball
+import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 public import TauCeti.Analysis.PDE.GreenFunction.Rescaled
 public import TauCeti.Analysis.PDE.PoissonIntegral.Rescaled
 public import Mathlib.Analysis.Distribution.TestFunction
@@ -24,6 +24,9 @@ import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Rescaled
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Green's representation of `C²` functions on balls

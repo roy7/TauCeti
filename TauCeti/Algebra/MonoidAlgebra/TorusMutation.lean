@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.MonoidAlgebra.Units
 
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Localization

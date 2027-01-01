@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Bounded
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Bounded
 import TauCeti.Topology.LimUnder
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The boundary function of a bounded holomorphic function on the upper half-plane

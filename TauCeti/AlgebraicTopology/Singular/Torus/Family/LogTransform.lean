@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.UniversalCover.Torus.Family.LogTransform
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # The first homology of the cyclic quotient of a logarithmic transform

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Units
+import TauCeti.FieldTheory.RatFunc.Units
 public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Symmetrization
 import Mathlib.Tactic.FinCases
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Examples of formal Nahm series and their symmetrizations

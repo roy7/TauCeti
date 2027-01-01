@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Asymptotic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Logarithmic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Asymptotic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Logarithmic
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
 
 /-!
 # Power growth of Schwarz--Christoffel primitives at infinity

@@ -6,9 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.MeasureTheory.Integral.PrekopaLeindler.Basic
-public import TauCeti.MeasureTheory.Measure.Prod.WithDensity
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Probability.Moments.IsotropicPosition
+import TauCeti.MeasureTheory.Measure.Prod.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Moments.IsotropicPosition
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.Probability.Moments.IntegrableExpMul
 import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Topology.Order.OpenInterval
+public import TauCeti.Probability.Moments.SecondOrder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Measures with log-concave densities: stability, decay, moments and isotropic position

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
-public import TauCeti.Geometry.Symplectic.Coadjoint.Map
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import TauCeti.Geometry.Symplectic.Coadjoint.Map
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Map
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Heights on coadjoint orbits along homomorphisms of Lie groups

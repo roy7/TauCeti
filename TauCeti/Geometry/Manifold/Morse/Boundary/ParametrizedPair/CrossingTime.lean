@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.CrossingOrder
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.CrossingOrder
+public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orientation near the broken ends of a family of pairs, read on the records

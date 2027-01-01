@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
 public import TauCeti.GroupTheory.GroupAction.ConjAct
 public import Mathlib.Algebra.Group.Action.Pi
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Classes of representations of a free group as tuples up to simultaneous conjugation

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.CliffordRestriction
+import TauCeti.Analysis.PDE.SeibergWitten.CliffordRestriction
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Orthogonal
+import TauCeti.Geometry.Lie.FundamentalVectorField.Orthogonal
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 public import TauCeti.Topology.VectorBundle.SpinStructure.Vector
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
@@ -15,6 +15,10 @@ import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCliffordMul
 import TauCeti.Analysis.PDE.SeibergWitten.QuadraticTwoForm
 import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Contraction
 import TauCeti.LinearAlgebra.Eigenspace.Involution
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The infinitesimal half-spin representation

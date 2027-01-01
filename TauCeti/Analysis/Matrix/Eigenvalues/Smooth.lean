@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Smoothness and first variation of simple eigenvalues

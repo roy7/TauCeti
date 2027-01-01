@@ -10,7 +10,9 @@ public import Mathlib.Algebra.Group.Subgroup.Ker
 public import Mathlib.Data.Finsupp.Basic
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import TauCeti.GroupTheory.Coset.Fiber
-public import TauCeti.RingTheory.NovikovSeries.Count.Basic
+import TauCeti.RingTheory.NovikovSeries.Count.Basic
+public import TauCeti.RingTheory.NovikovSeries.Basic
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # Pushforward and restriction of Novikov series

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.Geometry.Manifold.MFDeriv.Chart.TangentHom
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.ChainRule
 import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables

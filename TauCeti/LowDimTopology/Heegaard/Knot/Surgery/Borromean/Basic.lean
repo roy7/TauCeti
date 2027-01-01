@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Data.Fintype.Sum
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Unknot
+public import TauCeti.Algebra.Homology.SquareZero.SurgeryCone
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The surgery mapping cone of the Borromean knots

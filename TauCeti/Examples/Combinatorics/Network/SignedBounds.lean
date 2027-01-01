@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Hoffman
+import TauCeti.Combinatorics.Network.Hoffman
 public import TauCeti.Combinatorics.Network.Reorient
+import Mathlib.Algebra.Order.Group.Int
 
 /-!
 # Bounded circulations with signed bounds

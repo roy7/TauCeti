@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.DifferentialOperator
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth families of bundle maps on the Sobolev scale of a vector bundle

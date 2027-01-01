@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero.WaveFrontSet
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero.WaveFrontSet
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Pushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Pushforward
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Restriction
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Restriction
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Inducing
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Restriction
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Restriction to open subsets in the normal topology

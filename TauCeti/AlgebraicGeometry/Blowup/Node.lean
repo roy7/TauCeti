@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
+import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
 public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
 public import TauCeti.RingTheory.Node.Blowup
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
-public import TauCeti.RingTheory.RegularLocalRing.Node.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.Node.Basic
 import TauCeti.AlgebraicGeometry.Blowup.AwayFromCenter
+import TauCeti.AlgebraicGeometry.Curves.Node.Basic
+public import TauCeti.RingTheory.Node.Localization
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+public import TauCeti.RingTheory.ReesAlgebra.Grading
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The blowup of the node `xy = π²a` at its origin

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumoto.TameSymbol
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 public import TauCeti.RingTheory.MilnorK.SymbolSubgroup
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tate's filtration of `K₂` of the fraction field of a Dedekind domain

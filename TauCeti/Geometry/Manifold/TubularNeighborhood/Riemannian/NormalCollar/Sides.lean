@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Topology.Connected.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The two sides of a normal collar

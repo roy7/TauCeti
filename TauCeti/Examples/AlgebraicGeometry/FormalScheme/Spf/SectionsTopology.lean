@@ -8,8 +8,8 @@ module
 public import Mathlib.RingTheory.Ideal.Maps
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.Topology.Homeomorph.Lemmas
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.SectionsTopology
-public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.SectionsTopology
+import TauCeti.RingTheory.Huber.Padic.Basic
 
 import TauCeti.Topology.Constructions.Pi
 

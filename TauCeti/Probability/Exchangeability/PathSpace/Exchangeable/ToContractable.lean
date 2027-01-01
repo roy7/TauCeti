@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
+public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
 
 /-!
 # Exchangeable path laws are contractable

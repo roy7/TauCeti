@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Analysis.Green.WindingWeight.Cycle
+import TauCeti.Analysis.Green.WindingWeight.Cycle
+public import TauCeti.Analysis.Contour.Cycle.Winding
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrability of winding weights against Wirtinger derivatives

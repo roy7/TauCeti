@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerCharacter.Projective.Pairing
+import TauCeti.RepresentationTheory.BrauerCharacter.Projective.Pairing
 import TauCeti.RepresentationTheory.AsModule.Projective.Character
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.RootsOfUnity.Henselian
+public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Examples: the pairing of projective and Brauer characters for `C₂` at `p = 2`

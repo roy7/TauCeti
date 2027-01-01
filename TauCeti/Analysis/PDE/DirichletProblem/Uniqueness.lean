@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Uniqueness of weak solutions tested against test functions

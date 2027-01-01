@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.FilteredSpace.Tower
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cohomology of a fibration and of the preimages of the skeleta of the base

@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Symmetric.Four.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Character
 import TauCeti.RepresentationTheory.FDRep.Basic
 import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # The permutation representations of `S₄` on the vertices and edges of the cube

@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.SmoothTransition
-public import TauCeti.Topology.ContinuousOn.CompactDomination
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Topology.ContinuousOn.CompactDomination
 public import Mathlib.Topology.ContinuousOn
 import Mathlib.Tactic
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 /-!
 # Uniform decay for a moving smooth exponential barrier

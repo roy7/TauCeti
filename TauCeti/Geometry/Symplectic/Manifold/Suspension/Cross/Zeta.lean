@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.ClosedOrbit
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Count
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.ClosedOrbit
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Count
 import TauCeti.AlgebraicTopology.Singular.Kunneth.AddCircle
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-torus count of a symplectic suspension as the image of the zeta function of `H₁`

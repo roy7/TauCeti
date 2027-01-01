@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Combinatorics.Network.AuxiliaryTerminals.Basic
 public import TauCeti.Combinatorics.Network.Bounds
-public import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.ShortestAugmentation
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Group.Int
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Network.Walk
 
 /-!
 # Flows between vertex sets

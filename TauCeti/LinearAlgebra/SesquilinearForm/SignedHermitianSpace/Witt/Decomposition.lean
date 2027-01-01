@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Basic
+public import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Witt decomposition and the Witt index of a signed hermitian space

@@ -7,13 +7,26 @@ module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.LinearAlgebra.Complex.Module
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Category.ModuleCat.Colimits
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.AlmostSplit.Minimal
 import TauCeti.RingTheory.Jacobson.Quotient
+public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Quiver
+import TauCeti.CategoryTheory.AlmostSplit.Residue
+import TauCeti.CategoryTheory.AlmostSplit.Valuation
+public import TauCeti.CategoryTheory.Preadditive.Radical.ResidueQuotient
+public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Valued
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+public import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.RingTheory.Jacobson.MulOpposite
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+public import TauCeti.Algebra.Module.Injective.SelfInjective
+import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # A real–complex Auslander–Reiten mesh

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Equiv
 public import TauCeti.RingTheory.PowerSeries.Cartier
 public import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # Hadamard products and diagonals of power series

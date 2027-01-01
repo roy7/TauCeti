@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
-public import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
+import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
 public import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.Topology.Order.ProjIcc
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy space of a Gelfand triple

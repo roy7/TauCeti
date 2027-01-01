@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.GaltonWatson.Inherited
 public import TauCeti.Probability.Percolation.Tree.Basic
+import TauCeti.Probability.Distributions.SetBernoulli
 
 /-!
 # The recursion for the percolation probability of a tree

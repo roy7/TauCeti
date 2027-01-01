@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
 public import TauCeti.Geometry.Toric.WeightedCircle.Hamiltonian
 public import TauCeti.Geometry.Toric.WeightedCircle.Slice.Basic
-public import TauCeti.Geometry.Toric.WeightedCircle.Sphere
+import TauCeti.Geometry.Toric.WeightedCircle.Sphere
 
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
 import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+public import TauCeti.Geometry.Manifold.InducedCategory
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The two slice charts of the weighted projective line as an orbifold groupoid

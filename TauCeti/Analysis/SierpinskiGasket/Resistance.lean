@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SierpinskiGasket.Energy.Limit
-public import TauCeti.Combinatorics.ElectricalNetwork.Complete
+import TauCeti.Combinatorics.ElectricalNetwork.Complete
 import TauCeti.Analysis.SierpinskiGasket.Renormalisation
 import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
 

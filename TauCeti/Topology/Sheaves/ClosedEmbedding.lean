@@ -13,7 +13,7 @@ public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.CategoryTheory.Sites.LeftExact
 public import Mathlib.Topology.Sheaves.Abelian
 public import Mathlib.Topology.Sheaves.Functors
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Stalks
 
 /-!
 # Exact pushforward along a closed embedding

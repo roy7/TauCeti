@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Ideal
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Ideal
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Smooth
 import TauCeti.RingTheory.Regular.Flat
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Landweber regularity of Weierstrass curves with flat classifying map

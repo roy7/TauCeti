@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Fredholm
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Linearized
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Frame
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Frame
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.PropagatorIndex
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OrbitFrame
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator along a pair of pants in a closed manifold is Fredholm

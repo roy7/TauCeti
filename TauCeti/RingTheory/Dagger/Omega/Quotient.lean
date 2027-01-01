@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.Omega.Basic
-public import TauCeti.RingTheory.Dagger.Noetherian
-public import TauCeti.RingTheory.Derivation.Quotient.Basic
+import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Derivation.Quotient.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Lift
 public import Mathlib.RingTheory.TensorProduct.Finite
 
 import TauCeti.RingTheory.Derivation.Ideal
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 
 /-!
 # Presentations of universally finite differentials

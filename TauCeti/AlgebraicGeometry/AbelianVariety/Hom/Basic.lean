@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
 
 /-!
 # Homomorphisms of abelian varieties

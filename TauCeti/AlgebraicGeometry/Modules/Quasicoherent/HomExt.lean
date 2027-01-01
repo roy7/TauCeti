@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-!
 # Separating morphisms by global sections on an affine scheme

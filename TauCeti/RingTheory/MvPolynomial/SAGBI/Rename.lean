@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Data.Finsupp.MapDomain
 public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Initial algebras and SAGBI bases under renaming of the variables

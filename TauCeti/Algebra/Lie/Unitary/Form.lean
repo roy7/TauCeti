@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Unitary
 import Mathlib.Tactic.LinearCombination
+import TauCeti.LinearAlgebra.Complex.Module
 
 /-!
 # The unitary Lie algebra of a Hermitian form

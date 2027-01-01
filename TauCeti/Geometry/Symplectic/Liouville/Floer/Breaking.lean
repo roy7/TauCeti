@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 public import TauCeti.Geometry.Symplectic.Floer.Chart
-public import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
-public import TauCeti.Geometry.Symplectic.Liouville.Floer.NoEscape
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Liouville.Floer.NoEscape
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Exact.Breaking
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Breaking of Floer cylinders on Liouville completions

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
+import TauCeti.Geometry.Manifold.Instances.Icc
+public import TauCeti.Topology.UnitInterval.SmoothTransition
 
 /-!
 # Smooth concatenation of isotopies

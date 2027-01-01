@@ -7,6 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quotients of a finite bilinear module by a subgroup of its radical

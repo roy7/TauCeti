@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import Mathlib.LinearAlgebra.Matrix.SemiringInverse
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Star.SelfAdjoint
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Isotropic splittings of a hermitian form, and the Levi and unipotent elements

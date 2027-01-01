@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
 
 /-!
 # The Banach–Mazur distance

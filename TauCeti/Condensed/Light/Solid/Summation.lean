@@ -6,9 +6,10 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Condensed.Light.Solid.Basic
-public import TauCeti.Topology.Category.LightProfinite.Cartesian
+import TauCeti.Topology.Category.LightProfinite.Cartesian
 
 import TauCeti.Condensed.Light.Basic
+import TauCeti.Condensed.Light.NullSequence.Sections
 
 /-!
 # Summation of null sequences in light solid modules

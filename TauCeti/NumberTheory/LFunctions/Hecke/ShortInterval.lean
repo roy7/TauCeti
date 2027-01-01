@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.ShortInterval
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.ShortInterval
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.PartialZeta.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
+public import TauCeti.NumberTheory.NumberField.ResidueDegree
 
 /-!
 # Degree-one primes in a ray class

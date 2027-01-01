@@ -7,17 +7,18 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.LaurentExpansion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Affine
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Chart
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Chart
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FormalPoint
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 
 /-!
 # The tautological point of the projective Weierstrass model

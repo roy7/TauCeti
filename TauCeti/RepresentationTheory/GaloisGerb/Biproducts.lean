@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.DirectSum.Finite
-public import TauCeti.Algebra.Module.GradedModule.DirectSum
+import TauCeti.Algebra.Module.GradedModule.DirectSum
 public import TauCeti.RepresentationTheory.GaloisGerb.Linear
 
 /-!

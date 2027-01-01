@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.SpecialLinearGroup
 public import TauCeti.LinearAlgebra.SemilinearGroup.Scalar
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
 import TauCeti.LinearAlgebra.Determinant.Semilinear
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.LinearMap.Proportional

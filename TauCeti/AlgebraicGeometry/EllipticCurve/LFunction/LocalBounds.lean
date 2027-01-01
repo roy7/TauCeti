@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 import Mathlib.Analysis.Complex.Norm
 import TauCeti.NumberTheory.ArithmeticFunction.LFunction
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
 
 /-!
 # Local coefficient bounds for Weierstrass L-functions

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Prod
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Prod
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Product.Map
-public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Prod
+import TauCeti.Analysis.CStarAlgebra.TensorProduct.Prod
+import Mathlib.Analysis.CStarAlgebra.Hom
 
 /-!
 # The maximal C*-tensor product distributes over direct sums

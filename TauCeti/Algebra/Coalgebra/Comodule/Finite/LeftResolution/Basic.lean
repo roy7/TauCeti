@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.LeftResolution
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Kernel
 

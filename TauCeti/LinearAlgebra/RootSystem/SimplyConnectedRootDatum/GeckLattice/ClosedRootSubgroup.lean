@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ClosedImmersion
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ClosedImmersion
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.GroupScheme
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.LinearAlgebra.RootSystem.GeckConstruction.DividedPower
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Closed root subgroups of the Geck carrier

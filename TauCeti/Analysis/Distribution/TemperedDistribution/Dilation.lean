@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Distribution.TemperedDistribution
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Dilation
 public import TauCeti.Analysis.Distribution.TemperedDistribution.LinearEquiv
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.SMul
 import TauCeti.Topology.Algebra.Module.Determinant
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # The dilation action on tempered distributions

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Generators
+import TauCeti.RingTheory.FittingIdeal.Generators
 public import Mathlib.LinearAlgebra.FreeModule.PID
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Minor ideals in diagonal bases

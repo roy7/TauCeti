@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GTree.Refinement
+import TauCeti.GroupTheory.GroupAction.Hom
 
 /-!
 # Lifting equivariant maps along collapse maps of trees

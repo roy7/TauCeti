@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.FundamentalGroup
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.FundamentalGroup
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
-public import TauCeti.LowDimTopology.DehnSurgery.LensSpace
-public import TauCeti.LowDimTopology.DehnSurgery.Unknot
+import TauCeti.LowDimTopology.DehnSurgery.LensSpace
+import TauCeti.LowDimTopology.DehnSurgery.Unknot
+public import TauCeti.LowDimTopology.DehnSurgery.SeifertFraming
+public import TauCeti.LowDimTopology.DehnSurgery.Filling
+public import TauCeti.KnotTheory.SmoothCircle
+import TauCeti.AlgebraicTopology.NotSimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Surgery on nontrivial knots: Property P and Property R

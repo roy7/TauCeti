@@ -12,6 +12,7 @@ public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.StoppingWords
 import TauCeti.Analysis.SpecialFunctions.Pow.MoranEquation
 import TauCeti.MeasureTheory.Measure.Hausdorff
 import TauCeti.Topology.MetricSpace.CoveringNumbers
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Dimension
 
 /-!
 # Upper bounds for the dimensions of an attractor

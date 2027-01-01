@@ -5,14 +5,17 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.QuadraticAlgebra.Span
+import TauCeti.Algebra.QuadraticAlgebra.Span
 public import TauCeti.NumberTheory.QuadraticOrder.Field
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
+import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
 import TauCeti.Data.Rat.PrimitiveDenominator
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import Mathlib.LinearAlgebra.Span.Defs
 import Mathlib.RingTheory.Int.Basic
 import Mathlib.Tactic.LinearCombination
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Rational-axis generators for quadratic-order ideals

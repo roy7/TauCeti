@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.Stopping
 import TauCeti.Order.WithBot
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.Order.Cadlag
+public import Mathlib.Probability.Process.Indistinguishable
 
 /-!
 # The process stopped at a random time and killed where the time is `⊥`

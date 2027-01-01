@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Trace.Matrix.Domain
-public import TauCeti.Analysis.CStarAlgebra.Trace.Projection
+import TauCeti.Analysis.CStarAlgebra.Trace.Matrix.Domain
+import TauCeti.Analysis.CStarAlgebra.Trace.Projection
+public import TauCeti.Analysis.CStarAlgebra.Trace.Matrix.Basic
+public import TauCeti.Analysis.CStarAlgebra.Trace.Domain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Projections of `M_n(B)` under the matrix amplification of a densely defined trace

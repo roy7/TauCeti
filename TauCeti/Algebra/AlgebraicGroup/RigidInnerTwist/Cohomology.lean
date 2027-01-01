@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.RigidInnerTwist.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CentralRestriction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cohomology class of a rigid inner twist

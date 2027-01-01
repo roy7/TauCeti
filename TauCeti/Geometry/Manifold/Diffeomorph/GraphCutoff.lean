@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
+import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
+public import Mathlib.Geometry.Manifold.Diffeomorph
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Moving a graph by a compactly supported cutoff map

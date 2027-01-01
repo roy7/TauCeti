@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Reparam
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Reparam
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The two boundary components of an annulus

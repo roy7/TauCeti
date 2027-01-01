@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.NewtonPolynomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.IntegralNewton
@@ -15,6 +15,11 @@ import TauCeti.Algebra.Regular.NatCast
 import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Newton's identities for the traces of the powers of a matrix

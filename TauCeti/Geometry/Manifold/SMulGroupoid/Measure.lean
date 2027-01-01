@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Group.Action
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 public import TauCeti.Geometry.Manifold.SMulGroupoid.Basic
-public import TauCeti.MeasureTheory.Measure.Glue
+import TauCeti.MeasureTheory.Measure.Glue
 public import TauCeti.MeasureTheory.Measure.OpenPartialHomeomorph
 
 /-!

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Cylindrical
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Contractible
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedAction
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Truncation
 import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Reversal
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
 
 /-!
 # The energy of a pair of pants in a weakly exact manifold

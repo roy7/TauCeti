@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
-public import TauCeti.Geometry.Lie.Adjoint.Splitting
+import TauCeti.Geometry.Lie.Adjoint.Splitting
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The invariant splitting of the Lie algebra at a point with compact stabilizer

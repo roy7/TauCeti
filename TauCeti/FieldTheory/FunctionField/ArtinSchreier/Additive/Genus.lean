@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 public import TauCeti.FieldTheory.ArtinSchreier.Additive
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
@@ -13,6 +13,12 @@ public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 import TauCeti.FieldTheory.FunctionField.ArtinSchreier.Additive.Basic
 import TauCeti.FieldTheory.FunctionField.Different.ArtinSchreier.Additive
 import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Additive
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of elementary abelian Artin–Schreier extensions of function fields

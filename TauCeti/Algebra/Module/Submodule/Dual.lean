@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Essential
-public import TauCeti.Algebra.Module.Submodule.Superfluous
+import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.Algebra.Module.Submodule.Superfluous
 public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import TauCeti.Order.Superfluous
 
 /-!
 # Essential and superfluous submodules under linear duality

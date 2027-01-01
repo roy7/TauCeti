@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
 
 /-!
 # Torsion of isogenies

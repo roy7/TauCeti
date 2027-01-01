@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.LocalAtTarget
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
 public import TauCeti.Topology.CategoryTheory.Functor.Continuous
+import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # The arrow topology of the effective quotient

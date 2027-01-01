@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Householder.Reflector
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Householder.Reflector
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Column reduction by Householder reflectors

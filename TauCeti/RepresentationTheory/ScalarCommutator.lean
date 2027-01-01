@@ -8,8 +8,9 @@ module
 public import Mathlib.GroupTheory.Abelianization.Defs
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.RepresentationTheory.Charpoly
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Representations in which a scalar is a product of commutators

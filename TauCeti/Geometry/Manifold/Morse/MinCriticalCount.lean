@@ -8,12 +8,12 @@ module
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Geometry.Manifold.ContMDiffMap
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
-public import TauCeti.Geometry.Manifold.Morse.LusternikSchnirelmann
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.LusternikSchnirelmann
+import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.IsManifold.Pi
 public import Mathlib.Topology.Algebra.Projectivization
-public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.Torus
+import TauCeti.Topology.Homotopy.LusternikSchnirelmann.Torus
 import TauCeti.Geometry.Manifold.Morse.Projectivization
 import TauCeti.Topology.Homotopy.LusternikSchnirelmann.ComplexProjective
 import TauCeti.Topology.Homotopy.LusternikSchnirelmann.RealProjective
@@ -22,6 +22,10 @@ import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 import TauCeti.Geometry.Manifold.Morse.Generic.Basic
 import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Morse.TwoCriticalPoints
+public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
+import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The minimal number of critical points of a smooth function

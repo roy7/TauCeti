@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Elementary.Basic
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Weight enumerators of repetition and single-parity-check codes

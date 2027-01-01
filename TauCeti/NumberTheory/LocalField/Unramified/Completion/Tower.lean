@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LocalField.Unramified.Completion
 public import TauCeti.NumberTheory.LocalField.Unramified.Factorization
 import TauCeti.Algebra.Group.Pow
 import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Frobenius.Basic
 
 /-!
 # The completed maximal unramified extension in an unramified tower

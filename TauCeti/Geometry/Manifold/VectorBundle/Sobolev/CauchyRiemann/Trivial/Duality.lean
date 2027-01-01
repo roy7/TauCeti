@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Duality
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Adjoint.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Sobolev cokernel dimension of the scalar Cauchy–Riemann operator

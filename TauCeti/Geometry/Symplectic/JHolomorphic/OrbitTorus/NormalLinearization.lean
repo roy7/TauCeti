@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Linearization
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Trivialization
 
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal linearization of an orbit torus in the suspension cover

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
-public import TauCeti.Topology.Connected.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Topology.Connected.Basic
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 
 /-!
 # Containment in a Hilbert space graph chart

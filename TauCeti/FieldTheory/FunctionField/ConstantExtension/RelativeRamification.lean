@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Place
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Place
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
 import Mathlib.FieldTheory.SeparableDegree
 import TauCeti.FieldTheory.FunctionField.Different.Derivative
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+import TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ramification of a finite map of curves after extending constants

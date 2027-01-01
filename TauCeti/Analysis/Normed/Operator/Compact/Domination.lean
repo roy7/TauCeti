@@ -5,9 +5,10 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
-public import TauCeti.Analysis.Normed.Operator.Compact.Pi
+import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
 public import Mathlib.Analysis.Normed.Group.Constructions
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Operators dominated by compact operators

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Measure
-public import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.MeasureTheory.Measure.Haar.Basic
+public import Mathlib.Topology.Algebra.Group.Torsor
 
 /-!
 # Normalized Haar measure on compact groups

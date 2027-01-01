@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Ring
-public import TauCeti.NumberTheory.DirichletCharacter.Even
+import TauCeti.NumberTheory.DirichletCharacter.Even
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 
 /-!
 # Orthogonality for even characters against a series

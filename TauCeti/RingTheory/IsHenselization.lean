@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
-public import TauCeti.RingTheory.Henselian.IndEtale
+import TauCeti.RingTheory.Henselian.IndEtale
 public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.RingTheory.Flat.NonZeroDivisors
 import TauCeti.RingTheory.Henselian.Quotient
+public import TauCeti.RingTheory.Etale.IndEtale
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Recognising a henselization at a field-valued point

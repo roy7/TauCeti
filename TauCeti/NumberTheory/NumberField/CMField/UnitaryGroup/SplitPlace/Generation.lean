@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Matrix
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Multiplier
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 
 /-!
 # Generation of the elements supported at a split place

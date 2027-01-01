@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Group.LIntegral
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Group.QuotientGroup
 import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Square integrability modulo a central subgroup

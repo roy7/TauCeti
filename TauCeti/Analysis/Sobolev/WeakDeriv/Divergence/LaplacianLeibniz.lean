@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Gradient
+import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The weak Leibniz rule for the Laplacian

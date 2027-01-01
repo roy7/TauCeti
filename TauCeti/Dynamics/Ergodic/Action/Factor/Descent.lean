@@ -8,7 +8,7 @@ module
 public import TauCeti.Dynamics.Ergodic.Action.AEInvariants
 public import TauCeti.Dynamics.Ergodic.Action.Factor
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
-public import TauCeti.Dynamics.Ergodic.MeasurePreserving
+import TauCeti.Dynamics.Ergodic.MeasurePreserving
 
 /-!
 # Invariant sets and weak mixing of factors

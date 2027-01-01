@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.KrullSchmidt.Henselian
+import TauCeti.RingTheory.KrullSchmidt.Henselian
 import TauCeti.Algebra.Module.Projective.Schanuel
 
 /-!

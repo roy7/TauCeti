@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.UniversallyOpen
 import TauCeti.CategoryTheory.Extensive

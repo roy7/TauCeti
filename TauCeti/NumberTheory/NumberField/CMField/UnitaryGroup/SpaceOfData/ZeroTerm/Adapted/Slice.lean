@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.RationalSlices
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Fourier
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec.Uncurry
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Fourier
+import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec.Uncurry
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Vacuum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The rational slices sum to the theta value, and slices of a moved vacuum

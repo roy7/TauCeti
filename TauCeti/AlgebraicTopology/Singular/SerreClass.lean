@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.SerreClass
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
+import TauCeti.Algebra.Homology.HomologicalComplex.SerreClass
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
 
 /-!
 # Singular homology of pairs modulo a Serre class

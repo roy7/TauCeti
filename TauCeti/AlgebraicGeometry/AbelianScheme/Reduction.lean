@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Reduction
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Reduction
 import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
+public import TauCeti.AlgebraicGeometry.GroupScheme.Reduction
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Reduction on the point groups of the fibres of an abelian scheme

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
 import TauCeti.Dynamics.Flow.ConnectingOrbit
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orbits that lose little height stay close to where they start

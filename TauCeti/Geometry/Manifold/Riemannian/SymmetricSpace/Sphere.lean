@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.FirstOrder
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The round sphere as a Riemannian symmetric space

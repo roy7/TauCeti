@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Constructions
-public import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
+import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
 public import TauCeti.RepresentationTheory.WeilDeligne.Basic
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Semisimple
 
 /-!
 # Unramified Weil–Deligne parameters

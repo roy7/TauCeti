@@ -6,6 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Image ideals of line-bundle functionals

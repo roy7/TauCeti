@@ -7,7 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Socle
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Socle
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Radical
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.RingTheory.SimpleModule.Socle
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Radical layers of vertex projectives over a zigzag algebra

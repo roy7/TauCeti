@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Products of complete homogeneous symmetric polynomials in the Schur basis

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 /-!
 # Maps in cohomology of shifted morphisms of complexes of modules, on classes

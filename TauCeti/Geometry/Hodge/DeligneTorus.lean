@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Splitting
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
 public import TauCeti.Geometry.Hodge.Dual.Basic
-public import TauCeti.Geometry.Hodge.Morphism
-public import TauCeti.Geometry.Hodge.Polarization
+import TauCeti.Geometry.Hodge.Morphism
+import TauCeti.Geometry.Hodge.Polarization
 public import TauCeti.Geometry.Hodge.Tate.Twist
 public import TauCeti.Geometry.Hodge.TensorProduct.Basic
-public import TauCeti.Geometry.Hodge.WeilOperator
+import TauCeti.Geometry.Hodge.WeilOperator
 
 import TauCeti.Algebra.DirectSum.Internal
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
 
 /-!
 # Hodge structures as representations of the Deligne torus

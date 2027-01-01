@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.ContDiff
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Analysis.Matrix.ContDiff
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Smooth paths of real matrices with positive determinant

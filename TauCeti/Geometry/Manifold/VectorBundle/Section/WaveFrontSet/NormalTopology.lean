@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pullback
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Inducing
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Inducing
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributions on a manifold with wave front set in a cone, and their normal topology

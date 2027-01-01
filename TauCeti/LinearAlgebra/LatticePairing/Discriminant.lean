@@ -13,6 +13,9 @@ public import TauCeti.LinearAlgebra.LatticePairing.Basic
 import TauCeti.Algebra.AddCircle
 import TauCeti.Algebra.Module.CharacterModule
 import TauCeti.LinearAlgebra.Dual.Divisibility
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The discriminant pairing of a nondegenerate lattice pairing

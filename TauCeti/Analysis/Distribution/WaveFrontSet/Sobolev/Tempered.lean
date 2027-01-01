@@ -23,6 +23,7 @@ import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
 import TauCeti.Analysis.Sobolev.BesselPotential.PrescribedFourier
 import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 import TauCeti.MeasureTheory.Measure.Comap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev regularity on Bessel-potential spaces

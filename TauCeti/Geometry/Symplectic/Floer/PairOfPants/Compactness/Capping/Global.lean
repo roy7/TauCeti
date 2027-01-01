@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.Energy
 import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Topology.Compactness.LocallyCompact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the capping family on the whole capped plane

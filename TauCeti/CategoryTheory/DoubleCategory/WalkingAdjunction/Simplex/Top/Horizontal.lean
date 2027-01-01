@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Top
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.TopPositive
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Interval.Top
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.TopPositive
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Interval.Top
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Top
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.OrdinalSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
 
 /-!
 # Realization of horizontal composition into top-preserving walking-adjunction cells

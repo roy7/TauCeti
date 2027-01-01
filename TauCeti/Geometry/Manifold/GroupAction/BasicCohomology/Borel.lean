@@ -7,15 +7,22 @@ module
 
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Character
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.ChernClass
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.RationalChernClass
-public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.Prod
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.ChernClass
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.RationalChernClass
+import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.Prod
 public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.Quotient
 public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Area
 import TauCeti.Algebra.Group.ULift
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.DeRham.Sphere
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Topology.VectorBundle.Associated.Circle.OrbitSpace.Rational
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.LeftAction
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.Integral
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Basic classes of degree two on a finite Borel model

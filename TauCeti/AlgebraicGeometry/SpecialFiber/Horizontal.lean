@@ -9,13 +9,14 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Dominant
 import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
 import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import Mathlib.RingTheory.KrullDimension.PID
 
 /-!
 # Horizontal prime divisors are finite and flat over the base

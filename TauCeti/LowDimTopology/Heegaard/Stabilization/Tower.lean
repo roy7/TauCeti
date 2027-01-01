@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Summand
 public import TauCeti.LowDimTopology.Heegaard.Stabilization.Flavor
 public import TauCeti.LowDimTopology.Heegaard.Stabilization.Summand
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stabilization does not change the graded flavor homologies or the bottoms of their towers

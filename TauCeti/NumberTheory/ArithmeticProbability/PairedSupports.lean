@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.PrimeModel
+import TauCeti.NumberTheory.ArithmeticProbability.PrimeModel
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Data.Nat.Cast.Order.Field
 import TauCeti.Algebra.Order.Antidiag.Pi
 import TauCeti.Data.Fintype.Card.Embedding
+public import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Paired supports and collision control in the centered prime model

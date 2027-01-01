@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Projection
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Weitzenbock
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.HalfSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.HalfSpinor
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Weitzenböck formula at large parameter

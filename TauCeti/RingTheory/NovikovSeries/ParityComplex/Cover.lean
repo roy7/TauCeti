@@ -8,7 +8,9 @@ module
 public import TauCeti.RingTheory.NovikovSeries.Equiv
 public import TauCeti.RingTheory.NovikovSeries.FiniteIndex
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Torsion
-public import TauCeti.RingTheory.NovikovSeries.ReidemeisterTorsion
+import TauCeti.RingTheory.NovikovSeries.ReidemeisterTorsion
+public import TauCeti.RingTheory.Norm.FractionRing
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The parity complex of a finite cover

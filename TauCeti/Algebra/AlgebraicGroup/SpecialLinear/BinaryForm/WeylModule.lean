@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Character
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Character
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.NormalizedMap
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Character
 
 /-!
 # The Weyl modules of `SL₂`: formal character, simple head and radical

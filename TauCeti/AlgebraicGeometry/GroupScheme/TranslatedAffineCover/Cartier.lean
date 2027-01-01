@@ -5,10 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Norm.Finite
-public import TauCeti.AlgebraicGeometry.GroupScheme.TranslatedAffineCover.Chart
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Norm.Finite
+import TauCeti.AlgebraicGeometry.GroupScheme.TranslatedAffineCover.Chart
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.AffineComplement
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.TranslatedAffineCover.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Norm.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Separated
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 
 /-!
 # Cartier ideals for finite families of translates

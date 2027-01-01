@@ -7,14 +7,21 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SphereCircle.Basic
 public import TauCeti.Geometry.Manifold.Instances.KleinBottle
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Gradient
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Gradient
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Geometry.Sphere.LinearIsometry
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Trajectory
 import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.VectorField.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The trajectories of `z + ε cos θ` between `(N, π)` and `(S, π)` and a Klein bottle

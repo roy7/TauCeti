@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.Topology.PiCurry
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.Topology.PiCurry
+import TauCeti.AlgebraicTopology.Singular.Contractible
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Category.TopCat.Sphere
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The singular homology of tori

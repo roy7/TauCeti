@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Finite
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Finite
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.AlgebraicTopology.Singular.Coefficients.BaseChange
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Betti numbers of a mapping torus

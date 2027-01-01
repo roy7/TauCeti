@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ConstantSpeed
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
-public import TauCeti.Geometry.Euclidean.Volume.Measure
-public import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
 
 /-!
 # Constant speed and the length of curves of bounded variation

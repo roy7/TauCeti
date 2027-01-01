@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic
 public import Mathlib.Analysis.Meromorphic.NormalForm
-public import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Meromorphic.Divisor
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.Analysis.Complex.ValueDistribution.LogCounting.Basic
 

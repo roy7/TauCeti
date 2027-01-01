@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Order.Partition.Perm
 public import TauCeti.RepresentationTheory.Symmetric.Stable.CycleIndex
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Specialization
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Specialization
 import TauCeti.Order.Partition.Equipartition
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Monomial
 
 /-!
 # The permutation character on set partitions into blocks of equal size

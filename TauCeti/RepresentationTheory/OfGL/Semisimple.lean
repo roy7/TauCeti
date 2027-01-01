@@ -19,6 +19,7 @@ import TauCeti.RepresentationTheory.Intertwining.Unipotent
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
 import TauCeti.RepresentationTheory.Unipotent.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 
 /-!
 # Semisimplicity and irreducibility of the adjoint representation on matrices

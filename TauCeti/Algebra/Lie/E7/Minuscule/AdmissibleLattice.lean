@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MinusculeWeightTable
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The admissible lattice in the type-E7 minuscule representation

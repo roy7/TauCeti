@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Automorphic.FaceCoefficient
+import TauCeti.RepresentationTheory.Automorphic.FaceCoefficient
 import TauCeti.Analysis.InnerProductSpace.Gallery
+public import TauCeti.RepresentationTheory.Automorphic.ChamberExpansion
+public import TauCeti.LinearAlgebra.Basis.NonnegRepr.Facet
 
 /-!
 # Simultaneous expansion of an Arthur family by closed faces

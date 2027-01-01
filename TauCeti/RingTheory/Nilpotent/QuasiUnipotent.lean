@@ -11,6 +11,10 @@ import TauCeti.Algebra.Ring.Action.ConjAct
 import TauCeti.Algebra.Module.Rat
 import TauCeti.RingTheory.Nilpotent.GeomSum
 import TauCeti.RingTheory.Nilpotent.Units
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The monodromy operator of a quasi-unipotent unit

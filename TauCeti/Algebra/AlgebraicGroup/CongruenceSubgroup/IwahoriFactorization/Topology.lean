@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.IwahoriFactorization.Basic
+import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.IwahoriFactorization.Basic
 public import TauCeti.Topology.Algebra.PointTopology.Basic
 import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.IntegralPoints
 import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.IwahoriFactorization.Contraction
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.Localization.Away.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Iwahori factorizations over a nonarchimedean local field

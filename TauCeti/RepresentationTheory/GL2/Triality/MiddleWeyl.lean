@@ -7,13 +7,25 @@ module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import TauCeti.LinearAlgebra.Matrix.Determinant.Polarization
-public import TauCeti.NumberTheory.LocalField.AddChar.PartialFourier
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-public import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.NumberTheory.LocalField.AddChar.PartialFourier
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.Topology
 public import TauCeti.RepresentationTheory.GL2.Triality.Kernel
 import TauCeti.NumberTheory.LocalField.Haar.Matrix
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.Topology.Algebra.Group.Shear
+public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The middle Weyl operator on the triality kernel

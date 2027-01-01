@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
 import TauCeti.AlgebraicGeometry.AbelianVariety.Product
 import TauCeti.AlgebraicGeometry.GroupScheme.Tangent.Ramification
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Ramification of multiplication on an abelian variety

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DualNumber
-public import TauCeti.RingTheory.MvPolynomial.Diagonal
+import TauCeti.RingTheory.MvPolynomial.Diagonal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # The diagonal of a polynomial algebra: small cases

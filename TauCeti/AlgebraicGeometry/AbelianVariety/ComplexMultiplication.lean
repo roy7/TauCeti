@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Coefficient
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Coefficient
 import TauCeti.AlgebraicGeometry.AbelianVariety.End.Product
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Divisibility
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Tower
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
+import TauCeti.RingTheory.Coherent.Basic
 
 /-!
 # Abelian varieties with complex multiplication

@@ -12,7 +12,7 @@ public import Mathlib.Analysis.Normed.Module.Alternating.Curry
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 public import TauCeti.LinearAlgebra.Alternating.Derivation
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 import TauCeti.Algebra.Lie.ExteriorPower
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector

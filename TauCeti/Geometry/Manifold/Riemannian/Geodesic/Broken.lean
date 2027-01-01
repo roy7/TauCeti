@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
-public import TauCeti.Topology.MetricSpace.CyclicDistanceCut
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
-public import TauCeti.Topology.PathSpace.Moore.FreeLoop
-public import TauCeti.Topology.PathSpace.Moore.Lipschitz
+import TauCeti.Topology.MetricSpace.CyclicDistanceCut
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.Topology.PathSpace.Moore.FreeLoop
+import TauCeti.Topology.PathSpace.Moore.Lipschitz
 public import TauCeti.Topology.PathSpace.Moore.BrokenPath
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Broken geodesics as Moore loops

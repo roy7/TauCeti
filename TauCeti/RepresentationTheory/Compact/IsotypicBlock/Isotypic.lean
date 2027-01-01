@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.TraceCoefficient.Basic
-public import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Equivariance
-public import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RepresentationTheory.Compact.TraceCoefficient.Basic
+import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Equivariance
+import TauCeti.RingTheory.SimpleModule.Isotypic
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Basic
+import TauCeti.RepresentationTheory.Intertwining
+public import Mathlib.RingTheory.SimpleModule.Isotypic
 
 /-!
 # The algebraic isotypic decomposition of the left regular representation

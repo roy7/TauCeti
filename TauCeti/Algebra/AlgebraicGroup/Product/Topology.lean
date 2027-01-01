@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Product
 public import TauCeti.Topology.Algebra.PointTopology.Functoriality
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # The point topology on a product of affine groups

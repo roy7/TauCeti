@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Gluing.Pushout
+import TauCeti.AlgebraicGeometry.Gluing.Pushout
 public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
-public import TauCeti.AlgebraicGeometry.Neron.OpenCover
+import TauCeti.AlgebraicGeometry.Neron.OpenCover
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Neron.BaseChange
+public import TauCeti.AlgebraicGeometry.Neron.Model
 
 /-!
 # Gluing Néron models over an open cover of the base

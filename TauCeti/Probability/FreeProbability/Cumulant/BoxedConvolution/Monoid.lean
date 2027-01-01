@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Associative
-public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Basic
+public import TauCeti.Probability.FreeProbability.Cumulant.Series
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The boxed-convolution monoid of formal power series

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
 public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Center
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Center
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Maximal abelian subspaces of `𝔭` for a reductive Lie algebra

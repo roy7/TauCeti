@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.ParameterElliptic
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.ParameterElliptic
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Cutoff
@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Resolvent
 
 /-!
 # Parameter-elliptic modifications of classical symbols with positive principal symbol

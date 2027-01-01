@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.CantorFunction
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.Comparison
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Comparison
 public import TauCeti.Analysis.BoundedVariation.Space
 import TauCeti.Analysis.Normed.Operator.Mul
 import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Basic
 import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+import TauCeti.MeasureTheory.Measure.Lebesgue.CantorSet
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Basic
+public import Mathlib.MeasureTheory.VectorMeasure.BoundedVariation
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The singular distributional derivative of the Cantor function

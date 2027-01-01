@@ -14,6 +14,8 @@ import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Law
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Moments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Matheron's variogram estimator

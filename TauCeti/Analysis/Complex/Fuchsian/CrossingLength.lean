@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Angle
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
 
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.TorsionFree
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Rotation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.RotatedDilation
+public import TauCeti.Topology.MetricSpace.TranslationLength
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Length bounds for intersecting hyperbolic axes

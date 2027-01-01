@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.Moments
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Moments
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Gradient, integrability and energy of the Yamabe bubbles

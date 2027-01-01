@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HardMargin
-public import TauCeti.Analysis.InnerProductSpace.Reproducing
+import TauCeti.Analysis.InnerProductSpace.Reproducing
+public import Mathlib.Analysis.InnerProductSpace.Reproducing
 
 /-!
 # The hard-margin support vector machine in a reproducing kernel Hilbert space

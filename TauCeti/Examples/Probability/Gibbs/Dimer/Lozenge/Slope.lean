@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
 public import TauCeti.Examples.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
-public import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
+import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
 public import Mathlib.Probability.Distributions.Bernoulli
 public import Mathlib.Probability.ProductMeasure
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
 
 /-!
 # Checks for the slope of lozenge measures

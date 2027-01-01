@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.Basic
-public import TauCeti.Geometry.ScatteringDiagram.Path.Consistency
+import TauCeti.Geometry.ScatteringDiagram.Path.Consistency
 public import TauCeti.Geometry.ScatteringDiagram.Path.Completed
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 
 /-!
 # Directed scattering diagrams

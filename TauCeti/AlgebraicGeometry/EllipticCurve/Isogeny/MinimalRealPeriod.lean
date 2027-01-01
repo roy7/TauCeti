@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.RealPeriod
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
 
 /-!
 # The real period of an elliptic curve over `ℚ` under an isogeny

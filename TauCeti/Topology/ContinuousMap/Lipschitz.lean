@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.HolderNorm
 
 /-!
 # The Lipschitz seminorm on continuous functions

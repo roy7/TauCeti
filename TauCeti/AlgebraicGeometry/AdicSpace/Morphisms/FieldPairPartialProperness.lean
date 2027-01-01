@@ -7,11 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
 public import TauCeti.AlgebraicGeometry.AdicSpace.NormedField
-public import TauCeti.Data.Set.Prod
+import TauCeti.Data.Set.Prod
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.NormedField
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
 import TauCeti.RingTheory.Huber.Pair.RelativePlus
+import Mathlib.RingTheory.Henselian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Field-pair partial properness

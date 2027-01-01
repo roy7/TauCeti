@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Integral
+import TauCeti.Geometry.Manifold.Complex.DdbarForm.Integral
 public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
 public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.Trace
 import TauCeti.Geometry.Manifold.DeRham.Wedge
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.AlmostComplexType
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The integral of the complex Laplacian

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.TraceForm
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 import TauCeti.Algebra.Lie.TracePowerPolynomial

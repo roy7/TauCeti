@@ -15,6 +15,9 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 -- Proof-only: the degree of a radical extension from the order of the radicand.
 import TauCeti.FieldTheory.Kummer.Extension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The place at infinity of `y ^ n = f(x)` for `n` prime to `deg f`

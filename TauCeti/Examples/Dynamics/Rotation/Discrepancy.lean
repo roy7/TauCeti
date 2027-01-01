@@ -13,6 +13,27 @@ import TauCeti.Dynamics.Ergodic.GaussMap.Digit
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
 import TauCeti.Examples.Dynamics.Rotation.SqrtTwo
 import Mathlib.Analysis.Complex.ExponentialBounds
+public import TauCeti.NumberTheory.Discrepancy.Star
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.NumberTheory.Real.Irrational
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
+import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.FieldTheory.Minpoly.Primitive
+import TauCeti.RingTheory.Algebraic.Denominator
+import TauCeti.Algebra.Order.Group.List
+import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Data.Finset.Sort
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.GetD
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Data.List.Zip
+import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Star discrepancy of quadratic rotations and an irrational counterexample

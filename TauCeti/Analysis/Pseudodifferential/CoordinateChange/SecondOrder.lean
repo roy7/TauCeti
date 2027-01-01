@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.DifferentialSymbol
+import TauCeti.Analysis.Pseudodifferential.DifferentialSymbol
 import Mathlib.Analysis.Calculus.IteratedDeriv.FaaDiBruno
+public import TauCeti.Analysis.Pseudodifferential.Quantization
 
 /-!
 # Changes of coordinates of second-order operators on the line

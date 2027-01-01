@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NahmSeries.AnalyticSum.LeadingAsymptotic
+import TauCeti.NumberTheory.NahmSeries.AnalyticSum.LeadingAsymptotic
 public import Mathlib.NumberTheory.Real.GoldenRatio
 
 /-!

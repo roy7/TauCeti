@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.OuterUnitNormal
-public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+import TauCeti.Analysis.InnerProductSpace.Graph.Patch
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
@@ -16,6 +16,7 @@ import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Topology.Algebra.Module.AddSMul
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The outer unit normal inside a graph patch

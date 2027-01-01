@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
+import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
+import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
 public import Mathlib.LinearAlgebra.Unimodular
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Projective kernels of extensions of Gorenstein-projective modules

@@ -5,9 +5,10 @@ Authors: The Formal Conjectures Authors, Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.Exact
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.LinearAlgebra.Basis.Exact
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.Data.Fin.Tuple.Basic
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinants of exact sequences of finite free modules

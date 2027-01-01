@@ -8,11 +8,12 @@ module
 public import TauCeti.Algebra.Category.EquivariantModuleCat.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Basic
 import TauCeti.Algebra.Group.Action.Pow
 import Mathlib.Algebra.Group.Int.TypeTags
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
 
 /-!
 # Difference modules as modules over skew Laurent operators

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.Distributions.MultivariateT.Basic
 import TauCeti.Probability.Distributions.ChiSquared.Support
+import TauCeti.Probability.Distributions.Gaussian.Density
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Support and singularity of multivariate t laws

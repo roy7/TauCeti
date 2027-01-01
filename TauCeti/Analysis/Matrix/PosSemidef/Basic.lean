@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.Analysis.SpecificLimits.SqLeMulDoubling
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Analytic bounds for positive-semidefinite matrices

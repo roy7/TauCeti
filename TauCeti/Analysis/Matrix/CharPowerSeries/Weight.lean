@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
 import TauCeti.Algebra.Order.BigOperators.Antitone
+import TauCeti.Analysis.Matrix.Ultra.Basic
+import TauCeti.Algebra.BigOperators.ZPow
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fredholm coefficients from weighted entry bounds

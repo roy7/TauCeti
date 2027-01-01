@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Examples.Geometry.MeasureTheory.Varifold.Circle
 public import TauCeti.Geometry.MeasureTheory.Varifold.LineVarifold
-public import TauCeti.Geometry.MeasureTheory.Varifold.Monotonicity.Identity
+import TauCeti.Geometry.MeasureTheory.Varifold.Monotonicity.Identity
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for the monotonicity identity

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
+import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
 public import TauCeti.Topology.ImplicitAtlas.VirtualComplex.Basic
 import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.Embedding.Extend
 
 /-!
 # Reindexing the virtual cochain complex along the virtual dimension

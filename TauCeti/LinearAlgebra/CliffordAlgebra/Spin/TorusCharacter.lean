@@ -14,6 +14,7 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Rotation
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
 
 /-!
 # The torus characters of the half-spin representations of `Spin(4)` and `Spinᶜ(4)`

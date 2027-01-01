@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.FromBanding
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Glue
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The coefficient sheaf of a banding is the sheaf of intrinsic central sections

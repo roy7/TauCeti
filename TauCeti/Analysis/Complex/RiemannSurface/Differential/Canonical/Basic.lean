@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Divisor
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Ratio
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Canonical divisors of a compact Riemann surface

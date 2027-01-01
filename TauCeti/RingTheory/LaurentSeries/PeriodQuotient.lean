@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.IntegralClosure.PeriodQuotient
-public import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.PeriodQuotient
+import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+public import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!
 # Torsion in the multiplicative period quotient of a Laurent series ring

@@ -6,11 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Isogeny
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Theorem
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Isogeny
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Theorem
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Cardinality
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Cardinality
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Descent
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Orders of local isogeny cohomology groups

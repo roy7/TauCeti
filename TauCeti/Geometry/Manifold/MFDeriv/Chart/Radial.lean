@@ -5,13 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import Mathlib.Tactic
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Radial scalar functions in manifold charts

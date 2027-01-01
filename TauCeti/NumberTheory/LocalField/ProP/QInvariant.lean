@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Prescription
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The `q`-invariant of the Demushkin group `G_K(p)`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
 public import TauCeti.RingTheory.FormalGroup.Height.Ideal
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Ideal
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Order
@@ -14,6 +14,13 @@ import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Ideal.Radical
 import TauCeti.RingTheory.PowerSeries.Order
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Height-ideal bounds and Landweber unit conditions for Weierstrass families

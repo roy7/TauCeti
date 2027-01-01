@@ -8,12 +8,13 @@ module
 public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.ConfigurationComplex.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.HomogeneousChains
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Coinvariants
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.SpectralSequence
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Coinvariants
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.SpectralSequence
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Transgression
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
 import TauCeti.Algebra.Homology.Single.Cokernel
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hyperhomology of the complex of ordered configurations

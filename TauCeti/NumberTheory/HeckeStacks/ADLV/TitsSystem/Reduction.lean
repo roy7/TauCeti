@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.Basic
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Deligne–Lusztig reduction on points

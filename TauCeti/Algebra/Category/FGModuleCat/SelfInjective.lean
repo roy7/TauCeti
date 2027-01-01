@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Injective
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Category.FGModuleCat.Injective
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Module.Injective.SelfInjective
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Projectives over a self-injective ring

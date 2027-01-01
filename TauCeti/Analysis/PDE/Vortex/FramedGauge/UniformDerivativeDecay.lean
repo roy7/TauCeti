@@ -14,6 +14,10 @@ import TauCeti.Analysis.PDE.Vortex.UniformDerivativeDecay
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Polynomial.SymmetricPower
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform decay of plane vortices in an end trivialization

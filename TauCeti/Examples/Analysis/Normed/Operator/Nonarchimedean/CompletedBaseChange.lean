@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import Mathlib.Topology.MetricSpace.Ultra.Pi
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.BaseChange
-public import TauCeti.Analysis.Normed.Ring.Prod
+import TauCeti.Analysis.Normed.Ring.Prod
 public import TauCeti.Topology.MetricSpace.Ultra.Prod
 
 /-!

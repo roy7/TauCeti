@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.Analysis.Normed.Algebra.Resolvent
+import TauCeti.Analysis.Normed.Algebra.Resolvent
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Analysis.Normed.Operator.BanachSteinhaus
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 import TauCeti.Analysis.Normed.Operator.Restrict
 import TauCeti.LinearAlgebra.Eigenspace.KernelChain
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # Power-bounded operators: invariant subspaces and the spectral characterization

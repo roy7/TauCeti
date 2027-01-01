@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Conj
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import Mathlib.CategoryTheory.Monoidal.CoherenceLemmas
 public import Mathlib.CategoryTheory.Monoidal.Linear
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Scalars in a monoidal category

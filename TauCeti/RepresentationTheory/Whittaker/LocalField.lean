@@ -8,6 +8,10 @@ module
 public import Mathlib.NumberTheory.LocalField.Basic
 public import TauCeti.RepresentationTheory.Whittaker.Model
 import TauCeti.NumberTheory.LocalField.AddChar.PontryaginDual
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.RingTheory.Henselian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Whittaker functionals of `GLₙ` over a nonarchimedean local field

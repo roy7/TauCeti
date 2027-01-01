@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Additive.AP.Three.Fourier
-public import TauCeti.Combinatorics.Additive.Fourier.Fiber
+import TauCeti.Combinatorics.Additive.AP.Three.Fourier
+import TauCeti.Combinatorics.Additive.Fourier.Fiber
 public import Mathlib.LinearAlgebra.Dual.Defs
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.NumberTheory.AddCharacter.Classification
+public import Mathlib.Combinatorics.Additive.AP.Three.Defs
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Hyperplane density increments for sets without three-term progressions

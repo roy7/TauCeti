@@ -6,11 +6,11 @@ Authors: OpenAI Codex
 module
 
 public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
-public import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Topology.Algebra.InfiniteSum.Real
 public import Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn
 public import Mathlib.Analysis.SpecialFunctions.Log.Summable
 public import Mathlib.Analysis.Complex.LocallyUniformLimit
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Analytic.Order
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.Analysis.Complex.CanonicalProduct.PrimaryProduct
 

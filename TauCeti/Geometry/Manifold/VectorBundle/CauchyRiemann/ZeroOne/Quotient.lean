@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.BundleMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Sections
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Surjectivity of a Cauchy–Riemann operator on a quotient bundle

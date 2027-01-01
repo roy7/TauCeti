@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Trivialization
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Normalize
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Topology.ContinuousOn.PuncturedNhds

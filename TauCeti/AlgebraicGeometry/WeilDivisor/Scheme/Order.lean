@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Basic
 public import Mathlib.AlgebraicGeometry.OrderOfVanishing.DVR
 public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.OrderOfVanishing.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 
 /-!
 # Orders of rational functions at codimension-one points

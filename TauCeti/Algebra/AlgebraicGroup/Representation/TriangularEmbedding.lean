@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
+import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Triangular
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Triangular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
 
 /-!
 # Upper triangular embeddings from weight vectors

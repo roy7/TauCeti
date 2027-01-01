@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.CommGrp
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Points
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Biproduct
 public import TauCeti.CategoryTheory.Preadditive.BiproductEnd
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Products of commutative abelian schemes as direct sums, and the action of matrices

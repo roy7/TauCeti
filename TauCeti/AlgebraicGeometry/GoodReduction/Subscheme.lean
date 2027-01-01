@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GenericFiber
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GenericFiber
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
+public import Mathlib.AlgebraicGeometry.Fiber
+public import Mathlib.AlgebraicGeometry.FunctionField
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Good reduction of closed subschemes of the generic fibre

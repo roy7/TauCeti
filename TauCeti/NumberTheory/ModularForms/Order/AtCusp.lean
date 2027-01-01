@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ENat.BigOperators
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import TauCeti.NumberTheory.ModularForms.QExpansion.Order
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
+public import Mathlib.NumberTheory.ModularForms.QExpansion
 
 /-!
 # The vanishing order at the cusp

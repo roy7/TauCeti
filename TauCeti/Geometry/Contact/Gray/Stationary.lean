@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Gray
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Gray's isotopy at points where the first-order contact data do not move

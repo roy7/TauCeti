@@ -11,7 +11,7 @@ public import TauCeti.Data.Fin.Tuple.Standardize
 import Mathlib.Algebra.BigOperators.Intervals
 import TauCeti.Combinatorics.Words.Lyndon.GesselReutenauer
 import TauCeti.Combinatorics.Words.Lyndon.Multiplicity
-import TauCeti.GroupTheory.Perm.Partition
+public import TauCeti.GroupTheory.Perm.Partition
 
 /-!
 # Fixed points of standardizations

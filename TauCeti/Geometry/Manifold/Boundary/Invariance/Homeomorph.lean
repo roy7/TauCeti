@@ -11,6 +11,7 @@ import Mathlib.Tactic.TypeStar
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Geometry.Manifold.InvarianceOfDomain
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Topological invariance of the boundary under homeomorphisms

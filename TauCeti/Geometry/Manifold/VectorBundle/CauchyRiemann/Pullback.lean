@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Diffeomorph
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pulling back Cauchy–Riemann operators along a diffeomorphism

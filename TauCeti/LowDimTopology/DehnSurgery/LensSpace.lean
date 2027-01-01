@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.DehnSurgery.Uniqueness
+import TauCeti.LowDimTopology.DehnSurgery.Uniqueness
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Splitting
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Unknot
 import Mathlib.Data.ZMod.Units
+public import TauCeti.LowDimTopology.Heegaard.LensSpace.Embedding
+public import TauCeti.LowDimTopology.DehnSurgery.Filling
+public import TauCeti.Topology.Circle.MatrixAction
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
 
 /-!
 # Lens spaces as surgeries on the unknot

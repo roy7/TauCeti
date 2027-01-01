@@ -10,9 +10,10 @@ public import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Analysis.Fourier.Torus.Projection
 public import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Basis
-public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Fourier.Monomial
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Fourier modes on a lattice quotient

@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit
 public import TauCeti.LinearAlgebra.ExteriorPower.GeneralLinearGroup
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 

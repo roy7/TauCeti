@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Fin.Two
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
+import TauCeti.Algebra.MvPolynomial.Fin.Two
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.Algebra.BigOperators.Intervals
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.MvPolynomial.Tower
 
 /-!
 # The genus of a plane model

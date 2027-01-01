@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Transport
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
 public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 
 /-!
 # Transporting localizations and local predicates of quadratic forms along field isomorphisms

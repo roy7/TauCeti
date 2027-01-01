@@ -12,6 +12,10 @@ public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FinitePoint
 -- Proof-only: comparison of reduction and minimality between `O_u` and `𝒪[F_u]`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Bound
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # Indices of the formal filtration in the local point group

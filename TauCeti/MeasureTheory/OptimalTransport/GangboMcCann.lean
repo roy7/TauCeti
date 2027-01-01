@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Calculus.Gradient
 public import TauCeti.Analysis.Convex.Conjugate.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.OptimalTransport.CTransform.CyclicalMonotonicity
 import TauCeti.MeasureTheory.OptimalTransport.CTransform.Regularity
 import TauCeti.MeasureTheory.OptimalTransport.Existence.CyclicalMonotonicity
 import TauCeti.MeasureTheory.OptimalTransport.Twist.StrictConvex
+import Mathlib.Analysis.Convex.Continuous
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Gangbo–McCann's theorem for strictly convex displacement costs

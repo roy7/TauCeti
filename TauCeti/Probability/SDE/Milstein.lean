@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
-public import TauCeti.Probability.BrownianMotion.Filtered
+import TauCeti.Probability.BrownianMotion.Filtered
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import Mathlib.Probability.BrownianMotion.Basic
+public import Mathlib.Probability.Process.Adapted
 
 /-!
 # The Milstein scheme

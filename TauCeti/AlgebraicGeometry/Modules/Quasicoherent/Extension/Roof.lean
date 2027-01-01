@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
@@ -18,6 +18,11 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FinitePresentat
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 
 /-!
 # Extending morphisms of sheaves over an open subscheme to roofs

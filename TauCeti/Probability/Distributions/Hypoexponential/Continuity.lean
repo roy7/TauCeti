@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypoexponential.Transforms
+import TauCeti.Probability.Distributions.Hypoexponential.Transforms
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import Mathlib.MeasureTheory.Measure.LevyConvergence
+public import TauCeti.Probability.Distributions.Hypoexponential.Basic
 
 /-!
 # Weak continuity of hypoexponential laws

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.ConvexHull
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.ConvexHull
 public import TauCeti.LinearAlgebra.Matrix.Dual.Basic
 import TauCeti.Analysis.Convex.Orbit
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 import TauCeti.LinearAlgebra.RootSystem.Positive
+public import Mathlib.LinearAlgebra.RootSystem.Base
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The convex hull of a Weyl orbit in a root system of type `A₁` in `ℝ²`

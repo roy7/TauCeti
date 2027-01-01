@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.PrescribedPeriods
+import TauCeti.Geometry.Manifold.DeRham.PrescribedPeriods
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
 import TauCeti.GroupTheory.SurfaceGroup.Abelianization
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # The first de Rham cohomology of a manifold with a surface group as fundamental group

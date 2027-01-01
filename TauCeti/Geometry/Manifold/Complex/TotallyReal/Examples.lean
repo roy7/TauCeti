@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.CoordinateSpace
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.CoordinateSpace
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Geometry.Symplectic.Lagrangian.TotallyReal
+import TauCeti.LinearAlgebra.TotallyReal.Finrank
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Model examples of totally real embeddings

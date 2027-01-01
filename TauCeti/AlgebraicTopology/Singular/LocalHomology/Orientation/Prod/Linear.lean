@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Orientation.Prod
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 public import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.Topology.Algebra.Module.Equiv.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Ordered products of local orientations of vector spaces

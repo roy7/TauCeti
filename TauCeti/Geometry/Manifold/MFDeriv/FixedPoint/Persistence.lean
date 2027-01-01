@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 public import Mathlib.Topology.CompactOpen
 import Mathlib.Analysis.Normed.Affine.Convex
 import Mathlib.Analysis.Normed.Module.FiniteDimension
@@ -16,6 +16,8 @@ import Mathlib.Topology.Sequences
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Analysis.Calculus.MeanValue
 
 /-!
 # Persistence of nondegenerate periodic points under perturbations in a chart

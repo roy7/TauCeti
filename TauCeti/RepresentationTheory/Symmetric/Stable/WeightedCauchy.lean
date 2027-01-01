@@ -12,6 +12,9 @@ import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.LinearAlgebra.PerfectPairing.Casimir
 import TauCeti.RepresentationTheory.Symmetric.Stable.ExponentialFormula
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cauchy kernels with power-sum weights

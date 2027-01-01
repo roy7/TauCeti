@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
 import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Finite representability and one-sided randomized martingale bounds

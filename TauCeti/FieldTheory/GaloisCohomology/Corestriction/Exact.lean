@@ -7,7 +7,8 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Corestriction.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.Character
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.CupExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.CupExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.Exact
 
 /-!
 # Restriction–corestriction exactness for quadratic extensions

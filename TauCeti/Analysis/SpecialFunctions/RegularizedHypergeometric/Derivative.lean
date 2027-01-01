@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 import Mathlib.Analysis.Complex.TaylorSeries
 import TauCeti.Analysis.Analytic.OfScalars
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 
 /-!
 # The lowering relation of the entire regularized hypergeometric series

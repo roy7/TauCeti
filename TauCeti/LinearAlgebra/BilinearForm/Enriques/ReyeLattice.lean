@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Enriques.IsotropicTenSequence
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The normal form `U ⊕ E₇(-1) ⊕ ⟨-2⟩` of the Reye lattice

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
 import TauCeti.Analysis.Normed.Operator.CompactFamily
 import TauCeti.Analysis.Normed.Operator.ComplexSmulI
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
 
 /-!
 # The stationary cylinder operator over periodic circle Sobolev spaces

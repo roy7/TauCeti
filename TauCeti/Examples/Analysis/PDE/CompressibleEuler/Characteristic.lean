@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.CompressibleEuler.Characteristic.Barotropic
 public import TauCeti.Analysis.PDE.CompressibleEuler.Characteristic.Data
 import TauCeti.Analysis.InnerProductSpace.Dual.InnerSL
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the inner expression and for characteristic data

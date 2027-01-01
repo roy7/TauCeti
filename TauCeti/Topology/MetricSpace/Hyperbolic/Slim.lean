@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Basic
-public import TauCeti.Topology.MetricSpace.Length
+import TauCeti.Topology.MetricSpace.Length
+import TauCeti.Topology.MetricSpace.GromovProduct
 
 /-!
 # Slim triangles and Gromov hyperbolicity

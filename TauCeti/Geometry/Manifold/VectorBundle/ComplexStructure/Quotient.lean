@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Quotient
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Almost complex structures on quotient bundles

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.RatioCover
+public import Mathlib.LinearAlgebra.Matrix.MvPolynomial
 
 /-!
 # Coordinate-ratio covers from collisions of determinant monomials

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.BridgeLabelling
+import TauCeti.Combinatorics.Tree.Plane.BridgeLabelling
 
 /-!
 # Examples of bridge labellings

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.LocalRing.Defs
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.LinearAlgebra.Submodule.Compl
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The invariants of a group of invertible order are a direct summand

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.FDeriv.Add
 public import Mathlib.Topology.MetricSpace.ProperSpace.Real
-public import TauCeti.Topology.Compactness.Normed
+import TauCeti.Topology.Compactness.Normed
 import Mathlib.Analysis.Calculus.MeanValue
 
 /-!

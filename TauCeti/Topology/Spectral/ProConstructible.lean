@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.ConstructibleTopology
-public import TauCeti.Topology.Spectral.Prespectral
-public import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
 import Mathlib.Topology.WithTopology
+public import Mathlib.Topology.Spectral.ConstructibleTopology
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # Pro-constructible subsets and subspaces

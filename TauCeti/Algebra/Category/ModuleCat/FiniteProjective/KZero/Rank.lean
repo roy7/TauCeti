@@ -9,10 +9,13 @@ public import Mathlib.Algebra.Module.StablyFree.Basic
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Defs
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
-public import TauCeti.CategoryTheory.GrothendieckGroup.Split.Zero
-public import TauCeti.LinearAlgebra.InvariantBasisNumber
-public import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
+import TauCeti.CategoryTheory.GrothendieckGroup.Split.Zero
+import TauCeti.LinearAlgebra.InvariantBasisNumber
+import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.Algebra.Module.Projective.FreeComplement
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # `K₀` of rings whose projective modules are stably free

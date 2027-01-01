@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.SpecificLimits.ProductMajorant
+import TauCeti.Analysis.SpecificLimits.ProductMajorant
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Restricted
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Majorants of entire power series

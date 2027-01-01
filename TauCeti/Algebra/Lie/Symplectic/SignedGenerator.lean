@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Matrix.Single
-public import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.Matrix.Single
+import TauCeti.Algebra.Lie.Symplectic.Basic
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Molev's signed generators of the symplectic Lie algebra

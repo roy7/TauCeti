@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 public import TauCeti.LinearAlgebra.Matrix.Residue.Kernel
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Submodule.QPochhammer

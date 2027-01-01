@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Cellular.BaseChange
 public import TauCeti.Algebra.TypeAHeckeAlgebra.BaseChange
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.BaseChange
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.BaseChange
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Specialization of Murphy's cellular basis

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.NearIsometry.Basic
-public import TauCeti.Algebra.Module.LinearMap.BigOperators
+import TauCeti.Algebra.Module.LinearMap.BigOperators
 public import TauCeti.LinearAlgebra.Spreading
-public import TauCeti.RepresentationTheory.Unitary
+import TauCeti.RepresentationTheory.Unitary
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Gram
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # One translate from a second moment

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Amplitude.Expansion
+import TauCeti.Analysis.Pseudodifferential.Amplitude.Expansion
 public import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Basic
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The complete expansion of a symbol under a change of coordinates

@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 import TauCeti.Geometry.Manifold.Morse.Stable.OneDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The augmentation of the integral Morse complex

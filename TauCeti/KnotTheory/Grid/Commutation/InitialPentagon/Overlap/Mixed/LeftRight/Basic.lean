@@ -10,6 +10,9 @@ public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
 import TauCeti.Algebra.BigOperators.Finset.SDiff
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recutting an initial-side pentagon across a mixed common side

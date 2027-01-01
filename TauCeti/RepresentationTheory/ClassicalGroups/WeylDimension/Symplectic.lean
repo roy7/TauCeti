@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Diagram
-public import TauCeti.LinearAlgebra.Vandermonde
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.LinearAlgebra.Vandermonde
+import TauCeti.RingTheory.Polynomial.Pochhammer
+public import Mathlib.Combinatorics.Young.YoungDiagram
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Data.Rat.Defs
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # The Weyl dimension formula for `Sp 2n`

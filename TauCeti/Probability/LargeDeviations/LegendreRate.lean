@@ -26,6 +26,8 @@ import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 import Mathlib.Topology.Instances.EReal.Lemmas
+import TauCeti.Data.EReal.Operations
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # The Cramér rate: logarithmic moment generating functions and their Legendre transforms

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.AutomorphyFactor
-public import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Basic
+import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Basic
 public import TauCeti.Geometry.Manifold.Quotient.Covering
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Picard
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.LocalInverse
+public import TauCeti.Topology.Covering.AutomorphyBundle
 
 /-!
 # Smooth automorphy bundles on quotient coverings

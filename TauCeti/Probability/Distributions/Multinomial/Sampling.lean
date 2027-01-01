@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Pi
+import TauCeti.Algebra.BigOperators.Pi
 public import TauCeti.Probability.Distributions.Categorical.Basic
-public import TauCeti.Probability.Distributions.Multinomial.Poisson
-public import TauCeti.Probability.Distributions.Multinomial.Transforms
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Distributions.Multinomial.Poisson
+import TauCeti.Probability.Distributions.Multinomial.Transforms
+import TauCeti.Probability.Independence.ConvolutionPower
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Counts in independent categorical samples

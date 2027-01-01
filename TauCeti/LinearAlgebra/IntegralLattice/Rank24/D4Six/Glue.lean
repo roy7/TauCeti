@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Hexacode.D4
+import TauCeti.InformationTheory.Coding.Hexacode.D4
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Quaternary
 import TauCeti.Algebra.Ring.GeomSum
+import TauCeti.InformationTheory.Coding.Hexacode.WeightEnumerator
+public import TauCeti.InformationTheory.Coding.Hexacode.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The glue code of `D₄⁶` is the hexacode

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Count.Asymptotic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Count.Asymptotic
 import Mathlib.NumberTheory.NumberField.Ideal.Asymptotics
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Count.Basic
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
 
 /-!
 # The ray class ideal count at the trivial modulus

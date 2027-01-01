@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PolynomialPath.CompactPowers
+import TauCeti.LinearAlgebra.Matrix.PolynomialPath.CompactPowers
 import TauCeti.LinearAlgebra.Matrix.Idempotent.CompactPowers
 import TauCeti.LinearAlgebra.Matrix.Idempotent.Projection
+public import TauCeti.Analysis.Polynomial.Tail
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Determinants on invariant subspaces

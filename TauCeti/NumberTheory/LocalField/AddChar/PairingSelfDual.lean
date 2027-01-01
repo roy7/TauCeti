@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.NumberTheory.LocalField.AddChar.CoordinateSpace
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.AddChar.CoordinateSpace
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Coordinates
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.NumberTheory.LocalField.Haar.Module
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
 
 /-!
 # The self-dual measure of a pairing over a nonarchimedean local field

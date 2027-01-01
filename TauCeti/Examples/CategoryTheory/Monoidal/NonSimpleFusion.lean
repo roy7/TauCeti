@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AddChar.Bilinear
+import TauCeti.Algebra.Group.AddChar.Bilinear
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Biproducts
-public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Homogeneous
+import TauCeti.CategoryTheory.GradedObject.VecTwisted.Homogeneous
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
-public import TauCeti.CategoryTheory.Preadditive.BiproductEnd
+import TauCeti.CategoryTheory.Preadditive.BiproductEnd
 import TauCeti.CategoryTheory.Monoidal.Cofan
+public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Braided
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Fusion data on an object that is not simple

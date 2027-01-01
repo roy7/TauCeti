@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.UnitaryGroup.WittBump
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Witt bumps for an orthogonal sum

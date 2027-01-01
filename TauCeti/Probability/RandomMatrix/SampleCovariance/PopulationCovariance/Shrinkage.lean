@@ -14,6 +14,9 @@ import TauCeti.Analysis.Matrix.SpectralMeasure.TraceMoments
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose.Map
 import TauCeti.MeasureTheory.Integral.Bochner.ToComplex
 import TauCeti.Probability.RandomMatrix.SampleCovariance.PopulationCovariance.DeterministicEquivalent
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Nonlinear shrinkage for sample covariance matrices

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.GroupTheory.PGroup
-public import TauCeti.FieldTheory.IntermediateField.Lift
+import TauCeti.FieldTheory.IntermediateField.Lift
 import TauCeti.FieldTheory.IntermediateField.Inclusion
 
 /-!

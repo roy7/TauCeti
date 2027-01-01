@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.LinearAlgebra.TensorProduct.Lift
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Points
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 
 /-!
 # Localized Yoneda presheaves of commutative group objects

@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.RightExactness
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Evaluation
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Evaluation
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.FiberFunctor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 public import TauCeti.CategoryTheory.Monoidal.Whiskering
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Functoriality of Tannakian reconstruction in tensor functors

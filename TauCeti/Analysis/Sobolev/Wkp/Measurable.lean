@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Measurable curves in `W^{k,p}(Ω)`

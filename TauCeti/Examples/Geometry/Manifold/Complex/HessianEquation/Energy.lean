@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.Complex.HessianEquation.Energy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The energy for the background `(1 + t) κ`

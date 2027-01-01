@@ -9,7 +9,7 @@ public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Topology.ContinuousMap.StarOrdered
 public import TauCeti.Analysis.CStarAlgebra.Module.Full
 public import TauCeti.Topology.VectorBundle.ContinuousSection
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import Mathlib.Topology.ContinuousMap.ContinuousSqrt
 import Mathlib.Topology.ContinuousMap.Ideals
 import TauCeti.Analysis.InnerProductSpace.Gram.RowSum

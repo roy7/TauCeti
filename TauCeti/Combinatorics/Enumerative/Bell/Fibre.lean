@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.Multiset
-public import TauCeti.Combinatorics.Enumerative.Bell.Finpartition
+import TauCeti.Combinatorics.Enumerative.Bell.Finpartition
 public import TauCeti.Order.Partition.Fibre
+public import Mathlib.Combinatorics.Enumerative.Bell
 
 /-!
 # Maps counted by their fibre sizes

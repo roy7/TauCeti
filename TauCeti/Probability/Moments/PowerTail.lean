@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.LayerCake
+import TauCeti.MeasureTheory.Integral.LayerCake
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.Asymptotics.Theta
 import Mathlib.MeasureTheory.Integral.Asymptotics
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 
 /-!
 # Power-law tails and moment thresholds

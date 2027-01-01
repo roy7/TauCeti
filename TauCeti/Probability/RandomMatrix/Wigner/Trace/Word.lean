@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.Independence.Integration
-public import TauCeti.Combinatorics.TreeWalk.Product
-public import TauCeti.LinearAlgebra.Matrix.Trace.Pow
+import TauCeti.Probability.Independence.Integration
+import TauCeti.Combinatorics.TreeWalk.Product
+import TauCeti.LinearAlgebra.Matrix.Trace.Pow
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.SpecialFunctions.Complex
+public import TauCeti.Combinatorics.TreeWalk.Leading
 
 /-!
 # Trace words of Wigner matrices

@@ -5,17 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.WeilDeligne.BaseChange
+import TauCeti.RepresentationTheory.WeilDeligne.BaseChange
 public import TauCeti.RepresentationTheory.WeilDeligne.FrobeniusSemisimplification.Basic
-public import TauCeti.RepresentationTheory.WeilDeligne.Operations
-public import TauCeti.RepresentationTheory.WeilDeligne.Special
+import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import TauCeti.RepresentationTheory.WeilDeligne.Special
 public import TauCeti.RepresentationTheory.WeilDeligne.SymmetricPower.Basic
-public import TauCeti.RepresentationTheory.WeilDeligne.Unramified
+import TauCeti.RepresentationTheory.WeilDeligne.Unramified
 import TauCeti.LinearAlgebra.JordanChevalley.Commuting
 import TauCeti.LinearAlgebra.JordanChevalley.Dual
 import TauCeti.LinearAlgebra.JordanChevalley.Prod
 import TauCeti.LinearAlgebra.JordanChevalley.SymmetricPower
 import TauCeti.LinearAlgebra.JordanChevalley.TensorProduct
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius semisimplification and operations on Weil–Deligne parameters

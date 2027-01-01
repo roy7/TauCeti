@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Ratio
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.LocalField
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Real
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AlmostEverywhere
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # The local Kummer images of an isogeny

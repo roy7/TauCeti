@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Analysis.SpecialFunctions.Choose
+public import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Count
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 
 /-!
 # Triangles of `G(n, p)` at the threshold `p = c / n`

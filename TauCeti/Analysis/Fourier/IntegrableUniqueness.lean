@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Fourier.FourierTransform
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Uniqueness of the Fourier integral on integrable functions

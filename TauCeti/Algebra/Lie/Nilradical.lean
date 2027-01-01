@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Nilpotent
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The nilradical of a Lie algebra

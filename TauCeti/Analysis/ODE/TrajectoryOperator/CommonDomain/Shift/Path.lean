@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SpectralFlow
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SpectralFlow
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the trajectory operator along a path of shifts

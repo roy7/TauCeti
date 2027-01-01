@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.AlgebraicGeometry.Scheme.ZeroLocusComponents
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Scheme.ZeroLocusComponents
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
-public import TauCeti.RingTheory.OrderOfVanishing.Basic
+import TauCeti.RingTheory.OrderOfVanishing.Basic
 
 /-!
 # The divisor of zeros of a global function

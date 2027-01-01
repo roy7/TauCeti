@@ -7,14 +7,18 @@ module
 
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
-public import TauCeti.Geometry.Lie.Tangent.Differential
-public import TauCeti.Geometry.Manifold.Algebra.Pi
+import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Manifold.Algebra.Pi
 public import TauCeti.Geometry.Manifold.Algebra.TypeTags
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
-public import TauCeti.Geometry.Manifold.Instances.Unitary
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.LinearAlgebra.Projectivization.Signs
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.Instances.Unitary
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Projectivization.Signs
 import TauCeti.Algebra.AddCircle
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import Mathlib.LinearAlgebra.Projectivization.Action
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The diagonal torus of `U(n)` in angle coordinates

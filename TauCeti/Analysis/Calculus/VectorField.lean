@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.VectorField
-public import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!

@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Image.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Normalization
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Lift
-public import TauCeti.AlgebraicGeometry.Normalization.Basic
-public import TauCeti.CategoryTheory.Comma.Over.OverClass
+import TauCeti.AlgebraicGeometry.Curves.Image.Basic
+import TauCeti.AlgebraicGeometry.Curves.Normalization
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Lift
+import TauCeti.AlgebraicGeometry.Normalization.Basic
+import TauCeti.CategoryTheory.Comma.Over.OverClass
 import TauCeti.AlgebraicGeometry.Curves.Morphism
+import TauCeti.AlgebraicGeometry.Normalization.Modification
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Normalization.Finite
+public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Morphisms from regular curves factor through the normalization of their image

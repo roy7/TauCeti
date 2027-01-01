@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
-public import TauCeti.Probability.FreeProbability.Cumulant.Product
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+import TauCeti.Probability.FreeProbability.Cumulant.Product
 public import TauCeti.Probability.FreeProbability.Variables
 import Mathlib.Algebra.BigOperators.Fin
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+import TauCeti.Data.Finset.Sort
 
 /-!
 # Freeness is the vanishing of mixed free cumulants

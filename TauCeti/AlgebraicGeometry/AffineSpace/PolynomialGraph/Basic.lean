@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.MvPolynomial.PolynomialGraph
 
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Kronecker graphs avoiding a hypersurface

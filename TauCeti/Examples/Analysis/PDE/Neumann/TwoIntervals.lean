@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Neumann.Kernel
-public import TauCeti.Analysis.PDE.Neumann.SecondEigenvalue
-public import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
-public import TauCeti.Analysis.PDE.Spectrum.Mixed.ZeroEnergy
-public import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
+import TauCeti.Analysis.PDE.Neumann.Kernel
+import TauCeti.Analysis.PDE.Neumann.SecondEigenvalue
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+import TauCeti.Analysis.PDE.Spectrum.Mixed.ZeroEnergy
+import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
 import TauCeti.Algebra.Group.Indicator
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
+public import TauCeti.Analysis.PDE.IntervalDomain
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Neumann kernel on two disjoint intervals

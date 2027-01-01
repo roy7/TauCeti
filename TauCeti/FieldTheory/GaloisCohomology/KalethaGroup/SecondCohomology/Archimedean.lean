@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 public import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 import TauCeti.Algebra.Order.Ring.Ordering.Semireal
 import TauCeti.Data.ZMod.Two
@@ -21,6 +21,7 @@ import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
 import TauCeti.SetTheory.Cardinal.Finite
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The second cohomology of Kaletha's group over the real and the complex numbers

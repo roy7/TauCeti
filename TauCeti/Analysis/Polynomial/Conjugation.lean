@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.Topology.Connected.FiniteFamily
+import TauCeti.Topology.Connected.FiniteFamily
 import Mathlib.Analysis.RCLike.Lemmas
 
 /-!

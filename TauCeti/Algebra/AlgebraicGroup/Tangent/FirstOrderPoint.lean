@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
-public import TauCeti.Algebra.DualNumber.Iterated
+import TauCeti.Algebra.DualNumber.Iterated
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Commutator
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # First-order points of an affine group

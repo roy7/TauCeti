@@ -12,12 +12,14 @@ public import Mathlib.CategoryTheory.Limits.Types.Coproducts
 public import Mathlib.Topology.Category.TopCat.Limits.Products
 public import Mathlib.Topology.ContinuousMap.Sigma
 public import Mathlib.Topology.Sets.Opens
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.Topology.Category.TopPair
-public import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Connected.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Additivity of singular chains and singular homology

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Geometry.Manifold.SMulGroupoid.Measure
 public import TauCeti.Geometry.Manifold.Translation.Groupoid
 public import TauCeti.MeasureTheory.Group.TypeTags
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # The volume of a flat torus

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Universal
 import TauCeti.Geometry.Symplectic.JHolomorphic.InjectivePointExhaustion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The universal linearized operator with `J` prescribed on part of a contractible region

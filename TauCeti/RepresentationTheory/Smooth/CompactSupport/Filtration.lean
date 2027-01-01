@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.CompactSupport.OpenClosed
+import TauCeti.RepresentationTheory.Smooth.CompactSupport.OpenClosed
 public import TauCeti.Topology.LocallyConstant.CompactSupport.Filtration
 public import TauCeti.GroupTheory.GroupAction.SubMulAction
+public import TauCeti.RepresentationTheory.Smooth.CompactSupport
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The equivariant filtration of compactly supported functions by stable open subsets

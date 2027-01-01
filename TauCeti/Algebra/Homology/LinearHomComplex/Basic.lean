@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
 
 /-!
 # The `R`-linear Hom complex of two cochain complexes

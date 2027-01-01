@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge.Continuous
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge.Continuous
 public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Topology.VectorBundle.Contractible
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The framing sections of Hermitian lines form a section zero-charge limit

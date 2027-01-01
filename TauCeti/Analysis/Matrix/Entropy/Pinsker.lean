@@ -13,6 +13,8 @@ import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.InformationTheory.KullbackLeibler.Pinsker
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
+import TauCeti.Analysis.Matrix.FunctionalCalculus
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The quantum Pinsker inequality

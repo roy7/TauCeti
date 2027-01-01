@@ -18,6 +18,7 @@ import TauCeti.Analysis.Complex.Runge.SimpleFraction
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Analysis.Normed.Module.FilledIn
 import TauCeti.LinearAlgebra.Complex.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Runge's approximation theorem and holomorphic hulls

@@ -13,6 +13,7 @@ import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
 import TauCeti.Analysis.InnerProductSpace.L2.Product
 import TauCeti.Analysis.InnerProductSpace.L2.Star
+public import TauCeti.MeasureTheory.Group.Inversion
 
 /-!
 # Hilbert bases of phase space from the short-time Fourier transform

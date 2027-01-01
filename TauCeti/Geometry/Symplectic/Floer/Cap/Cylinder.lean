@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Sewing
+import TauCeti.Geometry.Symplectic.Floer.Cap.Sewing
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cylinder classes and Floer breaking

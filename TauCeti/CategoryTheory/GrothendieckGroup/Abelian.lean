@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Exact.Functor
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Functor
 public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
 public import TauCeti.CategoryTheory.ObjectProperty.AdditiveFunction
 

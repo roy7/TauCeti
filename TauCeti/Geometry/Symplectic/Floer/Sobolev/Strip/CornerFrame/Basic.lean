@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy–Riemann operator in a frame with corner asymptotics

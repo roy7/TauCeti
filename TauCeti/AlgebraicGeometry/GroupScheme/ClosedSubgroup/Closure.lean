@@ -7,8 +7,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Reduced
-public import TauCeti.AlgebraicGeometry.RationalPoint.Dense
+import TauCeti.AlgebraicGeometry.GroupScheme.Reduced
+import TauCeti.AlgebraicGeometry.RationalPoint.Dense
+import TauCeti.AlgebraicGeometry.Geometrically.Reduced
+public import TauCeti.AlgebraicGeometry.RationalPoint.Over
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Zariski closures of subgroups of rational points

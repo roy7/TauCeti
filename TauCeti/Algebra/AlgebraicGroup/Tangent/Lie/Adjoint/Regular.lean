@@ -6,8 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
-public import TauCeti.Algebra.Lie.Killing.Regular
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
+import TauCeti.Algebra.Lie.Killing.Regular
+public import TauCeti.Algebra.Lie.AdjointAction.Regular
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+public import Mathlib.Algebra.Lie.Killing
+public import Mathlib.RingTheory.PicardGroup
+public import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Regular elements of the Lie algebra of an affine group

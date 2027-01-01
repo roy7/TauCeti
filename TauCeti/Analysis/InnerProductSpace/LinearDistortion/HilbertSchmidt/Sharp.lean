@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion.HilbertSchmidt
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Analysis.Real.Sqrt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Sharpness of `q_O ≤ n^{n/2} q_S`

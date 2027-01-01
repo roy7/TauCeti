@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Lattice.Full
-public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
+import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
 import TauCeti.Algebra.Module.Lattice
-import TauCeti.LinearAlgebra.Matrix.FormAdjoint
+public import TauCeti.LinearAlgebra.Matrix.FormAdjoint
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor.FramedHermitianSpace
 import TauCeti.NumberTheory.NumberField.Global.Adeles.FrameLatticeIndex
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel

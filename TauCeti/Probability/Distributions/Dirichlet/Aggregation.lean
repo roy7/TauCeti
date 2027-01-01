@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
+import TauCeti.Probability.Distributions.Gamma.Pi
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Aggregation of Dirichlet coordinates

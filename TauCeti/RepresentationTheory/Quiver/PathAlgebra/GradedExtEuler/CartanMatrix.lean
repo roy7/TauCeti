@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedCartanMatrix
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedExtEuler.Pairing
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The q-Euler form of a path algebra and its graded Cartan matrix

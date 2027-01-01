@@ -19,7 +19,7 @@ import TauCeti.RingTheory.DiscreteValuationRing.Kummer.Characterization
 import TauCeti.RingTheory.DiscreteValuationRing.Kummer.Unit
 import TauCeti.RingTheory.IntegralClosure.TensorProduct
 import TauCeti.RingTheory.Localization.Integral
-import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Base change of tamely ramified extensions of a discrete valuation ring

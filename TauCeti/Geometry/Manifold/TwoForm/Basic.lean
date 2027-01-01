@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
 
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth differential two-forms on manifolds

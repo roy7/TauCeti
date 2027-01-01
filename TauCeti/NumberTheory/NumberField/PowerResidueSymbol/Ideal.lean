@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Basic
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
 
 /-!
 # The `n`-th power residue symbol at an ideal of a number field

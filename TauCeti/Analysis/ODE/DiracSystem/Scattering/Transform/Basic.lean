@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering
 import TauCeti.Analysis.ODE.Propagator.Translate
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Concatenation, translation, modulation and dilation of the scattering matrix

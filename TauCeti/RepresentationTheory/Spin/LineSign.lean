@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.OddStructure
+import TauCeti.RepresentationTheory.Spin.OddStructure
 import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+public import TauCeti.RepresentationTheory.Spin.Representation
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # The two signs of the line coordinate

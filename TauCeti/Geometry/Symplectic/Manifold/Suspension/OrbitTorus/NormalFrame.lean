@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.NormalOperator
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.RiemannSurface
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.NormalOperator
+import TauCeti.Geometry.Symplectic.Manifold.Torus.RiemannSurface
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Slice
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Square
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Slice
+public import TauCeti.Geometry.Manifold.Instances.AddCircle.RectangularLattice.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Descended normal sections of an orbit torus and its normal operator

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
 public import Mathlib.Topology.Path
-public import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Topology.Circle.AddCircle
 import TauCeti.Algebra.Group.Pow
 import TauCeti.Topology.Path.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
 # Loops as maps out of the circle

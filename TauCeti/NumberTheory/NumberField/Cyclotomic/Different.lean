@@ -13,6 +13,7 @@ import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
 import TauCeti.RingTheory.FractionalIdeal.Operations
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Derivative
 import TauCeti.RingTheory.PowerBasis
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 
 /-!
 # Rings of integers and differents after cyclotomic base change

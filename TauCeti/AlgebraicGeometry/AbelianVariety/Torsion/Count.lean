@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Etale
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.SeparablePoints
 import TauCeti.GroupTheory.FiniteAbelian.InvariantFactors
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Counting the geometric torsion points of an abelian variety

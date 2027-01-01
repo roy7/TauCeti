@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.Hanf.Approximation
-public import TauCeti.ModelTheory.Infinitary.EM.TermModel
+import TauCeti.ModelTheory.Infinitary.EM.TermModel
+public import TauCeti.ModelTheory.Infinitary.EM.SkolemTemplate
+import Mathlib.Tactic.NormNum.Ineq
 
 /-!
 # Extracting Ehrenfeucht–Mostowski sources from approximations

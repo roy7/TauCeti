@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Along
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The exponential map along a unit gradient in an inner product space

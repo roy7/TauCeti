@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Summable
-public import TauCeti.Analysis.Calculus.Deriv.Matrix
-public import TauCeti.Analysis.Normed.Algebra.MatrixExponential
-public import TauCeti.Topology.Algebra.Module.Matrix
+import TauCeti.Analysis.Calculus.Deriv.Matrix
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Topology.Algebra.Module.Matrix
 public import TauCeti.NumberTheory.ModularForms.Derivative.Componentwise
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 public import Mathlib.Analysis.Complex.LocallyUniformLimit
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Serre coefficients for logarithmic cusp blocks

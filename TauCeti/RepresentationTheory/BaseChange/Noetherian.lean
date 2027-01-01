@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariants on a Noetherian module under flat scalar extension

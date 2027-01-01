@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.BaseChange
-public import TauCeti.LinearAlgebra.QuadraticForm.QuadraticExtension
+import TauCeti.LinearAlgebra.QuadraticForm.QuadraticExtension
 
 /-!
 # The Witt kernel of a quadratic extension

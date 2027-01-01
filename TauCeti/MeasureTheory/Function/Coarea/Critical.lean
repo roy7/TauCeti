@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
 public import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.MeasureTheory.Function.Jacobian
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Null fibers of the zero-differential set

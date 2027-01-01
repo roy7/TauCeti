@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Support
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
 import TauCeti.Topology.Algebra.Support
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `π₁`-sensitive Hofer–Zehnder capacity

@@ -8,6 +8,11 @@ module
 public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.A2.Basic
 public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Translation
 import TauCeti.RepresentationTheory.Quiver.Kronecker.Translate
+import TauCeti.RepresentationTheory.Quiver.Kronecker.AlmostSplit
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Auslander–Reiten translation of `A₂`

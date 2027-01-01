@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.CongruenceQuotient
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
+import TauCeti.NumberTheory.NumberField.Global.RayClass.CongruenceQuotient
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
 
 /-!
 # The narrow class group as the ray class group of the narrow modulus

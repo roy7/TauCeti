@@ -15,6 +15,14 @@ import TauCeti.Data.List.PeriodicityLemma
 import TauCeti.Data.List.Rotate
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
 import TauCeti.GroupTheory.FreeGroup.Reduce
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import TauCeti.Algebra.Group.Hom.Defs
 
 /-!
 # Periodic words in a free group

@@ -20,6 +20,7 @@ import TauCeti.RingTheory.Flat.FaithfullyFlat.FiniteCover
 import TauCeti.RingTheory.Idempotents.Lifting.Etale
 import TauCeti.RingTheory.Idempotents.Projective
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Azumaya algebras split étale locally

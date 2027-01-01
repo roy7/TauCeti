@@ -13,6 +13,9 @@ import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Ends
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # Continuation cylinders from Sobolev perturbations

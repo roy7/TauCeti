@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
-public import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.Adjoint
 import TauCeti.Analysis.Fourier.Hardy.BoundaryUniqueness
 import TauCeti.Analysis.Fourier.Uniqueness
+import TauCeti.Analysis.Fourier.AddCircle
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Coburn's alternative for Toeplitz operators

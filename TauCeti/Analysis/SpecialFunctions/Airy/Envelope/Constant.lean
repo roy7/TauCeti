@@ -10,6 +10,7 @@ import TauCeti.Analysis.SpecialFunctions.Airy.LargeArgument.Real
 import TauCeti.Analysis.SpecialFunctions.Airy.ModulusPhase.Monotone
 import TauCeti.Analysis.SpecialFunctions.Airy.Product.Bound
 import TauCeti.Analysis.SpecialFunctions.Airy.Recessive
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Olver's constant `λ` for the Airy functions

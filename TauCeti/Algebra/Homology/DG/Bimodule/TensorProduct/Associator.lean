@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Functor
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Associator
 import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Associator
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.Coherence
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Associator
 
 /-!
 # Associativity of tensor products of DG bimodules

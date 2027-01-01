@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ImplicitAtlas.Boundary.DeformationSpace
-public import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
-public import TauCeti.Topology.Sheaves.KSheaf.ShortExact
+import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
+import TauCeti.Topology.Sheaves.KSheaf.ShortExact
 import TauCeti.Algebra.BigOperators.Finset.SDiff
+public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Basic
+public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
+public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The absolute partial virtual complexes of an implicit atlas with boundary

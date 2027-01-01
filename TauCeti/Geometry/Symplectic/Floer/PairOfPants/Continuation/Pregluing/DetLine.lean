@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.DetLine.Independence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.DetLine.Independence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.DetLine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
 
 /-!
 # The determinant line along a pair of pants glued to a continuation cylinder

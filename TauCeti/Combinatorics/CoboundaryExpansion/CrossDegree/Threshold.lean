@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Cochain
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Cochain
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Invariance
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Basic
+public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.CheegerConstant
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Invariance
 
 /-!
 # Unequal-degree thresholds and staircase cross-degree bounds

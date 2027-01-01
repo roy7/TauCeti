@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
-public import TauCeti.CategoryTheory.Subfunctor.RelativeFree
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
+import TauCeti.CategoryTheory.Subfunctor.RelativeFree
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 
 /-!
 # Excision for relative free abelian functors

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Reverse
-public import TauCeti.Algebra.Polynomial.Div
+import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.Polynomial.Div
 import Mathlib.Algebra.Group.Torsion
+public import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.GroupTheory.GroupAction.Ring
 
 /-!
 # Solving a bounded reciprocal difference by truncation

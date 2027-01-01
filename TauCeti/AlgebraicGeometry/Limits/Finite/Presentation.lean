@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.BaseChange
-public import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import TauCeti.CategoryTheory.Comma.Over
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Descent of morphisms and their properties along cofiltered limits

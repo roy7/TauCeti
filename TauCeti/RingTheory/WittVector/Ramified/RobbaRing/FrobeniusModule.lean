@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Subcategory
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frobenius modules over the relative Robba ring

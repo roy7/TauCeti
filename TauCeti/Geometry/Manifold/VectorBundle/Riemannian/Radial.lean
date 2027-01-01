@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 public import TauCeti.Topology.VectorBundle.Ball
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Radial compression of Riemannian vector bundles

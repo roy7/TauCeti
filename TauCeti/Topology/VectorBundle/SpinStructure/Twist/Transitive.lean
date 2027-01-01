@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Transitive
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Transitive
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Sign
 import TauCeti.Topology.FiberBundle.Trivialization

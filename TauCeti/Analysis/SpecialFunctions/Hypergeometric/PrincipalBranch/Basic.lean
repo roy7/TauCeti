@@ -11,6 +11,7 @@ import Mathlib.Data.Set.UnionLift
 import TauCeti.Analysis.Complex.RealIdentity
 import TauCeti.Analysis.Meromorphic.Conj
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # The principal branch of the regularized Gauss hypergeometric function

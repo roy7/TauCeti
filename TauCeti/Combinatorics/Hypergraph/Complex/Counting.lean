@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Hypergraph.Complex.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Maps
+import TauCeti.AlgebraicTopology.SimplicialComplex.Maps
 public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!

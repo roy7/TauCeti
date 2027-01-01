@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
-public import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
+import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Topology.Homotopy.Equiv
 
 /-!
 # Asphericity and the `K(G, 1)` and `K(G, n)` properties are homotopy invariants

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.DegreeLT
-public import TauCeti.Analysis.Polynomial.Integral
+import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Analysis.Polynomial.Integral
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Algebra.Polynomial
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import TauCeti.Analysis.Polynomial.TaylorApproximation
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.CauchySchwarz
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # Right Radau polynomial projection

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Metzler
+import TauCeti.Analysis.Matrix.Exponential.Metzler
 import TauCeti.Algebra.Order.BigOperators.Sum.CommonLowerBound
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+public import TauCeti.LinearAlgebra.Matrix.Communication
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # Convergence to equilibrium for a finite continuous-time Markov chain

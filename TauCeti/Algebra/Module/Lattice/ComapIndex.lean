@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.Lattice.LengthIndex
 import TauCeti.RingTheory.Length.Kernel
+import TauCeti.RingTheory.Length
 
 /-!
 # The index of the preimage of a submodule under an endomorphism

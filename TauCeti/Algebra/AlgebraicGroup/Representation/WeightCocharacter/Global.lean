@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Basic
-public import TauCeti.NumberTheory.WeilNumber.GradedPure
+import TauCeti.NumberTheory.WeilNumber.GradedPure
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Comparison
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Global weight patterns

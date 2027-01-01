@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Quotient
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Frame
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Frame
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Weight
 import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus.Uniformization
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.LatticeQuotient
+import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.TorusClutching
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded square-zero tori are framed lattice tori

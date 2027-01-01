@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Scalar
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Fourier coefficients of composite Hecke operators

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Seifert
+import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Seifert circles under the second Reidemeister move

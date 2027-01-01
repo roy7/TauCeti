@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
-public import TauCeti.SetTheory.Cardinal.AlephOne
+import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
+import TauCeti.SetTheory.Cardinal.AlephOne
 public import TauCeti.SetTheory.Descriptive.Tree.Descending
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import TauCeti.ModelTheory.Basic
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The coded well-orders

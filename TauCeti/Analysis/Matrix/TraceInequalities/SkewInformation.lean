@@ -11,6 +11,8 @@ public import Mathlib.Analysis.Matrix.Order
 import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.Matrix.TraceInequalities.Lieb
 import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Wigner–Yanase–Dyson skew information

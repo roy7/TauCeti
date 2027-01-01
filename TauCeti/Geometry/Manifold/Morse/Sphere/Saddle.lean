@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Restriction
+import TauCeti.Geometry.Manifold.Morse.Sphere.Restriction
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Morse function on the sphere with a saddle

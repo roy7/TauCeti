@@ -8,7 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Integer
 public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+public import TauCeti.Geometry.Manifold.VectorBundle.Translate
+public import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
 
 /-!
 # Integral affine changes of action–angle coordinates

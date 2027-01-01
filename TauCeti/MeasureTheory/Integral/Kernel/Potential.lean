@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 import TauCeti.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `L¹` continuity of kernel potentials

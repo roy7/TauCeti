@@ -9,8 +9,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.RingTheory.Flat.TorsionFree
@@ -19,6 +19,10 @@ import TauCeti.Algebra.Module.Projective.FreeComplement
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.Equivalence
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
 import TauCeti.CategoryTheory.Comma.Over
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 
 /-!
 # Embedding an affine group of finite type in a general linear group

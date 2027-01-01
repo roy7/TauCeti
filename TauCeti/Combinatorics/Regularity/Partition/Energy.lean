@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
-public import TauCeti.Combinatorics.SimpleGraph.Density
+import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
+import TauCeti.Combinatorics.SimpleGraph.Density
 public import TauCeti.Order.Partition.Finpartition
 import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Combinatorics.SimpleGraph.Density
+public import Mathlib.Combinatorics.SimpleGraph.Maps
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Size-weighted energy of a vertex partition

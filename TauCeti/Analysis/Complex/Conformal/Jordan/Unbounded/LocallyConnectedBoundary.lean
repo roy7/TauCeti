@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
+import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
 
 import TauCeti.Analysis.Complex.Conformal.UpperHalfPlane.LocallyConnectedBoundary
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 import TauCeti.Analysis.Normed.Field.Inversion
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Riemann maps of unbounded domains with locally connected inverted boundary

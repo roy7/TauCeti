@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
+import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 import TauCeti.Algebra.Bialgebra.Tensor.Product
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cocharacters over an extension and Galois points

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Robba.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import Mathlib.Algebra.Algebra.TransferInstance
 import TauCeti.Topology.UniformSpace.UniformConvergence.Weighted

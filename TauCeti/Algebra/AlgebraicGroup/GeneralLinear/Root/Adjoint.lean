@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Classification
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Classification
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
 
 /-!

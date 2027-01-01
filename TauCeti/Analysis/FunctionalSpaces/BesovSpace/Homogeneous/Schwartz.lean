@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Realization
-public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
+import TauCeti.Analysis.Fourier.L2Multiplier.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp

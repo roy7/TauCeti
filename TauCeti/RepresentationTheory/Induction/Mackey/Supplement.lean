@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Basic
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 import TauCeti.GroupTheory.Index.Basic
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Restricting an induced representation to a supplement

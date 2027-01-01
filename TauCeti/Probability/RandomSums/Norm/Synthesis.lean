@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
-public import TauCeti.Probability.RandomSums.Norm.Symmetric
+import TauCeti.Probability.RandomSums.Norm.Symmetric
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.LpSeminorm.Const
 import TauCeti.Probability.RandomSums.FiniteSpace
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.RandomSums.Symmetry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Randomizing the coordinate generators of a coefficient space

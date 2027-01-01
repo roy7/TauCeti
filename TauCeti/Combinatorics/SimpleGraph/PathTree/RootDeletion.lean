@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.PathTree.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Sum
-public import TauCeti.Combinatorics.SimpleGraph.Walk.Maps
+import TauCeti.Combinatorics.SimpleGraph.Sum
+import TauCeti.Combinatorics.SimpleGraph.Walk.Maps
 
 /-!
 # Deleting the root of a path tree

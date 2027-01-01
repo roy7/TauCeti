@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.EffectiveEpi.Basic
-public import TauCeti.CategoryTheory.Action.Basic
+import TauCeti.CategoryTheory.Action.Basic
+public import Mathlib.CategoryTheory.Action.Basic
 
 /-!
 # Effective epimorphic families of `G`-sets

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Infinity
-public import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Matrix
+import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Matrix
 public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Decay of the metric coefficients of an asymptotically Euclidean end

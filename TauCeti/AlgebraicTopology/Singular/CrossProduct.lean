@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Associativity
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Braiding
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Monoidal.Homology.Associativity
+import TauCeti.Algebra.Homology.Monoidal.Homology.Braiding
 public import TauCeti.AlgebraicTopology.Singular.EilenbergZilber
-public import TauCeti.AlgebraicTopology.Singular.KoszulBraiding
+import TauCeti.AlgebraicTopology.Singular.KoszulBraiding
 public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The cross product in singular homology

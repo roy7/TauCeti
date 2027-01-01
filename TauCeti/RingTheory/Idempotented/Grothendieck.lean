@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Basic
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.RingTheory.Idempotented.NondegMod
+public import TauCeti.Algebra.Algebra.Unitization
 
 /-!
 # Nondegenerate modules form a Grothendieck abelian category

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionMap
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sobolev sections of the pullback tangent bundle, real and complex

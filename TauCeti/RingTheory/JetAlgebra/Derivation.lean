@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.RingTheory.Derivation.Lie
 public import TauCeti.RingTheory.JetAlgebra.Basic
 import TauCeti.RingTheory.Derivation.Basic
-import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
 import TauCeti.RingTheory.Derivation.TwistedLeibniz
 import TauCeti.RingTheory.PowerSeries.Trunc
 

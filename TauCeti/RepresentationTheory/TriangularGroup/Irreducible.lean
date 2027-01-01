@@ -12,6 +12,9 @@ import TauCeti.Analysis.Fourier.STFT.Moyal
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.HilbertBasis
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.RealParameter
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Irreducibility and equivalence of the unitary representations of the triangular group

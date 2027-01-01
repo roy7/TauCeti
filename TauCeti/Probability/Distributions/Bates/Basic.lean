@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.IrwinHall.PDF
-public import TauCeti.Probability.Distributions.IrwinHall.Transforms
-public import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.IrwinHall.Transforms
+import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.IrwinHall.Cdf
+public import TauCeti.Probability.Quantile
 
 /-!
 # Bates distributions

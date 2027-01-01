@@ -6,8 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
-public import TauCeti.RingTheory.SplitAlgebra.Projective
+import TauCeti.RingTheory.SplitAlgebra.Projective
 import Mathlib.RingTheory.Adjoin.Tower
+public import TauCeti.RingTheory.SplitAlgebra.Basic
 
 /-!
 # Finite presentation along finite split algebras

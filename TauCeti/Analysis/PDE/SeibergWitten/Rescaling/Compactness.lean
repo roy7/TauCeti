@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.RadialGauge.Connection
-public import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
+public import TauCeti.Analysis.PDE.SeibergWitten.QuadraticTwoForm
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 
 /-!
 # Compactness modulo gauge of blown-up large-parameter Seiberg–Witten fields

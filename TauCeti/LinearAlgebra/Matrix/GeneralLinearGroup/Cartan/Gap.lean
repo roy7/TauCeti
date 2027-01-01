@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Exponents
 import TauCeti.Data.Fin.Basic
 import TauCeti.RingTheory.Localization.Away.Units
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral Cartan gaps

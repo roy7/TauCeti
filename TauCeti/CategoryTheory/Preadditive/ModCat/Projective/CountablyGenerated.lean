@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Subobject.CountablyGenerated
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
+import TauCeti.CategoryTheory.Abelian.Subobject.CountablyGenerated
+import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.CompactSubobjects
 import TauCeti.CategoryTheory.Subobject.IndependentCoproduct
 import TauCeti.CategoryTheory.Subobject.Limits
+public import TauCeti.CategoryTheory.Functor.LocallySmall
+public import TauCeti.Order.CompactlyGenerated
 
 /-!
 # Projective modules over a preadditive category are sums of countably generated modules

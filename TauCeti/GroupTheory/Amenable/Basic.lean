@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Module.PositiveLinearMap
+import TauCeti.Algebra.Order.Module.PositiveLinearMap
 public import TauCeti.GroupTheory.Amenable.Mean
 public import TauCeti.Topology.Algebra.Group.UCB.Additive
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 
 /-!
 # Amenable topological groups

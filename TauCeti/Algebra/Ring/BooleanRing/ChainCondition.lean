@@ -15,6 +15,7 @@ import Mathlib.Tactic.FinCases
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Order.Monotone.Basic
 import TauCeti.SetTheory.Cardinal.Arithmetic
+import Mathlib.Data.ZMod.Defs
 
 /-!
 # The countable chain condition of Boolean rings and Pierce's vanishing lemma

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.PseudoUnitary.Basic
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
 import TauCeti.Analysis.RCLike.Sum
 import TauCeti.CategoryTheory.Monoidal.Grading.MonoidalAut
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
 
 /-!
 # The positive pivotal structure of a pseudo-unitary category

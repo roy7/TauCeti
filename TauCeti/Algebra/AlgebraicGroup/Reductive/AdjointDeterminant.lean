@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
@@ -17,6 +17,17 @@ import TauCeti.Algebra.AlgebraicGroup.Reductive.Character
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Determinant
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Candidate
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The adjoint determinant of a parabolic subgroup

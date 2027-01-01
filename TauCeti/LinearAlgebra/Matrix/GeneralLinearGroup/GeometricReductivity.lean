@@ -24,6 +24,7 @@ import TauCeti.RingTheory.Ideal.CoprimeCoset
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Rings of invariants of the general linear group in positive characteristic

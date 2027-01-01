@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Monoidal
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Tensor
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Tensor
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smooth coherence equivalences and tensor powers for finite-rank bundle cores

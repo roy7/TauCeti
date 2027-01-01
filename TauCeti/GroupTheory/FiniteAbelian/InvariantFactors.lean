@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FiniteAbelian.Basic
-public import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Data.ZMod.ChineseRemainder
 import TauCeti.Data.ZMod.Torsion
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.List

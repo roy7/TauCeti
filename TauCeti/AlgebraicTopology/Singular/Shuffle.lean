@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Shuffle
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # The shuffle map on singular chains

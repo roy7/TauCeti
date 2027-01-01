@@ -10,6 +10,7 @@ public import TauCeti.Topology.EMetricSpace.MetricCoupling
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.EMetricSpace.Sigma
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Gluing a family of spaces to one space along metric couplings

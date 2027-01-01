@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Diffeology.Basic
 public import TauCeti.Geometry.Diffeology.Induced
 public import TauCeti.Geometry.Diffeology.Prod
-public import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
+import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
 
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype

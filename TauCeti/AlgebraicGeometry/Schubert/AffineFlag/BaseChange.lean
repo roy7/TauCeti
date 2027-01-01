@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Basic
 public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
 
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Base change of affine-base transition and flag schemes

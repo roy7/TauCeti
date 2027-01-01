@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Homology.Embedding.MapExtend
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.Tensor
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Cubical chains with coefficients in a module

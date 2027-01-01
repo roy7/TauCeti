@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.InvariantFactor
-public import TauCeti.NumberTheory.NewtonPolygon.Hodge
+import TauCeti.LinearAlgebra.Matrix.InvariantFactor
+import TauCeti.NumberTheory.NewtonPolygon.Hodge
 import Mathlib.Algebra.BigOperators.WithTop
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import TauCeti.Analysis.Convex.Sequence.SlopeData.Basic
+import TauCeti.RingTheory.Valuation.AddValuation
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # The Hodge polygon of a lattice endomorphism lies below its Newton polygon

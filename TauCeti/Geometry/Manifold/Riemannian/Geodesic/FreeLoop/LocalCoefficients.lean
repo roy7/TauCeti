@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactApproximation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+import TauCeti.AlgebraicTopology.Singular.Twisted.CompactApproximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Over
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The homology of the free loop space with local coefficients from broken geodesics

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
-public import TauCeti.Analysis.Normed.Module.SteinhausSum.CentralLimit
+import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
+import TauCeti.Analysis.Normed.Module.SteinhausSum.CentralLimit
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Transferring sign–phase comparisons to Gaussian sums

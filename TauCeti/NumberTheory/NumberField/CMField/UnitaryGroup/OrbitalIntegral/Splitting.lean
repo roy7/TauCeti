@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Orbital integrals as products of real and finite factors

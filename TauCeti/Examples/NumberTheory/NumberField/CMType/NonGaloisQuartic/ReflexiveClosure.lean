@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.DoubleReflex
+import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.DoubleReflex
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Closure
 import TauCeti.NumberTheory.LucasSequence.Specializations
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.IntermediateField.PrimeDegree
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+public import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 /-!
 # The reflexive closure of a non-Galois quartic field

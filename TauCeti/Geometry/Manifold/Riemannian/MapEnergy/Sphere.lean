@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.MapEnergy.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Euclidean.Volume.Sphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The energy of the identity of the round sphere

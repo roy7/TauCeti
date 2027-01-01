@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.IntegrationByParts
+import TauCeti.Analysis.Sobolev.Trace.IntegrationByParts
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+public import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gauss–Green for conjugate Sobolev exponents on a half-space

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Product
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Product
 public import Mathlib.NumberTheory.ModularForms.DedekindEta
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Legendre
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Sigma.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Siegel functions through the Weierstrass `σ` function

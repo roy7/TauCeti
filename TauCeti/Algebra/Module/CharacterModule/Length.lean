@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.Length
 import Mathlib.Order.KrullDimension
 import TauCeti.Algebra.Module.CharacterModule
 import TauCeti.Algebra.Module.CharacterModule.Range
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lengths of character modules

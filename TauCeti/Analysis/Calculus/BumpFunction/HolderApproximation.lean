@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convolution.Holder
-public import TauCeti.Analysis.Calculus.BumpFunction.Convolution
+import TauCeti.Analysis.Convolution.Holder
+import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Smooth approximation with uniform Hölder bounds and controlled support

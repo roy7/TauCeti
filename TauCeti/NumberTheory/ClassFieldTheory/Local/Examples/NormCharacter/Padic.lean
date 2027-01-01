@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Character
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
 import TauCeti.NumberTheory.LocalField.Quaternion.Examples
 import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.NegOne.Norm
+import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 
 /-!
 # Norm characters of the Gaussian extensions of ℚ₃ and ℚ₂

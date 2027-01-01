@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.Topology.IsLocalHomeomorph.Lifting
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The mod 2 degree counts preimages

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
-public import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
+import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.CoshLaw
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.RepresentationTheory.SU11.PrincipalSeries
+public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.HilbertBasis
+public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The multiplication formulas for the matrix elements of `SU(1,1)`

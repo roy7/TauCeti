@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 import TauCeti.Topology.FiberBundle.Separation
 import Mathlib.Geometry.Manifold.PartitionOfUnity
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteSpan
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
 
 /-!
 # Relative transverse sections

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Section
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Injective
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Section
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Injective
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
+public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
+public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Injective representations and a regular section

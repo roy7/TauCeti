@@ -7,8 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Sheaf
 public import Mathlib.CategoryTheory.RestrictedYoneda
-public import TauCeti.CategoryTheory.Action.Basic
+import TauCeti.CategoryTheory.Action.Basic
 import TauCeti.CategoryTheory.Sites.JointlySurjective
+public import Mathlib.CategoryTheory.Action.Basic
+public import Mathlib.GroupTheory.GroupAction.Hom
 
 /-!
 # Presheaves of equivariant maps

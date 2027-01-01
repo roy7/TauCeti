@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Map
+import TauCeti.Analysis.Convex.Sequence.Map
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
-public import TauCeti.RingTheory.Valuation.NormNormalization
+import TauCeti.RingTheory.Valuation.NormNormalization
 import Mathlib.Algebra.Order.GroupWithZero.OrderIso
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Newton polygons under a change of valuation normalisation

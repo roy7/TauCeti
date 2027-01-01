@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.CutCapacity
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
-public import TauCeti.Combinatorics.Graph.Connectivity.Separator
+import TauCeti.Combinatorics.Graph.Connectivity.Separator
 public import Mathlib.Data.Set.Card
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
 
 /-!
 # Edge reachability and unit-capacity minimum cuts

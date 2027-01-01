@@ -12,6 +12,7 @@ import Mathlib.Data.Set.Finite.Lemmas
 import TauCeti.Analysis.Convex.Polyhedron.Extreme
 import TauCeti.Analysis.Convex.Polyhedron.IntegralVertex
 import TauCeti.Geometry.Convex.Cone.Farkas
+import Mathlib.Tactic.Linarith.Frontend
 
 /-!
 # Maximising a linear objective over `{x | M x ≤ r}`

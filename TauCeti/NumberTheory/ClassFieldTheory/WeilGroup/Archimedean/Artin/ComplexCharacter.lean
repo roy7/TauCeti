@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Artin.
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Group.Hom.Instances
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Arithmetic localization of complex characters

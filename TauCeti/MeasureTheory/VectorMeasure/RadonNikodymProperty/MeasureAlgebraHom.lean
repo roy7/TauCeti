@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.L1Space.MeasureAlgebraHom
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.L1Operator
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.L1Operator
 import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.MeasureTheory.Function.L1Space.RepresentableOperator
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 
 /-!
 # Representable operators and the Radon–Nikodým property along measure algebra isomorphisms

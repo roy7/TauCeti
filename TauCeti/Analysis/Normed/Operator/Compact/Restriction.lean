@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Decomposition
-public import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
-public import TauCeti.Analysis.Normed.Operator.RangePow
+import TauCeti.Analysis.Normed.Operator.Compact.Decomposition
+import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
+import TauCeti.Analysis.Normed.Operator.RangePow
 import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Topology.Algebra.Module.Complement
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Nilpotent and invertible parts of a compact operator

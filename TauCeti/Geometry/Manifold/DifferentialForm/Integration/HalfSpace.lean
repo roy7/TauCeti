@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.HalfSpace
+import TauCeti.Analysis.Calculus.DifferentialForm.HalfSpace
 public import TauCeti.Geometry.Manifold.Boundary.Model
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
 
 /-!
 # Stokes' theorem on the standard manifold half-space

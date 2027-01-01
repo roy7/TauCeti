@@ -12,6 +12,14 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Cotangent reduction of a Lie group: coadjoint orbits as reduced spaces

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Embedding.Restriction.Colimits
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Surjective
+import TauCeti.Algebra.Homology.Embedding.Restriction.Surjective
 public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.HomologySequence
 public import TauCeti.Algebra.Homology.MixedComplex.Periodic.Basic
 

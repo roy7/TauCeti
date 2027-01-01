@@ -6,7 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.FirstCohomology
-public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Boundary
+import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Boundary
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
 
 /-!
 # Principal parts and two-open cohomology classes

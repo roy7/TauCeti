@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
-public import TauCeti.Algebra.Homology.DG.Algebra.Category
+import TauCeti.Algebra.Homology.DG.Algebra.Category
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.CochainComplex
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
 

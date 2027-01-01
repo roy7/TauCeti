@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ComplexMultiplication.IdealClass.Action
 import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Isomorphism classes of complex elliptic curves with a prescribed CM order

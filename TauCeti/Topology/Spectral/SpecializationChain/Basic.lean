@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.NerveNondegenerate
 public import Mathlib.Topology.Specialization
-public import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.ConstructibleTopology
 import Mathlib.Topology.WithTopology
+public import Mathlib.Topology.Spectral.ConstructibleTopology
 
 /-!
 # The simplicial space of specialization chains

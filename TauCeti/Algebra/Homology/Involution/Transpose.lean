@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
+import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
 public import TauCeti.Algebra.Homology.Involution.DualComplex
 public import TauCeti.Algebra.Homology.Involution.HomotopyFixedPoints
 import Mathlib.Tactic.Ring
+public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 
 /-!
 # Graded transposition for coefficient dual complexes

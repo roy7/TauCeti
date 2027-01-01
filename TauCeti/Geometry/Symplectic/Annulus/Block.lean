@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Flow.Complete
 public import TauCeti.Geometry.Symplectic.Annulus.Gradient
-public import TauCeti.Geometry.Symplectic.Annulus.TwistBand
+import TauCeti.Geometry.Symplectic.Annulus.TwistBand
+public import TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The compact block of the cyclic action and its cut-off gradient flow

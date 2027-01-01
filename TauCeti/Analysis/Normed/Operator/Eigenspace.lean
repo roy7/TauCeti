@@ -9,6 +9,9 @@ public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.ContinuousLinearMap
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Involution
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restricting families of bounded operators to eigenspaces

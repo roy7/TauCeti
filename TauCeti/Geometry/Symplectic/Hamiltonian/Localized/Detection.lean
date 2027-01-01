@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Manifold
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+public import Mathlib.Geometry.Manifold.BumpFunction
 
 /-!
 # Detecting covectors by localized Hamiltonian variations

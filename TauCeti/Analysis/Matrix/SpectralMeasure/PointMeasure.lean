@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.MeasureTheory.Measure.PointMeasure.Map
-public import TauCeti.MeasureTheory.Measure.PointMeasure.Tuple
+import TauCeti.MeasureTheory.Measure.PointMeasure.Tuple
 import TauCeti.Analysis.Matrix.SpectralMeasure.Continuous
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots

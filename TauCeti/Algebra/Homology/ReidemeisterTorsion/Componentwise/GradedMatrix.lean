@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Dual
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Dual
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.SignRefined
 public import TauCeti.Data.Matrix.OrientationChange
+import TauCeti.Algebra.Homology.Periodic.ModuleCat
 
 /-!
 # Torsion classes of two-periodic complexes given by graded matrices

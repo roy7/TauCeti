@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.RootSpace
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
 import TauCeti.Algebra.Lie.Weights.Eigenvector

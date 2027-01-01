@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
-public import TauCeti.NumberTheory.LocalField.RamificationIndex
-public import TauCeti.RingTheory.DiscreteValuationRing.Hensel
+import TauCeti.NumberTheory.LocalField.RamificationIndex
+import TauCeti.RingTheory.DiscreteValuationRing.Hensel
 import TauCeti.NumberTheory.LocalField.Monogenic
 import TauCeti.NumberTheory.LocalField.Henselian
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Roots in small balls at a uniformizer

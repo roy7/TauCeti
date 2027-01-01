@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.Fredholm
 public import TauCeti.Analysis.Calculus.Morse.IntervalBase.Potential
 import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The scalar trajectory operators of the interval base

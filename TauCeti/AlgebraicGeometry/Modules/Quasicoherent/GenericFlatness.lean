@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
 import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Generic flatness of quasi-coherent modules of finite type

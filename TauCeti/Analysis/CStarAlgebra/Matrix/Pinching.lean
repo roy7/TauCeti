@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 /-!
 # The pinching inequality for C⋆-matrices

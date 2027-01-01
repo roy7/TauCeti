@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelRaise
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelRaise
 public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
 import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalized
 
 /-!
 # The Atkin–Lehner operators preserve the old subspace

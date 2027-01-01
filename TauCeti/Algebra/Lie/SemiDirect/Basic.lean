@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Lie.Ideal
 public import Mathlib.Algebra.Lie.SemiDirect
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Solvable.Basic
 public import TauCeti.Algebra.Lie.Subalgebra.Normalizer
 import TauCeti.LinearAlgebra.Projection.ProdEquiv
 import TauCeti.LinearAlgebra.Submodule.Compl
+import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # Recognising a semidirect sum from an ideal and a complementary subalgebra

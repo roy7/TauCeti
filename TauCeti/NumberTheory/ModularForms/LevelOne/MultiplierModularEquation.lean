@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.MultiplierMatrix
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.MultiplierMatrix
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
 public import TauCeti.NumberTheory.ModularForms.LevelOne.CyclicIsogenyPolynomial
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 
 /-!
 # Cyclic modular equations for lattice endomorphisms and sublattices

@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.MetricSpace.Thickening
 public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Basic
 import TauCeti.Analysis.Sobolev.Local.MeanOscillation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Averages of critical gauge transformations over small balls lie near `G`

@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Prod
-public import TauCeti.Geometry.Manifold.Morse.Bott.Transversality
+import TauCeti.Geometry.Manifold.Morse.Bott.Transversality
 public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
-public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Bott.Flow.Related
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
 import TauCeti.Geometry.Manifold.Morse.Submersion
+import TauCeti.Geometry.Manifold.Morse.Bott.StableManifold
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Transversality of a pseudo-gradient lifted along a submersion

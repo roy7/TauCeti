@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Action
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Action
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Topology.Order.Monotone.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finite-energy pairs of pants have limiting end actions

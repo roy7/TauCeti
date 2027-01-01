@@ -8,13 +8,17 @@ module
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Manifold.ContMDiff.LineMap
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Exponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Exponent
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.PhaseFrame
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Quotient
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The normal operator of a torus on the trivial line and its Fredholm realization

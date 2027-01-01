@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ConstantRank.Basic
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.ConstantRank.Basic
+import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.Geometry.Manifold.Gluing.Basic
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.RegularValue.Rank
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Level manifolds of constant-rank maps

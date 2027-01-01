@@ -12,6 +12,9 @@ import TauCeti.GroupTheory.GroupAlgGeom.Abelian
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Regular
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
 import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.FreeProduct
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Coordinate groups of `x₁² x₂² = 1` and `x₁² x₂² x₃² = 1`

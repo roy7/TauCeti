@@ -9,6 +9,8 @@ public import TauCeti.Probability.BrownianMotion.FirstPassage
 public import TauCeti.Probability.BrownianMotion.WienerMeasure
 public import TauCeti.Probability.Process.SkorokhodSpace.Continuous
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
+public import TauCeti.Probability.Process.SkorokhodSpace.Basic
+public import Mathlib.Topology.UniformSpace.Real
 
 /-!
 # Examples: first passage and running maximum with a Brownian limit

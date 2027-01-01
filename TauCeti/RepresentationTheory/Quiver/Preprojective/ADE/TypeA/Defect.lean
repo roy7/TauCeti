@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.SelfInjective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.SelfInjective
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.TopDegree
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The type-A Koszul defect

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.Module.GradedModule.Shift
+import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Shift
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.Algebra.Module.GradedModule.BaseChange
 

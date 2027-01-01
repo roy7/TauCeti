@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.Data.ZMod.TrivialAction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.CoprimeDescent
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.CoprimeDescent
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Semilinear
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiveTerm
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # First cohomology tensor comparison and prime-to-index descent

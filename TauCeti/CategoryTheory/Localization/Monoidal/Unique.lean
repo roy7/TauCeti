@@ -9,6 +9,9 @@ public import Mathlib.CategoryTheory.Adjunction.Unique
 public import Mathlib.CategoryTheory.Localization.Adjunction
 public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 import TauCeti.CategoryTheory.Monoidal.Functor
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Uniqueness of monoidal structures through a localization

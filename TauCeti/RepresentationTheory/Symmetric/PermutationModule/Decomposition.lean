@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.YoungRule
+import TauCeti.RepresentationTheory.Symmetric.PermutationModule.YoungRule
 public import Mathlib.LinearAlgebra.DirectSum.Finite
 import TauCeti.RepresentationTheory.Rep.DirectSum.Character
 import TauCeti.RepresentationTheory.CharacterTable.Determined
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+public import TauCeti.Combinatorics.Young.Kostka
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Specht decomposition of Young permutation modules

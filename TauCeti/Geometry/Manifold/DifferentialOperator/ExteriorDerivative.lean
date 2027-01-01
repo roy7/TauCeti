@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
-public import TauCeti.Geometry.Manifold.DifferentialForm.Squared
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 public import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Covector
+public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # The exterior derivative as a differential operator between form bundles

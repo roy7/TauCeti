@@ -11,6 +11,8 @@ import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.AlgebraicGroup.Product.CentralPoint
 import TauCeti.RingTheory.Flat.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.Product
 
 /-!
 # The center quotient of a product

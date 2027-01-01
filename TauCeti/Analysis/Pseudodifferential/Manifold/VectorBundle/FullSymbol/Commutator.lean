@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Commutator
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Commutator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.PrincipalSymbol
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The commutator formula between bundles from full symbols

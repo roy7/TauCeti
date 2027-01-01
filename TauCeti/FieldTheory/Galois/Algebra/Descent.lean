@@ -6,13 +6,15 @@ Authors: Claude
 module
 
 public import Mathlib.FieldTheory.KrullTopology
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 public import TauCeti.RepresentationTheory.Smooth.Basic
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.TensorProduct.Galois
 import TauCeti.RepresentationTheory.GaloisDescent.Discrete
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Galois descent of an algebra along a continuous semilinear action

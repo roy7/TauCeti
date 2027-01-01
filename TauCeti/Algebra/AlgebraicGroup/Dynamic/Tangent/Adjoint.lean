@@ -5,9 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Coefficients
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Coefficients
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Infinitesimal conjugation by a cocharacter

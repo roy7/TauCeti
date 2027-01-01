@@ -8,9 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Hilbert series of graded polynomial algebras

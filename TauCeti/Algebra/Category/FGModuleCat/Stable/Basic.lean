@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Frobenius
+import TauCeti.Algebra.Category.FGModuleCat.Frobenius
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Stable categories of finitely generated modules

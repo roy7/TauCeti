@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.Symmetrized
-public import TauCeti.Analysis.InnerProductSpace.Projection.InverseQuadratic
+import TauCeti.Analysis.InnerProductSpace.Projection.InverseQuadratic
+public import TauCeti.Analysis.InnerProductSpace.Compression
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The exact two-level identity

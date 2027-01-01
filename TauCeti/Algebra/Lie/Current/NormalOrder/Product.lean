@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.NormalOrder.Basic
-public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.LaurentSeries.Lattice
 
 import TauCeti.RingTheory.HahnSeries.Addition
 

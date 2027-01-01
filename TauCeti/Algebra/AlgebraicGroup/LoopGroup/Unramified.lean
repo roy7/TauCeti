@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 import TauCeti.RingTheory.LaurentSeries.Unramified
+import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!
 # Loops and unramified homomorphisms

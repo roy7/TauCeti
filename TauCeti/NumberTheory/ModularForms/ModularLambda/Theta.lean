@@ -11,6 +11,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
 import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+import TauCeti.Analysis.Complex.Periodic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The modular `λ` function as a quotient of theta constants

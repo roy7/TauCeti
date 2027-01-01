@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback
 public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback.Comp
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback.Comp
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pullback on the cohomology of opens along a composite

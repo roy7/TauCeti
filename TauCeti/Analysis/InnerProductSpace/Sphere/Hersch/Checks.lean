@@ -5,9 +5,12 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Stereographic
+import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Stereographic
 import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Basic
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Checks for Hersch's maps and the balancing lemma

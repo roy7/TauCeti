@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
-public import TauCeti.NumberTheory.PrimeFactors.Lcm
+import TauCeti.NumberTheory.PrimeFactors.Lcm
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Depth budgets for cyclic hosts of theta chains

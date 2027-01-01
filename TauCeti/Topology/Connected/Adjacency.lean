@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.Order.IntermediateValue
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-public import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Connected.Basic
 public import TauCeti.Topology.ConnectedComponents
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Push
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Adjacency of actual connected components

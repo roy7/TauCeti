@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Hyperplane
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Hyperplane
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
 public import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
+public import Mathlib.Geometry.Manifold.Sheaf.Smooth
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # A lower bound for the dimension of holomorphic local rings

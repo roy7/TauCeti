@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Section
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Section
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.GaloisConjugate
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Galois conjugates of CM lattices

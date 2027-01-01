@@ -7,13 +7,21 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Algebra.Module.PID
-public import TauCeti.Algebra.Module.LocalizedModule.Away.Int
+import TauCeti.Algebra.Module.LocalizedModule.Away.Int
 public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.LocalizationAway
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Prod
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
-public import TauCeti.RingTheory.Localization.PrincipalIdealRing
+import TauCeti.AlgebraicTopology.ClassifyingSpace.LocalizationAway
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Prod
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+import TauCeti.RingTheory.Localization.PrincipalIdealRing
 import TauCeti.RepresentationTheory.Homological.GroupHomology.DirectedUnion
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LocalizationAway
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The classifying space of a uniquely divisible abelian group

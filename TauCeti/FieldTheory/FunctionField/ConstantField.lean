@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.AlgebraicClosure
 public import TauCeti.FieldTheory.FunctionField.Basic
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.FieldTheory.AlgebraicClosure
 import TauCeti.FieldTheory.RatFunc.Transcendental
 
 /-!

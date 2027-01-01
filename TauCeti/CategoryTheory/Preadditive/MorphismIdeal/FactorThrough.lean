@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
 
 /-!
 # The ideal of morphisms factoring through a class of objects

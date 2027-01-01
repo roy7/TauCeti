@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import Mathlib.Topology.Order.Compact
 import TauCeti.Analysis.Normed.Module.Ball.Radial.ProperExtension
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # Proper self-maps of the unit disc agreeing with a map near a compact fibre

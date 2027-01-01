@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contractible
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-public import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.Algebra.Homology.Contractible
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.BigOperators.AlternatingSum
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
 public import Mathlib.Order.Interval.Finset.SuccPred
 public import Mathlib.Order.SuccPred.Int
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
+public import Mathlib.Data.Int.Interval
 
 /-!
 # The Euler characteristic of a bounded complex in split `K₀`

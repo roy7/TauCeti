@@ -30,6 +30,7 @@ import TauCeti.RingTheory.Norm.NonZeroDivisors
 import TauCeti.RingTheory.Norm.PrimeDegree
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import TauCeti.RingTheory.Trace.Quotient
+import TauCeti.RingTheory.Henselian.Integral
 
 /-!
 # The norm over a complete discrete valuation ring with algebraically closed residue field

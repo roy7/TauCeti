@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 public import TauCeti.LinearAlgebra.LinearPMap.Restrict
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Reducing subspaces of partial linear maps

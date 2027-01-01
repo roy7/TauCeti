@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.TwoForm.Closed
-public import TauCeti.Geometry.Manifold.TwoForm.Pullback
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.TwoForm.Closed
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 
@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Symplectic.Cayley.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Nondegenerate, tame, and compatible two-forms on manifolds

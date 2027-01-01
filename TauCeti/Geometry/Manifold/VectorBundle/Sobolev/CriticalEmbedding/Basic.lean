@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.AEEq
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.AEEq
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 import TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative
 import TauCeti.Analysis.Sobolev.Wkp.CriticalEmbedding
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The critical Sobolev embedding for Sobolev sections of a vector bundle

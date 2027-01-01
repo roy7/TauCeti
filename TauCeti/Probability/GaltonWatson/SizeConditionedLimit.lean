@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
+import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
 public import TauCeti.Probability.GaltonWatson.ConditionedTree
 public import TauCeti.Probability.GaltonWatson.KestenTree.Basic
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Basic
@@ -14,6 +14,8 @@ import TauCeti.Probability.GaltonWatson.Extinction
 import TauCeti.Probability.GaltonWatson.Graft
 import TauCeti.Probability.GaltonWatson.OffspringSum.Conditioning
 import TauCeti.Probability.GaltonWatson.SpatialMarkov
+import TauCeti.Probability.GaltonWatson.VertexCount
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The local limit of size-conditioned critical trees

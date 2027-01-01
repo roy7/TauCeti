@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Gluing.Negative
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed.Left
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.DisjointSum.Duality
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed.Left
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.DisjointSum.Duality
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Action
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.DisjointSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
 
 /-!
 # Mixed-to-negative horizontal composition as disjoint ordinal sum

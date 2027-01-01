@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
-public import TauCeti.FieldTheory.FunctionField.Hermitian.Genus
-public import TauCeti.NumberTheory.NumericalSemigroup.Basic
+import TauCeti.FieldTheory.FunctionField.Hermitian.Genus
+import TauCeti.NumberTheory.NumericalSemigroup.Basic
 import TauCeti.NumberTheory.NumericalSemigroup.TwoGenerator
+public import TauCeti.FieldTheory.FunctionField.Hermitian.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass gaps of a Hermitian function field at infinity

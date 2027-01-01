@@ -8,6 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
 import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The constants of `ℂ(x)` over `ℝ`

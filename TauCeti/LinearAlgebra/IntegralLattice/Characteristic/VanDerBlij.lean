@@ -5,11 +5,14 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Unimodular
-public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
-public import TauCeti.LinearAlgebra.IntegralLattice.Milgram
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
+import TauCeti.LinearAlgebra.IntegralLattice.Milgram
 import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum.AffineLagrangian
 import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Metabolic
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
+public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 
 /-!
 # Van der Blij's characteristic-norm congruence

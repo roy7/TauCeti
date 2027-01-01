@@ -8,12 +8,13 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Picard
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
-public import TauCeti.RingTheory.Ideal.Conductor
+import TauCeti.RingTheory.Ideal.Conductor
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
 import Mathlib.RingTheory.Coprime.Lemmas
 import TauCeti.RingTheory.ClassGroup.CoprimeRepresentative
 import TauCeti.RingTheory.FractionalIdeal.Operations
 import TauCeti.RingTheory.Ideal.Quotient.Semilocal
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # Ideals of an order away from its conductor

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Inversion
+import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Inversion
 public import TauCeti.Algebra.Polynomial.Sturm.Infinity
 import TauCeti.Algebra.Polynomial.Sturm.Variation
 import TauCeti.Data.SignType.Parity
+public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-! # Computing Cauchy indices by Sturm sequences
 

@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.RestrictScalars
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.DivisionRing
 import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+import TauCeti.Topology.Algebra.UniformMulAction
 
 /-!
 # Eigenspaces of Hodge–Tate maps under restriction of scalars

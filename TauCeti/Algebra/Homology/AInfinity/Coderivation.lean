@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Stasheff
 public import TauCeti.Algebra.Module.GradedModule.Shift
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.TensorCoalgebra.OddSquare
-public import TauCeti.LinearAlgebra.TensorCoalgebra.TaylorComponent
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.OddSquare
+import TauCeti.LinearAlgebra.TensorCoalgebra.TaylorComponent
+public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 
 /-!
 # Stasheff identities from a bar coderivation

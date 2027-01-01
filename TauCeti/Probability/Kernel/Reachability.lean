@@ -7,10 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Probability.Kernel.Irreducible
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 import Mathlib.Order.Preorder.Finite
 import TauCeti.MeasureTheory.Measure.GiryMonad
+public import Mathlib.Probability.Kernel.Invariance
 
 /-!
 # Reachability and communication for kernels

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Complex
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coordinate differentials in the complex algebraic cotangent space

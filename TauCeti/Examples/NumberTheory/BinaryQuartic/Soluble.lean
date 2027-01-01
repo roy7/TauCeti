@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuartic.LocallySoluble
+import TauCeti.NumberTheory.BinaryQuartic.LocallySoluble
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.Positivity
+public import TauCeti.NumberTheory.BinaryQuartic.Soluble
 
 /-!
 # Checks for soluble binary quartic forms

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MinimalParabolic
-public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.WeylGroup
+import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.WeylGroup
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Basic
 import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Bruhat
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.ParabolicConjugacy
 import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedReflection
+import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The component condition for a self-adjoint linear group

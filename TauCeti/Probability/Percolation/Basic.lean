@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.LatticeGraph
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
-public import TauCeti.Probability.Distributions.SetBernoulli
-public import TauCeti.Probability.Percolation.CriticalParameter
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Distributions.SetBernoulli
+import TauCeti.Probability.Percolation.CriticalParameter
 import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+public import Mathlib.MeasureTheory.Constructions.SimpleGraph
+public import Mathlib.Probability.Distributions.SetBernoulli
 
 /-!
 # Bernoulli bond percolation on `ℤ^d`

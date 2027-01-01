@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Parallelizable
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Metric
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Parallelizable
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Metric
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # One-forms of length one, and their graphs in shells of covectors

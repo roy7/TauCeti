@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import Mathlib.CategoryTheory.ObjectProperty.OrthogonalLimits
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Comparing proper and ordinary costandards

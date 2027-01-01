@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Complexification
-public import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 public import TauCeti.Geometry.Manifold.VectorBundle.Density
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Native compact-test complexification examples

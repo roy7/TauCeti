@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.Localization.Away.CommonIdeal
+import TauCeti.RingTheory.Localization.Away.CommonIdeal
+import TauCeti.RingTheory.Localization.Away.Basic
 
 /-!
 # Base change of Milnor squares to a domain

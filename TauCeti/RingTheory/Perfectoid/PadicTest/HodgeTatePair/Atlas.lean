@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.UniversalPoints
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.ExtEquivFor
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.UniversalPoints
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.ExtEquivFor
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ZariskiDescent
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ZariskiDescent
 
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.CategoryTheory.Abelian.GrothendieckCategory.FunctorCategory
+public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Restrict
+import TauCeti.RingTheory.Perfectoid.PadicTest.ZariskiDescent
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.UliftPoints
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
+import Mathlib.Algebra.Category.Grp.AB
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction to Hodge–Tate pairs for chart-covered functors

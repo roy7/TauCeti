@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.Enumerative.HypergeometricTerm.Proper
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for proper hypergeometric terms

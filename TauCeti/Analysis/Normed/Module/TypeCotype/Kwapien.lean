@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.HilbertFactorization
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
+import TauCeti.Analysis.Normed.Module.TypeCotype.HilbertFactorization
+import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
 import TauCeti.Analysis.Normed.Module.TypeCotype.Symmetric
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Kwapień's characterization of Hilbert spaces

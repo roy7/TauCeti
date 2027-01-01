@@ -9,6 +9,8 @@ public import Mathlib.Analysis.SpecialFunctions.CompareExp
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Polar
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Sectorial asymptotic expansions and flat exponentials

@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.NumberField.Units.Elimination.Basic
 import TauCeti.Algebra.Polynomial.Cubic.Basic
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The fundamental unit of the cubic field of discriminant −23

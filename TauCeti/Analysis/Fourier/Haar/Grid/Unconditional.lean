@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Haar.Grid.Piece
-public import TauCeti.Analysis.Fourier.Haar.Grid.Pointwise
+import TauCeti.Analysis.Fourier.Haar.Grid.Pointwise
 public import TauCeti.Analysis.Fourier.Haar.RandomGrid.Representation
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Convergence
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Convergence
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import Mathlib.Order.Filter.AtTopBot.Interval
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Projection
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unconditional convergence of dyadic shifts on the line

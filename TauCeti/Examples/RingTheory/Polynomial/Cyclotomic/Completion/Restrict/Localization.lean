@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Localization
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Localization
 
 import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValues.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Units
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Factorial
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Checks for restriction to a comaximal part as a localization

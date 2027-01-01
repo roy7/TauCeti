@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Orientation
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.RelatorClass
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.BinomialSeries
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.RelatorClass
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.BinomialSeries
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Factoring the dyadic normal-form relator when the orientation image is `{±1} × U^(f)`

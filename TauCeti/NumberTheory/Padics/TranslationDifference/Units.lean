@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.TranslationDifference.Basic
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Quotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Translation difference on the p-adic units modulo torsion

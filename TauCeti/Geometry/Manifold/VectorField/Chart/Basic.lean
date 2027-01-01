@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.Geometry.Manifold.Flow.Locality
 import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Vector fields read in a chart

@@ -14,6 +14,15 @@ import TauCeti.FieldTheory.FunctionField.Consequences.LinearSystem.Separation
 import TauCeti.FieldTheory.FunctionField.Differential.VectorField
 import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Derivative
 import TauCeti.RingTheory.Derivation.HomogeneousRelations
+import TauCeti.FieldTheory.FunctionField.Frobenius
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # First-order deformations of a complete linear system

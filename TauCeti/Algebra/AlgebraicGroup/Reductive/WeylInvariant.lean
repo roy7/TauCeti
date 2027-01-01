@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
@@ -17,6 +17,17 @@ import TauCeti.Algebra.AlgebraicGroup.Dynamic.Reductive
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Closure
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Reductive
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Connected
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weyl-invariant cocharacters of a reductive group are central

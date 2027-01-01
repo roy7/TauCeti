@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Logic.Equiv.Sum
-public import TauCeti.Geometry.RealAlgebraic.CAD.Existence
-public import TauCeti.Geometry.RealAlgebraic.ProjectorEmbedding
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.ProjectorEmbedding
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Local
-public import TauCeti.Topology.Algebra.Projectivization.Product
+import TauCeti.Topology.Algebra.Projectivization.Product
+public import TauCeti.LinearAlgebra.Projectivization.Product
+import TauCeti.Topology.Algebra.Projectivization
+public import Mathlib.Topology.Algebra.Projectivization
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Semialgebraic subsets of multiprojective spaces

@@ -12,6 +12,7 @@ public import Mathlib.FieldTheory.Perfect
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Tactic.Abel
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Translating an Artin–Schreier generator

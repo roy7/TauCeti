@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 public import TauCeti.Topology.Algebra.Module.DiscreteSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import TauCeti.Topology.Algebra.Module.Submodule
 
 /-!
 # Finite quotients of tori

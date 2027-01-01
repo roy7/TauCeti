@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Line labels on `(ℝ / pℤ) × N`: the self-dual part of the determinant class

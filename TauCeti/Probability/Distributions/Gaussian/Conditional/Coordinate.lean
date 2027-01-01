@@ -10,6 +10,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
 
 import Mathlib.Probability.HasCondDistrib
 import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditioning a Gaussian law on coordinate space

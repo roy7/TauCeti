@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.RelativeTrace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block idempotents from character sums

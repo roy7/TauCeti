@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Commutative
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
 import TauCeti.Geometry.Lie.MaurerCartan.Circle
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Smooth Seiberg–Witten configurations, the gauge action and the solution quotient

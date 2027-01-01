@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.TwistedConjugacy
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ComplexConjugation
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.CrossedCocycle
+import TauCeti.Algebra.Quaternion.TwistedConjugacy
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ComplexConjugation
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.CrossedCocycle
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Galois
+public import TauCeti.Algebra.Quaternion.ComplexMatrix
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The quaternionic cocycle of the real Weil group

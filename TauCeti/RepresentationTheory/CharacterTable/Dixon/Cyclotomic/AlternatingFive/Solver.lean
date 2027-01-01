@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFive.Modular
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFive.Modular
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Solver
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFive.Basic
 
 /-!
 # Success of the cyclotomic Dixon solver for A₅

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Equalizer
+public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-!
 # Rigidity of morphisms into an unramified scheme

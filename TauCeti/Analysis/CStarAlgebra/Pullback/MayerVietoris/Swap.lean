@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Pullback.MayerVietoris.Basic
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Sum
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The sign of the Mayer–Vietoris boundary maps

@@ -7,12 +7,17 @@ module
 
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Basic
 public import TauCeti.Algebra.NilHecke.Endomorphisms
-public import TauCeti.RingTheory.Ideal.Extended
+import TauCeti.RingTheory.Ideal.Extended
 public import Mathlib.LinearAlgebra.Matrix.Ideal
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.LinearAlgebra.Matrix.Defs
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Matrix reduction of cyclotomic nilHecke algebras

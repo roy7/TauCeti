@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 public import TauCeti.Analysis.SpecialFunctions.Heun.Confluent
 public import TauCeti.Analysis.SpecialFunctions.Heun.LocalSolution
 import Mathlib.Analysis.Normed.Group.Tannery

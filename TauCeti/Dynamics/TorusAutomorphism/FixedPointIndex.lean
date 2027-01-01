@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Zeta
-public import TauCeti.Dynamics.TorusAutomorphism
-public import TauCeti.Geometry.Manifold.EuclideanNeighborhoodRetract
-public import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
-public import TauCeti.Topology.Homotopy.Homotopic.Translation
+import TauCeti.Dynamics.TorusAutomorphism
+import TauCeti.Geometry.Manifold.EuclideanNeighborhoodRetract
+import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
+import TauCeti.Topology.Homotopy.Homotopic.Translation
 import TauCeti.Topology.Instances.AddCircle.Torus
+public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The fixed-point index of a linear map of a torus

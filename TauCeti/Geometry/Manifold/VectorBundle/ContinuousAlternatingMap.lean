@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Manifold.ContMDiff.ContinuousAlternatingMap
 import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
 import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth bundles of continuous alternating maps

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.DenseEmbedding
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Testing unipotent inertia on a generator

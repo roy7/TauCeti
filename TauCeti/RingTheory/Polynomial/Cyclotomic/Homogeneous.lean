@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.Algebra.Polynomial.Homogenize.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Reflect
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 
 /-!
 # Homogeneous cyclotomic values

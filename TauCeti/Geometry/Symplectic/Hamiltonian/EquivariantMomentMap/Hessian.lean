@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
-public import TauCeti.Geometry.Symplectic.PolarCompatible
-import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
+import TauCeti.Geometry.Symplectic.PolarCompatible
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
+import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morse–Bott data of the components of the moment map of a compact linear symplectic action

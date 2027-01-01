@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Huber.TensorProduct.Uniform
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Huber.Perfect
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Completed tensor products of perfect Huber rings

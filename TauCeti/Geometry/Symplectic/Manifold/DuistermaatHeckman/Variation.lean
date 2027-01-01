@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
 import TauCeti.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation of reduced forms along a homotopy of levels

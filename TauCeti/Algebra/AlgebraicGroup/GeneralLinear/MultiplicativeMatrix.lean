@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
+import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # Coordinate morphisms out of `GLₙ` determined by a multiplicative matrix

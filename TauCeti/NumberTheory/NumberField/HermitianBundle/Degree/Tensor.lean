@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Basic
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.TensorProduct
-public import TauCeti.RingTheory.PicardGroup.CardQuot
-public import TauCeti.Algebra.Module.Torsion.GenericRankOne
+import TauCeti.RingTheory.PicardGroup.CardQuot
+import TauCeti.Algebra.Module.Torsion.GenericRankOne
 public import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Arakelov degree of a tensor product of hermitian lines

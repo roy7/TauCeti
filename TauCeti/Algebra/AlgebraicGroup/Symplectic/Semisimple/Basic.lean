@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Scalar
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Basic
@@ -13,6 +13,10 @@ import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Connected
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ClosedSubgroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The symplectic group is semisimple

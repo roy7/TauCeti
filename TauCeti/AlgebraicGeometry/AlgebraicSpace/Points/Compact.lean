@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Surjective
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Surjective
 import Mathlib.AlgebraicGeometry.Morphisms.Descent
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Topology
 
 /-!
 # Algebraic spaces with quasi-compact space of points

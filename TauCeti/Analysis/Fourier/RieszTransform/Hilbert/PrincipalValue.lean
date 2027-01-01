@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Limits
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Limits
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Truncation
 import TauCeti.Analysis.Fourier.Multiplier.Measure
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Hilbert principal values on the inverse Fourier core

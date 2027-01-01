@@ -9,9 +9,9 @@ public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.LinearAlgebra.Projection
 public import TauCeti.Combinatorics.Graph.Orientation.Harmonic
 public import TauCeti.Combinatorics.Graph.Orientation.OfSimpleGraph
-public import TauCeti.Combinatorics.Graph.Simple
+import TauCeti.Combinatorics.Graph.Simple
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Map
-public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Module
+import TauCeti.Combinatorics.SimpleGraph.Cohomology.Module
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Relabel
 
 /-!

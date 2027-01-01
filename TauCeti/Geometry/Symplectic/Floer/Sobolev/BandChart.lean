@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Equiv
-public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Equiv
+import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart
 
 /-!
 # The linearized Floer operator on a punctured plane, read on the cylinder

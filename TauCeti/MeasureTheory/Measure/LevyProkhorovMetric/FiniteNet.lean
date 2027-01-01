@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
 import TauCeti.MeasureTheory.MeasurableSpace.Metric
 import TauCeti.MeasureTheory.Function.MeasurableSelection
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 
 /-!
 # Discretization of measures on finite nets

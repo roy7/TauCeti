@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
+import Mathlib.Analysis.Complex.Convex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwarz--Christoffel image of a simple boundary polygon

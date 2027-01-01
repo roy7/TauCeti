@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CrossProduct
-public import TauCeti.Algebra.Lie.E6.Minuscule.SeedCoordinates
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CrossProduct
+import TauCeti.Algebra.Lie.E6.Minuscule.SeedCoordinates
+public import TauCeti.Algebra.Lie.E6.Minuscule.CubicForm
+public import TauCeti.Algebra.Lie.E6.Minuscule.GroupScheme
 
 /-!
 # The diagonal stabilizer of the E₆ cubic coefficients

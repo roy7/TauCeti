@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.AutomaticSequence.Kernel
+import TauCeti.Computability.AutomaticSequence.Kernel
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Computability.AutomaticSequence
 
 /-!
 # Automatic sequences read with bounded digits

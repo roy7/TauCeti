@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.Basic
-public import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Descent of `L²` boosting

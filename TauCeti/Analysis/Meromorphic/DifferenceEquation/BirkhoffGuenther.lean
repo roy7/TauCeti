@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Block.Gauge
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.NegativeSlope
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.NegativeSlope
 public import TauCeti.Analysis.Meromorphic.LaurentSeries.Matrix
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 import TauCeti.Data.Int.Bounds
 import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
@@ -20,6 +20,8 @@ import TauCeti.LinearAlgebra.LinearMap.Coprod
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 import TauCeti.LinearAlgebra.Matrix.RaisesDegree
 import TauCeti.LinearAlgebra.Matrix.Vec
+public import TauCeti.Analysis.Meromorphic.Rescale
+import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Birkhoff–Guenther normal form for integral-slope q-difference systems

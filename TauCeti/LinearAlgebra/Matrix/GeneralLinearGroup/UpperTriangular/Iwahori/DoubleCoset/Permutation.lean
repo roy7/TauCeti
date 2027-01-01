@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.CoxeterReduction
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.CoxeterReduction
 public import TauCeti.GroupTheory.DoubleCoset.Map
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.DoubleCoset.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.BruhatCell
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 
 /-!
 # Iwahori cells of permutation matrices

@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.IsOpenUnits
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
 public import TauCeti.Topology.LocallyConstant.CompactSupport.Eval
 public import TauCeti.Topology.LocallyConstant.CompactSupport.OpenClosed
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Extension by zero from the units of a topological monoid

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Constraint
 import TauCeti.Analysis.Normed.Group.Pointwise
 import TauCeti.Analysis.Normed.Operator.BallBound
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -15,6 +15,12 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Range
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
 import TauCeti.Topology.ContinuousMap.Bounded.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The one-parameter family of pairs of pants glued from a broken pair of pants

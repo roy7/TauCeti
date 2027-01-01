@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenPartialHomeomorph
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 
 /-!
 # Locally represented families of local homology classes

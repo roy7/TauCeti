@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
 import Mathlib.Algebra.Lie.OfAssociative
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Commutators with functions and the principal symbol of `d*` and `Δ`

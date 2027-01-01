@@ -10,6 +10,8 @@ public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 public import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Ring.Int
 import TauCeti.Algebra.Polynomial.Reverse.Truncation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Generating polynomials of sign assignments

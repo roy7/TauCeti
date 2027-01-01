@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Action.FullSubcategory
-public import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Exactness of restricted actions

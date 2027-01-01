@@ -10,6 +10,7 @@ import TauCeti.MeasureTheory.Integral.Average.Partition
 import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
 import TauCeti.Probability.Process.Filtration.Atom
 public import TauCeti.MeasureTheory.MeasurableSpace.OneSplitPartitions
+import TauCeti.MeasureTheory.MeasurableSpace.Atom
 
 /-!
 # One-split refinements of scalar martingale transforms

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Dual
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Subquotient
+public import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Integral models of unipotent extensions

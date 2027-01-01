@@ -13,6 +13,8 @@ import TauCeti.Algebra.Order.BigOperators.Sum.FiniteSet
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Unitary
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Convolution by a self-adjoint idempotent of a group algebra

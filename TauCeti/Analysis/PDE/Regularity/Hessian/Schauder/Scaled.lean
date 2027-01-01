@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Interior
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Interior
 import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Regularity
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.Analysis.Holder.Interpolation
@@ -14,6 +14,13 @@ import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.LowerOrder
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Analysis.SpecificLimits.Absorption
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.HolderNorm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The interior Schauder estimate in scaled form

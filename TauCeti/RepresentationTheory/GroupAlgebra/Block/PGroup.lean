@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.LocalRing
+import TauCeti.Algebra.MonoidAlgebra.LocalRing
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # The single block of a `p`-group

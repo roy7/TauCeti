@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
 public import TauCeti.NumberTheory.NumberField.FiniteGaloisIntermediateField
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Density of Frobenius elements in the absolute Galois group of a number field

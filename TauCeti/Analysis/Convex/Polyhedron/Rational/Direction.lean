@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Direction
-public import TauCeti.LinearAlgebra.Dual.Basic
+import TauCeti.Analysis.Convex.Polyhedron.Direction
+import TauCeti.LinearAlgebra.Dual.Basic
 
 /-!
 # Integral equations for rational-normal polyhedral directions

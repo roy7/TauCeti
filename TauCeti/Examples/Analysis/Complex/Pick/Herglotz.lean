@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.Complex.Pick.Herglotz.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Examples: the Herglotz representation in resolvent convention

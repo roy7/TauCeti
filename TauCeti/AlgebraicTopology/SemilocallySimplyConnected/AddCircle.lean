@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Topology.Covering.AddCircle
 public import Mathlib.Topology.Instances.AddCircle.Real
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # Real additive circles are semilocally simply connected

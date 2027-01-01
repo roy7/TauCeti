@@ -7,10 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Limits.Descent
-public import TauCeti.AlgebraicGeometry.Limits.Noetherian.Approximation
+import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.Noetherian.Approximation
 import TauCeti.AlgebraicGeometry.Limits.MorphismProperty
 import TauCeti.AlgebraicGeometry.Limits.Proper
+import TauCeti.AlgebraicGeometry.Limits.Affine.FinitePresentation
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.Noetherian
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Noetherian models of finitely presented families

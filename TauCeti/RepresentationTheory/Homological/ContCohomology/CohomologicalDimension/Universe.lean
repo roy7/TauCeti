@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.UniverseCast
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Independence of cohomological dimension from the extra coefficient universe

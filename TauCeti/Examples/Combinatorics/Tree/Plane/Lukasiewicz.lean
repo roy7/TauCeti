@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 
 /-!
 # Examples: indices and distinct words in the cycle lemma

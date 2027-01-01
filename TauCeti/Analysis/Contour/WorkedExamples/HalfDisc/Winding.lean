@@ -10,6 +10,7 @@ import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Contour.LogDerivFTC
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
 
 /-!
 # The winding numbers of the half-disc contour

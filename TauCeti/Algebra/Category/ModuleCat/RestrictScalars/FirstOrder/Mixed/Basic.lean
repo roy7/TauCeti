@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.FirstOrder.Basic
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mixed infinitesimal twists of modules

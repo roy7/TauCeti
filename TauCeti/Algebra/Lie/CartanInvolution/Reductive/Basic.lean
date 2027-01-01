@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.Basic
-public import TauCeti.Algebra.Lie.Reductive.Decomposition
+import TauCeti.Algebra.Lie.Reductive.Decomposition
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.CenterProjection
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Logic.Equiv.Basic
+public import TauCeti.Algebra.Lie.Prod
+public import TauCeti.Algebra.Lie.Solvable.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reductive Cartan involutions

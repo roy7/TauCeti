@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.TorusMutation
 public import TauCeti.Algebra.MonoidAlgebra.Valuation
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Tropicalisation of torus mutations

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.CalderonZygmund
+import TauCeti.Analysis.Complex.Wirtinger.CalderonZygmund
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Interior `Lᵖ` estimates for the Cauchy–Riemann operator

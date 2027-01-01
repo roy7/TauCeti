@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Basis.SMul
 public import TauCeti.AlgebraicTopology.Cellular.Comparison
 public import TauCeti.AlgebraicTopology.SimplicialComplex.ChainComplex
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.AlternatingIncidence
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Incidence
 
 /-!
 # Cellular chains of a simplicial realization are ordered simplicial chains

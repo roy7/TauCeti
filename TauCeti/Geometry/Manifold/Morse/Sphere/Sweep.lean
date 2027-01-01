@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.DiscreteSubspace
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.DiscreteSubspace
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Interval
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
-public import TauCeti.Geometry.Manifold.Morse.Sphere.TrajectorySpace
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.Geometry.Manifold.Morse.Sphere.TrajectorySpace
 import Mathlib.Topology.LocalAtTarget
+import TauCeti.Geometry.Manifold.Morse.Sphere.PseudoGradient
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The sweep of the trajectories of the height function on the sphere

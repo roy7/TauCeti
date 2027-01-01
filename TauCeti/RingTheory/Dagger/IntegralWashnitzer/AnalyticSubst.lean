@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.Dagger.AnalyticSubst
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Analytic substitution into the integral Monsky–Washnitzer algebra

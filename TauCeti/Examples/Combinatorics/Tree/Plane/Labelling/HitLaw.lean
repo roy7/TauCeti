@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Labelling.HitLaw
+import TauCeti.Combinatorics.Tree.Plane.Labelling.HitLaw
+public import TauCeti.Combinatorics.Tree.Plane.Labelling.Basic
 
 /-!
 # Examples of first hits of a level

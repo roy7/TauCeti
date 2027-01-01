@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.HansonWright
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Probability.Moments.HansonWright
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 import TauCeti.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Concentration of independent resolvent quadratic forms

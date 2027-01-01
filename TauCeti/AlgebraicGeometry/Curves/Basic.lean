@@ -7,15 +7,21 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.ValuativeCriterion
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import TauCeti.AlgebraicGeometry.Normalization.Finite
 import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
 import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+public import TauCeti.FieldTheory.FunctionField.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Proper integral curves over a field

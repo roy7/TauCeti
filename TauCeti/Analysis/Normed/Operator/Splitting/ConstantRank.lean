@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Splitting.Family
+import TauCeti.Analysis.Normed.Operator.Splitting.Family
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Kernels and ranges in continuous families of constant rank

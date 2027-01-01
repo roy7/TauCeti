@@ -7,11 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import TauCeti.Examples.RepresentationTheory.BrauerCharacter.Permutation
-public import TauCeti.RepresentationTheory.BrauerCharacter.Permutation
-public import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
-public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.RepresentationTheory.BrauerCharacter.Permutation
+import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
+import TauCeti.RepresentationTheory.Symmetric.Standard
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Matrix.Notation
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples: the Brauer table of `S₃` over a field without a cube root of unity

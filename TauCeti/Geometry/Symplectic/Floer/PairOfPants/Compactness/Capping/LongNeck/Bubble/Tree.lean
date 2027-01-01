@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.Energy
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.Energy
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Bubble.Tree
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bubble trees on the two pieces at the long-neck end of the capping families

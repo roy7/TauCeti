@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.ReInner
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # The infinitesimal gauge action of the flat limiting equations

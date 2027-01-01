@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Homogeneous
+import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.LocallyConstant.Compact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Shapiro's lemma in degrees zero, one and two

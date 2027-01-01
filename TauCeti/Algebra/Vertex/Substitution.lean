@@ -6,9 +6,19 @@ Authors: Fedor K. Popov, Jin-Cheng Guu
 module
 
 public import Mathlib.Algebra.FiniteSupport.Basic
-public import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.BigOperators.Finprod
 public import TauCeti.Algebra.Vertex.FormalDistribution
-public import TauCeti.RingTheory.Binomial.PascalSum
+import TauCeti.RingTheory.Binomial.PascalSum
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Substitution `z ↦ z + w` in formal distributions

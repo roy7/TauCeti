@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
-public import TauCeti.MeasureTheory.Function.Lp.Exponent
+import TauCeti.MeasureTheory.Function.Lp.Exponent
 import TauCeti.Analysis.MeanInequalities
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lowering the integrability exponent of Sobolev functions

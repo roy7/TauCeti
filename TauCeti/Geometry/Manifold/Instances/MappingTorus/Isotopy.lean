@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
 public import TauCeti.Geometry.Manifold.Instances.Icc
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
 
 /-!
 # Mapping tori of isotopic diffeomorphisms

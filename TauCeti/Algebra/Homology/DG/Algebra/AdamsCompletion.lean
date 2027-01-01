@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Completion
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # The Adams completion of a bigraded differential graded algebra

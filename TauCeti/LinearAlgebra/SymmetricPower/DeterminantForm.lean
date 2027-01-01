@@ -11,6 +11,7 @@ import TauCeti.Data.Fin.Rev
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+import TauCeti.Data.Sym.Orderings
 
 /-!
 # The determinant form on the symmetric powers of a plane

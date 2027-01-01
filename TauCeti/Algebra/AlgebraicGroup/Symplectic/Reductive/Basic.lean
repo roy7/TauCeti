@@ -6,12 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.StandardComodule
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Connected
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The symplectic group is reductive

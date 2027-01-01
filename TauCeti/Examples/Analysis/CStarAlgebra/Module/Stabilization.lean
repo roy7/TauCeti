@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.Stabilization
+import TauCeti.Analysis.CStarAlgebra.Module.Stabilization
+public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Standard
 
 /-!
 # A standard module that is not countably generated

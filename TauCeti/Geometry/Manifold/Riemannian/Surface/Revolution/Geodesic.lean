@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Domain
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Opens
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Opens
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Clairaut
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Geodesics and Clairaut's theorem for surfaces of revolution

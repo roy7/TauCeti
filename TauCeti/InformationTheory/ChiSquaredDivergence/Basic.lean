@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import TauCeti.InformationTheory.Hellinger.Integral
 import Mathlib.Algebra.BigOperators.WithTop
 import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.MeasureTheory.Integral.Pi
 
 /-!
 # The chi-squared divergence

@@ -14,12 +14,13 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 public import TauCeti.CategoryTheory.Comma.Over.LeftPullback
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base change in the over category of schemes

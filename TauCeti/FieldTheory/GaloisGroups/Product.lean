@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.FiberProduct
+import TauCeti.FieldTheory.Galois.FiberProduct
 public import Mathlib.FieldTheory.LinearDisjoint
 public import Mathlib.FieldTheory.PolynomialGaloisGroup
 public import Mathlib.FieldTheory.SeparableClosure
 public import TauCeti.GroupTheory.Perm.Partition
-public import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.FieldTheory.Galois.Restriction
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Galois group of a product of polynomials

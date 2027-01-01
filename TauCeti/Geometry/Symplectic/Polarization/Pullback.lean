@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Pullback
 public import TauCeti.Geometry.Symplectic.Polarization.Section
 public import TauCeti.Geometry.Symplectic.Prequantization.Transport
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Pullback of polarized sections

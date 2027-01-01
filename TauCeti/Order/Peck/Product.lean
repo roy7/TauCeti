@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade.Product
+import TauCeti.Order.Grade.Product
 public import TauCeti.Order.Peck.Proctor
+public import TauCeti.LinearAlgebra.End.KroneckerSum
+public import TauCeti.Order.Grade
 
 /-!
 # Products of Proctor structures

@@ -10,6 +10,9 @@ import TauCeti.Topology.FiberBundle.Pullback
 public import TauCeti.LinearAlgebra.ExteriorPower.Conjugate
 public import TauCeti.Topology.VectorBundle.Conjugate
 public import TauCeti.Topology.VectorBundle.Determinant
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.FiberBundle.Trivialization
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The determinant of a conjugate bundle

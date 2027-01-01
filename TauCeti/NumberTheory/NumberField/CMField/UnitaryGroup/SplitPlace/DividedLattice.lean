@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Product
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubringCongruence
-public import TauCeti.LinearAlgebra.Matrix.ScalarFactorLift
+import TauCeti.LinearAlgebra.Matrix.ScalarFactorLift
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Divided lattices at split places

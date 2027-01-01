@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Pi
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coordinate powers of integral lattices

@@ -10,6 +10,8 @@ public import TauCeti.Analysis.CStarAlgebra.GNS.Basic
 public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.DiagonalMeasure
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RealImaginaryPart
 import Mathlib.Analysis.InnerProductSpace.StarOrder
+import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Scalar laws and GNS spectral measures

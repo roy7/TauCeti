@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
 
 /-!
 # Morphisms into a projectively embedded scheme from matching homogeneous coordinates

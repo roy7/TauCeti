@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Series
+import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Series
 public import TauCeti.Analysis.SpecialFunctions.Struve.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+public import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Basic
 
 /-!
 # The Weber function at integer orders

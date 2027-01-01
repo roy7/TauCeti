@@ -7,10 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.CategoryTheory.Action.Basic
-public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.GroupTheory.GroupAction.Orbit.Sigma
 import TauCeti.Topology.Algebra.MulAction.Discrete
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.OpenSubgroup
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Smooth `G`-sets

@@ -7,12 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Disc
 public import TauCeti.Analysis.Complex.LexChamber
-public import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Jacobian
+import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Jacobian
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
 import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.Module.Determinant
+public import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Coordinates
 
 /-!
 # Schur patches over the lexicographic chamber

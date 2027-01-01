@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Map
+import TauCeti.AlgebraicGeometry.Grassmannian.Map
 
 import Mathlib.LinearAlgebra.Basis.Prod
 import TauCeti.RingTheory.Grassmannian.Chart.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.Algebra.DualNumber.Basic
+public import TauCeti.RingTheory.Grassmannian.BaseChange
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # A square-zero point outside an upper incidence image

@@ -9,6 +9,10 @@ public import Mathlib.RingTheory.AdicCompletion.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence
 import TauCeti.Algebra.Ring.Commutator
 import TauCeti.LinearAlgebra.Matrix.EntryFiltration
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Rat.Floor
 
 /-!
 # The radical filtration of an Iwahori subgroup of `GL_n`

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Analysis.Normed.Lp.Shift
+import TauCeti.Analysis.Normed.Lp.Shift
 public import TauCeti.Analysis.Normed.Module.Normalize
 
 import TauCeti.Algebra.Module.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Contractible unit spheres

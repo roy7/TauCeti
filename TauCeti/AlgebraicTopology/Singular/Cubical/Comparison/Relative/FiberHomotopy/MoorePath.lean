@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Limits.Pullbacks
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Basic
-public import TauCeti.Topology.PathSpace.Moore.Pullback
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Basic
+import TauCeti.Topology.PathSpace.Moore.Pullback
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Append.Pullback
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
 
 /-!
 # Trivializing pullbacks of path fibrations and homotopy pullbacks along a section

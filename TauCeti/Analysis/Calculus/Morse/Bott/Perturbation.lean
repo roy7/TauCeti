@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Bott
-public import TauCeti.Analysis.Calculus.Morse.Prod
+import TauCeti.Analysis.Calculus.Morse.Bott
+import TauCeti.Analysis.Calculus.Morse.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Analysis.Calculus.Morse.Index
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Perturbing a Morse–Bott function by a function on its critical submanifold

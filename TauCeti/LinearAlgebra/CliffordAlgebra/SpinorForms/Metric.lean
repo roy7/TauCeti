@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorAlgebra.HermitianMetric
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Tensor
+import TauCeti.Analysis.InnerProductSpace.ExteriorAlgebra.HermitianMetric
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Tensor
 public import TauCeti.LinearAlgebra.CliffordAlgebra.SpinorForms.Basic
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Representation
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Complexification
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.HermitianMetric
+public import TauCeti.LinearAlgebra.BilinearForm.Complexification
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
 
 /-!
 # Metric comparison for complexified exterior forms and spinor modules

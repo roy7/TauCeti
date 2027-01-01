@@ -8,16 +8,18 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Covering
-public import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
-public import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+import TauCeti.AlgebraicGeometry.Limits.Affine.Covering
+import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
 
 import TauCeti.AlgebraicGeometry.Limits.Descent
 import TauCeti.CategoryTheory.MorphismProperty.Limits
 import TauCeti.RingTheory.Flat.Models
 import TauCeti.RingTheory.RingHom.Etale
 import TauCeti.RingTheory.RingHom.PreIndSpreads
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+public import Mathlib.CategoryTheory.MorphismProperty.Ind
 
 /-!
 # Morphism properties at a finite stage

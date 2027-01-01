@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
 public import TauCeti.Topology.VectorBundle.Associated.Metric
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import Mathlib.Analysis.InnerProductSpace.Calculus

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Action.Limits
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.ExternalTensor
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 public import TauCeti.CategoryTheory.Action.External
 public import TauCeti.CategoryTheory.Action.Monoidal
 import TauCeti.CategoryTheory.Action.FunctorLift

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Subfunctor.Equalizer
 public import Mathlib.CategoryTheory.Subfunctor.Image
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.BoundedChain
-public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
+import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Spherical
 import TauCeti.CategoryTheory.Subfunctor.Image
 import TauCeti.CategoryTheory.Subfunctor.Pullback

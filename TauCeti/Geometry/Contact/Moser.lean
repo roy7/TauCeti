@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The horizontal contact-Moser equation

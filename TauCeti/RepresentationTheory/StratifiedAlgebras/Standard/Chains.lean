@@ -9,6 +9,8 @@ public import Mathlib.Order.RelSeries
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Descending chains detected by extensions of simples

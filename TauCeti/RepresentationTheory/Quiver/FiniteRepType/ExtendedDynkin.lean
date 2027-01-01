@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AffineD.FiniteRepType
-public import TauCeti.RepresentationTheory.Quiver.AffineE6.FiniteRepType
-public import TauCeti.RepresentationTheory.Quiver.AffineE7.FiniteRepType
-public import TauCeti.RepresentationTheory.Quiver.AffineE8.FiniteRepType
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Orientation
+import TauCeti.RepresentationTheory.Quiver.AffineD.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.AffineE6.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.AffineE7.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.AffineE8.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Orientation
+public import TauCeti.RepresentationTheory.Quiver.AffineD.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE6.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE7.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE8.Basic
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extended Dynkin trees in the underlying graph obstruct finite representation type

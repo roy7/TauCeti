@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Independence
+import TauCeti.Probability.FreeProbability.Independence
 public import TauCeti.Probability.FreeProbability.Semicircular.System
 import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 import TauCeti.Data.List.TakeDrop
 import TauCeti.Probability.FreeProbability.Cumulant.Free
 import TauCeti.Probability.FreeProbability.Variables
+import TauCeti.Data.Finset.Sort
 
 /-!
 # The Schwinger–Dyson equation of a semicircular system

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.HopfModuleCat.Projective
-public import TauCeti.Algebra.HopfAlgebra.Cointegral.DualBasis
+import TauCeti.Algebra.Category.HopfModuleCat.Projective
+import TauCeti.Algebra.HopfAlgebra.Cointegral.DualBasis
 public import TauCeti.Algebra.HopfAlgebra.Module.Hom
-public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Exact.Projective
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Projective
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+public import TauCeti.Algebra.Category.HopfModuleCat.Basic
+import TauCeti.Algebra.HopfAlgebra.Frobenius
+public import TauCeti.Algebra.HopfAlgebra.Integral.Basic
 
 /-!
 # Morphisms of the stable module category of a Hopf algebra

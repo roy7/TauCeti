@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
-public import TauCeti.Probability.Martingale.RademacherMaximalFunction.OnCover
+import TauCeti.Probability.Martingale.RademacherMaximalFunction.OnCover
 import Mathlib.MeasureTheory.Constructions.UnitInterval
 import TauCeti.MeasureTheory.Measure.Atom
 import TauCeti.Probability.Martingale.AtomlessFiltration
+public import TauCeti.Probability.Martingale.RademacherMaximalFunction
 
 /-!
 # Testing the RMF property on atomless levels

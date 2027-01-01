@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.AffineSpace
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.AffineSubfunctor.Basic
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.AffineSubfunctor.Basic
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.CategoryTheory.Subfunctor.Basic
 import Mathlib.Data.Fin.Tuple.Basic
 import TauCeti.RingTheory.Ideal.Maps

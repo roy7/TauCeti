@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Operator.OrthogonalSum
+import TauCeti.Analysis.InnerProductSpace.Operator.OrthogonalSum
 import Mathlib.Analysis.CStarAlgebra.Basic
 
 /-!

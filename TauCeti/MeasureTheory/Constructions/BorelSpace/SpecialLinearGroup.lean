@@ -9,8 +9,8 @@ public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.Topology.Algebra.Group.Subgroup
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 
 /-!
 # The Borel σ-algebra on `SL(n, ℝ)` and `PSL(n, ℝ)`

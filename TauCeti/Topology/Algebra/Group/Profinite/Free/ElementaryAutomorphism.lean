@@ -9,6 +9,7 @@ public import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
 import TauCeti.RingTheory.Valuation.FinsetDvd
 import TauCeti.LinearAlgebra.Quotient.Pi.SpanSingleton
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.ScaleCoord
+import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 
 /-!
 # Elementary automorphisms of a free pro-`p` group and the exponent vector of a relator

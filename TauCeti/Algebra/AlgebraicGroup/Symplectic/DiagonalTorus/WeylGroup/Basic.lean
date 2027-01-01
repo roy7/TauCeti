@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum
-public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
+import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Diagonal.WeylGroup
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl group of the diagonal torus of the symplectic group

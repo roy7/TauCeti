@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Logic.Equiv.Fin.Rotate
-public import TauCeti.KnotTheory.Grid.Commutation.Relabeling
+import TauCeti.KnotTheory.Grid.Commutation.Relabeling
+public import TauCeti.KnotTheory.Grid.Commutation.Basic
 
 /-!
 # Elementary grid commutation moves

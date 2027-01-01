@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Algebra.Lie.CartanExists
+import TauCeti.Algebra.Lie.CartanExists
 public import TauCeti.Algebra.Lie.CompactRealForm.Basic
-public import TauCeti.Algebra.Lie.Presentation.Serre.ChevalleyInvolution
-public import TauCeti.Algebra.Lie.Weights.Chevalley.Twist
-public import TauCeti.Algebra.Lie.Weights.Positivity.RootVector
+import TauCeti.Algebra.Lie.Presentation.Serre.ChevalleyInvolution
+import TauCeti.Algebra.Lie.Weights.Chevalley.Twist
+import TauCeti.Algebra.Lie.Weights.Positivity.RootVector
 public import TauCeti.Algebra.Lie.Weights.Root.IntegralBasis
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Weights.Killing
+import TauCeti.Algebra.Lie.Weights.Positivity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Existence of a compact real form

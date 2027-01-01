@@ -6,15 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Count
-public import TauCeti.Geometry.Manifold.Morse.Bott.Inequalities
-public import TauCeti.Topology.VectorBundle.Orientation.BettiNumber
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+import TauCeti.Geometry.Manifold.Morse.Bott.Inequalities
+import TauCeti.Topology.VectorBundle.Orientation.BettiNumber
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
 import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Compact
 import TauCeti.Geometry.Manifold.ModelTransport.Interior
 import TauCeti.Geometry.Manifold.Morse.Bott.Family.TwistedHomology
 import TauCeti.Geometry.Manifold.Morse.Bott.NegativeOrientation
 import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Geometry.Manifold.Morse.Bott.Family.NegativeOrientation
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted Betti numbers of the pieces of a Morse–Bott function

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.Equivalence
 public import TauCeti.CategoryTheory.Exact.SmallModel
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The K-groups of an essentially small exact category

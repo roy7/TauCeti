@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Theorem
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ContinuousCohomology
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Theorem
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.ContinuousCohomology
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The third cohomology of a class formation vanishes

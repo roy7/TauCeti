@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.CompoundPoisson.RandomSum
+import TauCeti.Probability.Distributions.CompoundPoisson.RandomSum
 public import TauCeti.Probability.Distributions.LogarithmicSeries.Basic
 public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
 import TauCeti.Probability.Distributions.CompoundPoisson.Transforms
@@ -13,6 +13,7 @@ import TauCeti.Probability.Distributions.LogarithmicSeries.Transforms
 import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
 import TauCeti.Probability.Moments.Determinacy
 import TauCeti.Analysis.SpecialFunctions.Log.MulExpLtOne
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
 
 /-!
 # Negative-binomial laws as compound Poisson sums

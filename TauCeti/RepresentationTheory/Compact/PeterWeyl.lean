@@ -6,12 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.RepresentationTheory.Compact.Orthonormal
-public import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
-public import TauCeti.RepresentationTheory.Continuous.Conjugate
-public import TauCeti.RepresentationTheory.Continuous.OrthogonalDecomposition
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Equivalence
+import TauCeti.RepresentationTheory.Compact.Orthonormal
+import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
+import TauCeti.RepresentationTheory.Continuous.Conjugate
+import TauCeti.RepresentationTheory.Continuous.OrthogonalDecomposition
+import TauCeti.RepresentationTheory.Continuous.Unitary.Equivalence
 import TauCeti.RepresentationTheory.Compact.UnitaryModel
+public import TauCeti.RepresentationTheory.Compact.MatrixCoefficient
+public import TauCeti.RepresentationTheory.Continuous.Unitary.UnitarilyEquivalent
+import TauCeti.RepresentationTheory.Compact.ApproximateIdentity
+import TauCeti.RepresentationTheory.Compact.EigenspaceRepresentation
+public import TauCeti.RepresentationTheory.Compact.Convolution
+public import TauCeti.RepresentationTheory.Continuous.Representative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Peter-Weyl theorem: the matrix coefficients are a Hilbert basis of `L²(G)`

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Periodic.Compression.GradedMatrix
-public import TauCeti.RingTheory.NovikovModule.MapOfMatrix
+import TauCeti.Algebra.Homology.Periodic.Compression.GradedMatrix
+import TauCeti.RingTheory.NovikovModule.MapOfMatrix
 public import TauCeti.RingTheory.NovikovModule.NovikovComplex
-public import TauCeti.RingTheory.NovikovModule.Specialization
+import TauCeti.RingTheory.NovikovModule.Specialization
 public import TauCeti.RingTheory.NovikovModule.Tensor.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Laurent extensions of matrices, their cyclic specialization and their completion

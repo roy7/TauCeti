@@ -8,6 +8,8 @@ module
 public import TauCeti.NoncommutativeGeometry.UniversalDifferential.Cycle
 public import TauCeti.RingTheory.CyclicCohomology.TensorCycle
 import TauCeti.Data.List.ProdOfFn
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The exterior product of cyclic cocycles

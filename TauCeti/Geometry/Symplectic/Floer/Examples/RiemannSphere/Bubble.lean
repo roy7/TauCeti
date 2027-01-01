@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
-public import TauCeti.Geometry.Symplectic.Floer.ExactBubble
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import TauCeti.Geometry.Symplectic.Floer.ExactBubble
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Riemann sphere: weak exactness is needed to exclude holomorphic spheres

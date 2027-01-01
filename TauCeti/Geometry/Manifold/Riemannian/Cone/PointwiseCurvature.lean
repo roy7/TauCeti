@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.SecondFundamentalForm
+import TauCeti.Geometry.Manifold.Riemannian.Cone.SecondFundamentalForm
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.VectorField.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!
 # Pointwise second fundamental forms of cone parametrizations

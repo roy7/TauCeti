@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.CWComplex.Abstract.Basic
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellMap
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Colimit
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
 
 /-!
 # Classical relative CW complexes are categorical relative CW complexes

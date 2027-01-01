@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
-public import TauCeti.MeasureTheory.Function.LpSeminorm.DirectSum
+import TauCeti.MeasureTheory.Function.LpSeminorm.DirectSum
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Randomized martingale bounds on ℓᵖ direct sums

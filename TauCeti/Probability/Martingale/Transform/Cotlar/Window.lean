@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lorentz
+import TauCeti.MeasureTheory.Function.Lorentz
 public import TauCeti.Probability.Martingale.ConditionalMaximal
 public import TauCeti.Probability.Martingale.OnCover
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic

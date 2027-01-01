@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Sites.Subcanonical
 public import Mathlib.Condensed.Discrete.Characterization
 public import Mathlib.Condensed.Discrete.LocallyConstant
 public import Mathlib.Condensed.Functors
-public import TauCeti.Topology.Category.Profinite.Basic
+import TauCeti.Topology.Category.Profinite.Basic
 
 /-!
 # Discrete condensed sets: finite sets and morphisms from compact Hausdorff spaces

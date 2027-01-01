@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Pluricanonical
-public import TauCeti.FieldTheory.FunctionField.Consequences.LinearSystem.Generation
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.RelationIdeal
+import TauCeti.FieldTheory.FunctionField.Consequences.LinearSystem.Generation
+import TauCeti.FieldTheory.IntermediateField.Adjoin.RelationIdeal
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearSystemStabilizer
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Reduction
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Reduction
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Coordinate
-public import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
+import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
 public import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
+import Mathlib.RingTheory.Smooth.Flat
+public import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms as projective transformations preserving the image of a curve

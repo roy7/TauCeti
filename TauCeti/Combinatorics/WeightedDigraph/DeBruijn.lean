@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Digraph.DeBruijn.Basic
-public import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
 import TauCeti.Combinatorics.WeightedDigraph.Balanced
 import TauCeti.LinearAlgebra.Matrix.Determinant.AllOnes
+public import TauCeti.Combinatorics.WeightedDigraph.OutLaplacian
+public import TauCeti.Combinatorics.Digraph.Arborescence
 
 /-!
 # Spanning arborescences of de Bruijn graphs

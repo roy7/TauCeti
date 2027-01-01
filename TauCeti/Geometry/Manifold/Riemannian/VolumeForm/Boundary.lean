@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normal contraction of the Riemannian volume form at the boundary

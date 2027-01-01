@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.GlueData.Map
+import TauCeti.Topology.Category.TopCat.GlueData.Map
 public import TauCeti.Topology.Category.TopCat.GlueData.Reindex
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Isomorphisms of open gluing data

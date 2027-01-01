@@ -17,6 +17,7 @@ import TauCeti.FieldTheory.Galois.PrimeDegree
 import TauCeti.FieldTheory.RealClosure.QuadraticExtension
 import TauCeti.FieldTheory.Separable.PerfectField
 import TauCeti.RingTheory.Trace.CharP
+import TauCeti.FieldTheory.ArtinSchreier.Basic
 
 /-!
 # The Artin–Schreier theorem

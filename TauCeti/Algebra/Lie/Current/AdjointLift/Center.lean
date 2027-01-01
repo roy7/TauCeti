@@ -10,6 +10,11 @@ public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Current.MaurerCartan.Unipotent
 import TauCeti.LinearAlgebra.End.Exp
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Unipotent loops fix the centre of the completed enveloping algebra

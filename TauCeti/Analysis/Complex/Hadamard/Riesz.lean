@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-public import TauCeti.Analysis.Complex.Hadamard.OrderOne
+import TauCeti.Analysis.Complex.Hadamard.OrderOne
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Analysis.Complex.GrowthOrder
+import TauCeti.Analysis.Meromorphic.Divisor
+public import Mathlib.Analysis.Meromorphic.Divisor
 
 /-!
 # The zero contribution for the first Riesz kernel

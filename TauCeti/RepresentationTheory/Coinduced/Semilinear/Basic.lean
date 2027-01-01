@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Group.Submonoid.MulAction
 public import Mathlib.Algebra.Module.LinearMap.Defs
 public import Mathlib.Algebra.Ring.Action.Subobjects
-import TauCeti.Algebra.Algebra.SMulDistribClass
-import TauCeti.Algebra.Group.Submonoid.MulAction
+public import TauCeti.Algebra.Algebra.SMulDistribClass
+public import TauCeti.Algebra.Group.Submonoid.MulAction
 
 /-!
 # Coinduction of semilinear actions

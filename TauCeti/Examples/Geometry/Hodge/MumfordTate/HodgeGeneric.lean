@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.MumfordTate.Elliptic
+import TauCeti.Geometry.Hodge.MumfordTate.Elliptic
 public import Mathlib.RingTheory.Algebraic.Defs
 import Mathlib.Algebra.Polynomial.Basic
 import Mathlib.RingTheory.Algebraic.Basic
+public import TauCeti.Geometry.Hodge.MumfordTate.HodgeGeneric
+public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
+public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Polarization
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Hodge generic and non-generic elliptic curves

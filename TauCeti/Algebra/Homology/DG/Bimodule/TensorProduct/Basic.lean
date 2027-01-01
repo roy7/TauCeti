@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.Defs
-public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
+import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
 
 /-!
 # Tensor products of DG bimodules

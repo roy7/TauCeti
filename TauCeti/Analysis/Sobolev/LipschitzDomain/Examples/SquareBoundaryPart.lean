@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.AdmissibleBoundaryPart
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Planar
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Boundary parts on the left side of the unit square

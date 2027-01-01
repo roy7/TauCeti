@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.QuadraticAlgebra.Basic
+import TauCeti.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 import TauCeti.Algebra.GroupWithZero.Units.Finite
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.Finite.EulerCriterion
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # Frobenius on a quadratic algebra over a finite field

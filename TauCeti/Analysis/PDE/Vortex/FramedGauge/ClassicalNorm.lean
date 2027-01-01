@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basis.Lp
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.ExteriorExtension
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Real
 import TauCeti.Analysis.Sobolev.Wkp.Classical
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical derivative norms of the framed plane vortex fields

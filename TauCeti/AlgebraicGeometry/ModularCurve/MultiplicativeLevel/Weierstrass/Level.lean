@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Weierstrass
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Weierstrass
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Marked Weierstrass equations as level structures

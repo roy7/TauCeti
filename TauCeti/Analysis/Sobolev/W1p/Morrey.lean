@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Analysis.Sobolev.W1p.Density
 
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.Morrey.Basic
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morrey's embedding for `W^{1,p}(ℝⁿ)`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.SmoothParameter
-public import TauCeti.Geometry.Lie.Exponential.ParameterDependence
+import TauCeti.Analysis.ODE.SmoothParameter
+import TauCeti.Geometry.Lie.Exponential.ParameterDependence
 import Mathlib.Analysis.ODE.ExistUnique
+import Mathlib.Topology.ContinuousMap.Interval
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Smoothness of the Lie-group exponential

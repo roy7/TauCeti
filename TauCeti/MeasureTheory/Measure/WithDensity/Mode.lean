@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Continuous densities and modes

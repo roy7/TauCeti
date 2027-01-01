@@ -16,6 +16,10 @@ public import TauCeti.GroupTheory.TransversalWord
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Group
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The two-point graph cochain of the Evens norm at index two

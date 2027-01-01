@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Normalization.Basic
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import TauCeti.AlgebraicGeometry.Normalization.Normal
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+public import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
 # Relative normalization does not commute with arbitrary base change

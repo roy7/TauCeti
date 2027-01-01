@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Algebra.Basic
 public import Mathlib.Algebra.Module.Submodule.Range
 public import Mathlib.LinearAlgebra.Quotient.Defs
 import TauCeti.RingTheory.Regular.IsSMulRegular
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Invertible scalars on cokernels

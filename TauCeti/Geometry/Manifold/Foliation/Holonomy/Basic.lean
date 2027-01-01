@@ -8,6 +8,7 @@ module
 public import Mathlib.Order.Filter.Germ.Basic
 public import TauCeti.Geometry.Manifold.Foliation.Sliding.Basic
 import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.Geometry.Manifold.Foliation.Transversal
 
 /-!
 # Uniqueness of holonomy germs

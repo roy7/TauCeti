@@ -5,19 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
-public import TauCeti.Geometry.Manifold.Morse.Gluing.FixedTime
-public import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
-public import TauCeti.Geometry.Manifold.Morse.Stable.LongNeck
-public import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
-public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+import TauCeti.Geometry.Manifold.Morse.Gluing.FixedTime
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.Stable.LongNeck
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import TauCeti.Geometry.Manifold.Morse.Stable.Pair
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.ChainMap
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Hom
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Geometry.Manifold.Morse.Boundary.SignedTriangleHomotopy
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
 import Mathlib.Geometry.Manifold.Metrizable
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Counting the solutions across a long neck

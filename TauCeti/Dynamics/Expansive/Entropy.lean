@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
-public import TauCeti.Dynamics.Expansive.FiniteWindow
-public import TauCeti.Dynamics.TopologicalEntropy.Window
+import TauCeti.Dynamics.Expansive.FiniteWindow
+import TauCeti.Dynamics.TopologicalEntropy.Window
 import TauCeti.Dynamics.Expansive.Pressure.Basic
+public import Mathlib.Dynamics.TopologicalEntropy.NetEntropy
+public import TauCeti.Dynamics.Expansive
 
 /-!
 # Topological entropy of expansive maps

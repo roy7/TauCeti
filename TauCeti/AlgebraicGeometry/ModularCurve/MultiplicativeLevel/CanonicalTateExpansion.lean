@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.ScalarExtension
-import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The canonical Tate expansion over the base field

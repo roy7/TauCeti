@@ -7,6 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.Comparison
 public import TauCeti.AlgebraicTopology.Cellular.Map
+import TauCeti.AlgebraicTopology.Singular.Empty
+public import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Naturality of the cellular–singular homology comparison

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.Meromorphic.ZeroFree
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.ChangeLevel
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
 import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.ExplicitFormula
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Riesz remainders of Dirichlet characters in a zero-free half-plane

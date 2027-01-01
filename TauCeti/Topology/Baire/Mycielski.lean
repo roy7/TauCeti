@@ -16,6 +16,7 @@ import Mathlib.Topology.MetricSpace.CantorScheme
 import TauCeti.Topology.Constructions.Pi
 import TauCeti.Topology.MetricSpace.Perfect
 import TauCeti.Topology.MetricSpace.PiNat
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Mycielski's theorem

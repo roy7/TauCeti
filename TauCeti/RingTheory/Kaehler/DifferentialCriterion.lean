@@ -8,9 +8,13 @@ module
 public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.Support
-public import TauCeti.RingTheory.Kaehler.Coordinates
-public import TauCeti.RingTheory.LocalRing.Coordinates
+import TauCeti.RingTheory.Kaehler.Coordinates
+import TauCeti.RingTheory.LocalRing.Coordinates
 import TauCeti.RingTheory.Kaehler.StableAnnihilator
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Free quotients of the differentials of a local algebra in characteristic zero

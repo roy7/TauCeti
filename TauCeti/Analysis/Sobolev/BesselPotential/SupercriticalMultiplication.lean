@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Sobolev.Wkp.Algebra
 import TauCeti.MeasureTheory.Function.Lp.BilinOfAeEq
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Distribution.Sobolev
 
 /-!
 # Bilinear products in supercritical Bessel-potential spaces

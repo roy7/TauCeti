@@ -8,11 +8,12 @@ module
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.ExtChartAt.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 
 /-!
 # Derivatives of maps that factor through a projection

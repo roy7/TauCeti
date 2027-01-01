@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
-public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.Geometry.Manifold.TangentCone.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Transverse metric flow trees

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.CantorScheme
-public import TauCeti.Topology.MetricSpace.FsigmaPartition
+import TauCeti.Topology.MetricSpace.CantorScheme
+import TauCeti.Topology.MetricSpace.FsigmaPartition
 public import Mathlib.Topology.MetricSpace.Polish
 
 /-!

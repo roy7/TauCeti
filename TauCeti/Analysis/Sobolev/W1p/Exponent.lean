@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Sobolev.W1p.Multiplication
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Dual
+import TauCeti.Analysis.Sobolev.Leibniz
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changing the exponent of a Sobolev function

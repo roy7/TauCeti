@@ -7,9 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Braided.Centralizer
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
-public import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Scalar
 
 /-!
 # Traces and dimensions of dualizable objects in braided monoidal categories

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.CommGrp
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Isogeny
-public import TauCeti.AlgebraicGeometry.Frobenius.Smooth
-public import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Frobenius.Smooth
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+public import TauCeti.AlgebraicGeometry.Frobenius.Relative
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Frobenius and Verschiebung for elliptic curves over a scheme

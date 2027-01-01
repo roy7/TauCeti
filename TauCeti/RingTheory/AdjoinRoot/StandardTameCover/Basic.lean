@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import Mathlib.RingTheory.RootsOfUnity.Basic
-public import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.FieldTheory.IsSepClosed
 public import TauCeti.RingTheory.AdjoinRoot.RootChart.Basic
 import Mathlib.FieldTheory.Separable
 import Mathlib.LinearAlgebra.Dimension.Localization
@@ -28,6 +28,8 @@ import TauCeti.RingTheory.RegularLocalRing.Normal
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.RingTheory.Unramified.RootExtraction
+public import Mathlib.FieldTheory.IsSepClosed
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Standard tamely ramified covers

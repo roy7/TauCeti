@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FilteredFrobeniusModule.Basic
 public import TauCeti.RingTheory.Valuation.PeriodTruncation
-import TauCeti.Algebra.CharP.LinearMaps
+public import TauCeti.Algebra.CharP.LinearMaps
 
 /-!
 # Fontaine's truncated valuation ring as a filtered Frobenius module

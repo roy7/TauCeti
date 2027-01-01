@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Basic
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Strict
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.CoalgHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.CoalgHom
 
 /-!
 # A-infinity morphisms on coaugmented bar constructions

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.ComponentPushout
-public import TauCeti.Geometry.Manifold.Boundary.Retain
+import TauCeti.Geometry.Manifold.Boundary.Retain
 public import TauCeti.Geometry.Manifold.Gluing.Boundary.Basic
 import TauCeti.Geometry.Manifold.Gluing.Basic
 import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
 import TauCeti.Geometry.Manifold.ModelTransport.HalfSpace
 import TauCeti.Topology.Sets.Clopens
+import TauCeti.Geometry.Manifold.Boundary.LocalDiffeomorph
+import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # Smooth gluing along some components of the boundary

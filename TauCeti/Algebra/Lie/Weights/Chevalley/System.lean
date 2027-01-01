@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.StructureConstant.Normalization
+import TauCeti.Algebra.Lie.Weights.StructureConstant.Normalization
+public import TauCeti.Algebra.Lie.Weights.StructureConstant.Basic
+import TauCeti.Algebra.Lie.Weights.Root.String
 
 /-!
 # Root vectors compatible with a Chevalley involution

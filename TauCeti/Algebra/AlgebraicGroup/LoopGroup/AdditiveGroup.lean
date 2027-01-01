@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Basic
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Jet
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The positive loop group of the additive group

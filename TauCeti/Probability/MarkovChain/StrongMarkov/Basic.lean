@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.StrongMarkov.Process
-public import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.MarkovChain.StrongMarkov.Process
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 /-!
 # The strong Markov property of a homogeneous chain

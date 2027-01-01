@@ -12,12 +12,15 @@ public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.CategoryTheory.Sites.Adjunction
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
+import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
 public import TauCeti.CategoryTheory.Sites.Monoidal.Exact
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
+import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+public import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # K-flat resolutions of complexes of sheaves of `Λ`-modules

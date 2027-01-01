@@ -7,13 +7,15 @@ module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
 public import TauCeti.NumberTheory.GaloisRepresentation.Odd
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.OpenKernel
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cyclotomic
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Image
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # Primes whose Frobenius is a complex conjugation

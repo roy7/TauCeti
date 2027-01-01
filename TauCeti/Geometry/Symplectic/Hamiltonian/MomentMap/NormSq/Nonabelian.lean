@@ -15,6 +15,12 @@ import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Invariant
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.CriticalValue
 import TauCeti.LinearAlgebra.Dual.PosDef
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The critical values of the norm square of a nonabelian moment map

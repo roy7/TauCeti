@@ -11,8 +11,9 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.CentralExtension
 
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Lie.Hom
-import TauCeti.Algebra.Lie.RestrictScalars
-import TauCeti.LinearAlgebra.BilinearMap.Splitting
+public import TauCeti.Algebra.Lie.RestrictScalars
+public import TauCeti.LinearAlgebra.BilinearMap.Splitting
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 
 /-!
 # Enveloping algebras of residue central extensions at a fixed level

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Polarization.Hyperbolic
+import TauCeti.RepresentationTheory.Spin.Polarization.Hyperbolic
 public import Mathlib.LinearAlgebra.StdBasis
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.HyperbolicPair
 public import TauCeti.LinearAlgebra.QuadraticForm.Split
 import Mathlib.Tactic.LinearCombination
+import TauCeti.LinearAlgebra.QuadraticForm.Dual
+public import Mathlib.LinearAlgebra.QuadraticForm.Dual
+public import TauCeti.RepresentationTheory.Spin.Polarization.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The standard split even-dimensional polarization

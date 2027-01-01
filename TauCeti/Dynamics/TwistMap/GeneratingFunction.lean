@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.TwistMap.OpenStrip.Basic
 public import TauCeti.Geometry.Symplectic.Annulus.TwistBand
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The generating function of an exact monotone twist map

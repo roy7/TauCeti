@@ -19,6 +19,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.ModelProd
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
 import TauCeti.Geometry.Symplectic.Manifold.Orientation.PreferredChart
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod.Bijective
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Transverse intersections of pseudoholomorphic curves have index one

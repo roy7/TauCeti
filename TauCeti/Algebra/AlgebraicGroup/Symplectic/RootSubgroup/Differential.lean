@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Differentials of symplectic root subgroups

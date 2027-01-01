@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Ring.Defs
-public import TauCeti.Combinatorics.Young.Partitions.Dominance
+import TauCeti.Combinatorics.Young.Partitions.Dominance
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.Positivity
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+public import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The `α`-content sum of a Young diagram, along the dominance order

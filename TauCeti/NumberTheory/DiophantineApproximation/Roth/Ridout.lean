@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.Rational
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.Rational
 import TauCeti.NumberTheory.NumberField.PlacesOver.FinitePlace
 import TauCeti.NumberTheory.Padics.AbsoluteValue
 import TauCeti.NumberTheory.Padics.PadicNorm
+import TauCeti.NumberTheory.NumberField.Global.Places.Rat
+public import Mathlib.NumberTheory.Padics.PadicNorm
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.RingTheory.Algebraic.Defs
 
 /-!
 # Ridout's theorem

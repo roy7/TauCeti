@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
-public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction.Degree
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
-public import TauCeti.Topology.Compactification.OnePoint.Nhds
+import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
+import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction.Degree
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Topology.Compactification.OnePoint.Nhds
 import TauCeti.FieldTheory.RatFunc.NumDenom
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction.Branch
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: a family of degree-two spheres bubbling off a line

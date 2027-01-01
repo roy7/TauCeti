@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.Group.ComplexLinear
-public import TauCeti.Analysis.Semigroups.Group.InverseSemigroups
+import TauCeti.Analysis.Semigroups.Group.InverseSemigroups
 public import TauCeti.Analysis.Semigroups.PhaseShift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Phase shifts of a complex-linear strongly continuous group

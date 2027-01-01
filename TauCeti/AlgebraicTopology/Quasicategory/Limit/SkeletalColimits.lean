@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Dimension
 public import TauCeti.AlgebraicTopology.Quasicategory.HasLimits
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
 import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Coproduct
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.ShapePushout

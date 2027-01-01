@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Linear
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 
 /-!
 # The tensor identification of orientation lines of vector spaces

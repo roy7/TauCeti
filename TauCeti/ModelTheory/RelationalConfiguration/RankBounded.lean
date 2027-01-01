@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
-public import TauCeti.ModelTheory.RelationalConfiguration.NotBorel
+import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
+import TauCeti.ModelTheory.RelationalConfiguration.NotBorel
+public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Friedman–Stanley obstruction to Borel completeness

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
+import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
 
 import Mathlib.NumberTheory.Padics.PadicNumbers
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Proper
 import TauCeti.FieldTheory.IsAlgClosed.InfiniteDegree
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-!
 # Properness of the functor of points of the algebraic integers

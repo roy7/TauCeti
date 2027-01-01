@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
-public import TauCeti.LinearAlgebra.BilinearForm.Polarization
+import TauCeti.LinearAlgebra.BilinearForm.Polarization
 public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.ToLin

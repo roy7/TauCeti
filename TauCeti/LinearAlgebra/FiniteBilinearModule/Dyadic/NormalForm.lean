@@ -11,6 +11,9 @@ public import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
 import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Relations
 import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Plane normal forms for equal-exponent dyadic cyclic sums

@@ -8,14 +8,16 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.RingTheory.Nilpotent.Exp
-public import TauCeti.LinearAlgebra.Charpoly.Dual
-public import TauCeti.LinearAlgebra.Dimension.Submodule
-public import TauCeti.LinearAlgebra.Eigenspace.Anticommute
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Neg
+import TauCeti.LinearAlgebra.Charpoly.Dual
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Neg
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import Mathlib.Algebra.Polynomial.Inductions
 import Mathlib.LinearAlgebra.Eigenspace.Zero
 import Mathlib.RingTheory.TensorProduct.Maps
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Generalized eigenspaces of adjoint and skew-adjoint endomorphisms

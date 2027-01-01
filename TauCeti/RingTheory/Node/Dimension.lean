@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.RingTheory.Node.Localization
-public import TauCeti.RingTheory.KrullDimension.Polynomial
+import TauCeti.RingTheory.Node.Localization
+import TauCeti.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.KrullDimension.Regular
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+public import TauCeti.RingTheory.Node.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Krull dimension of a node at its closed point

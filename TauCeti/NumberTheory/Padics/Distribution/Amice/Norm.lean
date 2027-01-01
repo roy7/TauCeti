@@ -7,15 +7,21 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Exp
 public import Mathlib.RingTheory.PowerSeries.Log
-public import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
+import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
 import Mathlib.Analysis.Normed.Ring.Ultra
 import TauCeti.Analysis.Normed.Ring.CompactMonoid
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Data.Nat.Digits
-import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.Factorial
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dual stage norms and the disc norms of Amice transforms

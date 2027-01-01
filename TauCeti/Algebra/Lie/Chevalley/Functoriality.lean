@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Lie.BaseChange
 public import TauCeti.Algebra.Lie.Chevalley.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.BaseEquiv
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Hom
-import TauCeti.Algebra.Lie.BaseChange.Cancel
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Hom
+public import TauCeti.Algebra.Lie.BaseChange.Cancel
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.Chevalley.BaseChange
 import TauCeti.Algebra.Lie.Chevalley.Lift
+import TauCeti.Algebra.Lie.Chevalley.Serre
 
 /-!
 # Chevalley Lie algebras are functorial in the Cartan datum

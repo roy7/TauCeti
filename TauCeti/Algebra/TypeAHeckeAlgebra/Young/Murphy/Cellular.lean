@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Basis
 
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Criterion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Murphy's cellular basis of the type-A Hecke algebra

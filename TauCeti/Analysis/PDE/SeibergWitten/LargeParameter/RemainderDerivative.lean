@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.BilinearField
@@ -13,6 +13,20 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Frame.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Connection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism.ScalarOneForm
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.CliffordTwoForm
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.VectorEquation
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.ScalarOneForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hom
+public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The remainder of the vector equation and its first derivative

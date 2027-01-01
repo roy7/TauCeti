@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Periodic.Compression.Component
+import TauCeti.Algebra.Homology.Periodic.Compression.Component
+public import TauCeti.Algebra.Homology.Periodic.Compression.Periodicity
 
 /-!
 # The orbit functor `K^b(C)/[n] ⥤ K_n(C)` is fully faithful

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Action.TypeTags
 public import Mathlib.Topology.Algebra.ProperAction.Basic
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.Maps.Proper.Basic
 
 /-!
 # Proper actions: compact groups, invariant subspaces, and type tags

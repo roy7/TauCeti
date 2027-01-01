@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Finite
+import TauCeti.Combinatorics.SimpleGraph.Finite
 import Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+public import Mathlib.Combinatorics.SimpleGraph.Finite
 
 /-!
 # Vertex reconstruction of simple graphs

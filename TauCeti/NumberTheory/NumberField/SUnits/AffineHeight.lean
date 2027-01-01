@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.LinearForm
-public import TauCeti.NumberTheory.Height.Primitive
-public import TauCeti.NumberTheory.NumberField.SUnits.Lattice
+import TauCeti.NumberTheory.Height.LinearForm
+import TauCeti.NumberTheory.Height.Primitive
+import TauCeti.NumberTheory.NumberField.SUnits.Lattice
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Primitive
+public import TauCeti.NumberTheory.Height.Affine
 
 /-!
 # `S`-unit multiples of small affine height

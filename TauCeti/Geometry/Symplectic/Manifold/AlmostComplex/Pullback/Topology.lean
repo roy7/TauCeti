@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pulling back almost complex structures is continuous

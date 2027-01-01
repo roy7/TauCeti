@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralIdeal
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralIdeal
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 
 /-!
 # Finite adelic fractional ideals

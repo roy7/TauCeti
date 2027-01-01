@@ -7,15 +7,21 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Weitzenbock
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Weitzenbock
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Wedge
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
 import TauCeti.Geometry.Symplectic.Manifold.Kahler.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kähler identities for the codifferential on an almost-Kähler four-manifold

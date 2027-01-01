@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
-public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Basic
+import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
+import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Basic
 public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Localization
 public import TauCeti.CategoryTheory.GrothendieckGroup.BoundedHomotopy.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Heart
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
-public import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.Algebra.BigOperators.AlternatingSum
 public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
+import TauCeti.CategoryTheory.GrothendieckGroup.HomologicalFunctor
 
 /-!
 # Abelian K₀ and the bounded derived category

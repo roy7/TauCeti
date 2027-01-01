@@ -5,10 +5,21 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.KnotTheory.Foam.CircleAlgebra.Spanning
+import TauCeti.KnotTheory.Foam.CircleAlgebra.Spanning
 import TauCeti.KnotTheory.Foam.CircleAlgebra.Roots
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.SubsetEvaluation
 import Mathlib.Logic.Equiv.Fintype
+public import TauCeti.KnotTheory.Foam.CircleAlgebra.Grading
+import TauCeti.Combinatorics.Young.Rect.Partitions
+public import TauCeti.Combinatorics.Young.Rect.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The equivariant rectangular Schur basis

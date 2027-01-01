@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Analysis.Normed.Operator.RingOpNorm
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Functionals on sup-normed coordinate spaces

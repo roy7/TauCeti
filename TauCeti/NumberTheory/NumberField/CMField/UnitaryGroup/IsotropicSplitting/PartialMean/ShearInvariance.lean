@@ -7,11 +7,15 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ShearInvariance
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Existence
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean.Bordered
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.UnipotentInvariance
 import TauCeti.NumberTheory.NumberField.Global.Adeles.StrongApproximation
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Invariance of shear invariant partial means under a unipotent radical

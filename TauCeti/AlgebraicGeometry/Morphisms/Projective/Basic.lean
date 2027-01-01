@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
 import TauCeti.AlgebraicGeometry.RelativeProj.ProjectiveBundle
 import TauCeti.AlgebraicGeometry.RelativeProj.Proper
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 
 /-!
 # Projective morphisms

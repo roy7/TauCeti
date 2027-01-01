@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Topology.LocallyConstant.Basic
 public import Mathlib.Analysis.Convex.PathConnected
-public import TauCeti.Analysis.Fredholm.SmallPerturbation
+import TauCeti.Analysis.Fredholm.SmallPerturbation
 
 import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 /-!
 # Continuous families of Fredholm operators

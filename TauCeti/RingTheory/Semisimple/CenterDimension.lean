@@ -9,9 +9,10 @@ public import Mathlib.Algebra.Algebra.Subalgebra.Centralizer
 public import Mathlib.LinearAlgebra.DFinsupp
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
 import TauCeti.Algebra.Module.Submodule.RestrictScalars
 import TauCeti.RingTheory.SimpleModule.Isotypic
+public import Mathlib.RingTheory.SimpleModule.Isotypic
 
 /-!
 # The center bounds the number of simple modules of a semisimple algebra

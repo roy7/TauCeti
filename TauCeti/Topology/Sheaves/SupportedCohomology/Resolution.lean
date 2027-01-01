@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Sections
 public import TauCeti.CategoryTheory.Abelian.AcyclicResolution
-public import TauCeti.Topology.Sheaves.Flasque.Module
+import TauCeti.Topology.Sheaves.Flasque.Module
 public import TauCeti.Topology.Sheaves.Flasque.Locality
 import TauCeti.Topology.Sheaves.LocalCohomology.LongExactSequence
+public import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flasque resolutions for supported sections

@@ -9,7 +9,7 @@ public import Mathlib.Basic.Real.Basic
 public import Mathlib.FieldTheory.Finite.Polynomial
 public import Mathlib.FieldTheory.SplittingField.Construction
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
-public import TauCeti.Algebra.Polynomial.Expand
+import TauCeti.Algebra.Polynomial.Expand
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Algebra.Order.BigOperators.Ring.Multiset
 import Mathlib.Combinatorics.Nullstellensatz

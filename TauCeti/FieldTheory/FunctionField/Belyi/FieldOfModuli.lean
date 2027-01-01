@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.Galois.Infinite
 public import TauCeti.FieldTheory.FunctionField.Belyi.GaloisAction
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.FieldTheory.Galois.FiniteIndex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fields of moduli of algebraic Belyi pairs

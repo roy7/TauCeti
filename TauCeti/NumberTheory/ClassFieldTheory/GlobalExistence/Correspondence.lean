@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.AbelianLayer
-public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Existence
+import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Existence
 
 import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The global class-field correspondence

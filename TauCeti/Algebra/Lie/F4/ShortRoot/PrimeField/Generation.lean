@@ -13,6 +13,8 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Redundant
 import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
 import TauCeti.Algebra.Lie.F4.ShortRoot.Generation
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.Points
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # Generation of the short-root type-F4 carrier over `𝔽₂` by root subgroups

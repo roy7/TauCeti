@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Norm
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Norm
 import TauCeti.NumberTheory.NumberField.Kummer.SUnitRadical
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Ideles
+public import TauCeti.NumberTheory.NumberField.Units.LocalPowerClass
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
+import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Auxiliary Kummer norms for prime-degree extensions

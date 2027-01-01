@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Darboux
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Extension
+import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Darboux
+import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Extension
+public import TauCeti.Geometry.Symplectic.Hamiltonian.DarbouxChart
+public import TauCeti.Geometry.Manifold.RegularValue
 
 /-!
 # The Carathéodory–Jacobi–Lie theorem

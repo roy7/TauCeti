@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Degree
+import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Degree
 public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
-public import TauCeti.AlgebraicGeometry.GroupScheme.TranslationQuotient
+import TauCeti.AlgebraicGeometry.GroupScheme.TranslationQuotient
 import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.AlgebraicGeometry.GroupScheme.KilledByRank
@@ -16,6 +16,10 @@ import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 
 /-!
 # Quotients of abelian schemes by finite locally free subgroup schemes

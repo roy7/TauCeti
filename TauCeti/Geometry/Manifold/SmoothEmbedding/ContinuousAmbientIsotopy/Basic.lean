@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
-public import TauCeti.Topology.Homotopy.AmbientIsotopic.Basic
+import TauCeti.Topology.Homotopy.AmbientIsotopic.Basic
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
 
 /-!
 # Continuous ambient isotopy of bundled smooth embeddings

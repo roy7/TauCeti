@@ -9,13 +9,15 @@ public import Mathlib.CategoryTheory.Simple
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Basic
 import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Iterate
 public import Mathlib.CategoryTheory.Adjunction.Additive
-public import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 import Mathlib.Algebra.Category.ModuleCat.Simple
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 import TauCeti.CategoryTheory.Preadditive.BiproductEnd
 import TauCeti.RingTheory.RootsOfUnity.ZPowers
 import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Exact
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
+import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 
 /-!
 # Classification of pure q-difference normal forms

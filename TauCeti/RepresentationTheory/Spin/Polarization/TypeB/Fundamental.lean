@@ -8,7 +8,16 @@ module
 import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 import TauCeti.RepresentationTheory.Spin.Polarization.Irreducible
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.LastFundamentalWeight
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.LastFundamentalWeight
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Killing
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basis
+public import TauCeti.Algebra.Lie.Basis.Root
+public import TauCeti.Algebra.Lie.Basis.Cartan
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The type-B spin fundamental representation

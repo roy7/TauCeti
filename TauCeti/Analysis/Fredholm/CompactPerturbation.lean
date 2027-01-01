@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
-public import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
 
 import Mathlib.Analysis.RCLike.Lemmas
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Operator.ClosedRange
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Compact perturbations of Fredholm operators and Atkinson's theorem

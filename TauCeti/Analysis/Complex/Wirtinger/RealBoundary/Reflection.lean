@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Weyl
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Weyl
+import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
 public import TauCeti.Analysis.Complex.LaplaceReflection
 public import Mathlib.LinearAlgebra.Complex.Module
 public import Mathlib.Topology.Algebra.Module.Star
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Regularity
 import TauCeti.Analysis.Sobolev.Local.Morrey
 import TauCeti.Analysis.Sobolev.Local.Reflection.Odd
@@ -27,6 +27,13 @@ import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.Green.HalfPlane
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Similarity.Examples
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 
 /-!

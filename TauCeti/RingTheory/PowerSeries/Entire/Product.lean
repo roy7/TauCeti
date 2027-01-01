@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Entire.Factorization
+import TauCeti.RingTheory.PowerSeries.Entire.Factorization
 import Mathlib.Order.Northcott
 import TauCeti.Analysis.Normed.Ring.InfiniteProd.Ultra
 import TauCeti.Data.Set.Card
 import TauCeti.RingTheory.Polynomial.Roots
 import TauCeti.RingTheory.PowerSeries.GaussNorm.NearOne
 import TauCeti.RingTheory.PowerSeries.Order
+public import TauCeti.RingTheory.PowerSeries.Weierstrass.ZeroCount
+import TauCeti.RingTheory.PowerSeries.Entire.Taylor
+import TauCeti.RingTheory.PowerSeries.RootBound
+public import TauCeti.RingTheory.PowerSeries.Entire.Topology
+import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 
 /-!
 # Canonical Weierstrass products of entire power series

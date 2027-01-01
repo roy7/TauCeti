@@ -13,6 +13,8 @@ public import Mathlib.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.Finsupp.Pi
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import Mathlib.Algebra.Exact.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The first derived limit of finite-support tails

@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.Lp.StrongOperatorConvergence
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Integrated convergence of eigenfunction expansions

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Scalars
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.ReverseMap
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Scalar.Action
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.ReverseMap
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Scalar.Action
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Scalar.Basic
+public import Mathlib.RingTheory.Polynomial.Opposites
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The cyclotomic resolution composite over content-corner coefficients

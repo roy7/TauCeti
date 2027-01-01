@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Pair
+import TauCeti.RingTheory.Perfectoid.Pair
 public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
 public import TauCeti.RingTheory.WittVector.Cyclotomic
 import TauCeti.RingTheory.Perfection
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Basic
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic generator of the kernel of Fontaine's map

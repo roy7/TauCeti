@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.EtaleComparison
-public import TauCeti.AlgebraicGeometry.Sites.FppfAlgClosed
+import TauCeti.AlgebraicGeometry.Sites.FppfAlgClosed
+import TauCeti.CategoryTheory.Sites.Point.Corepresentable
 
 /-!
 # The inverse images of `π_X` and `a_X` at geometric points

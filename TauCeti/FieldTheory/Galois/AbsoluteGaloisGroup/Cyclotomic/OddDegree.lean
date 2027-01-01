@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
 public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The dyadic cyclotomic character in odd degree

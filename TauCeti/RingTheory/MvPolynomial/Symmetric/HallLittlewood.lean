@@ -9,6 +9,11 @@ public import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.QAntisymmetrization
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hall–Littlewood polynomials in finitely many variables

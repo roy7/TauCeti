@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
-public import TauCeti.RepresentationTheory.Unitary
+import TauCeti.RepresentationTheory.Unitary
 public import TauCeti.RingTheory.CentralIdempotent
 import TauCeti.Algebra.MonoidAlgebra.Center
 import TauCeti.Algebra.MonoidAlgebra.PositiveInvolution
 import TauCeti.RepresentationTheory.Intertwining.Semilinear
+public import Mathlib.Analysis.InnerProductSpace.Symmetric
 
 /-!
 # Central idempotents and transported inner products

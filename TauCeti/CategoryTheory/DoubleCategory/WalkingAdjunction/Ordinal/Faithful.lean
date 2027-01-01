@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Cancellation
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Cancellation
 
 /-!
 # Faithfulness of the mixed ordinal interpretations

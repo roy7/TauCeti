@@ -13,6 +13,7 @@ import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.Cyclotomic.CoprimeCompositum
 import TauCeti.NumberTheory.Cyclotomic.RootsOfUnity
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 
 /-!
 # Roots of unity in quadratic composita with even cyclotomic fields

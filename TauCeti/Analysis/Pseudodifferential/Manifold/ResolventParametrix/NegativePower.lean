@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LaplaceType
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # Negative powers from Seeley's resolvent parametrix on a compact manifold

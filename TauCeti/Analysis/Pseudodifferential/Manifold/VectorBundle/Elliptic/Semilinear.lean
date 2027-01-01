@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Wkp
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Holder
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Wkp
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Holder
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Equiv
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Wkp
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.ContinuousMultilinearMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrability of Sobolev solutions of semilinear elliptic equations between bundles

@@ -10,6 +10,7 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Topology.Order.Chain
 import Mathlib.Order.Preorder.Finite
 import Mathlib.Tactic.TFAE
+import TauCeti.Probability.Cdf
 
 /-!
 # Characterizations of comonotonicity

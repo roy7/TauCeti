@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.Complex
+import TauCeti.LinearAlgebra.SesquilinearForm.Complex
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.InvariantForm
+import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.Algebra.MonoidAlgebra.SesquilinearForm
+public import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Invariant sesquilinear forms on a representation

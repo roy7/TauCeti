@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.RelIso.Set
-public import TauCeti.Order.Hom.Set
+import TauCeti.Order.Hom.Set
 public import TauCeti.Order.Partition.Balanced
 
 import TauCeti.Order.Pi

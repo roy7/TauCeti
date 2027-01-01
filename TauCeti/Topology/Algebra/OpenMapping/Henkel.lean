@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.OpenMapping.Complete
+import TauCeti.Topology.Algebra.OpenMapping.Complete
 public import Mathlib.Topology.Baire.Lemmas
 public import Mathlib.Topology.Maps.Strict.Module
 public import Mathlib.Topology.Metrizable.CompletelyMetrizable
 import Mathlib.Topology.Baire.CompleteMetrizable
 import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Topology.Algebra.OpenMapping.Basic
+public import TauCeti.Topology.Algebra.ZeroSequenceOfUnits
 
 /-!
 # Henkel's open mapping theorem

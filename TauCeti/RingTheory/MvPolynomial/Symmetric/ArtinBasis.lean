@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.AdjoinVariable
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.AdjoinStabilizer
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.RingTheory.MvPolynomial.Symmetric.AdjoinVariable
+import TauCeti.RingTheory.MvPolynomial.Symmetric.AdjoinStabilizer
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Defs
+import TauCeti.LinearAlgebra.Basis.Semilinear
 public import Mathlib.RingTheory.AlgebraTower
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Algebra.Algebra.Subalgebra.Tower
 
 /-!
 # The Artin monomial basis over symmetric polynomials

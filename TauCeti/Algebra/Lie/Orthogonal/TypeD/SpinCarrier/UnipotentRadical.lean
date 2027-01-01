@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.CompletelyReducible
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.CompletelyReducible
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 
 /-!
 # The unipotent radical obstruction for the type-D spin carrier

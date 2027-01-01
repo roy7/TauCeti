@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.MazurFiniteness
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Cohomology
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Mazur's finiteness condition for Galois groups with restricted ramification

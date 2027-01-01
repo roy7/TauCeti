@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.One
-public import TauCeti.Analysis.Sobolev.BesselPotential.RealInterpolation
+import TauCeti.Analysis.Sobolev.BesselPotential.RealInterpolation
 import Mathlib.Probability.Distributions.Gaussian.Real
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
+public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 
 /-!
 # Checks for the real interpolation of `H^{0,p}(ℝ)` and `H^{2,p}(ℝ)` at `p = ∞` and `p = 1`

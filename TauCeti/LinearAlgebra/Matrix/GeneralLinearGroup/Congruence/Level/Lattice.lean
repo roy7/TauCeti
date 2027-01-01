@@ -23,6 +23,10 @@ import TauCeti.RingTheory.DiscreteValuationRing.Basic
 -- Non-public: which invertible matrices over `K` come from `A`.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # The standard order `O₀(I)` and the lattices of `K₀(I)`

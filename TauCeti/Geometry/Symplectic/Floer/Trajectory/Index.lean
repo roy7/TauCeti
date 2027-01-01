@@ -14,6 +14,11 @@ import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
 import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Cylinder.Basic
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction.CapClass
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The class, the index and the energy of a Floer trajectory

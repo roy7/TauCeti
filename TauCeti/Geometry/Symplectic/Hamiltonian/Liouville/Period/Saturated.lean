@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Gauge
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Gauge
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Uniqueness of action–angle coordinates on a saturated neighbourhood

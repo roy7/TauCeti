@@ -11,6 +11,8 @@ import TauCeti.InformationTheory.DifferentialEntropy.HeatFlow
 import TauCeti.InformationTheory.FisherInformation.SmoothedDensity
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Worked examples: the heat flow, de Bruijn's identity and Stam's inequality

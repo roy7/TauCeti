@@ -8,6 +8,13 @@ module
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Grading
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.HopfAlgebroid
 import Mathlib.Algebra.Polynomial.Laurent
+import TauCeti.RingTheory.FormalGroup.Rescale.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Homogeneity of the right unit and conjugation

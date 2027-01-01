@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.EuclideanProd
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
-public import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DirectSum
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DirectSum
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
+public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Topology.VectorBundle.RestrictScalars
 
 /-!
 # Smooth vector bundles over a product read in Euclidean charts

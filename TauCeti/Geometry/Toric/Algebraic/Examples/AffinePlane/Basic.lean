@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
 public import TauCeti.Geometry.Toric.Algebraic.Examples.AffineRay
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Subdivision.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # The standard affine-plane fan

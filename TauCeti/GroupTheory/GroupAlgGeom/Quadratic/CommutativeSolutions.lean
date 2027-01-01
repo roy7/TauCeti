@@ -12,6 +12,9 @@ public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
 import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Radicals of standard quadratic equations all of whose solutions are commutative

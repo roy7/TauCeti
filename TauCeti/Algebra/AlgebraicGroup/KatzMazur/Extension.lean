@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
 public import TauCeti.Algebra.AlgebraicGroup.KatzMazur.Basic
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
 
 /-!
 # The Katz–Mazur group scheme as an extension of `ℤ/n` by `μ_n`

@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 public import TauCeti.Topology.PathSpace.Moore.Lifting
 public import TauCeti.Topology.PathSpace.Moore.Truncate
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 
 /-!
 # The Moore-path replacement of a map

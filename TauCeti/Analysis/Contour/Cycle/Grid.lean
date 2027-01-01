@@ -13,6 +13,8 @@ import TauCeti.Analysis.Contour.Cycle.Winding
 import TauCeti.Analysis.Contour.Winding.Number.Segment.Bounds
 import TauCeti.Analysis.Contour.Winding.StarConvex
 import TauCeti.Analysis.Green.Polygonal.Geometry
+import TauCeti.Algebra.Order.Floor.Ring
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # A cycle winding once around a compact set

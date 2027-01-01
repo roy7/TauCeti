@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Strip.Independence
+import TauCeti.Probability.Exchangeability.Arrays.Strip.Independence
 import TauCeti.MeasureTheory.MeasurableSpace.Restrict
 import TauCeti.Probability.Independence.Conditional
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+public import Mathlib.Probability.Independence.Conditional
 
 /-!
 # Conditional independence of visible array cells

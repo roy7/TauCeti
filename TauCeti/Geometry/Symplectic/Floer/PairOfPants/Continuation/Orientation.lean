@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Orientation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Orientation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport along pairs of pants with moving continuation necks

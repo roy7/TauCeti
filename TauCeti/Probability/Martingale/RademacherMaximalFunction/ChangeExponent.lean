@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.RademacherMaximalFunction.Binary
-import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.MeasureTheory.Constructions.UnitInterval.BinaryDigit
 import TauCeti.Probability.Martingale.Transform.Maximal.Extrapolation
 import TauCeti.Topology.Instances.RealVectorSpace
+import TauCeti.Probability.Martingale.MaximalInequality.Lp
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Basic.ENNReal.Real
 
 /-!
 # Changing the exponent of the RMF property

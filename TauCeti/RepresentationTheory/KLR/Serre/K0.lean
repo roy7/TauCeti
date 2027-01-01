@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.KLR.Serre.Grading
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Induction
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Induction
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Serre relation on graded projective classes

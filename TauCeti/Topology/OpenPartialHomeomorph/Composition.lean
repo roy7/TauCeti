@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Composition
-public import TauCeti.Logic.Equiv.PartialEquiv
+import TauCeti.Logic.Equiv.PartialEquiv
 
 /-!
 # Composing and restricting open partial homeomorphisms

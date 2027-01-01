@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.FramedCap
+import TauCeti.Geometry.Symplectic.Floer.Cap.FramedCap
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Direction
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The indices of the ends of a pair of pants in a frame over it

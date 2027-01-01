@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cup product on continuous cohomology

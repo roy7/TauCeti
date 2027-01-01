@@ -11,6 +11,7 @@ public import TauCeti.Topology.VectorBundle.Trivialization
 public import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.Topology.VectorBundle.Smul
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The nonzero vectors of a line bundle and its orientation double cover

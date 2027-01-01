@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Adj
 import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 

@@ -12,6 +12,8 @@ import Mathlib.Data.Int.Interval
 import TauCeti.GroupTheory.Coxeter.Length
 import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Wall
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # Length on extended affine Weyl groups

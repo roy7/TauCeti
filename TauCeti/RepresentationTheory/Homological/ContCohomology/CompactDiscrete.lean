@@ -7,9 +7,13 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.CompactOpen
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous cohomology of a discrete representation of a compact group

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Adjoint.Classical
-public import TauCeti.Analysis.Pseudodifferential.Amplitude.OffDiagonalKernel
+import TauCeti.Analysis.Pseudodifferential.Adjoint.Classical
+import TauCeti.Analysis.Pseudodifferential.Amplitude.OffDiagonalKernel
 public import TauCeti.Analysis.Pseudodifferential.Amplitude.RightCutoff
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
 import TauCeti.Analysis.Distribution.TestFunction.Inner
 import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Analysis.Pseudodifferential.Adjoint.Expansion
+public import TauCeti.Analysis.Pseudodifferential.Symbol.FormalAdjoint
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
+public import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # The adjoint symbol of a properly supported pseudodifferential operator

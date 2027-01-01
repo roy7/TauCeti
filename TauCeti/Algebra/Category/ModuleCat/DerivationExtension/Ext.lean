@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Inner
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Inner
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Coinduction
 import TauCeti.Algebra.Homology.Ext.Realization
+public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Native extension classes of continuous derivations

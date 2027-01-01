@@ -11,6 +11,7 @@ import Mathlib.Tactic.Linarith
 import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.ChangeLevel
+import TauCeti.NumberTheory.ArithmeticFunction.VonMangoldt
 
 /-!
 # Deleted Euler factors and higher-prime-power remainders for principal characters

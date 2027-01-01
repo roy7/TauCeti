@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Homology.SquareZero.Graded
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
 public import TauCeti.RingTheory.NovikovModule.Grading
-public import TauCeti.RingTheory.NovikovModule.MapOfMatrix
+import TauCeti.RingTheory.NovikovModule.MapOfMatrix
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maps of class-indexed counts on capped generators

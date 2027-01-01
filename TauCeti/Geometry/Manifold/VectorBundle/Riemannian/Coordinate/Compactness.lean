@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
 import TauCeti.Analysis.Calculus.ContDiff.Bilinear.Compactness
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactness of smooth metric coefficients

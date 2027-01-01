@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.Topology.Semicontinuity.Basic
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Upper semicontinuity of fibre dimensions

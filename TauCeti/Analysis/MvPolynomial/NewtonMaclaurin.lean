@@ -13,6 +13,7 @@ import TauCeti.Analysis.Convex.Sequence.DiscreteConcave
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonMaclaurin
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Newton–Maclaurin inequalities on the cones `Γ_k`

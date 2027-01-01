@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 import Mathlib.Tactic.Abel
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
 
 /-!
 # The Čech correction for two changes of lift

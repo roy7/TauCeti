@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Escape
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Escape
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Trajectory
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Measurability and closedness of prefixes of the geodesic flow domain

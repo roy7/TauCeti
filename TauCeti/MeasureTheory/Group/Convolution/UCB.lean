@@ -10,12 +10,15 @@ public import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
 public import TauCeti.MeasureTheory.Function.Lp.GroupConvolution
-public import TauCeti.MeasureTheory.Function.Lp.One
-public import TauCeti.MeasureTheory.Function.Lp.RightTranslation
+import TauCeti.MeasureTheory.Function.Lp.One
+import TauCeti.MeasureTheory.Function.Lp.RightTranslation
 public import TauCeti.Topology.Algebra.Group.UCB.Translation
 
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Convolution of `L¹` with `L∞` on a locally compact group

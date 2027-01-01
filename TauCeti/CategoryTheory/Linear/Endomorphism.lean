@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Algebra.Equiv
 public import Mathlib.Algebra.Group.Submonoid.Basic
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.CategoryTheory.Endomorphism
-public import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
 import Mathlib.RingTheory.SimpleRing.Basic
 
 /-!

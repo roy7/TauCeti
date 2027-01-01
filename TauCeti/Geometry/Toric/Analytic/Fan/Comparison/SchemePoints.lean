@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Proj
-public import TauCeti.Geometry.Toric.Analytic.AffinePoint.PointTopology
-public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
-public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Compact
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Proj
+import TauCeti.Geometry.Toric.Analytic.AffinePoint.PointTopology
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
+import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Compact
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 
 /-!
 # Toric complex points and the chart topology of scheme points

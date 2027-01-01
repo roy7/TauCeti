@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicTopology.TopologicalSimplex
 public import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
 import TauCeti.AlgebraicTopology.TopologicalSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
 
 /-!
 # Moving to the final vertex of a topological simplex

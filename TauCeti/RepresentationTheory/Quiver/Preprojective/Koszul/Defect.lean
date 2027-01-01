@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.SelfInjective
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Resolution
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.SelfInjective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.SelfInjective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
 
 /-!
 # The Koszul defect of a finite-dimensional preprojective algebra

@@ -11,6 +11,7 @@ import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 import TauCeti.Algebra.BigOperators.Finset.Average
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Edixhoven's tame fixed-point smoothness theorem

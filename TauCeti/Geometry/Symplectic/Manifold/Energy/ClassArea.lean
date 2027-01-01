@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
 public import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Energy and the area of a homology class

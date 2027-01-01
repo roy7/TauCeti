@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Vertex.CTwo.Basic
 public import TauCeti.Algebra.Vertex.Module.Pullback
 import TauCeti.Algebra.Lie.OfAssociative
 import TauCeti.Algebra.Vertex.Module.Identities
+import TauCeti.RingTheory.Binomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Li filtration of a weak module

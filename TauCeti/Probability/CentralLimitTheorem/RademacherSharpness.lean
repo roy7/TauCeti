@@ -9,6 +9,8 @@ public import Mathlib.Probability.Distributions.Gaussian.Real
 public import TauCeti.Probability.Cdf.KolmogorovDist
 import TauCeti.Algebra.BigOperators.Ring.Int
 import TauCeti.Probability.Distributions.Gaussian.SmallBall
+import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # The rate `n^(-1/2)` in the central limit theorem is sharp

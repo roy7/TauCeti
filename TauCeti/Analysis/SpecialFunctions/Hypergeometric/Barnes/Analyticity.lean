@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Barnes.IntegrandBounds
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Barnes.IntegrandBounds
 import Mathlib.Analysis.Analytic.Constructions
 import TauCeti.Algebra.Order.Ring.Abs
 import TauCeti.Analysis.Complex.Basic
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Contour.Residue.Theorem
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Barnes.Contour
 
 /-!
 # Canonical separating-contour continuation and joint four-variable holomorphy

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Class.Axioms
-public import TauCeti.ModelTheory.SetTheory.Function
-public import TauCeti.SetTheory.ZFC.VonNeumann
+import TauCeti.ModelTheory.SetTheory.Class.Axioms
+import TauCeti.ModelTheory.SetTheory.Function
+import TauCeti.SetTheory.ZFC.VonNeumann
 import TauCeti.ModelTheory.SetTheory.HereditarilyLT
+public import Mathlib.SetTheory.ZFC.VonNeumann
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.SetTheory.Ordinal
+public import TauCeti.ModelTheory.SetTheory.ZFSet
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.ModelTheory.Semantics
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.SetTheory.Cardinal.Regular
 
 /-!
 # The axioms of ZFC in the levels `V_ α` of the cumulative hierarchy

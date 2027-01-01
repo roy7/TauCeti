@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Associator
 public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Basic
-public import TauCeti.Algebra.Homology.DG.Twisted.Functor
+import TauCeti.Algebra.Homology.DG.Twisted.Functor
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.BigOperators.Finset.Transpose
+public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
 
 /-!
 # Composing continuation cocycles through bimodules

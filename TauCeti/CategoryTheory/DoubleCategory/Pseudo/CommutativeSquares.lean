@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Bicategory.LocallyDiscrete
 public import TauCeti.CategoryTheory.DoubleCategory.CommutativeSquares
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Strict
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # The pseudo double category of commutative squares

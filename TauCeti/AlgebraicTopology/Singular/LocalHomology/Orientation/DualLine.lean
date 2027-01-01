@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
 
 /-!

@@ -14,6 +14,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Geometry.Manifold.Submersion.PartitionOfUnity
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # The alternating pullback complex of forms on the Čech nerve of a submersion

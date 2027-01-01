@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Existence
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.PointCentralizer
+import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Existence
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.PointCentralizer
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Torus.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Borel.Torus
 import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.CyclicClosure
 import TauCeti.Algebra.AlgebraicGroup.Solvable.MaximalTorus
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Torus.Existence
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugacy of maximal tori

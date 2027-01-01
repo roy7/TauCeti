@@ -9,6 +9,10 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Infinite
 
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The type-A Hecke algebra on `n` strands

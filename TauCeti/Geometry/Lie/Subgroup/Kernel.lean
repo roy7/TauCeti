@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.ContinuousFunctor
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Lie.Exponential.Classification
+public import Mathlib.Geometry.Manifold.Immersion
 
 /-!
 # Lie maps of homomorphisms with discrete kernel

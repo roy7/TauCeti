@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.OreExtension.Triangular
+import TauCeti.Algebra.OreExtension.Triangular
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import TauCeti.QuantumGroups.UqSl2.Basic
 
 import Mathlib.Data.Matrix.Mul
 import TauCeti.Algebra.OreExtension.Degree
 import Mathlib.Tactic
+public import TauCeti.Algebra.OreExtension.Basic
 
 /-!
 # The iterated Ore presentation of U_q(sl₂)

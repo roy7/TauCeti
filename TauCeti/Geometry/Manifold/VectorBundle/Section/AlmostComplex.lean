@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.DirectSum
+import TauCeti.Geometry.Manifold.DifferentialOperator.DirectSum
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.Geometry.Symplectic.Prod.Basic
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Prod.Basic
+import TauCeti.Geometry.Symplectic.Transport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
 
 /-!
 # Almost complex structures on the sections of a direct sum

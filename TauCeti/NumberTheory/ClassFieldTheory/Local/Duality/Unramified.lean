@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Cardinality
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Cardinality
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
 public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
 
@@ -13,6 +13,14 @@ import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.Algebra.Module.ZMod.Annihilator
 import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Theorem
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unramified local Tate duality

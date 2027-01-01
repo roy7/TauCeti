@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.StronglyAlternating
 public import TauCeti.CategoryTheory.Sites.Over.Post
-import Mathlib.CategoryTheory.Sites.PreservesLocallyBijective
+public import Mathlib.CategoryTheory.Sites.PreservesLocallyBijective
 
 /-!
 # Base change of strongly alternating pairings

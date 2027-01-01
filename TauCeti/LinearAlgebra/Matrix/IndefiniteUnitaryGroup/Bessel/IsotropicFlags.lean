@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.Span.Flag
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Flags of Bessel translates and their common isotropic space

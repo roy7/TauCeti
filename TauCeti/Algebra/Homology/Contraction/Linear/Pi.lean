@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.Basic
-public import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Pi.Map
 
 /-!
 # Products of special contractions

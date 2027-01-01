@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Conjugation
+import TauCeti.Geometry.Lie.Subgroup.Conjugation
 public import Mathlib.Algebra.Lie.Semisimple.Defs
-public import TauCeti.Geometry.Lie.Exponential.Matrix.Basic
+import TauCeti.Geometry.Lie.Exponential.Matrix.Basic
 public import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Matrix
+public import TauCeti.Geometry.Lie.Subgroup.Units
+public import TauCeti.Analysis.Matrix.Normed
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linear Lie algebra of a matrix subgroup

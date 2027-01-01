@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Fourier.Pontryagin.Uniqueness
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
 public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Density of the evaluation characters on a compact Pontryagin dual

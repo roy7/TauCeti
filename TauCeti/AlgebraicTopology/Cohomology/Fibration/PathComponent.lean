@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Limit
+import TauCeti.Algebra.Homology.SpectralSequence.Limit
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 public import TauCeti.Topology.CWComplex.Classical.PathComponent
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The cohomological Serre spectral sequence over the path components of a CW base

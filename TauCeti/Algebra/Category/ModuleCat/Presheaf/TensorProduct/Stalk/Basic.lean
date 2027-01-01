@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
 public import Mathlib.LinearAlgebra.TensorProduct.Map
+public import Mathlib.Algebra.Category.ModuleCat.Stalk
 
 /-!
 # Stalks of sectionwise tensor products of presheaves of modules

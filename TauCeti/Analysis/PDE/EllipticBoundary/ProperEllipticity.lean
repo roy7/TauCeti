@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.LinearIndependent.Triple
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.Topology.Algebra.MvPolynomial.DirectionalOrder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Proper ellipticity of scalar symbols

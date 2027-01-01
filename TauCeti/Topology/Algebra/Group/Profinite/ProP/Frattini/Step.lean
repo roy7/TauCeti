@@ -8,6 +8,11 @@ module
 public import TauCeti.Topology.Algebra.Group.FrattiniSeries
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
 import Mathlib.Topology.Separation.Connected
+import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # One step of the Frattini series is a pro-`p` Frattini subgroup

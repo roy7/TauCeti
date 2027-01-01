@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.IntervalDomain
-public import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Boundary
-public import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Boundary
+import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+public import TauCeti.Analysis.Calculus.IteratedGradient.RankOne
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 /-!
 # The square `x²` on `(0, 1)`: point evaluation and boundary values

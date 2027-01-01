@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Congr
-public import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Measure
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Within derivatives on convex sets up to Haar-null sets

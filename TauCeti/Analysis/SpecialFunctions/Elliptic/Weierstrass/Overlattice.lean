@@ -9,6 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weierstrass functions along lattice inclusions

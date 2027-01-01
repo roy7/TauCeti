@@ -7,15 +7,16 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 import TauCeti.Algebra.Polynomial.Laurent.Adjoin
 import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # The similitude subgroup scheme of a constant form

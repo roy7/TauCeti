@@ -12,6 +12,8 @@ import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompactSupport
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Positivity of the Hessian energy

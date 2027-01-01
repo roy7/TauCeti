@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Conformal
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Complex
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Opens
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic one-forms on the plane

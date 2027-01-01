@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
 public import TauCeti.Topology.Algebra.Group.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction preserves explicit low-degree cup products

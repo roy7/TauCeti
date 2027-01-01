@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
+import TauCeti.Algebra.Module.LinearMap.CompHom
 
 /-!
 # The reflex norm on points in a `ℚ`-algebra

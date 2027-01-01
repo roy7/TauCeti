@@ -18,6 +18,11 @@ import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
 import TauCeti.Geometry.Manifold.SymmetricPower.NearlySymmetric
 import TauCeti.Geometry.Symplectic.Manifold.Energy
 import TauCeti.MeasureTheory.Covering.DisjointCover
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Connected
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The area of a holomorphic curve in the symmetric power

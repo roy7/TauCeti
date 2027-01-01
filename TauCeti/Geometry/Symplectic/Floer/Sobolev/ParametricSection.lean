@@ -18,6 +18,8 @@ import TauCeti.Geometry.Symplectic.Floer.Transversality.Surjective
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The parametric Floer section over finitely many Hamiltonian variations

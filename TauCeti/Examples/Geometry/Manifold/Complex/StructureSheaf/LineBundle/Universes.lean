@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 
 /-!
 # Holomorphic bundle sections in independent universes

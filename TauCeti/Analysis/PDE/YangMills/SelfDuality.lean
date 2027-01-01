@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
 public import TauCeti.Analysis.PDE.YangMills.InvariantForm
-public import TauCeti.Analysis.PDE.YangMills.StructureGroup.Basic
+import TauCeti.Analysis.PDE.YangMills.StructureGroup.Basic
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.Analysis.Normed.Module.Alternating.Bilinear.ExteriorPower
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Self-duality of Lie-algebra-valued two-forms in dimension four

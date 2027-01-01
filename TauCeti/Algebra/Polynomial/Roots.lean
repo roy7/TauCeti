@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Polynomial.Derivative
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.Order.Filter.Basic
-public import TauCeti.Algebra.Ring.Semireal
+import TauCeti.Algebra.Ring.Semireal
 import Mathlib.Algebra.Polynomial.FieldDivision
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Algebra.Polynomial.RingDivision

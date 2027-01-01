@@ -15,6 +15,8 @@ import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The weighted monotonicity identity for Euclidean varifolds

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 
 import Mathlib.MeasureTheory.Measure.Haar.Disintegration
 import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Support of proper complex Gaussian laws

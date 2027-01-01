@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.SingularSet.CMinusC
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
 import TauCeti.Analysis.Convex.Subgradient.Measurable
 import TauCeti.Analysis.Convex.Subgradient.Image
 import TauCeti.Analysis.Convex.Subgradient.Lipschitz
 import TauCeti.Analysis.InnerProductSpace.OrthogonalLine.HausdorffDimension
 import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Regular sources for quadratic optimal transport

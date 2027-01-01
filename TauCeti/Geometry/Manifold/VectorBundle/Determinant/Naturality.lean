@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Determinant
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.Topology.VectorBundle.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # Naturality of `C^n` determinant lines

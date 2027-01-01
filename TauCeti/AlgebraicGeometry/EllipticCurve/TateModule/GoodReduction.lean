@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Terminal
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Unramified
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Unramified
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Bound
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.CharP.LocalRing
 
 /-!
 # Good reduction from an unramified Tate module

@@ -10,6 +10,7 @@ public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.LinearAlgebra.FreeAlgebra
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.RingTheory.WordSeries.Filtration
 
 /-!
 # Proper algebraic systems

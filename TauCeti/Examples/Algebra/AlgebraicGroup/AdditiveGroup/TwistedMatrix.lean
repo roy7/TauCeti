@@ -7,6 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.TwistedMatrix
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Shears of `𝔾ₐ²` and the order of composition

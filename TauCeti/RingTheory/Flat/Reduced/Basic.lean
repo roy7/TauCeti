@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.Spectrum.Prime.FiberDimension
+import TauCeti.RingTheory.Spectrum.Prime.FiberDimension
 import Mathlib.RingTheory.LocalProperties.Reduced
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Spectrum.Prime.Topology

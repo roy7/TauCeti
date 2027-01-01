@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Lift
 public import TauCeti.RingTheory.Dagger.WeakCompletion.Quotient
 import TauCeti.RingTheory.AdicCompletion.AlgHom
 import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Weak-completion Frobenius on the completed generic field

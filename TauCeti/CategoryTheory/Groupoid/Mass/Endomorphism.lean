@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
-public import TauCeti.CategoryTheory.Endofunctor.Identity
+import TauCeti.CategoryTheory.Endofunctor.Identity
 public import TauCeti.CategoryTheory.Endofunctor.NilpotentPair
 public import TauCeti.CategoryTheory.Groupoid.Mass.Basic
 

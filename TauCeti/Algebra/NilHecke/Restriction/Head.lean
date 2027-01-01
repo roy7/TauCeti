@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.Restriction.Basic
+import TauCeti.Algebra.NilHecke.Restriction.Basic
+public import TauCeti.Algebra.NilHecke.Concatenation.Basic
+public import TauCeti.Algebra.NilHecke.Coinvariant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The head of the last-strand nilHecke restriction

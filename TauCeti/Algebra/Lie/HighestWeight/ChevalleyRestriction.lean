@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.BaseExists
-public import TauCeti.Algebra.Lie.HighestWeight.TracePower
-public import TauCeti.Algebra.Lie.Killing.ChevalleyRestriction
-public import TauCeti.Algebra.Lie.Sl2.Weyl.Cartan
+import TauCeti.Algebra.Lie.HighestWeight.TracePower
+import TauCeti.Algebra.Lie.Killing.ChevalleyRestriction
+import TauCeti.Algebra.Lie.Sl2.Weyl.Cartan
 import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
 import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.OrbitSeparation
 import TauCeti.LinearAlgebra.RootSystem.IntegralCoweight
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.LinearAlgebra.SymmetricAlgebra.DegreeFiltration
+public import TauCeti.Algebra.Lie.Killing.CartanRestriction
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 
 /-!
 # Chevalley's restriction theorem

@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.LinearAlgebra.Basis.VectorSpace
-import TauCeti.Algebra.Algebra.SMulDistribClass
+public import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Finiteness.Nakayama.Basic

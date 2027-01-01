@@ -12,6 +12,8 @@ import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
 import TauCeti.Algebra.Category.CommAlgCat.ConnectedColimits
 import TauCeti.RingTheory.Localization.FlatEpi
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.Algebra.Category.CommAlgCat.Basic
+import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 
 /-!
 # The flat epimorphism description of the algebraic Zariski topology

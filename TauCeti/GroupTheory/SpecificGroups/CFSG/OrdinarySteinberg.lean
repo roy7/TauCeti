@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.RootDatumAutomorphism
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Unimodular
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.TwistedFrobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The ordinary Steinberg map of a Lie-type index on the Geck carrier

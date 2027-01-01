@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Products
-public import TauCeti.AlgebraicTopology.Cellular.Lacunary
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
+import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.AlgebraicTopology.Cellular.Lacunary
+import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The lacunary principle for the homology of a Morse function

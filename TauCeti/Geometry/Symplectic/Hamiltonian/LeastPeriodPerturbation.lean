@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TranslationPerturbation
-public import TauCeti.Dynamics.PeriodicPts.Persistence
-import TauCeti.Analysis.Calculus.FDeriv.Perturbation
+import TauCeti.Geometry.Symplectic.Hamiltonian.TranslationPerturbation
+import TauCeti.Dynamics.PeriodicPts.Persistence
+public import TauCeti.Analysis.Calculus.FDeriv.Perturbation
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making the points of least period `k` nondegenerate by a symplectic perturbation

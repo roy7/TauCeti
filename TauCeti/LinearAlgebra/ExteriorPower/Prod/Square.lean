@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.ExteriorPower.Square
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # The exterior square of a product

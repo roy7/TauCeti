@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.DiagonalOrbits
+import TauCeti.Algebra.GroupAction.DiagonalOrbits
 public import TauCeti.GroupTheory.GroupAction.MirrorStructure
 
 /-!

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Map
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
+import TauCeti.Algebra.Coalgebra.GroupLike.Map
 
 /-!
 # Subcomodules of the regular comodule of a group-like-spanned coalgebra

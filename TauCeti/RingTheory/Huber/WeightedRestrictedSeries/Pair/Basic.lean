@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Pair
-public import TauCeti.RingTheory.Huber.WeightedEval.Basic
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Huber.Pair
+import TauCeti.RingTheory.Huber.WeightedEval.Basic
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Polynomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Huber pair `A⟨X⟩_T`

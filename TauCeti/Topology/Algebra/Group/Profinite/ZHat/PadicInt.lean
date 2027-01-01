@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.InverseLimit
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Commutative
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Commutative
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
+public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Order
 
 /-!
 # The maximal pro-`p` quotient of the profinite integers is `ℤ_p`

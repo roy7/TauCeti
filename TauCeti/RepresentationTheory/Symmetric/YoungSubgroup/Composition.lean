@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Composition
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
+public import TauCeti.GroupTheory.Perm.Parabolic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sorting the blocks of a Young subgroup

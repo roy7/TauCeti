@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Equiv.Semiconj
+import TauCeti.Algebra.Group.Equiv.Semiconj
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
 public import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
 public import TauCeti.GroupTheory.TwistedConjClasses

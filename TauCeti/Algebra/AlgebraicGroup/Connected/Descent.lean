@@ -12,6 +12,11 @@ public import Mathlib.RingTheory.FiniteStability
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The identity component under field extension, automorphisms and connected groups

@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
 
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cotangent bundle in the coordinates of a map to `ℝ^ι`

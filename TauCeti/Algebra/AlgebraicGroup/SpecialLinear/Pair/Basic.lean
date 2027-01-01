@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DetSection
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Pairs of determinant-one two-by-two matrices

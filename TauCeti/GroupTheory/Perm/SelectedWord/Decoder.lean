@@ -11,6 +11,8 @@ public import TauCeti.GroupTheory.Perm.SelectedWord.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Group.Pointwise.Set.ListOfFn
 import TauCeti.Algebra.Module.ZMod.Exponent
+import TauCeti.GroupTheory.Perm.ProdCongr
+public import Mathlib.Data.ZMod.Defs
 
 /-!
 # Decoders, and tables of permutations compiled through them

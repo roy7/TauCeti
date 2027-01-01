@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 public import Mathlib.Data.Finsupp.Weight
 public import TauCeti.Algebra.MvPolynomial.AevalOfCommute
-public import TauCeti.Algebra.MonoidAlgebra.List
+import TauCeti.Algebra.MonoidAlgebra.List
 
 /-!
 # Ordered evaluation of polynomials in a noncommutative algebra

@@ -12,7 +12,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.Algebra.Module.LinearMap.Iterate
-public import TauCeti.LinearAlgebra.LinearIndependent.Semilinear
+import TauCeti.LinearAlgebra.LinearIndependent.Semilinear
 import Mathlib.FieldTheory.Fixed
 import Mathlib.LinearAlgebra.TensorProduct.Associator
 import Mathlib.LinearAlgebra.TensorProduct.Basis

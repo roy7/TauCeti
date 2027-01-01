@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.Grp.ActionSubgroup
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.OneSided
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The action of a left ideal on a module

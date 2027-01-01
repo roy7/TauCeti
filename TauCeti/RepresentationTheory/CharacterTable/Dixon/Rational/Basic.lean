@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.EigenvectorSearch
+import TauCeti.Data.ZMod.ValMinAbs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Data.ZMod.ValMinAbs
 
 /-!
 # Rational lifting of modular central-character rows

@@ -7,12 +7,18 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.CentralPhase
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.CuspFrame
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Covering
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.CuspFrame
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Covering
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
 
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Minkowski
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Radical
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortIsotropic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Short cusp frames with covered unipotent radical

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.MonoidAlgebra
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.MonoidAlgebra
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorGeneration
 import Mathlib.Algebra.Order.Monoid.Submonoid
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor generation for the multiplicative group

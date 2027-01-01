@@ -12,6 +12,12 @@ import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import TauCeti.Topology.NoetherianSpace.Decomposition
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.RingTheory.KrullDimension.Polynomial
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.RingTheory.KrullDimension.Field
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Strata of the standard chain incidence scheme at `π = 0`

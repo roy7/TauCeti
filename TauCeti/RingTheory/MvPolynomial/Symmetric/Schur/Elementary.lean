@@ -7,6 +7,8 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # The Schur polynomial of a one-column shape

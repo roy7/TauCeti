@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.TubeSupport
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.TransverseFlux
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.SliceLimit
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.TubeSupport
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.TransverseFlux
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.SliceLimit
 import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.NewtonVariance
 import TauCeti.Analysis.Polynomial.PrescribedPowerSums
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Limit
+import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Remainder
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The zero sets converge to a `J_N`-holomorphic root multigraph

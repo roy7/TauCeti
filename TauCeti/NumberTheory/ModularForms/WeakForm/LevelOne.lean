@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The modular invariant as a weak form

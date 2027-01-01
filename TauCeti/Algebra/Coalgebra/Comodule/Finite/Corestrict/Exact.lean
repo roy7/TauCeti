@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
-public import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Biproducts
+import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 
 /-!
 # Linearity and exactness of corestriction of finite comodules

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.DirectionalOrder
+import TauCeti.Analysis.MvPolynomial.DirectionalOrder
 import TauCeti.Algebra.MvPolynomial.Fin.Two
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Generic lines detecting the order of a plane polynomial

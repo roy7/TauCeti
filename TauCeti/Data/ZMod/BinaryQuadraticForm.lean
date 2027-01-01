@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Wentao Li
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
+import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
 
 import Mathlib.Tactic.Algebra.Basic
 import Mathlib.Tactic.LinearCombination

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.JordanChevalley
-public import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 
 /-!
 # Jordan–Chevalley decompositions of adjoint pairs

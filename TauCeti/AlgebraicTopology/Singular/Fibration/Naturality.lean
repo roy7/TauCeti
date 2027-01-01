@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 public import TauCeti.AlgebraicTopology.Singular.Fibration.CellularChains
 public import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.FiberHomotopyEquiv
+import TauCeti.AlgebraicTopology.Singular.Homotopy.FiberHomotopyEquiv
 public import TauCeti.Topology.CWComplex.Classical.Subcomplex
 
 /-!

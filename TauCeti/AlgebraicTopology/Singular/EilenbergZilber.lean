@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.EilenbergZilber
+import TauCeti.AlgebraicTopology.SimplicialSet.EilenbergZilber
 public import TauCeti.AlgebraicTopology.Singular.Shuffle
 public import Mathlib.Algebra.Homology.QuasiIso
 

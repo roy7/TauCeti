@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Smooth.Induction
-public import TauCeti.RepresentationTheory.Smooth.Res
+import TauCeti.RepresentationTheory.Smooth.Res
 import TauCeti.RepresentationTheory.Smooth.Coinvariants
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Frobenius reciprocity through coinvariants for smooth parabolic induction

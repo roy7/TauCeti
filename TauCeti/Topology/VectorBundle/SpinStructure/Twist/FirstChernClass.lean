@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
-public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
 import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Transitive
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The first Chern class of a twisted `Spinᶜ` structure

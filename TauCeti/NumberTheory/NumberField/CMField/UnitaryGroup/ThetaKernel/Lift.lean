@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # Theta lifts

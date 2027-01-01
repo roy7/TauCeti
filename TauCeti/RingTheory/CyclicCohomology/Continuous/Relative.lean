@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.CyclicCohomology.Continuous.Cohomology
 public import TauCeti.Topology.Algebra.Algebra.Unitization
+import TauCeti.RingTheory.CyclicCohomology.OperatorTopology
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative continuous cyclic cochains

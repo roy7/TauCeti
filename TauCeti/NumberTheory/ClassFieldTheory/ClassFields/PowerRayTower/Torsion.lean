@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.Quadratic.Units
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.PowSubPow
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The torsion of the Galois group of `K(p^∞ 𝔣)`

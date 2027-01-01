@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
+import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Higher homotopy groups of a torus

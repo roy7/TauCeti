@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.SharedV
 public import TauCeti.LinearAlgebra.Matrix.RowPad
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Shared vectors of a Bessel translate

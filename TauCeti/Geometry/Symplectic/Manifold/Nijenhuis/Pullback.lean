@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Naturality of the Nijenhuis tensor

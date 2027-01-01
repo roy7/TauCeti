@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Composition
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Composition
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Homology.Homotopy
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The composition law of twisted Umkehr maps

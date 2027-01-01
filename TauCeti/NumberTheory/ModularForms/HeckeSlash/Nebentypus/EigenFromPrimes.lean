@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
 
 /-!
 # Eigen at the primes is eigen at the composite indices

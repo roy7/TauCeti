@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Rotation
-public import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Geometry.Symplectic.Floer.Rotation
+import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Translation.Kernel
+import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 
 /-!
 # Time rotations of autonomous Floer cylinders and the index of the linearized operator

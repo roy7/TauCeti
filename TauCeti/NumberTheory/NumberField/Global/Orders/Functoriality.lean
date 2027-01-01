@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Hom
 public import TauCeti.NumberTheory.NumberField.Global.Orders.NarrowPic
 public import Mathlib.RingTheory.FractionalIdeal.Extended
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # Functoriality of Picard groups of orders

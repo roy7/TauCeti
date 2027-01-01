@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
-public import TauCeti.RingTheory.LaurentSeries.Jet
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+import TauCeti.RingTheory.LaurentSeries.Jet
+public import Mathlib.RingTheory.LaurentSeries
+public import TauCeti.RingTheory.HahnSeries.Map
+public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 
 /-!
 # Determinant and tensor comparisons on the punctured formal disc

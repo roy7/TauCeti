@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Basic
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Parametric
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Parametric
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation trajectories through the transition diffeomorphisms of the slab

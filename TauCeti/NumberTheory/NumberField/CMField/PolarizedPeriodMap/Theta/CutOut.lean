@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.CutOutAt
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.GoodReduction
-public import TauCeti.RingTheory.MvPolynomial.CutOut
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Ranks
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.GoodReduction
+import TauCeti.RingTheory.MvPolynomial.CutOut
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Ranks
 import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Reduction
 import TauCeti.Analysis.Complex.AppellHumbert.Torsion.NormBall
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Sizes
+public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Coordinates
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Reduced theta vectors are cut out by the level points

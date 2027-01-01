@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
 import TauCeti.Analysis.Polynomial.LeastDeviation
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.MeasureTheory.Integral.Bochner.Dirac
+public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
 
 /-!
 # The worst case of conjugate gradients

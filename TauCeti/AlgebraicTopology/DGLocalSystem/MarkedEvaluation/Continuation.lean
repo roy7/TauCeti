@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.MarkedEvaluation
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.HomotopicEvaluation
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.HomotopicEvaluation
 public import TauCeti.Topology.Homotopy.Homotopic.Homotopy
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Homotopy
+import TauCeti.Topology.ContinuousMap.CodRestrict
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Changing the evaluation map before a continuation cocycle

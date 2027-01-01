@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
 public import TauCeti.RepresentationTheory.Quiver.EulerForm
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GolodShafarevich
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GolodShafarevich
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Infinite-dimensional preprojective algebras

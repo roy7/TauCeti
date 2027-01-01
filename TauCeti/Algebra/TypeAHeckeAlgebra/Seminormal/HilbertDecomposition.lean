@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Decomposition
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Star
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Decomposition
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Star
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.InnerProductSpace.Symmetric
 import TauCeti.Algebra.TypeAHeckeAlgebra.Star.InnerProduct
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 
 /-!
 # Orthogonal Young decomposition of a symmetric Hecke representation

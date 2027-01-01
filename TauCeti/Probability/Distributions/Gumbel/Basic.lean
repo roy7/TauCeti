@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Measure.Measurability
+public import Mathlib.Probability.Distributions.Exponential
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.HasLaw
 
 /-!
 # The Gumbel distribution

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Calculus.Morse.ContinuationPotential
 public import TauCeti.Geometry.Manifold.Morse.ConstantContinuation
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Prod
+import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 
 /-!
 # The mod-two continuation map

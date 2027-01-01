@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralSubspace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralSubspace
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Conj
 public import TauCeti.Analysis.PDE.Schrodinger.FreeHamiltonian.Basic
-public import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.ProjValMeasure
+import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.ProjValMeasure
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Conj
 import TauCeti.MeasureTheory.Measure.Haar.Submersion
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralSubspace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Multiplication
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.IndicatorMultiplication
+import TauCeti.Analysis.Fourier.LpSpace
 
 /-!
 # The spectral measure and the spectral type of the free Hamiltonian

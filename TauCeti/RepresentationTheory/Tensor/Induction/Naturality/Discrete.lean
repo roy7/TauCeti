@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Restriction
 public import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.Smooth
 public import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Naturality of discrete tensor induction in the group

@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Epi
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Epi
 public import Mathlib.Algebra.Category.Ring.Epi
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 
 /-!
 # Finite homomorphisms with trivial kernel

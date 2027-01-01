@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.HaarAverage
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Diffeomorph
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
+import TauCeti.Geometry.Diffeomorphism.HaarAverage
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.Diffeomorph
+import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
 import Mathlib.Topology.PartitionOfUnity
 import Mathlib.Topology.TietzeExtension
@@ -23,6 +23,10 @@ import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Splitting
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Covector
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
+public import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Topology.Compactness.Compact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Averaging pseudodifferential operators over a compact group of diffeomorphisms

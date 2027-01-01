@@ -12,10 +12,10 @@ public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.Tactic.FastInstance
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Combinatorics.Matroid.Flat.Lattice
-public import TauCeti.LinearAlgebra.DirectSum.Basis
-public import TauCeti.RingTheory.GradedAlgebra.Degree.Filtration
+import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.RingTheory.GradedAlgebra.Degree.Filtration
 
 /-!
 # The graded Möbius algebra of a matroid

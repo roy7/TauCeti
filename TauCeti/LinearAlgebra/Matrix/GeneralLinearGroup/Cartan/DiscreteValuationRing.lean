@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import Mathlib.GroupTheory.DoubleCoset
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.GroupTheory.GroupAction.ConjAct
@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Basic
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.Localization.IntegerMultiple
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # The Cartan decomposition of `GLₙ` over a discretely valued field

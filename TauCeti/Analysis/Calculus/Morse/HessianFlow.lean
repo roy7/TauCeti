@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
-public import TauCeti.Analysis.ODE.Linear
+import TauCeti.Analysis.ODE.Linear
+public import TauCeti.Dynamics.Flow.Stable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized negative-gradient flow at a Morse critical point

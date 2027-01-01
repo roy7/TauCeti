@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.WittExtension
+import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+public import TauCeti.Geometry.Symplectic.SymplecticTransport
 
 /-!
 # The linear coisotropic embedding model

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+import TauCeti.NumberTheory.ModularForms.Fricke.Operator
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.CuspForm.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.OneVariable
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+public import TauCeti.NumberTheory.ModularForms.Fricke.Conjugation
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The Fricke involution `W₄` in half-integral weight

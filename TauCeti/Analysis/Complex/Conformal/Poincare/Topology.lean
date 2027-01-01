@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Poincare.MetricSpace
-public import TauCeti.Analysis.SpecialFunctions.Artanh
+import TauCeti.Analysis.SpecialFunctions.Artanh
 public import Mathlib.Topology.MetricSpace.ProperSpace
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Poincaré disc carries the Euclidean topology and is a proper metric space

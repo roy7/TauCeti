@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalSubfield
-public import TauCeti.FieldTheory.IntermediateField.Restrict
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalSubfield
+import TauCeti.FieldTheory.IntermediateField.Restrict
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms of a hyperelliptic function field preserve the rational subfield

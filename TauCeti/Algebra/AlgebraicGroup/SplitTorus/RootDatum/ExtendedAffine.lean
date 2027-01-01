@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.WeylGroup
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.FiniteWeyl
+import TauCeti.Algebra.Group.Action.End
 
 /-!
 # Coordinates on the extended affine Weyl group of the coordinate-difference root datum

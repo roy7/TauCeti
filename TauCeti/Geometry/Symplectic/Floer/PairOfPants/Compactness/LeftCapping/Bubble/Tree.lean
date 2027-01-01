@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Regularity
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Closed
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A bubble tree at every bubbling point of the input-exchange family capped at `0`

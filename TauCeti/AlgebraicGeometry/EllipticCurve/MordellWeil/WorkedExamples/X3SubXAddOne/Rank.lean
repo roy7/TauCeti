@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.X3SubXAddOne.Torsion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.RankBound
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.X3SubXAddOne.Torsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.RankBound
 import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.FinitelyGenerated
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.NumberTheory.NumberField.IntegralClosure
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Reciprocal
 import TauCeti.RingTheory.Valuation.Basic
 import Mathlib.Tactic.NormNum.Prime
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.X3SubXAddOne.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # The Mordell–Weil group of `y² = x³ - x + 1` is `ℤ`

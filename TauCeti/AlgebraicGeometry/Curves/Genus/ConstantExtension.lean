@@ -5,15 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
+import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
 public import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Change
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Change
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of a smooth curve under every constant field extension

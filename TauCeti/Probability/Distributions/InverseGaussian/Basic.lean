@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.Probability.CDF
 
 /-!
 # The inverse Gaussian distribution

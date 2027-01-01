@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Centre
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Centre
 import TauCeti.Analysis.ODE.PerturbedOscillator
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Oscillator
 import TauCeti.Analysis.SpecificLimits.MulAddInvMul
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
 
 /-!
 # Hermite functions in the bulk

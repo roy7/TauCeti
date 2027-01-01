@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.TransvectionFactorization.Basic
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.TransvectionFactorization.Basic
 import TauCeti.Analysis.Matrix.DotProduct
+public import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Upper-half-plane specialization of transvection factorization

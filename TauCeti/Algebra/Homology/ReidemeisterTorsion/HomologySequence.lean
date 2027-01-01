@@ -16,6 +16,7 @@ import TauCeti.Algebra.Homology.ShortComplex.Splitting
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Alternating.Append
 import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Basis.Exact
 
 /-!
 # Multiplicativity of Reidemeister torsion with homology bases

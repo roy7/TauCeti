@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Presentation.Serre.SignedAction
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.DividedPowerCommutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.DividedPower
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Type-1 modules at a sign as actions of the Chevalley generators up to signs

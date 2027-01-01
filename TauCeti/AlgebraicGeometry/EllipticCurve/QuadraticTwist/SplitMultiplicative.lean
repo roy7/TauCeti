@@ -25,6 +25,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Henselian
 import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 
 /-!
 # Quadratic twists and split multiplicative reduction

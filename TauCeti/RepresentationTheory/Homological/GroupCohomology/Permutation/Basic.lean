@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAction.Hom
-public import TauCeti.RepresentationTheory.Coinduced.Permutation
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.Coinduced.Permutation
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.RepresentationTheory.Rep.Ihom
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Cohomology of permutation representations and of the maps out of them

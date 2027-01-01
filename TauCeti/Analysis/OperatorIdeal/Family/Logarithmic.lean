@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
 public import TauCeti.Analysis.OperatorIdeal.Family.KyFan.Dominance
-public import TauCeti.Analysis.OperatorIdeal.Family.Modulus
+import TauCeti.Analysis.OperatorIdeal.Family.Modulus
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
+import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
 
 /-!
 # The logarithmic operator ideal `L^(1,∞)`

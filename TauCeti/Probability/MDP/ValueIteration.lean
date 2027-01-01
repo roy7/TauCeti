@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MDP.Optimality
+import TauCeti.Probability.MDP.Optimality
+public import TauCeti.Probability.MDP.Bellman
 
 /-!
 # Value iteration for a discounted Markov decision process

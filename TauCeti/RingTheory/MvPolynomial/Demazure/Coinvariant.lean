@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
+import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
+import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Basic
 public import TauCeti.RingTheory.SimpleModule.Socle
-public import TauCeti.RingTheory.LocalRing.Socle
+import TauCeti.RingTheory.LocalRing.Socle
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+public import TauCeti.RingTheory.MvPolynomial.Demazure.Perm
+import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Poincaré duality for the polynomial coinvariant algebra

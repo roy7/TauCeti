@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Monoidal.Basic
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # Total tensor products of bounded complexes

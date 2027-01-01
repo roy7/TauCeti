@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Ball.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Ball.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Interior vertex charts from combinatorial links

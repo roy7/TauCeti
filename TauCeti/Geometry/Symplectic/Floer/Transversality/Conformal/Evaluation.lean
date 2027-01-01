@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Conformal.Evaluation
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Parametric.Conformal
 import TauCeti.LinearAlgebra.Prod.Ker
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transversality of the evaluation map on perturbed Floer maps

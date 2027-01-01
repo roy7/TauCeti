@@ -7,10 +7,10 @@ module
 
 public import TauCeti.ModelTheory.BackAndForth.Game.Infinite
 public import TauCeti.ModelTheory.BackAndForth.Karp
-public import TauCeti.ModelTheory.BackAndForth.LinearOrder
-public import TauCeti.ModelTheory.Order
-public import TauCeti.Order.SuccPred.Iterate
-public import TauCeti.Order.SuccPred.Sum
+import TauCeti.ModelTheory.BackAndForth.LinearOrder
+import TauCeti.ModelTheory.Order
+import TauCeti.Order.SuccPred.Iterate
+import TauCeti.Order.SuccPred.Sum
 public import Mathlib.ModelTheory.Order
 public import Mathlib.Order.SuccPred.Int
 public import Mathlib.Order.Interval.Set.OrderIso

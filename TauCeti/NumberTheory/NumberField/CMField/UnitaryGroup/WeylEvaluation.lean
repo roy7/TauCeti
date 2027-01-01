@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DetTwist
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # Integral Weyl evaluations at finite adelic points

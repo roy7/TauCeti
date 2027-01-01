@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Order.Interval.Set.Collapse
-public import TauCeti.Topology.Instances.Real.Characterization
+import TauCeti.Order.Interval.Set.Collapse
+import TauCeti.Topology.Instances.Real.Characterization
 import TauCeti.Order.Monotone.Factorization
 import TauCeti.Topology.Order.Interval.Gap
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Collapsing disjoint subintervals of the unit interval

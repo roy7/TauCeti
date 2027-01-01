@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Coordinates
 public import TauCeti.Geometry.Toric.Analytic.Cone.Manifold
 public import Mathlib.Geometry.Manifold.Diffeomorph
 import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
+import TauCeti.Geometry.Toric.Analytic.RegularChart
 
 /-!
 # Homogeneous coordinates on affine charts of toric projective space

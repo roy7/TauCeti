@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Normalization
 public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
 
 /-!
 # Recognizing the relative normalization

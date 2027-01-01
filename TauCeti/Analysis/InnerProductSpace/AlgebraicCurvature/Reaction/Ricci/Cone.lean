@@ -6,7 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.ODE
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ThreeDimensional
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ThreeDimensional
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Cone
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reaction invariance of the Ricci cone in dimension three

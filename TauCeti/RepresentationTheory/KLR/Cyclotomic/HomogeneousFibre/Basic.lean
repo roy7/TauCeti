@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.BaseChange.Basic
 public import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Homogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The homogeneous fiber of the universal cyclotomic algebra

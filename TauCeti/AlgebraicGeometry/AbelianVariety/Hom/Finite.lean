@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.PID
-public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Torsion
+import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Torsion
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Basic
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.AlgebraicGeometry.AbelianVariety.End.Etale
@@ -16,6 +16,9 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Torsionless
 import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Divisibility
 import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Rank
 import TauCeti.NumberTheory.Padics.PadicInt.LiftBaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphism groups of abelian varieties are free of finite rank

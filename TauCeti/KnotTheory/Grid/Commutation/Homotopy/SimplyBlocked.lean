@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
-public import TauCeti.KnotTheory.Grid.Commutation.Grading.Hexagon
+import TauCeti.KnotTheory.Grid.Commutation.Grading.Hexagon
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The simply blocked commutation homotopy

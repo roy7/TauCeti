@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
+import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Valuation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
@@ -15,6 +15,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Invariance
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 -- Proof-only: the additive valuation of `𝒪[K]` scales by the ramification index in `𝒪[L]`.
 import TauCeti.NumberTheory.LocalField.RamificationIndex
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Minimal equations over an unramified extension

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.SerreFibration
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.RelHomotopyGroup
-public import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.AlgebraicTopology.Homotopy.Relative.SerreFibration
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Homotopy.RelHomotopyGroup
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Homology of the skeletal filtration of a Serre fibration

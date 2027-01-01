@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fin.Tuple.Sort
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.GroupTheory.DoubleCoset.Basic
@@ -14,6 +14,10 @@ import TauCeti.GroupTheory.DoubleCoset.Identity
 import TauCeti.GroupTheory.DoubleCoset.Inv
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+public import Mathlib.GroupTheory.DoubleCoset
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Canonical Cartan exponents of `GLₙ` over a discretely valued field

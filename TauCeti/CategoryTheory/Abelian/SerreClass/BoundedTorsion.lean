@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Homology.ShortComplex.Exact
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
 public import Mathlib.CategoryTheory.Sites.Sheaf
 public import Mathlib.GroupTheory.Exponent
-public import TauCeti.Algebra.Category.Grp.Preadditive
+import TauCeti.Algebra.Category.Grp.Preadditive
 public import TauCeti.CategoryTheory.ObjectProperty.KilledBy
+public import Mathlib.Algebra.Category.Grp.Preadditive
 
 /-!
 # Objects of bounded torsion

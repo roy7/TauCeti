@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Analysis.Calculus.ParametricFDeriv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Variations through pseudoholomorphic maps lie in the kernel of the normal operator

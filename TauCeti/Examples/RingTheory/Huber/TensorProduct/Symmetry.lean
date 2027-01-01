@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Symmetry
+import TauCeti.RingTheory.Huber.TensorProduct.Symmetry
 public import Mathlib.Topology.Instances.Int
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
 
 /-!
 # Checks for completed tensor symmetry

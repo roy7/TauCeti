@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Determinant.Exact
 public import TauCeti.LinearAlgebra.Exact
 import Mathlib.LinearAlgebra.Contraction
 import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Determinant lines of direct sums

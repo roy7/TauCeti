@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basis
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basis
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.NormalForm
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 
 /-!
 # The preprojective algebra of `Aₙ` is Frobenius and self-injective

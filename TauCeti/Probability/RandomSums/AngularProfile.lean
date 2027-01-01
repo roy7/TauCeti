@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Probability.StrongLaw
 public import TauCeti.Analysis.Complex.AngularProfile
-public import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 public import TauCeti.Probability.RandomSums.Symmetry
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # Uniform moment convergence of angular projections

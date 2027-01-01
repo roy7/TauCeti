@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.LatticeSeed
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Signed mutation of lattice seeds in the determinant lattice

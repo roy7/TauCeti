@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
 public import TauCeti.CategoryTheory.Monoidal.Rigid.LeftDualFunctor
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Left and right duals in a pivotal category

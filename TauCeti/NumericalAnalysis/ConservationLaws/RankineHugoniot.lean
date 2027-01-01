@@ -17,6 +17,7 @@ import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.Calculus.FDeriv.Galilean
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Topology.Algebra.Support
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Weak solutions of conservation laws and the Rankine–Hugoniot condition

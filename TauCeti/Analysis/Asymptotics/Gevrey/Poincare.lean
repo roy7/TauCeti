@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Asymptotics.Expansion.Sectorial
 public import TauCeti.Analysis.Asymptotics.Gevrey.Sector
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Poincaré expansions of Gevrey asymptotic functions

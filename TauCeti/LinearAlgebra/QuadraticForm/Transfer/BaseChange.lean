@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
-public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
 public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Base change of Scharlau transfer

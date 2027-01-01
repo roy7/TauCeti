@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Logic.Equiv.PartialEquiv
 import TauCeti.RepresentationTheory.Compact.Semisimple
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RepresentationTheory.Semisimple
 
 /-!
 # Equivariant linear slices at points with compact stabilizer

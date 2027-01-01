@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Design.Basic
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 import Mathlib.Tactic.Module
 import TauCeti.Combinatorics.SimpleGraph.Finite
+public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # Designs and strongly regular graphs

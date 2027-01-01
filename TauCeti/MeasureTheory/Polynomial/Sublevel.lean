@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Separated
-public import TauCeti.MeasureTheory.Measure.Lebesgue.IntervalEstimates
+import TauCeti.Analysis.Polynomial.Separated
+import TauCeti.MeasureTheory.Measure.Lebesgue.IntervalEstimates
 import Mathlib.Tactic.FieldSimp
+public import TauCeti.Analysis.Polynomial.Path
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Small values of polynomial paths

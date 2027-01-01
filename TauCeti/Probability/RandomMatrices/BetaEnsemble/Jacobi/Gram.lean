@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.PosDef.Ratio
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Jacobi.Basic
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 import TauCeti.Probability.RandomMatrices.BetaEnsemble.Jacobi.Eigenvalues
 import TauCeti.Probability.RandomMatrices.Ginibre.Gram
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import TauCeti.RepresentationTheory.Compact.Haar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Jacobi ensemble as the eigenvalue law of a ratio of Gaussian Gram matrices

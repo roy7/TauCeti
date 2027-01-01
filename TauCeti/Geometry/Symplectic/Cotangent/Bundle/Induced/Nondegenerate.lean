@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.BalancedProduct
-public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.Tangent
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.Tangent
+import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Nondegeneracy of the induced form on `G ×_K N` along the orbit of `[1, n]`

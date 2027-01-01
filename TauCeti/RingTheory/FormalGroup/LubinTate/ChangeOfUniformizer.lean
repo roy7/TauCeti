@@ -11,6 +11,7 @@ import TauCeti.RingTheory.Henselian.Integral
 import TauCeti.RingTheory.Henselian.Newton
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Lubin–Tate division fields of congruent uniformizers

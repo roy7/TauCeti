@@ -10,6 +10,8 @@ import TauCeti.Analysis.LaplaceTransform.GammaKernel
 import TauCeti.Analysis.LaplaceTransform.Window.Coefficients
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Window bounds for Laplace coefficients with an integrable weight

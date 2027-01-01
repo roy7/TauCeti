@@ -9,6 +9,9 @@ public import Mathlib.Analysis.Real.Sqrt
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Trace
 import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hasse bound

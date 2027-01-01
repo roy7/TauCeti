@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Polynomial.Basis
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.LinearMap
 
 /-!
 # Monomial gradings of free polynomial modules

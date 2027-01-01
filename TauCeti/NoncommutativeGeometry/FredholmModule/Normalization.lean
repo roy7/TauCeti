@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Contraction.Dilation
-public import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
+import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 public import TauCeti.Analysis.Normed.Operator.Compact.EssentialCommutant
 public import TauCeti.NoncommutativeGeometry.FredholmModule.IndexPairing
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
@@ -17,6 +17,11 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc
 import TauCeti.NoncommutativeGeometry.FredholmModule.Degenerate
 import TauCeti.NoncommutativeGeometry.FredholmModule.DirectSum
 import Mathlib.Tactic.NoncommRing
+import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.Calculus.DSlope.Basic
 
 /-!
 # Normalization of Fredholm modules

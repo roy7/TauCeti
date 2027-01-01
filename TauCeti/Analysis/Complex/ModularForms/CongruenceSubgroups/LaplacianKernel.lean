@@ -15,6 +15,11 @@ import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Invariant
 import TauCeti.Topology.Algebra.ConstMulAction.Support
+import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
+import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # The kernel of the hyperbolic Laplacian of `Γ \ ℍ`

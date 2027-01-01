@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Bubble.Tree
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Levels
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Bubble.Tree
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.LimitOrbit
 import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Geometry.Symplectic.Floer.Compactness.RemovableSingularity.Discrete
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Solutions of the left capping family converge to a broken configuration

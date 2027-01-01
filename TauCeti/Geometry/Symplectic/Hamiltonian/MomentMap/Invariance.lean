@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
 import TauCeti.Geometry.Lie.Exponential.Generation
 import TauCeti.Geometry.Lie.FundamentalVectorField.Flow
 import TauCeti.Geometry.Symplectic.Hamiltonian.CommutingFlow
+public import TauCeti.Geometry.Diffeomorphism.Action
+import TauCeti.Geometry.Lie.Interior
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Invariance under the identity component

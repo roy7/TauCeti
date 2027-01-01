@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Split
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-!
 # Complexes of semisimple modules split

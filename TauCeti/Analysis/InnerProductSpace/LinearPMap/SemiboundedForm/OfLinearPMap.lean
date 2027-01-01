@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphSpace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphSpace
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SemiboundedForm
-public import TauCeti.LinearAlgebra.LinearPMap.Shift
+import TauCeti.LinearAlgebra.LinearPMap.Shift
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
 
 /-!
 # The form of a partial linear map

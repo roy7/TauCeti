@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.SimpleRing.Basic
 public import Mathlib.Algebra.Central.Defs
 public import Mathlib.Algebra.QuadraticAlgebra.Discriminant
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 public import Mathlib.GroupTheory.Subgroup.Center
 public import TauCeti.RingTheory.Trace.Regular
 import Mathlib.Algebra.Ring.Regular
@@ -16,6 +16,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 import TauCeti.Algebra.Quaternion.QuadraticSubalgebra
 import TauCeti.RingTheory.Semisimple.Trace.Form
+public import Mathlib.Algebra.Quaternion
 
 /-!
 # Central simple quaternion symbol algebras

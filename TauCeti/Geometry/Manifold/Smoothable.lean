@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.PullbackGroupoid
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Smoothable spaces

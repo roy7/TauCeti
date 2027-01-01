@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Derivation
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 import TauCeti.RingTheory.GradedAlgebra.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Homogeneous
 
 /-!
 # The PBW symbol

@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Convex.Integral
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.Probability.IdentDistribIndep
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.Independence.DisjointBlocks
+import TauCeti.Probability.Independence.DisjointBlocks
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Constructions.Pi.SwapCoords

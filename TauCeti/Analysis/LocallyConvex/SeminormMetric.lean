@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.Basic
-public import TauCeti.Analysis.LocallyConvex.WithSeminorms
+import TauCeti.Analysis.LocallyConvex.WithSeminorms
 public import TauCeti.Analysis.Normed.Group.CompatibleNorm
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # The translation-invariant metric of a countable family of seminorms

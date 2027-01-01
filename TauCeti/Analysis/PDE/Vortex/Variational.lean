@@ -13,6 +13,7 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Taubes's variational functional for the prescribed-zero vortex equation

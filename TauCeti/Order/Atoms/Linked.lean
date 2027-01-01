@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Logic.Relation
 public import Mathlib.Order.Atoms
-public import TauCeti.Logic.Equiv.Sigma
-public import TauCeti.Order.Atoms.Pi
+import TauCeti.Logic.Equiv.Sigma
+import TauCeti.Order.Atoms.Pi
 
 /-!
 # Linked atoms and the factors of a product

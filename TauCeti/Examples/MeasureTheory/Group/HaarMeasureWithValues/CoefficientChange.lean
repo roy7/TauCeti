@@ -7,6 +7,7 @@ module
 
 import Mathlib.Data.ZMod.Basic
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CoefficientChange
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Examples: change of coefficients for Hecke algebras

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
 public import TauCeti.LowDimTopology.Heegaard.Knot.AlexanderFiltration
-public import TauCeti.LowDimTopology.Heegaard.Knot.BasepointSwap
+import TauCeti.LowDimTopology.Heegaard.Knot.BasepointSwap
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The complexes `A_s` and the maps `v_s` and `h_s` of the knot surgery mapping cone

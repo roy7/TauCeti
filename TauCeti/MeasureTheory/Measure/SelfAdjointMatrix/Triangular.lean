@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.LowerGram
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
 import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Triangular coordinates on the cone of positive definite matrices

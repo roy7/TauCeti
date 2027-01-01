@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Matrix.Stochastic
 import TauCeti.Probability.Kernel.Matrix.Spectral
 import TauCeti.Probability.MarkovChain.Primitive
 import TauCeti.Probability.MarkovChain.Recurrence
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The absolute spectral gap of a finite Markov chain

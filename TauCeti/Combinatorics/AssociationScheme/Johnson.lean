@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.AssociationScheme.Basic
+import TauCeti.Combinatorics.AssociationScheme.Basic
 public import TauCeti.Combinatorics.AssociationScheme.Cometric
 public import TauCeti.Combinatorics.AssociationScheme.Design
 public import Mathlib.Data.Set.PowersetCard
@@ -20,6 +20,8 @@ import TauCeti.Data.Finset.Card
 import TauCeti.Data.Finset.Equiv
 import TauCeti.Data.Set.PowersetCard
 import TauCeti.LinearAlgebra.Charpoly.Filtration
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 
 /-!
 # The Johnson association scheme

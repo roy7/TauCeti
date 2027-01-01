@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Polarization.Hyperbolic
+import TauCeti.RepresentationTheory.Spin.Polarization.Hyperbolic
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.KostantLattice
+public import Mathlib.LinearAlgebra.QuadraticForm.Dual
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The split type-`Dₙ` spinor module and its Kostant-stable lattice

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Diagonal
 public import TauCeti.RepresentationTheory.Tensor.Induction.Ring.Basic
+import TauCeti.GroupTheory.Index.Two
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Untwisting, naturality, and evaluations of the tensor-induced algebra multiplication

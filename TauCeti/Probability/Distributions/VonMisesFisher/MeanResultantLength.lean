@@ -12,6 +12,8 @@ import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Probability.Moments.Tilted
 import Mathlib.Topology.Order.IntermediateValue
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The mean resultant length of the von Mises–Fisher law

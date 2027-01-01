@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Basic
-public import TauCeti.Combinatorics.Quiver.Path.Power
+import TauCeti.Combinatorics.Quiver.Path.Power
+import Mathlib.Algebra.Group.Nat.Defs
 
 /-!
 # Paths of the walking adjunction

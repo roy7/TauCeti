@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation
 public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Basic
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Cancellation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cancellation for the ideal weight of a cyclotomic Galois character

@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Mass
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.SmallRankUnimodular
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.WeylGroup
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The genus of `E₈`

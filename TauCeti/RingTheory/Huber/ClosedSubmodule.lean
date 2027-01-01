@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.DenseSubmodule
-public import TauCeti.Topology.Algebra.Module.Noetherian
-public import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
+import TauCeti.RingTheory.Huber.DenseSubmodule
+import TauCeti.Topology.Algebra.Module.Noetherian
+import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
 public import Mathlib.Algebra.Exact.Basic
 import Mathlib.Algebra.Module.FinitePresentation
 import Mathlib.Topology.Baire.CompleteMetrizable
 import TauCeti.Topology.Algebra.Nonarchimedean.Pi
+import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+public import TauCeti.RingTheory.Huber.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Closed submodules and noetherianity over Tate rings

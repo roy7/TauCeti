@@ -8,6 +8,9 @@ module
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Differential
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integrality of the differential scalar of an endomorphism

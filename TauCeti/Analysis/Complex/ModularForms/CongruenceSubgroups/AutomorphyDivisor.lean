@@ -9,6 +9,12 @@ public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Genus
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The degree of the even-weight divisor of a modular curve

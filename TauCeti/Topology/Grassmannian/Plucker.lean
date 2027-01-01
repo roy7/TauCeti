@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Plucker
-public import TauCeti.Topology.Algebra.Plucker
+import TauCeti.LinearAlgebra.Projectivization.Plucker
+import TauCeti.Topology.Algebra.Plucker
 public import TauCeti.Topology.Algebra.Projectivization
 public import TauCeti.Topology.Grassmannian.Graph
 
@@ -14,6 +14,8 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.RowCol
 import TauCeti.Logic.Function.Update
+public import TauCeti.LinearAlgebra.ExteriorPower.Plucker
+public import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # The continuous Plücker map of a finite Grassmannian

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Restriction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Basic
 import TauCeti.GroupTheory.Index.NSmul
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `m`-Selmer group and the Shafarevich–Tate group of an elliptic curve

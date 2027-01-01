@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Topology.Circle.Arc
-public import TauCeti.Topology.Circle.Metric
-public import TauCeti.Topology.JordanCurve.Separation
+import TauCeti.Topology.Circle.Metric
+import TauCeti.Topology.JordanCurve.Separation
 import Mathlib.Topology.UniformSpace.HeineCantor
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Two nearby points cut a small arc off a Jordan curve

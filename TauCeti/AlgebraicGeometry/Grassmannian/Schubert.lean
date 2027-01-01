@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.RankLocus
-public import TauCeti.RingTheory.Grassmannian.Schubert.Field
+import TauCeti.RingTheory.Grassmannian.Schubert.Field
 
 import Mathlib.Algebra.MvPolynomial.Nilpotent
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
@@ -14,6 +14,8 @@ import Mathlib.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Grassmannian.Proper
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import TauCeti.RingTheory.Grassmannian.Schubert.Basic
+import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
 
 /-!
 # Schubert cells and Schubert rank subschemes of the Grassmannian

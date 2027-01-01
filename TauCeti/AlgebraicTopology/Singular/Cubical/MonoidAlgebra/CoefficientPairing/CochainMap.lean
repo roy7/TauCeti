@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CochainComplex
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CochainComplex
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing
 
 -- The terms of the coefficient complex are graded pieces only after unfolding its definition.
 import all TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+public import Mathlib.Algebra.Homology.Embedding.Extend
 
 /-!
 # The coefficient pairing as a cochain map

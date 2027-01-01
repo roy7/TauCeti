@@ -14,7 +14,7 @@ public import Mathlib.RingTheory.TensorProduct.Quotient
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.Length
 import TauCeti.RingTheory.Length
-public import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Artinian.Finite
 
 /-!

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Basic
 public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 import TauCeti.CategoryTheory.Monoidal.Functor
+public import Mathlib.Algebra.Category.ModuleCat.Presheaf.PushforwardZeroMonoidal
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Restriction
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
+public import Mathlib.Algebra.Category.Grp.FilteredColimits
 
 /-!
 # Restriction as a symmetric monoidal functor

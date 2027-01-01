@@ -15,6 +15,7 @@ import TauCeti.Geometry.Lie.Iwasawa.Logarithm
 import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Model
 import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Matrix
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential subgroups normalized by `𝔞`

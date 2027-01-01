@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Regular.RegularSequence
 public import TauCeti.Algebra.Module.PseudoCoherent.FiniteProjectiveDimension
 import Mathlib.RingTheory.Regular.Category
 import TauCeti.RingTheory.QuotSMulTop
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Quotients by weakly regular sequences have finite projective dimension

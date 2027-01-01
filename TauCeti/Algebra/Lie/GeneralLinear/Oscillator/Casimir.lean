@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Twist
+import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Twist
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.DualPair
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Basic
 
 /-!
 # The Casimir operators of the dual pair `(U(p, q), U(r, s))` on its Fock module

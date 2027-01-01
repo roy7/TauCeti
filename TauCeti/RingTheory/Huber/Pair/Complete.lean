@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.IsUniformGroup.Basic
-public import TauCeti.RingTheory.Huber.Pair.Uniform
+import TauCeti.RingTheory.Huber.Pair.Uniform
 import TauCeti.RingTheory.AdicCompletion.Principal
+public import TauCeti.RingTheory.Huber.Pair
+public import TauCeti.RingTheory.Huber.Uniform
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Completeness of rings of integral elements

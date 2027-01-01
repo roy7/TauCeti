@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Discrepancy.ArithmeticProgression
+import TauCeti.Combinatorics.Discrepancy.ArithmeticProgression
 
 /-!
 # The arithmetic progressions in a small interval

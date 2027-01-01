@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
-public import TauCeti.Analysis.OrthogonalPolynomials.JFraction
+import TauCeti.Analysis.OrthogonalPolynomials.JFraction
 import TauCeti.Analysis.Matrix.Resolvent.Basic
 import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
+public import TauCeti.Analysis.OrthogonalPolynomials.MonicRecurrence
+public import TauCeti.Algebra.ContinuedFractions.JFraction
 
 /-!
 # The J-fraction of the spectral measure of a Hermitian matrix

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The cohomological dimension of a Demushkin group

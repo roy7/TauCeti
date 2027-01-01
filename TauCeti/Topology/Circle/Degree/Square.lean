@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
-public import TauCeti.Topology.Circle.Degree
+import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.FreeLoop
-public import TauCeti.Topology.Circle.Normalize
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Circle.Normalize
+import TauCeti.Topology.Homotopy.Cube.Basic
 public import TauCeti.Topology.Homotopy.Cube.Radius
 
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg

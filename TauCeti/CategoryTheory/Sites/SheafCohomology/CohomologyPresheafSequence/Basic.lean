@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
 import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The long exact sequence of cohomology presheaves

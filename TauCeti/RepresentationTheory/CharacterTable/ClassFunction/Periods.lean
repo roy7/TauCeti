@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
 public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Periods of class functions

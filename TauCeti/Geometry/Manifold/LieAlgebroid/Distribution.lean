@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Subalgebroid
-public import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
+import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
 import TauCeti.Geometry.Manifold.Distribution.Levi.Sections
 
 /-!

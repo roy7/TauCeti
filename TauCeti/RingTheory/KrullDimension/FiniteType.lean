@@ -12,14 +12,17 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
 public import Mathlib.RingTheory.Localization.InvSubmonoid
 public import Mathlib.RingTheory.NoetherNormalization
 public import Mathlib.RingTheory.Polynomial.RationalRoot
-public import TauCeti.RingTheory.KrullDimension.Integral
-public import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.KrullDimension.Quotient
 import Mathlib.FieldTheory.FinTrdeg
 import Mathlib.RingTheory.Ideal.UFD
 import Mathlib.RingTheory.KrullDimension.Regular
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.RingTheory.Ideal.Height
 import TauCeti.RingTheory.KrullDimension.Basic
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+public import TauCeti.Topology.KrullDimension.Local
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Krull dimension of finitely generated algebras over a field

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Dynamics.Flow.Translation
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
 
 /-!

@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Enumeration.Relative.Code
-public import TauCeti.Computability.Hierarchy.Basic
+import TauCeti.Computability.Hierarchy.Basic
 public import TauCeti.Computability.Inseparable
 public import TauCeti.SecondOrderArithmetic.OmegaModels.DNC
-public import TauCeti.SetTheory.Descriptive.WellFoundedTree
+import TauCeti.SetTheory.Descriptive.WellFoundedTree
 import Mathlib.Computability.Primrec.List
 import Mathlib.Data.Set.Finite.List
 import TauCeti.Computability.Hierarchy.Closure
 import TauCeti.Computability.Hierarchy.One
 import TauCeti.Computability.Partrec.FiniteSet
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Separating binary trees and the relativized Kleene tree

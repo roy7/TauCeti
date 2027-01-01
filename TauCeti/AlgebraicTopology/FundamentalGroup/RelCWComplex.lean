@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
 import TauCeti.Topology.CWComplex.Classical.Zero
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Attaching cells of dimension other than one creates no loops

@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Bordered.Arced
 public import TauCeti.LowDimTopology.Bordered.Domain
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Domains and admissibility of arced bordered Heegaard diagrams

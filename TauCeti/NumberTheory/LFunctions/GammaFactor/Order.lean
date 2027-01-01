@@ -6,9 +6,11 @@ Authors: OpenAI Codex
 module
 
 public import TauCeti.NumberTheory.LFunctions.GammaFactor.Basic
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Order
-public import TauCeti.Analysis.Meromorphic.Multiset
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.Analysis.Meromorphic.Multiset
 public import Mathlib.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+public import Mathlib.Analysis.Meromorphic.NormalForm
 
 /-!
 # Orders and divisors of shifted archimedean factors

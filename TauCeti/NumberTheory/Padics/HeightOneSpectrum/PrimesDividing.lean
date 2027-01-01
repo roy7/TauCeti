@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.RingTheory.DedekindDomain.Basic
-import TauCeti.RingTheory.DedekindDomain.Ideal.Squarefree
+public import TauCeti.RingTheory.DedekindDomain.Ideal.Squarefree
+import Mathlib.RingTheory.DedekindDomain.Factorization
 
 /-!
 # Prime divisors of a natural number

@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.Congr
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
 public import TauCeti.AlgebraicGeometry.Grassmannian.UniversalQuotient
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
+import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Pushforward.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Quasicoherent
 

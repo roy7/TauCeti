@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.Fredholm
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.Fredholm
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.IntegralInner
 import TauCeti.Analysis.Fredholm.Compatibility
 import TauCeti.Analysis.Normed.Operator.ClosedRange
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Transpose
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.SquareChartPartition
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.IntegralInner
 import TauCeti.LinearAlgebra.Projection
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.Basic
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel projection of an elliptic operator on the `H^{s,p}` scale

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Enumeration
+import TauCeti.GroupTheory.Coset.Enumeration
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Mathieu.Eleven
 import TauCeti.Algebra.Group.Subgroup.Finite
 

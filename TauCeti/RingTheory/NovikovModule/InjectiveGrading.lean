@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovModule.Grading
-public import TauCeti.Algebra.Torsor.Sigma
+import TauCeti.Algebra.Torsor.Sigma
 
 /-!
 # Completed combinations with an injective grading shift

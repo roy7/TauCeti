@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PreservesBracket
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PreservesBracket
 import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Bracket
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Diagonal points of the short-root F₄ carrier

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
-public import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.ExtChartAt

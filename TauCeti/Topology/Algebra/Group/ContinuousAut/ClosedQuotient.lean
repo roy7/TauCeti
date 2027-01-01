@@ -8,6 +8,10 @@ module
 public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ConjClasses
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous automorphisms of characteristic quotients

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Dobrushin
+import TauCeti.Probability.MarkovChain.Dobrushin
 public import TauCeti.Probability.MarkovRandomField.GibbsSampler
 import TauCeti.Probability.Kernel.Composition.Power
+public import TauCeti.Probability.MarkovChain.Mixing
 
 /-!
 # Uniform convergence of the finite Gibbs sampler

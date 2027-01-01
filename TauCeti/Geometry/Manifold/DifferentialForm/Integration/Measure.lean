@@ -6,16 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
-public import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
-public import TauCeti.MeasureTheory.Measure.Glue
-public import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
+import TauCeti.MeasureTheory.Measure.Glue
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
 public import TauCeti.Geometry.Manifold.Measure
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 import TauCeti.MeasureTheory.Integral.Bochner.Alternating
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Chart
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Geometry.Manifold.ExtChartAt
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The measure of a top form

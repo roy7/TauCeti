@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Orthogonality
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Orthogonality
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.PositiveIntegral
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Transport
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.Algebra.HopfAlgebra.Integral.Sweedler
+public import TauCeti.Algebra.HopfAlgebra.Integral.Haar
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Subcomodule
+public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
+public import TauCeti.Algebra.Coalgebra.Star
+import TauCeti.Algebra.Coalgebra.Comodule.Schur
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Decomposition
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
 
 /-!
 # Compact-type Hopf star algebras

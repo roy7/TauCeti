@@ -5,9 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.ClosedImmersion
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Limits.ClosedImmersion
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Separated families at a finite stage

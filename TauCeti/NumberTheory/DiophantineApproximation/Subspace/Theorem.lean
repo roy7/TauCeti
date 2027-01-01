@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Extension
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Extension
 
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Parametric
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Reduction
 import TauCeti.NumberTheory.NumberField.PlacesOver.Extension
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.ApproxProd
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The Subspace Theorem

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.JointEigenspace
-public import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
+import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Cons
 
 /-!

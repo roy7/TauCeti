@@ -18,6 +18,8 @@ import TauCeti.Analysis.Matrix.SampleCovariance.Eigenvalues
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Non-backtracking bounds for the spectrum of a sample covariance matrix

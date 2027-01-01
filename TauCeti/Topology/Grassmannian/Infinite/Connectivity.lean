@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Grassmannian.Infinite.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Colimit
+import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Colimit
+import TauCeti.Topology.Grassmannian.Plucker
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Connectivity of the finite stages of an infinite Grassmannian

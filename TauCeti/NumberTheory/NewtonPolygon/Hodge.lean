@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Order
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.Analysis.Convex.Sequence.Order
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 public import TauCeti.LinearAlgebra.Matrix.Minor
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.RingTheory.Valuation.AddValuation
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Hodge lower bounds for Newton polygons and the Fredholm convention

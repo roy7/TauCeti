@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Orientation.Basic
 public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Walks following a multigraph orientation

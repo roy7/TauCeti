@@ -13,6 +13,8 @@ import TauCeti.Analysis.PDE.HeatKernel.Bounds
 import TauCeti.Analysis.PDE.HeatKernel.OffDiagonal
 import TauCeti.Analysis.PDE.HeatKernel.Smoothing
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A Carleson estimate for the heat flow of a bounded function

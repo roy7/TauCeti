@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.ComparisonFamily
 public import TauCeti.Geometry.Symplectic.Cayley.Smooth
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.UnitInterval
 
 /-!

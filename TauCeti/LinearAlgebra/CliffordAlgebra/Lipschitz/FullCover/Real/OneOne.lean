@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Even
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OneOne
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 
 /-!
 # The volume element of `Cliff(1, 1)` in the full Clifford cover

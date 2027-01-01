@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.SplitFormClass
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.SplitFormClass
 public import TauCeti.Geometry.Symplectic.Manifold.TransverseRulings
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Recognizing `S² × S²` from two transverse rulings by pseudoholomorphic spheres

@@ -5,7 +5,7 @@ Authors: the Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
+import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
 public import TauCeti.Data.Matrix.Sinkhorn.Basic
 
 /-!

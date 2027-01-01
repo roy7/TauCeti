@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Airy.Scorer.Basic
-public import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.MeasureTheory.Integral.Exp.PowerDecay
 
 /-!

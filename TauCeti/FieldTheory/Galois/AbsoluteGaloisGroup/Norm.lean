@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.Norm.Transitivity
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
-public import TauCeti.FieldTheory.Normal.Embeddings
+import TauCeti.FieldTheory.Normal.Embeddings
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 
 /-!

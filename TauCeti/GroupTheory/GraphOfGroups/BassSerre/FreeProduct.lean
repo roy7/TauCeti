@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.BassSerre.Tree
-public import TauCeti.GroupTheory.GraphOfGroups.FreeProduct
-public import TauCeti.GroupTheory.GTree.Restrict
+import TauCeti.GroupTheory.GraphOfGroups.BassSerre.Tree
+import TauCeti.GroupTheory.GraphOfGroups.FreeProduct
+import TauCeti.GroupTheory.GTree.Restrict
 import TauCeti.GroupTheory.Coprod.Basic
+public import TauCeti.GroupTheory.GTree.Basic
+public import TauCeti.Combinatorics.Graph.Serre.StarRose
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+public import Mathlib.GroupTheory.CoprodI
+public import Mathlib.GroupTheory.Coprod.Basic
 
 /-!
 # The Bass–Serre tree of a free product

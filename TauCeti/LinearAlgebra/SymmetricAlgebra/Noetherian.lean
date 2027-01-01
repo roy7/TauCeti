@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.Noetherian.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The symmetric algebra of a finite module over a Noetherian ring is Noetherian

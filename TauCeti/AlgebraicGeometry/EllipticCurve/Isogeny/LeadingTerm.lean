@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Wronskian
-public import TauCeti.RingTheory.Valuation.Root.Monic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Wronskian
+import TauCeti.RingTheory.Valuation.Root.Monic
 
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.RingTheory.Polynomial.Wronskian
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.XRatFunc
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The leading term of the `x`-coordinate of an isogeny

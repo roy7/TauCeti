@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.RelationModule.Basic
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ClassModule
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ClassModule
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Extension
 
 /-!

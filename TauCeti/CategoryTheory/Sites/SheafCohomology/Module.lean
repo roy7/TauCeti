@@ -15,6 +15,7 @@ public import TauCeti.Algebra.Homology.Ext.Relative
 import TauCeti.CategoryTheory.Sites.FreeYoneda
 import TauCeti.CategoryTheory.Sites.Linear
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Free sheaves of modules on objects of a site and relative `Ext`

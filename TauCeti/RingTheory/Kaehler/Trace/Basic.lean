@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Basis
-public import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.Matrix.ToLin
 public import TauCeti.Algebra.Module.LinearMap.Precomp
 public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.RingTheory.Kaehler.Basic

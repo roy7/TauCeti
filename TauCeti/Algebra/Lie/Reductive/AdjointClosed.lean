@@ -12,6 +12,7 @@ import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The reductivity criterion for forms closed under adjoints

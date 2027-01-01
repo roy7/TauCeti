@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Breaking
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Breaking
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.Separation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The chains of levels breaking off along the ends of the associativity family

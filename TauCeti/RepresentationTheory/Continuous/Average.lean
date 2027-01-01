@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.RepresentationTheory.Continuous.Basic
 
 /-!
 # Equivariance of averages along a continuous representation

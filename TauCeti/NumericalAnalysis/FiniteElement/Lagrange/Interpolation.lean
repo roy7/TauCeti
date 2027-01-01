@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.BrambleHilbert
-public import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
-public import TauCeti.Analysis.Sobolev.Wkp.Polynomial
-public import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
+import TauCeti.Analysis.Sobolev.Wkp.BrambleHilbert
+import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
+import TauCeti.Analysis.Sobolev.Wkp.Polynomial
+import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lagrange interpolation error on shape-regular cells

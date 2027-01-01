@@ -10,13 +10,15 @@ public import Mathlib.FieldTheory.TranscendentalSeparable
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.EssentialFiniteness
 public import Mathlib.Topology.KrullDimension
-public import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
-public import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.Normal.SeparablyGenerated
 import TauCeti.RingTheory.TensorProduct.IsDomain
 import TauCeti.RingTheory.TensorProduct.Reduced
+public import Mathlib.AlgebraicGeometry.Properties
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Normal schemes

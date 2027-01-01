@@ -23,6 +23,19 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.WeaklyExact
 import TauCeti.Geometry.Symplectic.Floer.Tameness
 import TauCeti.Topology.ContinuousMap.CompactConvergence.Sequential
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Level
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Moduli spaces of Floer pairs of pants in a closed weakly exact manifold

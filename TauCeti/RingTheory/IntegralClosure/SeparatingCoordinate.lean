@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.GenericFiber
-public import TauCeti.RingTheory.IntegralClosure.QuasiFinite
-public import TauCeti.RingTheory.Kaehler.SeparatingLift
+import TauCeti.RingTheory.Etale.GenericFiber
+import TauCeti.RingTheory.IntegralClosure.QuasiFinite
+import TauCeti.RingTheory.Kaehler.SeparatingLift
 
 import Mathlib.RingTheory.LocalProperties.Reduced
 import TauCeti.RingTheory.Ideal.MinimalPrime.Polynomial
 import TauCeti.RingTheory.Localization.Finiteness
 import TauCeti.RingTheory.Localization.Integral
 import TauCeti.RingTheory.Unramified.LocalRing
+public import Mathlib.RingTheory.Kaehler.Basic
+public import Mathlib.RingTheory.QuasiFinite.Basic
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Finite normalization in a generic fibre smooth of dimension one

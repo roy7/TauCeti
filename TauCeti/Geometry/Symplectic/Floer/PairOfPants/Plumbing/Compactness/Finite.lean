@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Clamp
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finitely many bubbling points on the pieces of plumbed four-punctured spheres

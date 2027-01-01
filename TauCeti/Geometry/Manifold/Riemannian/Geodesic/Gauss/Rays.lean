@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.ModelSpace
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
+import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Straight geodesics for metrics satisfying the radial Gauss identity

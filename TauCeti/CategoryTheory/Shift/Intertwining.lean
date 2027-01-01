@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Shift.Sequence
+import TauCeti.CategoryTheory.Shift.Sequence
+public import TauCeti.CategoryTheory.Shift.Autoequivalence
+public import Mathlib.CategoryTheory.Shift.Adjunction
 
 /-!
 # Functors intertwining autoequivalences

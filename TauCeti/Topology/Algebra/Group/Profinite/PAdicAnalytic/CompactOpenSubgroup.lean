@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.PAdicAnalytic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactOpenSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactOpenSubgroup
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Uniform power-subgroup levels below a compact `p`-adic analytic level

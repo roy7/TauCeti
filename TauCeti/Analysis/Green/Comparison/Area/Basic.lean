@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.Analysis.InnerProductSpace.Orientation
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The canonical planar area coefficient

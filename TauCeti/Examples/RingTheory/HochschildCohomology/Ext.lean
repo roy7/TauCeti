@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.RingTheory.HochschildCohomology.Ext
+import TauCeti.RingTheory.HochschildCohomology.Ext
 
 /-!
 # Examples: Hochschild cohomology as Ext over the enveloping algebra

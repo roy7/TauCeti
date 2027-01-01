@@ -11,6 +11,7 @@ public import TauCeti.Topology.Algebra.Group.Connected
 -- Proof-only: continuity of a parametric integral under a uniform bound.
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Dynamics.Ergodic.Action.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The group elements preserving a measure

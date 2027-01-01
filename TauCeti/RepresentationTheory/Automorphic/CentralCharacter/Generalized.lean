@@ -11,6 +11,7 @@ import TauCeti.Algebra.Algebra.Pi
 import TauCeti.LinearAlgebra.Eigenspace.AlgHom
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointGenEigenspace
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Functions on a group with a generalized central character

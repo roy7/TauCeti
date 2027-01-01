@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.Filtration
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Skeleton
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
 
 /-!
 # The skeletal filtrations of the fibration comparison of a Brown model

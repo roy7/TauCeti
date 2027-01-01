@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.LocalProperty
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.Stopping
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
+public import Mathlib.Probability.Process.LocalProperty
 
 /-!
 # Nonnegative local martingales

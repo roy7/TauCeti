@@ -9,13 +9,15 @@ public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Analysis.Convex.Intrinsic
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic
-public import TauCeti.Analysis.Convex.StdSimplex
+import TauCeti.Analysis.Convex.StdSimplex
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.Triangle
 import TauCeti.Analysis.Normed.Affine.AddTorsor.Bases
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
 import TauCeti.Topology.Algebra.Affine.Segment
+public import TauCeti.Analysis.Convex.StdSimplex.Boundary
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Open simplices

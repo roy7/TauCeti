@@ -10,21 +10,28 @@ public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.MeasureTheory.Integral.Pi
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
-public import TauCeti.Probability.Distributions.Gaussian.Product
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
+import TauCeti.Probability.Distributions.Gaussian.Product
 public import TauCeti.Probability.Distributions.MatrixNormal.Basic
 public import TauCeti.Probability.Distributions.Wishart.Inverse.Basic
-public import TauCeti.Probability.Distributions.Wishart.Moments
-public import TauCeti.Probability.Independence.Matrix
+import TauCeti.Probability.Distributions.Wishart.Moments
+import TauCeti.Probability.Independence.Matrix
 
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.MixedMoments
 import TauCeti.Probability.Distributions.Wishart.Agreement
 import TauCeti.Probability.Distributions.Wishart.Inverse.Moments
+public import TauCeti.Probability.Distributions.Wishart.Basic
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ginibre matrices and Gaussian Gram matrices

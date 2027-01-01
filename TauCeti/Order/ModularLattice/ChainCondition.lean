@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.ModularLattice
 public import Mathlib.Order.WellFounded
-public import TauCeti.Order.GaloisConnection.Interval
+import TauCeti.Order.GaloisConnection.Interval
 
 import Mathlib.Algebra.Order.Interval.Finset.SuccPred
 import Mathlib.Data.Finset.Lattice.Fold

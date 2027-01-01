@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
-public import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
 import TauCeti.Algebra.Module.NatInt
 import TauCeti.RepresentationTheory.PermutationForm.ScalarExtension
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dual of a Specht module and the transposed shape

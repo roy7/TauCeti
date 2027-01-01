@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
 public import TauCeti.FieldTheory.GaloisGroups.Orbits
-public import TauCeti.GroupTheory.Perm.EqualPartMerging
+import TauCeti.GroupTheory.Perm.EqualPartMerging
 public import TauCeti.GroupTheory.Perm.Partition
 public import TauCeti.RingTheory.UniqueFactorizationDomain.MaxFactorMultiplicity
+public import TauCeti.Data.Multiset.EqualPartMerging
+public import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Factor degrees over a finite field are Frobenius orbit sizes

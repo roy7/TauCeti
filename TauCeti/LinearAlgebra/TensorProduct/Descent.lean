@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.LinearAlgebra.TensorProduct.Intersection
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Intersection
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Pulling back tensor products of subspaces

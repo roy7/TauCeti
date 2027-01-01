@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
-public import TauCeti.Topology.Algebra.Module.Equiv.SMul
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle.MaslovIndex
 public import TauCeti.Topology.VectorBundle.FiniteRank.LocalFrames
 import TauCeti.Analysis.Complex.FixedLine
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The half-twisted bundle pairs over the closed disc

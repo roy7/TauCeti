@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Option.Iterate
-public import TauCeti.LinearAlgebra.Basis.Subquotient
+import TauCeti.LinearAlgebra.Basis.Subquotient
+public import TauCeti.LinearAlgebra.Quotient.Subquotient
+public import Mathlib.LinearAlgebra.Basis.Defs
 
 /-!
 # The quotients of the filtration by string length

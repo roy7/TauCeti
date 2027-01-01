@@ -15,6 +15,17 @@ import Mathlib.NumberTheory.NumberField.Cyclotomic.Embeddings
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.NumberTheory.ClassFieldTheory.Global.DetectingPoints
 import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.Cyclotomic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalPowers
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.FieldTheory.KrullTopology
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Few elements detect the cocycles unramified outside `ℓ`

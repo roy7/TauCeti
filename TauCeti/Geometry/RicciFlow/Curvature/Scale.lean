@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Spectrum
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Spectrum
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 
 /-!
 # The curvature scale of a Riemannian metric

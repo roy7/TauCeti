@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.DimensionFour
+import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.DimensionFour
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+public import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.Basic
+public import TauCeti.Analysis.PDE.YangMills.InvariantForm
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The integrated Bogomol'nyi identities

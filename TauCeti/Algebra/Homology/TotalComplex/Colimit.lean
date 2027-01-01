@@ -12,6 +12,7 @@ import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 import TauCeti.Algebra.Homology.ShortComplex.Colimit
 import TauCeti.Algebra.Homology.TotalComplex.Basic
 import TauCeti.Algebra.Homology.TotalComplex.MappingCone
+import Mathlib.Data.Int.Interval
 
 /-!
 # Colimits of double complexes and the half-plane acyclic assembly and comparison lemmas

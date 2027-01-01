@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 public import TauCeti.Data.List.Shuffle
-public import TauCeti.Topology.Order.ProjIcc
+import TauCeti.Topology.Order.ProjIcc
 
 /-!
 # Iterated integrals on an interval and the shuffle product

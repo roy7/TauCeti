@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CoordinateRealification
-public import TauCeti.Topology.VectorBundle.FiniteRank.Biproduct
+import TauCeti.Topology.VectorBundle.FiniteRank.Biproduct
 public import TauCeti.Topology.VectorBundle.FiniteRank.CoordinateFunctor
 
 /-!

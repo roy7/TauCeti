@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
+import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
+import TauCeti.Analysis.Matrix.Contraction
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Calderón–Zygmund estimate in `W^{2,p}(ℝⁿ)` for coefficients of small oscillation

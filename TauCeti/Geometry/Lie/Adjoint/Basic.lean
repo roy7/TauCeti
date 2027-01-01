@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.Abelian
 public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Algebra.Lie.Hom
-public import TauCeti.Geometry.Lie.Basic
+import TauCeti.Geometry.Lie.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Conjugation
 public import TauCeti.Geometry.Lie.RightInvariantVectorField
 public import TauCeti.Geometry.Lie.Tangent.Differential

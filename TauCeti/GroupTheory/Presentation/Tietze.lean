@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Basic
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.PresentedGroup
+public import Mathlib.GroupTheory.PresentedGroup
 
 /-!
 # Changing generators of a group presentation

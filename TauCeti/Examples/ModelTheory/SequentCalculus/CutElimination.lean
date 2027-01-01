@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SequentCalculus.CutElimination
+import TauCeti.ModelTheory.SequentCalculus.CutElimination
+public import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.Term.Substitution
 
 /-!
 # Examples: cut elimination for the sequent calculus `LK`

@@ -9,6 +9,9 @@ public import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
 public import TauCeti.Probability.GraphicalModel.MarkovLaw
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.Probability.Distributions.Gaussian.Conditional.Precision
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+import TauCeti.Probability.Independence.Conditional
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Markov properties of a Gaussian law

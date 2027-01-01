@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
 public import TauCeti.Topology.VectorBundle.Associated.Equiv
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
+public import TauCeti.Topology.FiberBundle.Associated.Section
 
 /-!
 # The gauge group acting on an associated vector bundle

@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.Taylor.Monomial
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.Support
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+import TauCeti.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # Averaged Taylor polynomials of `1`, `x`, `x²` on `(-1, 1)`

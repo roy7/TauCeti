@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Squarefree
+import TauCeti.Algebra.Squarefree
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Basic
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Even
 public import Mathlib.Data.Rat.Lemmas

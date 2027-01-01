@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BrauerGroup.Index
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
 import Mathlib.Algebra.Field.Shrink
 import TauCeti.Algebra.BrauerGroup.Division
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Period
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Splitting
 import TauCeti.NumberTheory.NumberField.LocalGlobal.FullLocalDegree
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+import TauCeti.Algebra.BrauerGroup.ULift
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Period equals index over a number field

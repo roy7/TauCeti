@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.IntegralLattice.Genus
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Class
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Class
 public import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Classes
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Class sets and class numbers of integral lattices

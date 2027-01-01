@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.FiniteBoundary
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Ray
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Ray
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
 -- Infinity.Ray imports this privately; the interval covering lemmas are needed below.
 import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite boundary chains with logarithmic Schwarz--Christoffel ends

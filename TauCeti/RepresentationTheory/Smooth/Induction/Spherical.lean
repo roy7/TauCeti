@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced.Spherical
+import TauCeti.RepresentationTheory.Coinduced.Spherical
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Action
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Smooth spherical vectors and Hecke eigenvalues on smooth induced representations

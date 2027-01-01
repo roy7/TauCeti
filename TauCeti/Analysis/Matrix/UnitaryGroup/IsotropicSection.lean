@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.ContDiff
+import TauCeti.Analysis.Matrix.ContDiff
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
 import TauCeti.Algebra.Star.Pi
 import TauCeti.Analysis.Calculus.ContDiff.Star
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.Topology.Algebra.Star.RealModule
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.Matrix.Normed
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Smooth local sections of the isotropic orbit

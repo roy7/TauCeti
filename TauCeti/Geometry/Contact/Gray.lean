@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Contactomorphism
-public import TauCeti.Geometry.Contact.Family
+import TauCeti.Geometry.Contact.Family
 public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+import TauCeti.Geometry.Manifold.Flow.TimeDependent
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+public import TauCeti.Geometry.Contact.Moser
+import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gray stability for families of contact forms

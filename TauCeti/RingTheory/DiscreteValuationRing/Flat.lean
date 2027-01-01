@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Valuation.Extension
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Flat extensions of discrete valuation rings

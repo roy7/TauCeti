@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
-public import TauCeti.RepresentationTheory.Pi.External
+import TauCeti.RepresentationTheory.Pi.External
 public import TauCeti.Topology.Homeomorph.Action
 public import TauCeti.Topology.ImplicitAtlas.Basic
 

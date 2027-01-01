@@ -7,10 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
-public import TauCeti.Algebra.Category.ModuleCat.LeftPerfect
+import TauCeti.Algebra.Category.ModuleCat.LeftPerfect
 import TauCeti.Algebra.Homology.Ext.Presentation
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.ProjectiveCover
+public import TauCeti.RingTheory.Jacobson.LeftPerfect
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import TauCeti.CategoryTheory.Abelian.Projective.Cover
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Detecting projective dimension by a single degree of Ext

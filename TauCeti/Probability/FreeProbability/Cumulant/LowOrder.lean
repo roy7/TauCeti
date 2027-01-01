@@ -9,6 +9,7 @@ public import TauCeti.Probability.FreeProbability.Cumulant.Series
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Combinatorics.Enumerative.Catalan.Basic
 import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Probability.FreeProbability.Cumulant.Product
 
 /-!
 # Free cumulants of order three and four

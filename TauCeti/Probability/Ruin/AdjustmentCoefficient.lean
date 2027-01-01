@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Convex
+import TauCeti.Probability.Moments.Convex
 import Mathlib.Analysis.Convex.Slope
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # The adjustment coefficient

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Loop
-public import TauCeti.Algebra.Lie.Killing.InvariantForm
+import TauCeti.Algebra.Lie.Killing.InvariantForm
 -- Non-public: these appear only inside proofs, never in the type of an exported declaration.
 import TauCeti.Algebra.Lie.BaseChange.Perfect
 import TauCeti.Algebra.Lie.Cochain
@@ -14,6 +14,7 @@ import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.Perfect
 import TauCeti.Algebra.Lie.Whitehead
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # Two-cocycles on loop algebras and their cohomology classes

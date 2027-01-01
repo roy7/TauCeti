@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CharacterExtension
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CharacterExtension
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.OpenSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.ThreeTerm
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.OpenSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.ThreeTerm
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Finite
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+public import TauCeti.Algebra.GroupAction.Trivial
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Recognising Demushkin groups by the cohomology of their open subgroups

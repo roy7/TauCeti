@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Extension
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Extension
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 import TauCeti.Analysis.Fourier.Multiplier.Homogeneous
 import TauCeti.Analysis.Fourier.Multiplier.LinearChangeOfVariables
 import TauCeti.Analysis.Fourier.Torus.TrigonometricSeries
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+import TauCeti.Analysis.Fourier.Multiplier.Periodic
+public import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Equality of line and circle Hilbert bounds

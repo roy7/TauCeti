@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Density.ApproximateContinuity
+import TauCeti.MeasureTheory.Measure.OpenPos
 
 /-!
 # The density topology

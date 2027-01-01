@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
+import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 import TauCeti.LinearAlgebra.RootSystem.Base.CorootBasis
 import TauCeti.LinearAlgebra.RootSystem.Flip
+public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 
 /-!
 # Half-integral points of a root system

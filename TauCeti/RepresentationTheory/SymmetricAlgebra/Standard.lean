@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Transvection.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
-public import TauCeti.RepresentationTheory.Augmentation.Projection
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import TauCeti.RepresentationTheory.Augmentation.Projection
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Permutation
 import TauCeti.Data.Fintype.Fin
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Invariants of the reflection representation of the symmetric group

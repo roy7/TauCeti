@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Restricting an endomorphism to the elementary subgroup

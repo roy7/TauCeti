@@ -14,6 +14,7 @@ public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Basic
 public import TauCeti.LinearAlgebra.Matrix.PathWeight
+import TauCeti.Algebra.Order.Group.Finset
 
 /-!
 # Max-plus matrix powers are heaviest walks

@@ -11,6 +11,7 @@ public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.WeakStability
 public import TauCeti.CategoryTheory.Triangulated.TStructure.SemistableSlicing
 import TauCeti.CategoryTheory.Triangulated.Slicing.SubobjectPhases
 import TauCeti.Data.Int.Interval
+import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 
 /-!
 # Weak pre-stability conditions and hearts

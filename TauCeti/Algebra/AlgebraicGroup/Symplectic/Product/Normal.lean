@@ -6,13 +6,17 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Product.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Center
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Product
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Center
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Product
 import TauCeti.Algebra.AlgebraicGroup.Center.GeometricPoints
 import TauCeti.Algebra.AlgebraicGroup.Smooth.Product
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed normal subgroups of finite symplectic products

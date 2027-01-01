@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.Probability.Distributions.Binomial
-public import TauCeti.MeasureTheory.Measure.NatCast
+import TauCeti.MeasureTheory.Measure.NatCast
 
 /-!
 # Complementing binomial counts

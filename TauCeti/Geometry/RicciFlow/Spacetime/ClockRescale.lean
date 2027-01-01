@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.RicciFlow.Spacetime.Map
 import Mathlib.Basic.Real.Pointwise
 import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Parabolic rescaling of spacetime clocks

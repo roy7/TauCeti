@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Transitivity
 public import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.Topology.Algebra.Group.Basic
@@ -13,6 +13,11 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Pullbac
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import Mathlib.Data.EReal.Inv
+public import Mathlib.GroupTheory.Complement
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Relative trace between coinduced modules

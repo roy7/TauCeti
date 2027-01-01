@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Hom
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral continuation map on Morse cochains

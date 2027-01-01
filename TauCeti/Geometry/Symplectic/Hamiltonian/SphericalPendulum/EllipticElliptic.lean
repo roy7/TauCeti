@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Darboux.Basis
+import TauCeti.Geometry.Symplectic.Darboux.Basis
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Elliptic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.FocusFocus
 import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.Calculus.Morse.NormSq
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Nondegenerate
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The stable equilibrium of the spherical pendulum is an elliptic–elliptic point

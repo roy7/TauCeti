@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.MatrixTree
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.MatrixTree
 import TauCeti.LinearAlgebra.Matrix.Determinant.RankOne
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+public import Mathlib.Combinatorics.SimpleGraph.LapMatrix
 
 /-!
 # Rooted forests of the complete graph

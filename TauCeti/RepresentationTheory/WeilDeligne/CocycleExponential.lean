@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.Exponential
 public import TauCeti.RepresentationTheory.WeilDeligne.Crossed
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil–Deligne parameters and crossed cocycles with exponential monodromy

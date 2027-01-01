@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Analysis.ODE.InwardSemiflow.Existence
+import TauCeti.Analysis.ODE.InwardSemiflow.Existence
 import Mathlib.Analysis.Calculus.TangentCone.Prod
 import TauCeti.Analysis.Calculus.ContDiff.FDeriv.Within
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.ODE.DysonSeries
 import TauCeti.Analysis.ODE.Gronwall.Integrable
+import TauCeti.Analysis.ODE.InwardSemiflow.Basic
+public import TauCeti.Analysis.ODE.ForwardSemiflow.Basic
+public import TauCeti.Analysis.Convex.Cone.StrictInward
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smoothness of inward forward semiflows

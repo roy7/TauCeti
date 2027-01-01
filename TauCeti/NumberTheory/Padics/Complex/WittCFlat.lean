@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Perfect
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.FieldTheory.Perfect
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
 public import TauCeti.RingTheory.Perfectoid.ACris.Basic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.RingTheory.Perfectoid.Untilt
+public import Mathlib.Analysis.Normed.Field.Instances
 
 /-!
 # Frobenius and Galois actions on `W(C♭)`

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Approximation numbers of orthogonal projections

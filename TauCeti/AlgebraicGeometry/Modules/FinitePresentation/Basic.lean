@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Presentation
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
-public import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Presentation
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Localization
 public import Mathlib.RingTheory.LocalProperties.FinitePresentation
 public import Mathlib.RingTheory.Finiteness.Finsupp
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Finite presentation of modules and their associated sheaves

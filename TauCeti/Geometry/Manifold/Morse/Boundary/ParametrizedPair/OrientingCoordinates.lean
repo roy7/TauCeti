@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.OrientingCoordinates
+import TauCeti.Geometry.Manifold.Boundary.OrientingCoordinates
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
 import TauCeti.Geometry.Manifold.IsManifold.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.TangentCone.Curve
+import TauCeti.Geometry.Manifold.Morse.Stable.ParametricFrame
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orienting coordinates on the one-dimensional parametrized intersections

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.Group.Action.End
 public import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
 public import TauCeti.GroupTheory.CrossedCocycle.AffineAction

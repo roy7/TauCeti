@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
 
 /-!
 # The evaluation of `A⟨X⟩_T` as a ring homomorphism

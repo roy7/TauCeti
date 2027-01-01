@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.LebesgueConstant
+import TauCeti.Analysis.Polynomial.LebesgueConstant
 public import TauCeti.Analysis.Polynomial.Path
 public import Mathlib.Analysis.Normed.Group.Constructions
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Interpolation for real polynomial paths

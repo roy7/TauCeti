@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.FactorOrder
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.Analysis.Analytic.FactorOrder
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Differences of analytic polynomial roots

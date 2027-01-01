@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
 import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.Order.CompleteLattice.Basic
 import TauCeti.RingTheory.Grassmannian.Annihilator
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # Duality of affine-base flag schemes

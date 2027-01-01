@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ImageComplex
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Rectification
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Rectification
 
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
 import TauCeti.Analysis.Convex.SimplicialComplex.Basic
 import TauCeti.Analysis.Convex.SimplicialComplex.Union
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.StarImmersion
 
 /-!
 # Fitting an embedded complex together with a polyhedron in a chart

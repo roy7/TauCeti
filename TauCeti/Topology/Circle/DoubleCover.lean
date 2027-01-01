@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Circle.Degree
 import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Inner
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Monodromy of the double cover of the circle

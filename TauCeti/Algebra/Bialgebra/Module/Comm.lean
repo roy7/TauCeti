@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Module.Restrict
+import TauCeti.Algebra.Bialgebra.Module.Restrict
+public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+public import Mathlib.RingTheory.Coalgebra.Hom
 
 /-!
 # The flip of tensor products of modules over a cocommutative bialgebra

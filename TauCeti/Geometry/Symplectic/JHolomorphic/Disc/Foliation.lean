@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # A tube foliated by pseudoholomorphic normal discs

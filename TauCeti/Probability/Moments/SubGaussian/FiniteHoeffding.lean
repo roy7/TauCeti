@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Exponential
 public import Mathlib.MeasureTheory.Integral.Pi
-public import TauCeti.Probability.ProbabilityMassFunction.StdSimplex
+import TauCeti.Probability.ProbabilityMassFunction.StdSimplex
 import Mathlib.Probability.Moments.SubGaussian
 import Mathlib.Tactic.Ring
 

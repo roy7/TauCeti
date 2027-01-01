@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Integral.Bochner.Convergence
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.Order.Compact
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalized limits of nearly solutions of a linear Cauchy–Riemann equation

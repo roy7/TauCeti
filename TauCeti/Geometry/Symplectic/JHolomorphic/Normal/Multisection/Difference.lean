@@ -10,6 +10,11 @@ import TauCeti.Analysis.Complex.Wirtinger.Root.Difference
 import TauCeti.Analysis.MvPolynomial.ContDiff
 import TauCeti.Data.Multiset.Bind
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Substitution
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The differences of the points of a normal multisection

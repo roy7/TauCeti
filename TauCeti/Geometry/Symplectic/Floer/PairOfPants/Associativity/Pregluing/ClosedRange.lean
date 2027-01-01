@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Topology.Separation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
 
 /-!
 # The linearized operator along the associativity family pre-glued at an end has closed range

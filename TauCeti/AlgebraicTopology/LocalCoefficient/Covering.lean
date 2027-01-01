@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 import Mathlib.LinearAlgebra.Finsupp.Defs
+public import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.Logic.Function.Fiber
 
 /-!
 # Local coefficients from covering spaces

@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Carrier
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Carrier
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Tits.Carrier
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Two.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The ambient group of an arbitrary valid Lie-type index

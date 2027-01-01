@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Distribution.TestFunction.Translation
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translation of weak derivatives

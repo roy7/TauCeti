@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.LinearAlgebra.Matrix.Polynomial.RightDivision
+import TauCeti.LinearAlgebra.Matrix.Polynomial.RightDivision
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
 import TauCeti.Data.Matrix.Block

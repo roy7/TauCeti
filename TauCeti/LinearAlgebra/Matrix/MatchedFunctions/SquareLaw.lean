@@ -15,6 +15,7 @@ import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Determinant.GaussSum
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Block
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The finite square law

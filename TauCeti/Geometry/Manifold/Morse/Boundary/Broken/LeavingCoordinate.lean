@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.End
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Orientation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.OrientingCoordinates
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.End
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Orientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.OrientingCoordinates
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Direction
+public import TauCeti.Geometry.Manifold.Morse.Boundary.TrajectoryOrientation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Compactification
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orientation near a broken end, read through the leaving coordinate

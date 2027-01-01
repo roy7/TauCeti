@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Extension.CWComplex
+import TauCeti.Topology.Homotopy.Extension.CWComplex
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Homotoping maps out of a relative CW complex skeleton by skeleton

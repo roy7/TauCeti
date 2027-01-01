@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.IsotopyInvariance
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.IsotopyInvariance
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PerturbedZeta
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PeriodCutoff
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PeriodCutoff
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 import TauCeti.Geometry.Symplectic.Manifold.PeriodPerturbation
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Perturbation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Taubes's count on the suspension of a perturbation does not depend on the perturbation

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.Weighted
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Weighted
 public import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
 import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
 import TauCeti.Probability.Distributions.Gaussian.IntervalShift
 import TauCeti.MeasureTheory.Measure.ConnectedComponents
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Order.OpenInterval
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gaussian isoperimetric inequality on the line

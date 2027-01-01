@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Projective representations in matrix projective linear groups

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.InteriorEstimate
-public import TauCeti.Analysis.Sobolev.Morrey.Basic
+import TauCeti.Analysis.Complex.Wirtinger.InteriorEstimate
+import TauCeti.Analysis.Sobolev.Morrey.Basic
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.Topology.MetricSpace.Equicontinuity
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.RCLike.OperatorNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Second-derivative estimates for variable-coefficient Cauchy–Riemann equations

@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.ContinuedFractions.Computation.TerminatesIffRat
 public import Mathlib.Algebra.ContinuedFractions.Determinant
 public import Mathlib.NumberTheory.DiophantineApproximation.ContinuedFractions
-public import TauCeti.Algebra.ContinuedFractions.Approximations
+import TauCeti.Algebra.ContinuedFractions.Approximations
 public import TauCeti.NumberTheory.DiophantineApproximation.Exponent
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Data.Nat.Fib.Basic
 
 /-!
 # Convergents and the irrationality exponent

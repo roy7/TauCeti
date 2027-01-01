@@ -8,6 +8,10 @@ module
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.Algebra.WordFiltration.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The word filtration of a tensor product

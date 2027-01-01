@@ -9,8 +9,9 @@ public import TauCeti.AlgebraicTopology.Singular.Cubical.Reverse
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Hom
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.InternalGrading
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Opposite
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Opposite
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Opposite
+public import TauCeti.Algebra.Homology.DG.Algebra.Opposite
 
 /-!
 # Anti-homomorphisms of monoids and the graded opposite of their chain algebras

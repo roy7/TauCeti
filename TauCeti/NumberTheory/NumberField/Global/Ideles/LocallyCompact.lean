@@ -7,9 +7,10 @@ module
 
 import Mathlib.Topology.Algebra.Group.Units
 import Mathlib.Topology.Algebra.ProperAction.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # Local compactness of ideles

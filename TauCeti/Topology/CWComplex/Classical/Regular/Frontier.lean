@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.CWComplex.Classical.ClosedCell
 import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
 import TauCeti.Topology.CWComplex.Classical.Skeleton.InvarianceOfDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The frontier of a cell with injective attaching map

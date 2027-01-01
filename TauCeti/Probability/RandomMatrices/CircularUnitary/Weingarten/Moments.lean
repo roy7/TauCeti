@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Probability.RandomMatrices.CircularUnitary.Weingarten.Formula
+import TauCeti.Probability.RandomMatrices.CircularUnitary.Weingarten.Formula
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.Frobenius.FactorPermutation
 import TauCeti.Analysis.Matrix.Frobenius.NormalizedTrace
@@ -15,6 +15,11 @@ import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.LinearAlgebra.Matrix.Kronecker.CyclicTrace
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Moments of the entries and of the traces of a Haar unitary matrix

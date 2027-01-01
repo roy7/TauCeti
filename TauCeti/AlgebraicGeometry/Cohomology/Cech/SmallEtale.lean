@@ -9,10 +9,12 @@ public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.AlgebraicGeometry.Sites.Etale
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-!
 # Singleton Čech exactness on the small étale site of an affine scheme

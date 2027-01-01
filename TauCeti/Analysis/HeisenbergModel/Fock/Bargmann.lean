@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.SpecialFunctions.Gaussian.HolomorphicReproducing
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Fock space as a space of entire functions

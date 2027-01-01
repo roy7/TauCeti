@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.FiniteType
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Orientation
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.FiniteType
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Orientation
 
 import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.AffineObstructions
 import TauCeti.Combinatorics.SimpleGraph.Degree
@@ -15,6 +15,10 @@ import TauCeti.Combinatorics.SimpleGraph.Paths
 import TauCeti.Data.Int.MulEqTwo
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Classification
 import TauCeti.Logic.Equiv.Fin.Basic
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Basic
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
 
 /-!
 # Double-edge trees with 2-finite exchange diagrams

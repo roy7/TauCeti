@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.UniversalFamily
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universal families of the Hilbert functor of points

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.Bounded
-public import TauCeti.Analysis.LocallyConvex.IsWeak
-public import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
+import TauCeti.Analysis.LocallyConvex.Bounded
+import TauCeti.Analysis.LocallyConvex.IsWeak
+import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Mackey's theorem on bounded sets

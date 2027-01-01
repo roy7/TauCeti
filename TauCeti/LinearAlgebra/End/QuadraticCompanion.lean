@@ -9,11 +9,12 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.Prod
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
-public import TauCeti.RingTheory.Nilpotent.QuadraticSplitting
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+import TauCeti.RingTheory.Nilpotent.QuadraticSplitting
 import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.Tactic.Module
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The companion operator of a quadratic with operator coefficients

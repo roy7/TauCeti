@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.GaussNorm
+import TauCeti.RingTheory.MvPowerSeries.GaussNorm
 import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.PowerSeries.Substitution
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Coefficient bounds in one variable and integral roots

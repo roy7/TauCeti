@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Exponential.Log
 public import TauCeti.Analysis.Matrix.PosDef
 public import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smoothness of the square root of a matrix-valued function

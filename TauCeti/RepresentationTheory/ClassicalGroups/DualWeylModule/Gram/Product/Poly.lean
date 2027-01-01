@@ -8,7 +8,7 @@ module
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Expansion
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Expansion
 
 /-!
 # The multi-place Gram polynomial map

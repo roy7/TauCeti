@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Pairing
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Pairing
 import TauCeti.LinearAlgebra.RootSystem.Base.CartanMatrix
 import TauCeti.LinearAlgebra.RootSystem.Base.SpanInt
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.WeightAction
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # Isomorphisms of root pairings from matching simple roots and coroots

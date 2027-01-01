@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Quaternion.QuotientDeriv
 public import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
 import TauCeti.Analysis.Quaternion.Rigidity
 import TauCeti.MeasureTheory.Integral.CurveIntegral.Segment
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ordered loop integrals of quaternionic `1`-forms

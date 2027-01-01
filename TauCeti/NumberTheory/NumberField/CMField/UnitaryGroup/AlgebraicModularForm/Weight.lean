@@ -10,12 +10,14 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.InnerProduct
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Basic
-public import TauCeti.RepresentationTheory.Intertwining.Transport
-public import TauCeti.RepresentationTheory.OfGL
+import TauCeti.RepresentationTheory.Intertwining.Transport
+import TauCeti.RepresentationTheory.OfGL
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurOrthogonality
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Unitary.Irreducible
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.RingTheory.Coalgebra.CoassocSimps
 
 /-!
 # Weight representations of the infinite unitary group

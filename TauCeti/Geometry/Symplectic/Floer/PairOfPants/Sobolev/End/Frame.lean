@@ -12,6 +12,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Limit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of a pair of pants in a manifold on its ends

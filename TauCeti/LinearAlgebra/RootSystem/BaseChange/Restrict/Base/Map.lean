@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Base.Basic
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Hom
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # Equivalence transport of restricted bases under scalar restriction

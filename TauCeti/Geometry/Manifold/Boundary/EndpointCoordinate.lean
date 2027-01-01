@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Boundary.OrientingCoordinates
 public import Mathlib.Analysis.SpecialFunctions.Exp
 import TauCeti.Data.Set.Card
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Geometry.Manifold.Boundary.LocalModels
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Building orienting coordinates

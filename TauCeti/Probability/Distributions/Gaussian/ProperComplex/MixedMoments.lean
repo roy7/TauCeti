@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
-public import TauCeti.Probability.Distributions.Gaussian.MomentRecursion
-public import TauCeti.LinearAlgebra.Matrix.Permanent.Basic
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
+import TauCeti.Probability.Distributions.Gaussian.MomentRecursion
+import TauCeti.LinearAlgebra.Matrix.Permanent.Basic
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.PDF
 import TauCeti.MeasureTheory.Integral.Bochner.Star
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Data.Finset.Sum
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+public import Mathlib.LinearAlgebra.Matrix.Permanent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Wick's formula for proper complex Gaussian vectors

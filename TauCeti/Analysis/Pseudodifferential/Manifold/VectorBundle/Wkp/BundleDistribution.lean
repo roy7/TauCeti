@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Wkp
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Continuous
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action on `W^{k,p}` sections is the action on distributional sections

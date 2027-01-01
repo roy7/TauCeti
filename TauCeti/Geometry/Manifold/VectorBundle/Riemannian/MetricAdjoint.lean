@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Musical
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Musical
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # The metric adjoint of a bundle map

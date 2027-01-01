@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SkewAdjoint
-public import TauCeti.Analysis.Calculus.FDeriv.QuadraticMap
+import TauCeti.Algebra.Lie.SkewAdjoint
+import TauCeti.Analysis.Calculus.FDeriv.QuadraticMap
 public import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
-public import TauCeti.Geometry.Symplectic.Prod.Basic
+import TauCeti.Geometry.Symplectic.Prod.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quadratic Hamiltonians and the symplectic Lie algebra

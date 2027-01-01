@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Belyi.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.LocalData
 public import TauCeti.FieldTheory.RatFunc.Map
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Equiv
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois conjugation of algebraic Belyi pairs

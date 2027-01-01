@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Composition
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.LinearHomComplex.Composition
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
+public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.ComplexShape.Signs
+public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The tensor product of cochains and of linear Hom complexes

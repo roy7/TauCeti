@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Boundary.Diffeomorph
 public import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Examples.Sphere
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Two smooth atlases on the closed unit ball

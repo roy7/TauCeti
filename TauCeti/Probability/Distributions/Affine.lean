@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.Support
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.Quantile
-public import TauCeti.MeasureTheory.Group.Convolution.Translation
+import TauCeti.MeasureTheory.Group.Convolution.Translation
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.Probability.CDF
@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Probability.Independence.ConvolutionPower
+public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.Probability.Cdf
 
 /-!
 # Affine images of real laws

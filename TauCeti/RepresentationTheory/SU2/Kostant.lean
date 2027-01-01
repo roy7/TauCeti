@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Convex.Hull
 public import TauCeti.RepresentationTheory.SU2.CoadjointOrbit
-public import TauCeti.RepresentationTheory.SU2.InvariantAxis
+import TauCeti.RepresentationTheory.SU2.InvariantAxis
 
 import Mathlib.Analysis.Convex.Segment
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Kostant's convexity theorem for the coadjoint orbits of `SU(2)`

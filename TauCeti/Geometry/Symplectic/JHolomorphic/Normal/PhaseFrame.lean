@@ -12,6 +12,8 @@ import Mathlib.Algebra.CharP.Two
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import TauCeti.Data.ZMod.IntUnitsPower
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The twisted normal operators of a torus in a phase frame

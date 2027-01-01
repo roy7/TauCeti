@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
-public import TauCeti.NumberTheory.ModularForms.Adelization.Growth
+import TauCeti.NumberTheory.ModularForms.Adelization.Growth
+public import TauCeti.NumberTheory.ModularForms.Adelization.Height
+public import TauCeti.NumberTheory.ModularForms.Adelization.Basic
+public import TauCeti.Analysis.Asymptotics.ModerateGrowth
 
 /-!
 # Check: the adelization of an Eisenstein series

@@ -8,10 +8,13 @@ module
 public import TauCeti.Analysis.Calculus.DifferentialForm.LieDeriv
 public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import Mathlib.Geometry.Manifold.VectorField.LieBracket
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Lie derivative of differential forms on manifolds

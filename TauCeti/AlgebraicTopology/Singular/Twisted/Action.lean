@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
-public import TauCeti.AlgebraicTopology.Singular.Twisted.MapCoefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.MapCoefficients
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 
 /-!
 # The action of a coefficient module on twisted singular chains

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Torsor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Torsor
 public import TauCeti.NumberTheory.LocalField.Unramified.IsocrystalFamily
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Families of `GLₙ`-isocrystals over the geometric point

@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.LinearAlgebra.ExteriorAlgebra.Product
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 public import TauCeti.LinearAlgebra.Pi
 public import TauCeti.RingTheory.KoszulComplex.Basic
 import TauCeti.Algebra.Homology.ComplexShape.Signs
+public import Mathlib.Algebra.Homology.Monoidal
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The Koszul complex of a direct sum

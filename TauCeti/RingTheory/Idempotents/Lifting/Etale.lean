@@ -9,7 +9,7 @@ public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.RingTheory.Polynomial.UniversalFactorizationRing
-import TauCeti.Algebra.TensorProduct.BaseChange
+public import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.RingTheory.Etale.FieldPoint
 import TauCeti.RingTheory.Idempotents.Polynomial
 import TauCeti.RingTheory.Polynomial.Monic.Roots

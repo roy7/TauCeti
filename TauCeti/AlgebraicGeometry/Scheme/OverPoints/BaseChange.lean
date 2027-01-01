@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
-import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Points of a scheme under change of the base

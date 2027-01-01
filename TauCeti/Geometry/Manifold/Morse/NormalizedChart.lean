@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Data.Fin.Tuple.Sort
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 public import TauCeti.Geometry.Manifold.Morse.Lemma
-public import TauCeti.Geometry.Manifold.Morse.ModelTransport
+import TauCeti.Geometry.Manifold.Morse.ModelTransport
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Normalized Morse charts

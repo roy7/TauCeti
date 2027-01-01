@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.EdgeDecomposition
+import TauCeti.Analysis.SierpinskiGasket.EdgeDecomposition
 public import TauCeti.Analysis.SierpinskiGasket.Energy.Basic
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
 
 /-!
 # Renormalisation of the Sierpiński gasket energies and the `(2/5, 2/5, 1/5)` rule

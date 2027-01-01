@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
-public import TauCeti.Topology.PathSpace.Moore.Between.FundamentalGroup
+import TauCeti.Topology.PathSpace.Moore.Between.FundamentalGroup
+public import TauCeti.Topology.PathSpace.Moore.Between.Append
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint of a rank-one local system

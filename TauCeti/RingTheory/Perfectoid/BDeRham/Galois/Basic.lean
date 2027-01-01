@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
-public import TauCeti.RingTheory.Perfectoid.ACris.BDeRhamPlus
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
+import TauCeti.RingTheory.Perfectoid.ACris.BDeRhamPlus
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
 public import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+public import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
 
 /-!
 # The Galois action on `B_dR⁺` of `ℂ_p`

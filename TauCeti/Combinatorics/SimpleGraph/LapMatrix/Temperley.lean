@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.LapMatrix.MatrixTree
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Derivative
 import TauCeti.LinearAlgebra.Matrix.Charpoly.RankOne
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Temperley's formula and the eigenvalue form of the matrix-tree theorem

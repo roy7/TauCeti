@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
-public import TauCeti.Analysis.Fredholm.Adjoint
-public import TauCeti.Analysis.Fredholm.HilbertBasis
-public import TauCeti.Analysis.Fredholm.Pow
+import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.HilbertBasis
+import TauCeti.Analysis.Fredholm.Pow
+public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Shift
+import TauCeti.Analysis.Fourier.AddCircle
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Fredholm indices of Toeplitz operators with monomial symbols

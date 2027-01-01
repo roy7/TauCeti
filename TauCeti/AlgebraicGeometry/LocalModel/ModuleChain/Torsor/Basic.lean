@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Torsor.IsoSheaf
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Torsors of isomorphisms between periodic systems of modules

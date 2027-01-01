@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.CovariancePseudoInverse
-public import TauCeti.LinearAlgebra.Matrix.Block
-public import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
-public import TauCeti.Analysis.Matrix.PosSemidef.Block
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Block
 
 /-!
 # Generalized Schur complements of covariance matrices

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
-public import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
 public import TauCeti.RepresentationTheory.Induction.Ideal
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.GroupTheory.Index.Basic
 
 /-!
 # Induction from a covering family of subgroups spans the class functions

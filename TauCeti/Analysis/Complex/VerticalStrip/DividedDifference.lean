@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Pi
 import TauCeti.Analysis.Complex.VerticalStrip.Division
 import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Divided differences of affine reflections on vertical strips

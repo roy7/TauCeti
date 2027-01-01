@@ -7,8 +7,12 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.Degree
 public import TauCeti.NumberTheory.HeckeRing.GL2.Basic
-public import TauCeti.NumberTheory.HeckeRing.GL2.DiagonalCosetDegree
+import TauCeti.NumberTheory.HeckeRing.GL2.DiagonalCosetDegree
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.NumberTheory.HeckeRing.GLn.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degrees of the `GL₂` Hecke operators

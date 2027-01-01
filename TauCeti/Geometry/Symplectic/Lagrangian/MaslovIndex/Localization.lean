@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 public import TauCeti.Geometry.Symplectic.Lagrangian.MaslovIndex
 import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.GraphPair
 import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
 import TauCeti.LinearAlgebra.Matrix.BilinearForm.Rank
 import TauCeti.LinearAlgebra.Matrix.Signature
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The localization axiom for the Robbin–Salamon index of pairs of Lagrangian paths

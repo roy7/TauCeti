@@ -12,6 +12,7 @@ import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.Probability.Distributions.Gamma.PDF
 import TauCeti.Probability.Distributions.Gaussian.Pi
 import TauCeti.Probability.Kernel.Posterior
+import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # The normal–gamma conjugate update

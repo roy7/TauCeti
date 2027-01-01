@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.Quotient
 import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+public import TauCeti.FieldTheory.Galois.Restriction
+public import Mathlib.GroupTheory.GroupExtension.Defs
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The exact sequence of Galois groups in a normal tower

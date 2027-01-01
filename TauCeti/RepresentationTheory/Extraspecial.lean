@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.PGroup.Extraspecial
 public import TauCeti.RepresentationTheory.Character.FullyRamified
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.LinearCharacter.Extension
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Representations of extraspecial groups

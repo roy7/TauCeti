@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
 
 /-!
 # Injectivity of restriction between completions of polynomial modules

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.ModuleCat.Finrank
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Homology.Periodic.Compression.Acyclic
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.ModuleCat.Finrank
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Homology.Periodic.Compression.Acyclic
+public import TauCeti.Algebra.Homology.Periodic.Compression.Basic
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Homology of the periodic compression

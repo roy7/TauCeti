@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.RingTheory.FittingIdeal.Conormal
+import TauCeti.RingTheory.FittingIdeal.Conormal
+public import TauCeti.RingTheory.FittingIdeal.Degree
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The conormal degree of the group of roots of unity

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # Local homology along an open partial homeomorphism

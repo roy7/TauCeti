@@ -13,6 +13,11 @@ public import TauCeti.Algebra.Polynomial.Laurent.Basic
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 import TauCeti.Algebra.Polynomial.Laurent.FractionRing
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Algebra.Algebra.IsSimpleRing
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Detecting Laurent polynomials by evaluations

@@ -6,15 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricPower.TensorProduct
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Howe.Character
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Decomposition
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Howe.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Decomposition
+import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
 import Mathlib.LinearAlgebra.DirectSum.Finite
-import TauCeti.Algebra.DirectSum.FiniteSupport
+public import TauCeti.Algebra.DirectSum.FiniteSupport
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.RepresentationTheory.Symmetric.Specht.Decomposition
 import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Antipode
 import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Character
+public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.MatrixPolynomial
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.RingTheory.MvPolynomial.Finrank
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Cauchy decomposition over a field of characteristic zero

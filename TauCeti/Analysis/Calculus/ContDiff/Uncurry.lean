@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Basic
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.Uncurry
+import TauCeti.Analysis.Calculus.FDeriv.Uncurry
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
 
 /-!

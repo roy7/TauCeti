@@ -7,7 +7,9 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
-public import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Polynomials of bounded partial degrees and the vanishing conditions of the index

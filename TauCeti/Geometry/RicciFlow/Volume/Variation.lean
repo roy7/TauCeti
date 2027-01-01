@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Volume.Density
+import TauCeti.Geometry.RicciFlow.Volume.Density
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Deriv
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # Volume variation along Ricci flow

@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Mul
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import TauCeti.Analysis.Calculus.Hadamard.Basic
 import TauCeti.LinearAlgebra.Pi.Swap
+import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Type-A Dunkl operators on functions

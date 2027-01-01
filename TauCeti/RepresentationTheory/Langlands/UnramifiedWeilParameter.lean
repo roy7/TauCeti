@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
-public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
+import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
 import TauCeti.GroupTheory.CrossedCocycle.Inflation
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.GroupTheory.TwistedConjClasses
 import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Extension
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
 
 /-!
 # The unramified parameter in the Galois form of the L-group

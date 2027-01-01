@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.GrothendieckGroup.FDRep
 -- Non-public: the isomorphism constructor `LinearEquiv.toFDRepIso` is used only inside the
 -- proofs of `TauCeti.baseChangeK0_id`, `baseChangeK0_of_ofMulAction` and `baseChangeK0_comp`.
 import TauCeti.RepresentationTheory.FDRep.Basic
+public import TauCeti.CategoryTheory.Action.EssentiallySmall
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change on the Grothendieck ring of finite-dimensional representations

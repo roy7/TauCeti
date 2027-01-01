@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.LineBundle.MeromorphicSection
-public import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.EulerCharacteristic
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Existence
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The degree of the tangent bundle of a compact Riemann surface

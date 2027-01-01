@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Statistics.Experiments.Density
 import TauCeti.MeasureTheory.Function.Monovary
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Pitman–Koopman–Darmois theorem with monotone sufficient statistics

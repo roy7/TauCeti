@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
 import TauCeti.Data.Set.Image
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # Local integrality outside a conjugation-stable set of places

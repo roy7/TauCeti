@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
-public import TauCeti.Algebra.Polynomial.HasseDeriv
-public import TauCeti.Data.Finsupp.Fin
+import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.Data.Finsupp.Fin
 
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.MvPolynomial.Polynomial
@@ -17,6 +17,8 @@ import Mathlib.Data.Int.Interval
 import Mathlib.Data.Rat.Floor
 import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.Algebra.Order.Floor.Semifield
+public import Mathlib.Algebra.Order.Floor.Defs
 
 /-!
 # Nonvanishing of multivariate Hasse jets on rectangular grids

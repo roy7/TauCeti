@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Basic
-public import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.SmoothEmbedding
+import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.SmoothEmbedding
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+public import TauCeti.Geometry.Manifold.Gluing.Boundary.Basic
+public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Defining functions of a glued piece

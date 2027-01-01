@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Linear
-public import TauCeti.Analysis.CStarAlgebra.Category.Functor
+import TauCeti.Analysis.CStarAlgebra.Category.Functor
 public import TauCeti.CategoryTheory.Dagger.Monoidal.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+public import TauCeti.Analysis.CStarAlgebra.Category.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Norms of tensor products in C*-tensor categories

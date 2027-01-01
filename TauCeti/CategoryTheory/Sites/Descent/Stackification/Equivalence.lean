@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Universal
 
 /-!

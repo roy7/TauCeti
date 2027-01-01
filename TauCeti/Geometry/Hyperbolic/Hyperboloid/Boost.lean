@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Coordinates
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.Transvection
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The boosts of `SO₀(n, 1)`

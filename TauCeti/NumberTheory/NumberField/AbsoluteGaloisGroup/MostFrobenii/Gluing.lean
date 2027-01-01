@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Density
 import TauCeti.RepresentationTheory.BrauerNesbitt
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Continuity
 import TauCeti.RepresentationTheory.Semisimple.Restriction
+import TauCeti.RepresentationTheory.Charpoly
 
 /-!
 # Gluing attached Galois representations on open normal subgroups

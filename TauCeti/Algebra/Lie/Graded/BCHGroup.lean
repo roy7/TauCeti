@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.BCHGroup
 public import TauCeti.Algebra.Lie.Graded.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # BCH groups of positive-degree truncations

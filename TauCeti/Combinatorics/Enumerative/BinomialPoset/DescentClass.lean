@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.BinomialPoset.Subspace
+import TauCeti.Combinatorics.Enumerative.BinomialPoset.Subspace
 public import TauCeti.Combinatorics.Enumerative.Descent.Class
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.RankSelectedMobius
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.LinearAlgebra.FiniteDimensional.Subspace
 
 /-!
 # Rank-selected Möbius functions and descent classes of permutations

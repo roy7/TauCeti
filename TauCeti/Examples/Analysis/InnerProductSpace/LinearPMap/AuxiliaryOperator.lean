@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Projection
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Projection
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Basic
+public import TauCeti.LinearAlgebra.LinearPMap.Comap
 
 /-!
 # Worked examples: auxiliary operators

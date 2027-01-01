@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Convex.Continuous
-public import TauCeti.Topology.Order.BoundaryBlowUp
+import TauCeti.Topology.Order.BoundaryBlowUp
 
 /-!
 # Central points of a barrier

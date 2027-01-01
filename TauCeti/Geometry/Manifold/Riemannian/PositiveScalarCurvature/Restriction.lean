@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Topology
 public import Mathlib.Topology.Connected.PathConnected
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 
 /-!
 # Restriction of positive-scalar-curvature isotopies

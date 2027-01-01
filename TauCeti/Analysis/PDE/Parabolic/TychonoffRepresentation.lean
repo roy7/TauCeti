@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 public import TauCeti.Analysis.PDE.Parabolic.GaussianBlowUp
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Tychonoff
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Representation of heat solutions in Tychonoff's class

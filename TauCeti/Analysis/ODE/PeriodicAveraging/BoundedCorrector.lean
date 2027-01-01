@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Calculus.Deriv.Prod
 public import Mathlib.Analysis.ODE.Basic
 public import Mathlib.Analysis.ODE.Gronwall
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Analysis.Calculus.FDeriv.Uncurry
-public import TauCeti.Analysis.ODE.Gronwall.TwoSided
+import TauCeti.Analysis.Calculus.FDeriv.Uncurry
+import TauCeti.Analysis.ODE.Gronwall.TwoSided
 import TauCeti.Analysis.Calculus.Deriv.RightDeriv
 import TauCeti.Analysis.ODE.Gronwall.IntegralCurve
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Power
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Pairing
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Vanishing
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Vanishing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Local nilpotence of cyclotomic induction

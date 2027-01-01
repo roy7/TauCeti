@@ -10,6 +10,7 @@ public import Mathlib.RepresentationTheory.Character
 public import Mathlib.Topology.MetricSpace.Ultra.Basic
 import TauCeti.Analysis.Polynomial.Monic.Ultrametric
 import TauCeti.RepresentationTheory.Character.Charpoly.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ultrametric characteristic-polynomial cancellation from trace identities

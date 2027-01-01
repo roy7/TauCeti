@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Zhu.Residue
-public import TauCeti.Algebra.Vertex.Borcherds.Basic
+import TauCeti.Algebra.Vertex.Borcherds.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.Algebra.Vertex.Truncation
 import TauCeti.RingTheory.Binomial.Convolution
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zhu's residues and the Borcherds identity

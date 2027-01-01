@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.CategoryTheory.Linear.Int
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
 
 /-!
 # Poincaré duality for the integral cup pairing

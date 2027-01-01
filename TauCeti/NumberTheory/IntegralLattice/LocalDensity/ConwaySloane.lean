@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Basic
 import TauCeti.Algebra.BigOperators.Finset.LayerCake
 import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Diagonal
+import Mathlib.CategoryTheory.Category.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # The Conway–Sloane `p`-mass at an odd prime

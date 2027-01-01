@@ -8,6 +8,7 @@ module
 public import Mathlib.Basic.Sign.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Index
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Inertia index of three lines

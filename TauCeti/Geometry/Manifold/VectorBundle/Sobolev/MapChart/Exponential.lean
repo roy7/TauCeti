@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.GraphTub
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Transition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponential chart of the space of Sobolev maps near a smooth map

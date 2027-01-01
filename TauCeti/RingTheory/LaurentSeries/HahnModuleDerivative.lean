@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.HahnSeries.Bilinear
-public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.LaurentSeries.Derivative
 public import TauCeti.RingTheory.LaurentSeries.Lattice
 -- Proof-only: exchanging the factors of a sum over an antidiagonal.
 import TauCeti.Data.Finset.MulAntidiagonal

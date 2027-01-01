@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Basic
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
 
 /-!
 # The Gram polynomial map from the Weyl module to the dual Weyl module

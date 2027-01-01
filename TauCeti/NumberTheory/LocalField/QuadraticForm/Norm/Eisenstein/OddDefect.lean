@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Eisenstein.Basic
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.SquareClasses
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Eisenstein norm families for odd-defect unit radicands

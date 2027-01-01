@@ -7,6 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Extension
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Snoc
 
 /-!
 # Labelings of finite flags

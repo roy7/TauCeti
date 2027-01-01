@@ -9,6 +9,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.ChangeParameter
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.SelfConvolution
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Ramified changes of cusp parameter

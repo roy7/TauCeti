@@ -10,6 +10,12 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.DualJacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.JacobiTrudi
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Jacobi--Trudi identities in the symmetric functions and `ω(s_λ) = s_(λᵗ)`

@@ -9,6 +9,11 @@ public import TauCeti.RingTheory.DeltaRing.Free
 public import TauCeti.RingTheory.DeltaRing.Localization
 import Mathlib.RingTheory.Regular.Flat
 import TauCeti.RingTheory.DeltaRing.Frobenius.Flat
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The universal `δ`-ring with a distinguished element

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import TauCeti.Analysis.Sobolev.Local.ChainRule.Supercritical
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of local Sobolev maps at every order

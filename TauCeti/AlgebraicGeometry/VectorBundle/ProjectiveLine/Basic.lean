@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.ProjectiveLine.Split
 public import TauCeti.AlgebraicGeometry.VectorBundle.Degree
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Hom
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degrees and splitting types of direct sums of twisting sheaves on the projective line

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
-public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
+import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
 
 /-!
 # Duals of finite locally free sheaves

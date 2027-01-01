@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Cdf
+import TauCeti.Probability.Distributions.Beta.Cdf
 public import TauCeti.Probability.Quantile
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
 
 /-!
 # Quantiles and powers of Beta laws

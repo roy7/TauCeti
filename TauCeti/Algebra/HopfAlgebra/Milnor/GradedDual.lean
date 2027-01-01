@@ -12,6 +12,7 @@ import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Data.Finsupp.Choose
 import TauCeti.Data.Finsupp.Interval
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The graded dual of the Milnor Hopf algebra

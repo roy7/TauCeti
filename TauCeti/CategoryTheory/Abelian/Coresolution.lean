@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
-public import TauCeti.Algebra.Homology.ExactSequence
-public import TauCeti.Algebra.Homology.ShortComplex.Exact
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.CategoryTheory.Exact.Injective
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.Algebra.Homology.ExactSequence
+import TauCeti.Algebra.Homology.ShortComplex.Exact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.Exact.Injective
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
+public import Mathlib.Algebra.Homology.ExactSequence
 
 /-!
 # Coresolutions with `n` terms

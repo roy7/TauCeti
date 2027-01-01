@@ -8,7 +8,10 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.SpecialLinearFrobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeA.Agreement
-public import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
+import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # Finiteness and simplicity of the untwisted type-`A` groups on the classification list

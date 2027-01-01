@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 public import TauCeti.Geometry.Manifold.Morse.Triad.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Vanishing
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Openness of the space of triad functions

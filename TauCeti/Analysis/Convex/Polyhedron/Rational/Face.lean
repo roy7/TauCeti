@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.Polyhedron.Face
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
+public import Mathlib.Analysis.Convex.Extreme
 
 /-!
 # Rational presentations of polyhedral faces

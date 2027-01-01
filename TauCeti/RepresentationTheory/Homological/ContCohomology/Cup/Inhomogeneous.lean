@@ -10,7 +10,8 @@ public import Mathlib.Topology.ContinuousMap.Algebra
 public import TauCeti.Algebra.DirectSum.Ring
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 import Mathlib.Data.List.OfFn
-import TauCeti.Topology.ContinuousMap.Pi
+public import TauCeti.Topology.ContinuousMap.Pi
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cup product on continuous inhomogeneous cochains

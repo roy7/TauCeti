@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.WeilDeligne.FiniteInertia
+import TauCeti.RepresentationTheory.WeilDeligne.FiniteInertia
 public import TauCeti.RepresentationTheory.WeilDeligne.Rescale
 
 import TauCeti.GroupTheory.OrderOfElement.InfiniteOrder
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Range
 import TauCeti.LinearAlgebra.Eigenspace.ScaledConjugation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Rescaling the monodromy of a parameter with finite inertia image

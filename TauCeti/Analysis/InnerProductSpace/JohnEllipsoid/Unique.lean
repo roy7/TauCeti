@@ -12,6 +12,7 @@ import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Positive.Determinant
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.Determinant
 
 /-!
 # Uniqueness of the maximal-volume ellipsoid

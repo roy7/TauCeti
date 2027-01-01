@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Appending a function to a regular family

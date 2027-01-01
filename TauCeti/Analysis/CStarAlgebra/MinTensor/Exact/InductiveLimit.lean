@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.QuotientNorm
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.QuotientNorm
 import TauCeti.Algebra.Star.Subalgebra
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
 
 /-!
 # Exactness passes to inductive limits with injective connecting maps

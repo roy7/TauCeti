@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.IntervalIntegral
+import TauCeti.Analysis.Calculus.BumpFunction.IntervalIntegral
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 public import TauCeti.Geometry.Manifold.MFDeriv.Variation
 public import Mathlib.Analysis.Complex.Trigonometric
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Chart variations of a curve

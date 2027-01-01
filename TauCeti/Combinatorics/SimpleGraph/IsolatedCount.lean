@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Algebra.Notation.Indicator
-public import TauCeti.Combinatorics.SimpleGraph.Basic
-public import TauCeti.Combinatorics.SimpleGraph.DeleteEdges
-public import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Combinatorics.SimpleGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.DeleteEdges
+import TauCeti.Combinatorics.SimpleGraph.Maps
 import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Combinatorics.SimpleGraph.DeleteEdges
 
 /-!
 # The number of isolated vertices of a finite graph

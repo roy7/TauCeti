@@ -8,7 +8,7 @@ module
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
-public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
 import TauCeti.FieldTheory.FunctionField.Different.Radical
@@ -18,6 +18,13 @@ import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
 import TauCeti.FieldTheory.Kummer.Cyclic
 import TauCeti.FieldTheory.Kummer.Extension
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Radical
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus formula for radical extensions `y ^ n = u`

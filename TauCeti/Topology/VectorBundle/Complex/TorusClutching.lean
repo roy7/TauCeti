@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
 public import TauCeti.Topology.VectorBundle.Complex.RelativeClutching
 import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Topology.VectorBundle.Contractible
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The clutching number of a complex vector bundle over a torus

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Positivity
+import TauCeti.Algebra.Lie.Weights.Positivity
 public import TauCeti.Algebra.Lie.Weights.Sl2System
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Positivity of the Killing pairing of normalised root vectors

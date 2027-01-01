@@ -6,7 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.GroupObject
+import Mathlib.CategoryTheory.Sites.EpiMono
 
 /-!
 # Homogeneous quotient projections are torsors

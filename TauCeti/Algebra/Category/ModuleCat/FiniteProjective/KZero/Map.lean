@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Idempotent
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 
 /-!
 # Functoriality of the projective `K₀` of a ring

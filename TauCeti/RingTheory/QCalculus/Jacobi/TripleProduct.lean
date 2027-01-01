@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.RingTheory.PowerSeries.PiTopology
 public import Mathlib.Data.Int.Interval
 import TauCeti.Data.Int.MulPred
 import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.QCalculus.Jet
+public import Mathlib.RingTheory.PowerSeries.PiTopology
 
 /-!
 # Formal Jacobi triple product

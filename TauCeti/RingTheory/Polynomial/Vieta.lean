@@ -11,6 +11,11 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Vieta's formulas for indexed families of roots

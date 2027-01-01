@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ExteriorModule
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ExteriorModule
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
 import TauCeti.Algebra.Category.ModuleCat.ULift
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.LocalizationVanishing
+public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Zariski descent for the exterior algebra coefficients

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Basis
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Basis
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Algebra
+import TauCeti.LinearAlgebra.Finsupp.VectorSpace
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The monomial basis of the quasisymmetric functions

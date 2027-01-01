@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.ClosedGenerators
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.TorusCentralizer
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.ClosedGenerators
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.TorusCentralizer
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 
 /-!
 # The maximal torus of the short-root G₂ carrier over 𝔽₃

@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
 import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Squared norm of the second fundamental form

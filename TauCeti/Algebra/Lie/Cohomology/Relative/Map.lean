@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Cohomology.Relative.Basic
+public import TauCeti.Algebra.Lie.Cohomology.Map
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maps of relative Lie algebra cochain complexes

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.RingTheory.LaurentSeries.Basic
-public import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.HahnSeries.Multiplication
 import TauCeti.Algebra.CharP.ArtinSchreier
 import TauCeti.RingTheory.LaurentSeries.PowerSubSelf
 import TauCeti.RingTheory.PowerSeries.Hensel
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Reduced Artin–Schreier representatives of Laurent series

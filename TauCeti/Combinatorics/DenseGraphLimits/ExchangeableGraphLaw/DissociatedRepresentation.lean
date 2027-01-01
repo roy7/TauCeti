@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Existence
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Existence
 import Mathlib.Probability.Moments.Variance
 import TauCeti.Combinatorics.DenseGraphLimits.Separation.Inverse
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Mixture
 
 /-!
 # Dissociated exchangeable graph laws are sampling laws

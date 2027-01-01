@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.BaseChange.AlmostComplexType
+import TauCeti.Topology.Algebra.Module.Alternating.BaseChange.AlmostComplexType
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `∂bar²` and `∂²` on complexified tangent vectors

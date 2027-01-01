@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The rational points of the identity component have finite index

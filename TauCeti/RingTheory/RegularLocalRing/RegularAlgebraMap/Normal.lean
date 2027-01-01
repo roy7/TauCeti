@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RegularLocalRing.RegularAlgebraMap.Localization
+import TauCeti.RingTheory.RegularLocalRing.RegularAlgebraMap.Localization
 public import TauCeti.RingTheory.RegularLocalRing.GRing
-public import TauCeti.RingTheory.SerreCondition.Normal
+import TauCeti.RingTheory.SerreCondition.Normal
 
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Depth.Flat
@@ -16,6 +16,9 @@ import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.LocalRing.Localization
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.CohenMacaulay.Normal
+public import TauCeti.RingTheory.SerreCondition.Basic
+import TauCeti.RingTheory.Flat.Noetherian
 
 /-!
 # Normality along regular ring maps

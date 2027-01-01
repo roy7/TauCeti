@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Choose.Basic
-public import TauCeti.Combinatorics.ComparisonTree.Insertion
+import TauCeti.Combinatorics.ComparisonTree.Insertion
 import Mathlib.Data.Finset.Sort
 import TauCeti.Combinatorics.ComparisonTree.Counting
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.List.OfFn
 import TauCeti.Logic.Equiv.Basic
+public import TauCeti.Combinatorics.ComparisonTree.Complexity
+public import Mathlib.Data.Nat.Log
 
 /-!
 # Merging two sorted sequences by comparisons

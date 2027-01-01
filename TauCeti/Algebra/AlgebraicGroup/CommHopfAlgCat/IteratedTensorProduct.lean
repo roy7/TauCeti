@@ -9,11 +9,12 @@ public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Products
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.Group.Equiv.Pi
 import Mathlib.LinearAlgebra.TensorProduct.Projective
 import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-!
 # Finite tensor coproducts of commutative Hopf algebras

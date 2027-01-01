@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.ContinuationPotential.Basic
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.Morse.ContinuationPotential.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.IntegralCurve.Prod
 import TauCeti.Topology.Connected.TotallyDisconnected
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Analysis.Calculus.Morse.ContinuationPotential
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.Dynamics.Flow
+public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Trajectories of a continuation field in the slab

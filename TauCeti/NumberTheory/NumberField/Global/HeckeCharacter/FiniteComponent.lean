@@ -7,13 +7,16 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Conductor
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Shift
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
 
 import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
 import TauCeti.RingTheory.DedekindDomain.Factorization
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The finite components and the finite conductor of a Hecke character

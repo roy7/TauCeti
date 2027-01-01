@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
-public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cech
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cech
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Circle
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.ConstantExponential
-public import TauCeti.Geometry.Manifold.SmoothGoodCover.ConstantSheaf
+import TauCeti.Geometry.Manifold.SmoothGoodCover.ConstantSheaf
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.Topology.Sheaves.SheafCondition.Sites
+public import TauCeti.Geometry.Manifold.SmoothGoodCover.Basic
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import TauCeti.Algebra.Category.Grp.FilteredColimits
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The exponential sequences on the Čech complexes of a smooth good cover

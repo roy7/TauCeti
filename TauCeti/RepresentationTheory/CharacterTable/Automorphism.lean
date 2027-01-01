@@ -7,12 +7,13 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Determined
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # Automorphisms of a group acting on its irreducible characters

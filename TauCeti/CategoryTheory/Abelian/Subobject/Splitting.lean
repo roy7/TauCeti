@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Subobject
+import TauCeti.CategoryTheory.Abelian.Subobject
 
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.IrreducibleMorphism
+import TauCeti.CategoryTheory.Subobject.Limits
+public import Mathlib.CategoryTheory.Subobject.Lattice
+public import Mathlib.CategoryTheory.Abelian.Basic
 
 /-!
 # Complements of subobjects in abelian categories

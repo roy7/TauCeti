@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points of invariant functions

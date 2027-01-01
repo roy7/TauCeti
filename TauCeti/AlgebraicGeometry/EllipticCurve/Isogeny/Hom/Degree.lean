@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Add
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elementary values of the polarised degree

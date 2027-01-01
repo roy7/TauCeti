@@ -6,8 +6,9 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SquareRoot.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Conj
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Conj
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Conj
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Conj
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Unitary transport of positive-part square roots

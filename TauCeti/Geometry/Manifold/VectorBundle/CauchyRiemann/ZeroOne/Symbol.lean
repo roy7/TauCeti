@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann symbol on a fibre

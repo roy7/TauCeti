@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Completion.Plethysm
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.OneSub
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.PowerSum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The substitutions `X ↦ tX` and `X ↦ X(1 - t)` in the completion

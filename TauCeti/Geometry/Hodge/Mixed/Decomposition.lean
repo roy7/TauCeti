@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Hodge.Mixed.DeligneSplitting
 public import TauCeti.Geometry.Hodge.Mixed.Graded
 import TauCeti.Order.CompactlyGenerated
+import TauCeti.Geometry.Hodge.Decomposition
 
 /-!
 # Deligne's bigrading is an internal direct sum

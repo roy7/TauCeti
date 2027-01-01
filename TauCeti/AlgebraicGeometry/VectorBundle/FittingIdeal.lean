@@ -7,13 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Piecewise
-public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
+import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.AlgebraicGeometry.IdealSheaf.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.FittingIdeal.Projective.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fitting ideals and the rank of finite locally free sheaves

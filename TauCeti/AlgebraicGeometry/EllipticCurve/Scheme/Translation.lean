@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Moving a section of a Weierstrass model to the origin

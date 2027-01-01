@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Geometry.Symplectic.Capacity.HoferZehnder
 public import TauCeti.Geometry.Symplectic.Hamiltonian.RadialTwist
-public import TauCeti.Topology.Circle.Degree
-public import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.Topology.Circle.Degree
+import TauCeti.Topology.Homotopy.AddCircle
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `π₁`-sensitive capacity of a planar annulus is infinite

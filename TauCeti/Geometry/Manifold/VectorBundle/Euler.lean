@@ -9,9 +9,11 @@ public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 public import TauCeti.Geometry.Manifold.Flow.Complete
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
-public import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Euler vector field of a vector bundle

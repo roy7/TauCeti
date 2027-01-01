@@ -14,6 +14,7 @@ import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.RingTheory.MvPolynomial.FrobeniusTopCoefficient
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import Mathlib.Algebra.MvPolynomial.Division
 
 /-!
 # The determinant transfer in positive characteristic

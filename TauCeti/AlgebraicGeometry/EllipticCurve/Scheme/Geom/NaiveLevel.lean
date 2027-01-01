@@ -15,12 +15,17 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.Data.ZMod.MonoidHomEquiv
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.PointsDivisor
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ZModProdAut
 import TauCeti.AlgebraicGeometry.IdealSheaf.Product
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Naive level structures on an elliptic curve

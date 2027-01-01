@@ -8,14 +8,17 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Completion
 public import Mathlib.Analysis.Normed.Operator.Extend
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
-public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import TauCeti.MeasureTheory.Function.LpSection.Dense
 public import TauCeti.MeasureTheory.Function.LpSection.RestrictScalars
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Energy
+public import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Sobolev space `H¹` of sections of a vector bundle with a connection

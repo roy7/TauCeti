@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Examples.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
 public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Symmetric
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteAtlas
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks of the finite-atlas `C^k` seminorms of sections over the circle

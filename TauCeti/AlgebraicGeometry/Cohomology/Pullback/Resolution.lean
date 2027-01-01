@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
-public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.Pullback
+import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.Pullback
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+public import TauCeti.Algebra.Homology.Single.Kernel
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Pullback on cohomology computed by resolutions

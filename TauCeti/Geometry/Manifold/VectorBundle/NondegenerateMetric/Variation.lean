@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Mixed
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Family
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The first variation of a smooth family of nondegenerate metrics

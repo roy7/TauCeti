@@ -9,7 +9,7 @@ public import TauCeti.NumericalAnalysis.QuasiMonteCarlo.Discrepancy
 public import TauCeti.NumericalAnalysis.QuasiMonteCarlo.WorstCaseError
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Data.Finset.Sort
-public import TauCeti.Data.Finset.Update
+import TauCeti.Data.Finset.Update
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.Analysis.Calculus.Deriv.Pi
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Indicator
 import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # The Hlawka–Zaremba identity

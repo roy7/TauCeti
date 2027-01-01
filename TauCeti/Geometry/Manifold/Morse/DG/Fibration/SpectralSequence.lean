@@ -7,10 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ArbitraryBase
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
-public import TauCeti.Geometry.Manifold.Morse.DG.Fibration.Homology
+import TauCeti.Geometry.Manifold.Morse.DG.Fibration.Homology
 import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.RowFinite
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.PathConnected
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Components
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index spectral sequence of the DG Morse complex is the Serre spectral sequence

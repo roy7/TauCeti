@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CoordinateLattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CoordinateLattice
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Serre
 
 import TauCeti.Algebra.Lie.Matrix.IntegralCast
 import TauCeti.Algebra.Lie.Sl2.Basic
+public import TauCeti.LinearAlgebra.CoordinateLattice
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The admissible lattice in the seven-dimensional representation of type G2

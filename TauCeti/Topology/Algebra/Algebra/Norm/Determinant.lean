@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.RingTheory.Norm.Character
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ContinuousDet
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Norm characters on the general linear group

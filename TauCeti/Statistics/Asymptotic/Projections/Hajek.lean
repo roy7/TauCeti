@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.Lp.Pi
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # The Hájek projection

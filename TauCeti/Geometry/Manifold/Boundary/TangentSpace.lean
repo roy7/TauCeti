@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Geometry.Manifold.Boundary.Derivative
 public import TauCeti.Geometry.Manifold.Boundary.Orientation
-public import TauCeti.Geometry.Manifold.Boundary.SmoothMap
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.Boundary.TransitionNormal
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tangent, inward and outward directions at the boundary

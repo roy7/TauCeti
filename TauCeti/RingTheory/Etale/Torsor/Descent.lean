@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.Torsor.Trivial
+import TauCeti.RingTheory.Etale.Torsor.Trivial
 import Mathlib.RingTheory.Etale.Descent
 import TauCeti.RingTheory.Flat.Descent
+public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 /-!
 # Finite étale torsors are local for the fpqc topology

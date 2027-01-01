@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
+import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
 
 /-!
 # Quasi-compact and quasi-separated objects of the cartesian monoidal category `Over S`

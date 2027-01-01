@@ -9,7 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
 import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 

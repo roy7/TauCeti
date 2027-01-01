@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.Design.IncidenceGraph
 public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Symmetric designs and bipartite distance-regular graphs of diameter three

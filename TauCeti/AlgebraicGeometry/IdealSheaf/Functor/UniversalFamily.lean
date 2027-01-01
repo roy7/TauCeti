@@ -6,10 +6,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor
-public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 public import Mathlib.CategoryTheory.Subfunctor.Basic
 public import Mathlib.CategoryTheory.Yoneda
 import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universal ideals of represented families

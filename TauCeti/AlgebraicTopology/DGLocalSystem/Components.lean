@@ -8,8 +8,10 @@ module
 public import Mathlib.CategoryTheory.Localization.LocalizerMorphism
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Twisted complexes over the path components of a space

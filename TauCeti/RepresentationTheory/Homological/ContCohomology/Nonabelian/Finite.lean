@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Fiber
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Fiber
 public import TauCeti.Topology.Algebra.Group.Generation.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finiteness of nonabelian `H¹`

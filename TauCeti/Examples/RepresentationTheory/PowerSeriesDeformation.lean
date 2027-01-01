@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 -- `Matrix.GeneralLinearGroup.map_upperRightHom`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 -- `Matrix.GeneralLinearGroup.mem_range_map_iff_det_mem_range`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
 
 /-!
 # A power-series deformation that is not conjugate to a constant one

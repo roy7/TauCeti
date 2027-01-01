@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.RepresentationTheory.CharacterTable.BaseChange
+import TauCeti.RepresentationTheory.CharacterTable.BaseChange
 import TauCeti.RepresentationTheory.GroupAlgebra.Split
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Ordinary block characters under scalar extension

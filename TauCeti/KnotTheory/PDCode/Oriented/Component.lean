@@ -7,7 +7,7 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Components
 public import TauCeti.Data.Fintype.Fiber.Basic
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
 
 /-! # Labelled components of oriented PD-codes
 

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The exact sequence of continuous nonabelian `H¹` for a subgroup

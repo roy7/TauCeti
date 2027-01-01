@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MorseInequalities
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Cobordism
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MorseInequalities
+import TauCeti.Geometry.Manifold.Morse.CWModel.Cobordism
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Relative CW models of sublevel pairs and cobordisms

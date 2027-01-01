@@ -10,8 +10,10 @@ import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Terminal
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
-public import TauCeti.Analysis.Normed.Ring.Completion
-public import TauCeti.Analysis.Normed.Ring.IsBounded
+import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.Normed.Ring.IsBounded
+public import Mathlib.Analysis.Normed.Module.Completion
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Contractive maps and separated completion of commutative rings

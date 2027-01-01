@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Centralizer
-public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Global
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Global
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Differential
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
+public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Basic
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight element of a mixed point

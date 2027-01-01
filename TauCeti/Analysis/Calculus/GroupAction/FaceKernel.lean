@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BochnerLinearization
-public import TauCeti.LinearAlgebra.End.SquareZero
+import TauCeti.Analysis.Calculus.BochnerLinearization
+import TauCeti.LinearAlgebra.End.SquareZero
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Calculus.TangentCone.Defs
+public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 
 /-!
 # Face germs detect the ambient ineffective kernel

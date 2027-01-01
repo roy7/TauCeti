@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
-public import TauCeti.NumberTheory.ModularForms.VectorValued.SturmBound
+import TauCeti.NumberTheory.ModularForms.VectorValued.SturmBound
+public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
+public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Bounded weak forms with a congruence kernel and their Sturm key

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Real
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Path
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Fundamental classes of circles and tori

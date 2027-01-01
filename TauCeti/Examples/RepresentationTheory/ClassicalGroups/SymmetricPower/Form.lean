@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Form
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Form
 
 /-!
 # The invariant Hermitian form on binary forms in small degree

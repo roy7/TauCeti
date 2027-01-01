@@ -8,11 +8,15 @@ module
 public import Mathlib.RingTheory.DualNumber
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.FiniteBiproducts
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.WeakKernels
-public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.ProjectiveDimension
-public import TauCeti.CategoryTheory.Functor.LocalEnd
-public import TauCeti.RingTheory.LocalRing.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.FinitelyPresentedFunctor.ProjectiveDimension
+import TauCeti.CategoryTheory.Functor.LocalEnd
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.WeakKernels
+public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Tests: a finitely presented functor of infinite projective dimension

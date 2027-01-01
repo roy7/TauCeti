@@ -9,6 +9,7 @@ public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Absolute
 public import TauCeti.Topology.ImplicitAtlas.VirtualComplex.Basic
 import Mathlib.Data.Finset.Interval
 import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The absolute virtual cochain complex of an implicit atlas with boundary

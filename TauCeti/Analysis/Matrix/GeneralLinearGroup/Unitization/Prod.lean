@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` of a direct sum of C⋆-algebras

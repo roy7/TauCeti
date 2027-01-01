@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
-public import TauCeti.MeasureTheory.Function.Campanato.HolderSpace
+import TauCeti.MeasureTheory.Function.Campanato.HolderSpace
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import TauCeti.Analysis.Normed.Module.InfDist
 import TauCeti.MeasureTheory.Measure.Haar.BallDensity
+public import TauCeti.Analysis.Holder.Normed
+public import TauCeti.MeasureTheory.Function.Campanato
 
 /-!
 # The measure density property of Lipschitz domains

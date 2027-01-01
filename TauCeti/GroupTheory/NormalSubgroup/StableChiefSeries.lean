@@ -8,10 +8,13 @@ module
 public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.Order.JordanHolder
-public import TauCeti.GroupTheory.Commutator.Basic
-public import TauCeti.GroupTheory.GroupAction.Quotient.Basic
-public import TauCeti.GroupTheory.NormalSubgroup.Lattice
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+import TauCeti.GroupTheory.NormalSubgroup.Lattice
 import TauCeti.GroupTheory.QuotientGroup.Subquotient
+import TauCeti.Algebra.Group.Subgroup.ModularLaw
+public import Mathlib.Order.CompleteSublattice
+public import Mathlib.GroupTheory.GroupAction.Quotient
 
 /-!
 # Chief series of a group with operators

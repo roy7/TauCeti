@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Analysis.Matrix.Resolvent.SampleCovariance
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 /-!
 # Companion covariance resolvents

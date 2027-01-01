@@ -5,11 +5,14 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.Galois
-public import TauCeti.FieldTheory.RealClosure.Complexification
+import TauCeti.FieldTheory.RealClosure.Galois
+import TauCeti.FieldTheory.RealClosure.Complexification
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import Mathlib.FieldTheory.Minpoly.Finite
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
+public import TauCeti.Algebra.Ring.Semireal
 
 /-! # Algebraic closedness of the complexification
 

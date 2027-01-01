@@ -11,6 +11,10 @@ public import TauCeti.Topology.Algebra.Group.Profinite.MazurFiniteness
 import TauCeti.NumberTheory.LocalField.Cohomology
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Mazur's finiteness condition for local Galois groups

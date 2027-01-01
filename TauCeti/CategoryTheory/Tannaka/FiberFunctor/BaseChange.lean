@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.CategoryTheory.Bicategory.Functor.LocallyDiscrete
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
 public import TauCeti.CategoryTheory.Tannaka.FiberFunctor.Basic
 import TauCeti.CategoryTheory.Abelian.Exact
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
+public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 
 /-!
 # Base change of fiber functors

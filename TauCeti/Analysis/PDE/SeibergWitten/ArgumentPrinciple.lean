@@ -32,6 +32,10 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
 import TauCeti.Topology.Algebra.Module.LocalFactorization
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The argument principle for the cutoff current of a holomorphic pair

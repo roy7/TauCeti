@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
-public import TauCeti.FieldTheory.FunctionField.Frobenius
-public import TauCeti.FieldTheory.FunctionField.Place.Approximation
-public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Expansion
-public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.ChangeOfUniformizer
+import TauCeti.FieldTheory.FunctionField.Frobenius
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Expansion
+import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.ChangeOfUniformizer
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.CoefficientField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Laurent expansions of derivatives, and residues of differentials

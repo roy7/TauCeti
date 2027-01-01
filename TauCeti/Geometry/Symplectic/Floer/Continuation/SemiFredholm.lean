@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Continuation
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimate of the linearized Floer operator along a continuation cylinder

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Rescale
+import TauCeti.RingTheory.MvPolynomial.Rescale
 public import Mathlib.Basic.Real.Basic
 
 import TauCeti.Algebra.Order.Ring.Square
+public import Mathlib.Algebra.MvPolynomial.Basic
 
 /-!
 # Scalar choices in the Cox presentation of the quadric cone

@@ -11,6 +11,7 @@ import Mathlib.Analysis.Complex.AbsMax
 import TauCeti.Analysis.Complex.Wirtinger.Weak.ClosedBall
 import TauCeti.Analysis.Complex.Wirtinger.Weyl
 import TauCeti.Analysis.Polynomial.Order
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Beltrami coefficients on a disc that are not infinitesimally trivial

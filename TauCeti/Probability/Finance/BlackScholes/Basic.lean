@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Probability.CDF
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Probability.Distributions.Gaussian.Smooth
+import TauCeti.Probability.Distributions.Gaussian.Smooth
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Tilted
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Black–Scholes call and put prices as risk-neutral expectations

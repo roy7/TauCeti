@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberProduct.Clean
-public import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.Submersion
+import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Submersion
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Clean composition through a smooth excess quotient

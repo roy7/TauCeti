@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
 public import Mathlib.Algebra.Module.FinitePresentation
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Depth of localized Hom modules

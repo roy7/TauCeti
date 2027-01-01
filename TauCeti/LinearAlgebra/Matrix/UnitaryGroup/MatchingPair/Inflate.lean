@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SemidirectProduct.InflateDescent
+import TauCeti.GroupTheory.SemidirectProduct.InflateDescent
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.MatchingPair
+public import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
+public import TauCeti.Algebra.Group.Subgroup.Inflate
 
 /-!
 # Matching pairs of inflated functions

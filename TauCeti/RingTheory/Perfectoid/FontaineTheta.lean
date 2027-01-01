@@ -7,11 +7,19 @@ module
 
 public import Mathlib.RingTheory.Perfectoid.FontaineTheta
 public import Mathlib.RingTheory.WittVector.Complete
-public import TauCeti.RingTheory.AdicCompletion.Perfection
-public import TauCeti.RingTheory.Perfectoid.Untilt
-public import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
 import TauCeti.RingTheory.WittVector.Primitive.Torsion
 import Mathlib.Tactic.LinearCombination
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Units
+public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of Fontaine's map

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.RealCount
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.RealCount
 public import TauCeti.RepresentationTheory.CharacterTable.GL2.Field.Three
 -- Non-public: transporting the count of square roots of `1` along `GL₂(𝔽₃) ≃* GL₂(ZMod 3)`.
 import TauCeti.Algebra.Group.SquareRoot
+public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
 
 /-!
 # The Frobenius-Schur indicators of `GL₂(𝔽₃)`

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.CanonicalCrossing
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.TwistSign
+import TauCeti.Analysis.Fredholm.DeterminantLine.CanonicalCrossing
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.TwistSign
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
@@ -14,6 +14,13 @@ import TauCeti.Analysis.Complex.Inner
 import TauCeti.Analysis.Complex.Wirtinger.FlatTorus.Inverse
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
+public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The determinant signs of hyperbolic and constant orbit tori

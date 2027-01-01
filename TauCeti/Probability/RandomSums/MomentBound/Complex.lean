@@ -14,6 +14,8 @@ import TauCeti.Probability.Distributions.Steinhaus.Affine
 import TauCeti.Probability.Distributions.Steinhaus.Comparison
 import TauCeti.Probability.Distributions.Steinhaus.Moment
 import TauCeti.Probability.RandomSums.Norm.Tensorization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positive moment multipliers for complex random sums

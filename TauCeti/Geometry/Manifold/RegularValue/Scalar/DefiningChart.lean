@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Submersion
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Submersion
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Half-space charts from local defining functions

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IteratedTailIntegral.Oscillatory
+import TauCeti.MeasureTheory.Integral.IteratedTailIntegral.Oscillatory
 
 import Mathlib.MeasureTheory.Integral.ExpDecay
 import TauCeti.MeasureTheory.Integral.IteratedTailIntegral.Laplace
+public import TauCeti.MeasureTheory.Integral.IteratedTailIntegral.Basic
+public import TauCeti.Analysis.Asymptotics.Oscillatory
 
 /-!
 # Abelian Laplace-moment limits for oscillatory functions

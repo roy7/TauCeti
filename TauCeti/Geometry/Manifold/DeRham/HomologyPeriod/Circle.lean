@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # Periods of closed one-forms on loops of the circle

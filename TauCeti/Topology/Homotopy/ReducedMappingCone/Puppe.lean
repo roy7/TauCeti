@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.ReducedMappingCone.Extension
+import TauCeti.Topology.Homotopy.ReducedMappingCone.Extension
+public import TauCeti.Topology.Homotopy.ReducedMappingCone.Basic
 
 /-!
 # The cofiber of the target inclusion is the suspension

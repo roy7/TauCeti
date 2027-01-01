@@ -7,8 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
-public import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.UnderlyingMap
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UnderlyingMap
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
 
 /-!

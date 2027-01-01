@@ -16,7 +16,7 @@ public import Mathlib.Combinatorics.Enumerative.Stirling
 public import TauCeti.Combinatorics.Enumerative.Lah
 public import Mathlib.RingTheory.Polynomial.Pochhammer
 public import TauCeti.Algebra.Group.BackwardDiff
-public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.RingTheory.Binomial
 import Mathlib.Tactic.LinearCombination
@@ -24,6 +24,7 @@ import TauCeti.Algebra.Ring.Parity
 import TauCeti.Algebra.Polynomial.Sequence
 import TauCeti.Algebra.Ring.Commutator
 import TauCeti.Data.Nat.Factorial.NatCast
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 
 /-!
 # Pochhammer polynomials

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ConstantRank
+import TauCeti.Geometry.Manifold.VectorBundle.ConstantRank
 public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap.Symmetric
-public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Sequence
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.Sequence
 public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Top-order jets are symmetric cotangent tensors

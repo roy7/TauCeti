@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Causal.Basic
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 import TauCeti.Geometry.Manifold.Lorentzian.Curve.Lipschitz.Minkowski
 import TauCeti.Geometry.Manifold.Lorentzian.Curve.Minkowski
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chronological and causal futures in Minkowski space

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.Subalgebra
-public import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Algebra.Star.Unitary.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Complement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Algebra.Star.Unitary
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unit-circle involution on the infinite type-A Hecke algebra

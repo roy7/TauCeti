@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.ComplementConjugacy
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.ClosedSubgroup
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Center
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.ComplementConjugacy
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.ClosedSubgroup
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Center
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.TensorPoints
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Diagonalizable
 import TauCeti.Algebra.Coalgebra.Comodule.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Center
+public import TauCeti.Algebra.AlgebraicGroup.Center.Connected
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.EssentialImage
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Diagonalizable subgroups modulo the centre of the unipotent radical

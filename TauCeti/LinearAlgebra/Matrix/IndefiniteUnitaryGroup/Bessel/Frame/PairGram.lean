@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.FrameGram
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The Gram determinant of a subframe and its image

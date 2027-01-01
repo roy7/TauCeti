@@ -12,6 +12,7 @@ import TauCeti.Probability.GaltonWatson.Extinction
 import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.StrongLaw
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 
 /-!
 # Sums of critical offspring numbers are not exponentially unlikely to be `n - 1`

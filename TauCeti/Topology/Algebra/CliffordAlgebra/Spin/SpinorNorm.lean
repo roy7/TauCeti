@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.OpenMap
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Norm
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.OpenMap
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Norm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+import TauCeti.Topology.Algebra.Group.Connected
 import Mathlib.Analysis.Normed.Field.ProperSpace
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Analysis.Normed.Field.Powers
+import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # The spinor kernel is open

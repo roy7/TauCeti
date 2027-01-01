@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
-public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
+import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
+import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+public import TauCeti.Dynamics.Ergodic.Action.Mixing
 
 /-!
 # Weak mixing of real flows and spectral measures

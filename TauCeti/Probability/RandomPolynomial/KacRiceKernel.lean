@@ -18,6 +18,9 @@ import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Independence
 import TauCeti.Probability.Distributions.Wishart.AbsDet
 import TauCeti.Probability.Independence.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Kac–Rice kernel of a Gaussian system of random linear combinations

@@ -9,10 +9,12 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 public import TauCeti.Geometry.Manifold.DifferentialForm.Vertical
-import Mathlib.Geometry.Manifold.BumpFunction
+public import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.DifferentialForm.Chart
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # The Poincaré lemma on manifolds

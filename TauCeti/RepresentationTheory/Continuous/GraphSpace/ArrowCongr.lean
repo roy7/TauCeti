@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.ArrowCongr
+import TauCeti.Analysis.Normed.Operator.LinearPMap.ArrowCongr
 public import TauCeti.RepresentationTheory.Continuous.GraphSpace
+public import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The graph space representation of a transported operator

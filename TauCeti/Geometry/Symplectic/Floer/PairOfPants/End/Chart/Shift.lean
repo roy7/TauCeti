@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Shift
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translations along the ends of the pair of pants in real coordinates

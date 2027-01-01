@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.Hurewicz
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The area of a map of the Riemann sphere is a homological period

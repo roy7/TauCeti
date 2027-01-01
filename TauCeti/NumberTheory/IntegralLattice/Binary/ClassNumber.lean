@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
+import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
 public import TauCeti.NumberTheory.IntegralLattice.ClassNumber
-public import TauCeti.NumberTheory.BinaryQuadraticForm.FiniteClasses
+import TauCeti.NumberTheory.BinaryQuadraticForm.FiniteClasses
+import TauCeti.NumberTheory.IntegralLattice.Binary.Orientation
+public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finiteness of the class number of a binary lattice

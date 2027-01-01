@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent.Map
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 public import TauCeti.Algebra.Lie.E7.Minuscule.Basic
-public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
-public import TauCeti.Algebra.Lie.Matrix.IntegralCast
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
+import TauCeti.Algebra.Lie.Matrix.IntegralCast
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
 
 /-!
 # Carrier-independent E₇ coroot differentials

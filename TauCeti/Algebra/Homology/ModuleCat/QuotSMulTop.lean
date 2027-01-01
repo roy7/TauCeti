@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
 public import TauCeti.Algebra.Homology.Adjunction
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # The reduction of a complex of modules modulo a ring element

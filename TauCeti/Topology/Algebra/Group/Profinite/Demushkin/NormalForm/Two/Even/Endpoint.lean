@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Exact
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Exact
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Character
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Labute's normal form for the dyadic Demushkin groups of even rank with image `{±1}`

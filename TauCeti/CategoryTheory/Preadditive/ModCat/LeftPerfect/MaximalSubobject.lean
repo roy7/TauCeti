@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
-public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
 
 import TauCeti.CategoryTheory.Abelian.Subobject.Coatom
 import TauCeti.CategoryTheory.Preadditive.ModCat.CompactSubobjects
@@ -14,6 +14,12 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Nakayama
 import TauCeti.CategoryTheory.Preadditive.ModCat.Semisimple
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
 import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maximal subobjects and left perfect categories

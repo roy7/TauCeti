@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Irreducible
-public import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
-public import TauCeti.NumberTheory.NewtonPolygon.Irreducible
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Irreducible
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.NumberTheory.NewtonPolygon.Irreducible
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Newton polygons of irreducible and minimal polynomials over a complete field

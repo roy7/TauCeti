@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
-public import TauCeti.Analysis.Normed.Module.WeakSpace.Sphere
-public import TauCeti.Analysis.Normed.Operator.Compact.WeakSpace
+import TauCeti.Analysis.Normed.Module.WeakSpace.Sphere
+import TauCeti.Analysis.Normed.Operator.Compact.WeakSpace
 import Mathlib.Analysis.RCLike.Lemmas
+import TauCeti.Analysis.Normed.Lp.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Spheres of diagonal operators in the weak topology

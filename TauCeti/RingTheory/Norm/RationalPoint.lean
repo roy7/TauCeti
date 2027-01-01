@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.RingTheory.NormTrace.Pi
 public import Mathlib.RingTheory.Etale.Field
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # Norms from finite reduced algebras with a rational point

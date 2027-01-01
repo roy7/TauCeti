@@ -8,6 +8,8 @@ module
 public import Mathlib.CategoryTheory.Conj
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Category
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Automorphism groups of the geometric fibres of a prestable map

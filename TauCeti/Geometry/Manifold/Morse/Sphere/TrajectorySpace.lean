@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Hemisphere
-public import TauCeti.Geometry.Manifold.Morse.Sphere.PseudoGradient
+import TauCeti.Analysis.InnerProductSpace.Hemisphere
+import TauCeti.Geometry.Manifold.Morse.Sphere.PseudoGradient
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trajectory space of the height function on the sphere

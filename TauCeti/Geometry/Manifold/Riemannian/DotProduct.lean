@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
 import Mathlib.LinearAlgebra.Matrix.Dual
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # The dot-product metric on `ι → ℝ` and its quotients by discrete subgroups

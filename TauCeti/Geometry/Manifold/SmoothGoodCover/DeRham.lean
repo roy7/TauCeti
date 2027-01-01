@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
+import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.Basic
 
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
 import TauCeti.Geometry.Manifold.DeRham.Map
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Order.SupClosed
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # De Rham cohomology of finite unions of members of a smooth good cover

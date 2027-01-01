@@ -13,6 +13,10 @@ import TauCeti.Algebra.Algebra.Bilinear
 import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 import TauCeti.Algebra.MvPolynomial.Laurent.End
 import TauCeti.Algebra.Subalgebra.Center.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The centre of the algebra of Demazure–Lusztig operators

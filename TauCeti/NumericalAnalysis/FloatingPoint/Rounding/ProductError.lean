@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
-public import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 
 /-!
 # The error of a rounded product and 2MultFMA

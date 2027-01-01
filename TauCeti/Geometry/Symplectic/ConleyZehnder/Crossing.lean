@@ -13,6 +13,7 @@ import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Crossing
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # The crossing form formula for the Conley–Zehnder index of linear symplectic maps

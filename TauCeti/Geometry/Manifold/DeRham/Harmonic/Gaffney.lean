@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Green
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
 import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.ClosedRange
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The `L²` Gaffney inequality on a compact Riemannian manifold

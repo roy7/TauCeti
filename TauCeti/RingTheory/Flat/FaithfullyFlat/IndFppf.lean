@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.FinitePresentation
+import TauCeti.Algebra.Category.CommAlgCat.FinitePresentation
 public import TauCeti.RingTheory.Syntomic.IndSyntomic
 import Mathlib.Algebra.MvPolynomial.Supported
 import TauCeti.RingTheory.Flat.AlgHomFactorization
 import TauCeti.RingTheory.MvPolynomial.Flat
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Ind-fppf algebras

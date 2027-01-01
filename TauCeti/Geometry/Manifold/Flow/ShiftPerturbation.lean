@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.AxisChart
-public import TauCeti.Geometry.Manifold.Flow.Transverse.Shift
+import TauCeti.Geometry.Manifold.Flow.AxisChart
+import TauCeti.Geometry.Manifold.Flow.Transverse.Shift
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Manifold.Flow.Locality
 import TauCeti.Geometry.Manifold.Flow.Parametric
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.VectorField.Chart.PartialDiffeomorph
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.OpenPartialHomeomorph.Support
+import TauCeti.Geometry.Manifold.Flow.PartialDiffeomorph
+public import TauCeti.Geometry.Manifold.Flow.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flow-box translations of a closed orbit on a manifold

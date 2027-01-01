@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Algebra.Polynomial.RingDivision
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
 import TauCeti.RingTheory.AdicCompletion.Surjective
 import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Substitution of a polynomial in polynomial quotients

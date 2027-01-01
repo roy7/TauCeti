@@ -6,11 +6,12 @@ Authors: Claude
 module
 
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.MeasureTheory.Function.Jacobian
 public import Mathlib.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.PosDef.Measurable
 
 /-!
 # Inversion and the change of variables on the positive-definite cone

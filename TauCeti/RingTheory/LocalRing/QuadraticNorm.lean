@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.LocalRing.Defs
+public import Mathlib.Algebra.Group.Basic
 
 /-!
 # Integral unit values of a quadratic norm form

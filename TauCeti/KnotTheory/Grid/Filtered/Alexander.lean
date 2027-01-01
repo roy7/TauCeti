@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Filtered.Basic
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander filtration of the filtered grid complex

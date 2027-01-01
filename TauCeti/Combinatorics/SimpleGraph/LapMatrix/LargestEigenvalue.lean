@@ -13,6 +13,7 @@ import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Complement
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Degree bounds on the largest Laplacian eigenvalue

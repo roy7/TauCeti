@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convolution
 public import TauCeti.Analysis.Convolution.Young
 public import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Basic
-public import TauCeti.Analysis.Sobolev.GraphStep.Basic
+import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.Analysis.Sobolev.GraphStep.Convolution
 import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Convolution
 

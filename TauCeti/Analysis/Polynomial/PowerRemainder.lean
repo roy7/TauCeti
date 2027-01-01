@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.Topology.Algebra.InfiniteSum.Defs
-public import TauCeti.Algebra.LinearRecurrence.NatShift
-public import TauCeti.Algebra.Polynomial.FieldDivision
+import TauCeti.Algebra.LinearRecurrence.NatShift
+import TauCeti.Algebra.Polynomial.FieldDivision
 public import TauCeti.Analysis.Polynomial.L1Norm
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import TauCeti.Algebra.Polynomial.Splits
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bounded remainders of powers of the indeterminate

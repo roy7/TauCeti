@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LocallySymmetric
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LocallySymmetric
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.Geodesic
 import Mathlib.Analysis.Normed.Module.Connected
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Euclidean space as a Riemannian symmetric space

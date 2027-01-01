@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AlgHom
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
 import TauCeti.AlgebraicGeometry.Scheme.Place.Hom
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Equivariance of the point–place dictionary

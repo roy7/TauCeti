@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Character
+import TauCeti.Algebra.Lie.HighestWeight.Character
 public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
-public import TauCeti.Algebra.Lie.HighestWeight.Trivial
+import TauCeti.Algebra.Lie.HighestWeight.Trivial
 import TauCeti.Algebra.Lie.Weights.InvariantForm
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import TauCeti.Algebra.Lie.Weights.WeylInvariance
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Minuscule weights

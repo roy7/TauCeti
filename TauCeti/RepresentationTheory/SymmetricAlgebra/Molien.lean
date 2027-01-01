@@ -10,7 +10,9 @@ public import Mathlib.LinearAlgebra.Trace
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Trace
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # Molien's formula

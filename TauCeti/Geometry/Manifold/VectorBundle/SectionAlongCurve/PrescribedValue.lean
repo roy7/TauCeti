@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Sections along a curve with a prescribed interior value

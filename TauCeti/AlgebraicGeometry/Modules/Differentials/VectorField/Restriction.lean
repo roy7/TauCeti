@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.VectorField.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Restriction of vector fields

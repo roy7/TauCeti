@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coprod.Finiteness
+import TauCeti.GroupTheory.Coprod.Finiteness
 public import TauCeti.GroupTheory.GroupAlgGeom.AlgebraicSet
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
 public import TauCeti.GroupTheory.LimitGroup.MarkedGroup
 import TauCeti.GroupTheory.Coprod.Centralizer
 import TauCeti.GroupTheory.Coprod.Conj
 import TauCeti.GroupTheory.LimitGroup.Characterization
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import Mathlib.GroupTheory.FreeGroup.Center
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The free product `ℤ² ∗ ℤ`

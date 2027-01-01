@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Invariant
-public import TauCeti.Probability.MarkovChain.Product.Basic
+import TauCeti.Probability.MarkovChain.Product.Basic
+import TauCeti.Probability.Kernel.Composition.ParallelComp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Recurrence and positive recurrence of independent product chains

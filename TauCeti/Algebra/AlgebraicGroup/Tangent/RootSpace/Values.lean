@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Values
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weights of tangent vectors with values in a submodule

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import Mathlib.Topology.Algebra.Module.Complement
-public import TauCeti.Analysis.Fredholm.UniversalLevelSet
+import TauCeti.Analysis.Fredholm.UniversalLevelSet
 public import TauCeti.Analysis.Sobolev.Cylinder.Density
 public import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import Mathlib.Analysis.Normed.Lp.SmoothApprox
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.Sobolev.Strip.Stabilizer
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.Topology.Algebra.Order.Floor
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Stabilizing Fredholm operators on the cylinder by test sections and smooth sections

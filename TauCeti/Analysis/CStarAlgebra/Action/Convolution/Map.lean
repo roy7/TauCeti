@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Algebra
 public import TauCeti.Analysis.CStarAlgebra.Action.Hom
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Equivariant maps of twisted convolution algebras

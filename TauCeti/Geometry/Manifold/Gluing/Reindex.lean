@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.TopCat.GlueData.Reindex
-public import TauCeti.Geometry.Manifold.Gluing.Map
+import TauCeti.Geometry.Manifold.Gluing.Map
+public import TauCeti.Geometry.Manifold.Gluing.GlueData
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Restricting compatible manifold gluings to subfamilies

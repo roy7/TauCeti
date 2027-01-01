@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Bilinear
 public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Transfer of module duals along a perfect trace

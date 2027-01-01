@@ -8,10 +8,12 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Differential
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
+public import Mathlib.Geometry.Manifold.Immersion
 
 /-!
 # Time shears of a cylinder

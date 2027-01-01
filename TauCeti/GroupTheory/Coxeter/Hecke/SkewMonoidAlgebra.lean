@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.SkewMonoidAlgebra.Basic
 public import TauCeti.GroupTheory.Coxeter.Hecke.DiagramAutomorphism
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Products in a diagram extension of an Iwahori–Hecke algebra

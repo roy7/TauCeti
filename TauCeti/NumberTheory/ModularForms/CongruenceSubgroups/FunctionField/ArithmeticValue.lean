@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.ArithmeticValue
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Generators
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.ArithmeticValue
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Generators
 import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
 import Mathlib.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.RatFunc.Polynomial.Relation
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Fricke
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Algebraicity of finite modular-function values

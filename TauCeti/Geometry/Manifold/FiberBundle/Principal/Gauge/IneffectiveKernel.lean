@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Component
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Component
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 import TauCeti.Geometry.Manifold.FiberBundle.LocallyConnected
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic

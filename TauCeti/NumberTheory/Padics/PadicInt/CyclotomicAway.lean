@@ -7,11 +7,12 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.CyclotomicAway
+import TauCeti.RingTheory.PowerSeries.Weierstrass.CyclotomicAway
 
 import TauCeti.NumberTheory.Cyclotomic.Basic
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
 import TauCeti.NumberTheory.Padics.FractionField
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Inverting `X` in `ℤ_p⟦X⟧ ⧸ ((1 + X) ^ p - 1)` gives `ℚ_p(ζ_p)`

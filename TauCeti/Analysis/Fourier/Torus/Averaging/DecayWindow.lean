@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Torus.Averaging.UniformBound
-public import TauCeti.Analysis.SpecialFunctions.Pow.CompactSupport
+import TauCeti.Analysis.Fourier.Torus.Averaging.UniformBound
+import TauCeti.Analysis.SpecialFunctions.Pow.CompactSupport
 import TauCeti.MeasureTheory.Integral.Lebesgue.ShellSum
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+import TauCeti.Analysis.Fourier.Torus.Averaging.Continuous
+public import TauCeti.Analysis.Fourier.Torus.Projection
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Periodic averaging with decaying windows

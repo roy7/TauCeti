@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.HomotopyPresheaf
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.HomotopyPresheaf
 public import TauCeti.AlgebraicTopology.Quasicategory.RightMappingSpace
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Yoneda
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 
 /-!
 # Precomposition on right mapping spaces

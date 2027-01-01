@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Length
 
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.RelationIdeal
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet classes vanishing on a set of group elements

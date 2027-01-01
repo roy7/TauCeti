@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.IsoCriterion
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Projective.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.IsoCriterion
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Projective.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Tate cohomology isomorphisms have projective kernels

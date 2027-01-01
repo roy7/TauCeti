@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HahnSeries.Summable
-public import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import Mathlib.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Constructions of summable families of Hahn series

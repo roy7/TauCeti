@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RelativeCellComplex
 import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits

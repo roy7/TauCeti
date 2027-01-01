@@ -10,14 +10,18 @@ public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Gram
-public import TauCeti.LinearAlgebra.IntegralLattice.OrthogonalGroup
-public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.LinearAlgebra.IntegralLattice.OrthogonalGroup
+import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
 public import TauCeti.NumberTheory.Padics.LocalGlobalLattice
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Polar.Basic
 import TauCeti.RingTheory.Flat.IsBaseChange
+public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Localizing an integral lattice at a prime

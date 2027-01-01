@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.Finite
+import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
+import TauCeti.RingTheory.MvPolynomial.Evaluation.Finite
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finitely many directions detecting ambient order uniformly

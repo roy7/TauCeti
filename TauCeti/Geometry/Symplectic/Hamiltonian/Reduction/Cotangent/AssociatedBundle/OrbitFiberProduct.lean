@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.AssociatedBundle
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Quotient
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cotangent reduction through the orbit fibre product

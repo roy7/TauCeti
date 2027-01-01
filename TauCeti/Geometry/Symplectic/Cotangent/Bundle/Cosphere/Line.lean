@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cogeodesic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Hamilton
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Hamilton
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Geometry.Manifold.Flow.Diffeomorph
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unit cosphere bundle of the line

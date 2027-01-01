@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.NonUnital
-public import TauCeti.Algebra.GradedFunLike
-public import TauCeti.RingTheory.GradedAlgebra.AlgHom
+import TauCeti.Algebra.GradedFunLike
+import TauCeti.RingTheory.GradedAlgebra.AlgHom
+public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 
 /-!
 # Morphisms of differential graded algebras

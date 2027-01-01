@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Frobenius
-public import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
 
 /-!
 # The Frobenius-fixed points of the full-weight type-C carrier

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.SimpleFunc
-public import TauCeti.Topology.ContinuousMap.Bounded.Normed
+import TauCeti.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Topology.ContinuousMap.Bounded.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Simple functions on a discrete space as bounded continuous functions

@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
 
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+import TauCeti.Geometry.Symplectic.Manifold.Torus.Cover
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import TauCeti.Geometry.Manifold.Degree.Global
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The covering multiplicity of a horizontal curve over its orbit torus

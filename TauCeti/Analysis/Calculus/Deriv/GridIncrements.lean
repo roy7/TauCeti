@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Order.Interval.Set.RealGrid
+import TauCeti.Order.Interval.Set.RealGrid
 import Mathlib.Analysis.Asymptotics.Arith
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Algebra.Group.Order

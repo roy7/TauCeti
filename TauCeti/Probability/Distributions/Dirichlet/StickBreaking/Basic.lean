@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.Factorization
-public import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Dirichlet.Factorization
+import TauCeti.Probability.Distributions.Gamma.Beta
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+import TauCeti.Probability.Distributions.Gamma.Pi
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.Probability.HasLaw
 
 /-!
 # A single step of Dirichlet stick breaking

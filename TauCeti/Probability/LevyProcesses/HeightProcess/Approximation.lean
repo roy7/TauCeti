@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Process.Occupation.Approximation
 public import TauCeti.Probability.Process.SkorokhodSpace.PathInf
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # The occupation approximation of the height process

@@ -8,12 +8,13 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Center
 public import TauCeti.Algebra.TemperleyLieb.Category.Algebra.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.Rigid
-public import TauCeti.Algebra.TemperleyLieb.JonesDelta
+import TauCeti.Algebra.TemperleyLieb.JonesDelta
 public import TauCeti.CategoryTheory.Monoidal.Rigid.KauffmanCrossing
 import TauCeti.Algebra.TemperleyLieb.Category.Braiding
 import TauCeti.Algebra.TemperleyLieb.Category.Generation
 import TauCeti.CategoryTheory.Monoidal.Across
 import TauCeti.CategoryTheory.Monoidal.Center.Basic
+import TauCeti.Algebra.TemperleyLieb.Category.Presentation
 
 /-!
 # The Kauffman braiding of the Temperley–Lieb category

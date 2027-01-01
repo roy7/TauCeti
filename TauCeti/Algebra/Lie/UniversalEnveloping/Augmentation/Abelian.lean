@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
 import TauCeti.Algebra.TrivSqZeroExt.Finite
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import Mathlib.RingTheory.LocalRing.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The first augmentation quotient of an abelian enveloping algebra

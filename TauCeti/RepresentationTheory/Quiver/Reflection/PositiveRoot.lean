@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Descent
+import TauCeti.RepresentationTheory.Quiver.Reflection.Descent
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Coxeter
 
 /-!
 # Every positive root of a positive definite Tits form is a reflection of a simple root

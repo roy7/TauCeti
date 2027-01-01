@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Sites.GroupoidObject.MonoidAction
 public import TauCeti.CategoryTheory.Sites.GroupoidObject.Restriction
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
 
 /-!
 # The action groupoid of an additive group object

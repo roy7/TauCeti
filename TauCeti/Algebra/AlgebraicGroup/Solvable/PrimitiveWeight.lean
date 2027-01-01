@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.Solvable
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Primitive
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Primitive
@@ -24,6 +24,12 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Primitive
 import TauCeti.RingTheory.Kaehler.PBasis
 import TauCeti.RingTheory.Smooth.Normal
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import Mathlib.RingTheory.HopfAlgebra.GroupLike
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Additive characters of normal unipotent subgroups of solvable groups

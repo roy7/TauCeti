@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionMap
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling Sobolev one-forms back along a diffeomorphism

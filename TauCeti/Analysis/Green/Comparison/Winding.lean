@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Weighted
-public import TauCeti.Analysis.Green.Winding
-public import TauCeti.Analysis.Green.WindingWeight.Domain
+import TauCeti.Analysis.Green.Comparison.Weighted
+import TauCeti.Analysis.Green.Winding
+import TauCeti.Analysis.Green.WindingWeight.Domain
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Winding-weighted Green as canonical manifold integration

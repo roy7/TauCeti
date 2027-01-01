@@ -7,14 +7,22 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
-public import TauCeti.FieldTheory.GaloisCohomology.Cyclic
-public import TauCeti.FieldTheory.GaloisCohomology.Solvable
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.NumberTheory.LocalField.Solvable
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.HerbrandQuotient
+import TauCeti.FieldTheory.GaloisCohomology.Cyclic
+import TauCeti.FieldTheory.GaloisCohomology.Solvable
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.NumberTheory.LocalField.Solvable
+import TauCeti.NumberTheory.LocalField.UnitFiltration.HerbrandQuotient
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.Kummer.Cyclic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.Galois.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The local second-cohomology bound

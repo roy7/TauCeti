@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import TauCeti.Geometry.Manifold.Diffeomorph.Prod
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Prod
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Prod
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
-public import TauCeti.Geometry.Manifold.Morse.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.Diffeomorph
 import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral continuation maps of a product manifold

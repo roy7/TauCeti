@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.SkewAdjoint
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Intertwiner
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Intertwiner
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Intertwiner
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Conjugacy of orthogonal and symplectic triples under isometries

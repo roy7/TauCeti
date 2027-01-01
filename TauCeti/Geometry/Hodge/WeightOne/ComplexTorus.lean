@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.BaseChange
 public import TauCeti.Geometry.Hodge.WeightOne.Cohomological
-public import TauCeti.Geometry.Hodge.WeightOne.Lattice.Morphism
+import TauCeti.Geometry.Hodge.WeightOne.Lattice.Morphism
 public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Basic
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.Algebra.Module.ZLattice.Rank
+import TauCeti.LinearAlgebra.Dimension.BaseChange
 
 /-!
 # The Hodge datum of a complex torus

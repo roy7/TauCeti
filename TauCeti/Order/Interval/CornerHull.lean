@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Basic
-public import TauCeti.Order.Interval.Set.UnorderedInterval
+import TauCeti.Order.Interval.Set.UnorderedInterval
+public import Mathlib.Order.Interval.Set.UnorderedInterval
 
 /-!
 # Corner hulls of binary operations on intervals

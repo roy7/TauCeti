@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Set.Pairwise.Lattice
 public import Mathlib.Order.Antichain
 public import Mathlib.Order.Zorn
-public import TauCeti.Order.Cofinal
+import TauCeti.Order.Cofinal
 public import TauCeti.Order.PFilter.Generic
 
 /-!

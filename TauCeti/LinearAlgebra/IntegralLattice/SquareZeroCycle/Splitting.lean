@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Splitting
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Splitting
 
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.Quotient.Prod
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Splittings and the saturation index of a null cycle

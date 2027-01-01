@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.FreePoisson.Basic
-public import TauCeti.Probability.Distributions.Semicircle.Basic
+import TauCeti.Probability.Distributions.Semicircle.Basic
 public import TauCeti.Combinatorics.NoncrossingPartition.Basic
 import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 import TauCeti.Probability.Distributions.MarchenkoPastur.Moments
 import TauCeti.Probability.Distributions.Semicircle.Moments
 import TauCeti.Probability.Moments.CompactDeterminacy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Moments of the free Poisson law

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Final.Nerve
+import TauCeti.AlgebraicTopology.Quasicategory.Final.Nerve
 public import TauCeti.AlgebraicTopology.Quasicategory.InitialVertex
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction
 import Mathlib.CategoryTheory.Adjunction.Opposites
+public import TauCeti.AlgebraicTopology.Quasicategory.Final
 
 /-!
 # The indexing map for split augmented simplicial objects

@@ -12,6 +12,13 @@ import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Genus
 import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AntiEquivalence
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+import TauCeti.RingTheory.Nagata
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The elliptic cyclic cover and its reflection twist as smooth proper curves

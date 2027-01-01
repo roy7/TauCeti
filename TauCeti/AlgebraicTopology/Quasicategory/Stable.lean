@@ -12,8 +12,9 @@ public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
 public import TauCeti.AlgebraicTopology.SimplicialSet.Horn.Flip
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Square
-public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Finite
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 
 /-!
 # Pullback squares, pushout squares and stable quasicategories

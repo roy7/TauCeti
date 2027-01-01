@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Analysis.Sobolev.DifferentialForm.WeakExtDeriv
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry
 import TauCeti.Analysis.Sobolev.DifferentialForm.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Leibniz rule for weak exterior derivatives

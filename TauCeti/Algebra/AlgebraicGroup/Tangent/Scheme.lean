@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 public import TauCeti.Algebra.Bialgebra.Augmentation
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 public import TauCeti.AlgebraicGeometry.TangentSpace.Affine
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 

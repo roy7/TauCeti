@@ -9,8 +9,8 @@ public import Mathlib.AlgebraicGeometry.Restrict
 public import Mathlib.AlgebraicGeometry.Scheme
 public import Mathlib.AlgebraicGeometry.Stalk
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
-public import TauCeti.RingTheory.KrullDimension.LocalRing
-public import TauCeti.RingTheory.LocalRing.Spectrum
+import TauCeti.RingTheory.KrullDimension.LocalRing
+import TauCeti.RingTheory.LocalRing.Spectrum
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 /-!

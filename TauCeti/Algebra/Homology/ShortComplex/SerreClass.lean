@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Localization
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
-public import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.CategoryTheory.ObjectProperty.Homology
 
 /-!
 # Homology of short complexes modulo a Serre class

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.Basic
-public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+public import Mathlib.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Products of modular forms of half-integral weight

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.KTheory.Relative.Pullback
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
 
 import TauCeti.CategoryTheory.GrothendieckGroup.Relative.StableIso
 import TauCeti.Topology.KTheory.Relative.Excision
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ClosedExtension
+public import TauCeti.CategoryTheory.Functor.SummandDense
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The exact sequence of a triple in relative topological `K⁰`

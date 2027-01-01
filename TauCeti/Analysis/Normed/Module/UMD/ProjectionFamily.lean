@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.Difference.Lp.Decomposition
-public import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # The unconditional projection decomposition of a UMD martingale

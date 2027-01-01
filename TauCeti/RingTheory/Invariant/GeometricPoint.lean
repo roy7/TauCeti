@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.PolynomialGaloisGroup
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Galois automorphisms at a geometric point of an invariant extension

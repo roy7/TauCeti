@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Functor
 public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
-public import TauCeti.Algebra.Homology.DerivedCategory.Ext.FullyFaithful
+import TauCeti.Algebra.Homology.DerivedCategory.Ext.FullyFaithful
 import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Generation
 import TauCeti.CategoryTheory.Triangulated.MapBijective.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-!
 # Bounded derived embeddings

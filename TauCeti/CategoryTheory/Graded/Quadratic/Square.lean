@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Algebra.DirectSum.FiniteSupport
+import TauCeti.Algebra.DirectSum.FiniteSupport
+public import Mathlib.Algebra.DirectSum.Module
 
 /-!
 # Composable tensor squares and quadratic relations

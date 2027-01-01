@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Reflection.Preadditive
+import TauCeti.CategoryTheory.Comma.Reflection.Preadditive
 public import TauCeti.CategoryTheory.Comma.Reflection.Vertex
 import TauCeti.CategoryTheory.Functor.Indecomposable.Retract
 import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.NormalEpi.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.NormalMono.Basic
 
 /-!
 # Indecomposability under kernel and cokernel reflection

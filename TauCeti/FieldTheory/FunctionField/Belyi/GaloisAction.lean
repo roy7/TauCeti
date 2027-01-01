@@ -7,8 +7,12 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import TauCeti.FieldTheory.FunctionField.Belyi.Bundled
-public import TauCeti.FieldTheory.FunctionField.Belyi.Conjugation
+import TauCeti.FieldTheory.FunctionField.Belyi.Conjugation
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.FieldTheory.RatFunc.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Galois action on isomorphism classes of algebraic Belyi pairs

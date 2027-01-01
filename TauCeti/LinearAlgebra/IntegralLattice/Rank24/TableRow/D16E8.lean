@@ -7,11 +7,17 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Niemeier
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
 
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Indecomposable
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Isometry
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.OrthogonalSquare
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.WeylGroup
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Indecomposable
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Explicit carriers and the automorphism group of the `D₁₆ E₈` table lattice

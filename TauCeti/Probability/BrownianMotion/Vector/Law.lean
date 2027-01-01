@@ -12,6 +12,8 @@ import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.MeasureTheory.Measure.ContinuousMap
 import TauCeti.Probability.Distributions.Gaussian.NullSets
 import TauCeti.Probability.RandomField.GaussianField.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The law of vector Brownian motion

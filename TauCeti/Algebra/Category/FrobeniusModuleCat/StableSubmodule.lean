@@ -7,10 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Simple
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.RestrictScalars
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.Algebra.Category.FrobeniusModuleCat.RestrictScalars
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.Algebra.Category.FrobeniusModuleCat.SaturatedSubmodule
 import Mathlib.Algebra.Category.ModuleCat.Descent
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Restriction of difference modules to stable submodules

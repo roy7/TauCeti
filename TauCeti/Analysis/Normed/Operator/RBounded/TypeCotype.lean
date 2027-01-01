@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
+import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Data.ENNReal.Mul
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds from type and cotype

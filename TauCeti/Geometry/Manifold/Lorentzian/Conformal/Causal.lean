@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Lorentzian.Causal.Basic
 public import TauCeti.Geometry.Manifold.Lorentzian.Conformal.Basic
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Inextendible.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal invariance of causal curves and of the causal relations

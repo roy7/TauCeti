@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Detecting zero tensors by rational points

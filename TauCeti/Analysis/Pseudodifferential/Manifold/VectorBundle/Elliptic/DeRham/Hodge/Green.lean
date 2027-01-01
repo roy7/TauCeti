@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Defs
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Defs
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Green
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Green
@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoi
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The complexified Green operator and primitive selector are pseudodifferential

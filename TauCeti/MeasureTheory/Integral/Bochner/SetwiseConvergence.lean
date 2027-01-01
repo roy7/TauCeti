@@ -7,6 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
+import Mathlib.MeasureTheory.Integral.IntegrableOn
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Convergence of integrals under uniform approximation and setwise convergence of measures

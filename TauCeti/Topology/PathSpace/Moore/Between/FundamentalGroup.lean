@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Topology.PathSpace.Moore.Between.Append
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
+import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Conjugating Moore loops by a Moore path

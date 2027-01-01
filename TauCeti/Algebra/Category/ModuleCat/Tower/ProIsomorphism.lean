@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import TauCeti.CategoryTheory.Functor.ProZero
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 
 /-!
 # Pro-isomorphisms induce isomorphisms on inverse limits

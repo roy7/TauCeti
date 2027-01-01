@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-public import TauCeti.MeasureTheory.Integral.Average.Tendsto
+import TauCeti.MeasureTheory.Integral.Average.Tendsto
 import Mathlib.Order.Filter.ENNReal
+public import TauCeti.Topology.ShrinkingCompactNhds
 
 /-!
 # The volume ratio of a chart

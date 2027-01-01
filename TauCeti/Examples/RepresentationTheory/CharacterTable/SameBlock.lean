@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Perm.Sign
 public import Mathlib.RingTheory.RootsOfUnity.Minpoly
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import TauCeti.RepresentationTheory.CharacterTable.SameBlock
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import TauCeti.RingTheory.RootsOfUnity.Basic

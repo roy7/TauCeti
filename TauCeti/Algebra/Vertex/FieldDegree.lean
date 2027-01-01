@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.NthProduct
 public import TauCeti.LinearAlgebra.Graded.LinearMap
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Degrees of vertex operators

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberInclusion
-public import TauCeti.Topology.MappingSpace.Fibration
+import TauCeti.AlgebraicTopology.Singular.Fibration.FiberInclusion
+import TauCeti.Topology.MappingSpace.Fibration
 public import TauCeti.Topology.MappingSpace.Sphere.Moore.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Topology.Category.TopCat.Fiber
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Sphere maps sending the base point into a highly connected subspace

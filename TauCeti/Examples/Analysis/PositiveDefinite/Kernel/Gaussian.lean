@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PositiveDefinite.Kernel.Gaussian
-public import TauCeti.Analysis.PositiveDefinite.Kernel.Universal
+import TauCeti.Analysis.PositiveDefinite.Kernel.Universal
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!

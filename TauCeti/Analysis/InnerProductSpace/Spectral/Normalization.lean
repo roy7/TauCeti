@@ -10,6 +10,14 @@ import TauCeti.Algebra.Algebra.StrictPositivity
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Commute
+import TauCeti.Analysis.InnerProductSpace.Spectral.Projection
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
+import TauCeti.Analysis.InnerProductSpace.Positive.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+import TauCeti.Analysis.InnerProductSpace.Dual
+import TauCeti.Analysis.Calculus.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing a nondegenerate form relative to a metric

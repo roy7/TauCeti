@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.Conjugation
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 
 /-!
 # Precomposition with inversion on `Lp` of a group

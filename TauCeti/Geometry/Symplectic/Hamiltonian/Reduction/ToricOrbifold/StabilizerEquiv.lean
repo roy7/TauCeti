@@ -11,6 +11,9 @@ import TauCeti.Geometry.Lie.Functor
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.WeightBasis
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.LabeledLattice
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.EquivOfKerEq
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Comparing the isotropy groups of two toric orbifolds with the same labelled polytope

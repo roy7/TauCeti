@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Heun.Orthogonality
+import TauCeti.Analysis.SpecialFunctions.Heun.Orthogonality
 public import TauCeti.Analysis.SpecialFunctions.Heun.Polynomial
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Double orthogonality of Heun polynomials

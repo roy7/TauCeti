@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.DegreeZero
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.DegreeZero
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Induction
-public import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.IdempotentLift
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.IdempotentLift
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
 import TauCeti.RingTheory.GradedAlgebra.Artinian
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveBasis
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Graded indecomposable projectives of fixed-content cyclotomic quotients

@@ -11,6 +11,11 @@ import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Algebra.NilHecke.Polynomial.Concatenation
 import TauCeti.Algebra.Module.Projective.FullyInvariant
 import TauCeti.RingTheory.Ideal.AdjoinNilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.Nilpotent.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restricting the coinvariant module to the last strand

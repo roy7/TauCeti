@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DG.Twisted.Restrict
-public import TauCeti.CategoryTheory.DG.Twisted.Triangulated
+import TauCeti.CategoryTheory.DG.Twisted.Restrict
+import TauCeti.CategoryTheory.DG.Twisted.Triangulated
 public import Mathlib.CategoryTheory.Triangulated.Subcategory
+public import TauCeti.CategoryTheory.DG.Twisted.Pretriangulated
 
 /-!
 # One-sided twisted objects and the pretriangulated envelope

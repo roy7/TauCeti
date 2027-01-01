@@ -10,6 +10,8 @@ import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.Dirichlet
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.ExceptionalSplit
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.PairUniqueness
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+public import Mathlib.Analysis.Meromorphic.Order
 
 /-!
 # The ordinary zero-free gap at a common modulus

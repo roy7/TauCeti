@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Comp.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Comp.Basic
 public import TauCeti.CategoryTheory.Abelian.RightDerived.Acyclic
 import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.TStructure
 

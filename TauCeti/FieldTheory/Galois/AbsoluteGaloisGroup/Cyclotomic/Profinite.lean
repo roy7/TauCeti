@@ -8,8 +8,10 @@ module
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
 import TauCeti.NumberTheory.Cyclotomic.ModularCharacter
 import TauCeti.NumberTheory.Cyclotomic.Surjectivity
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Component
 
 /-!
 # The profinite cyclotomic character

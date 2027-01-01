@@ -10,6 +10,11 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.UnitaryStar
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.Algebra.TypeAHeckeAlgebra.BalancedProjection.Basic
+import TauCeti.Algebra.Star.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Star projections in the infinite Hecke algebra

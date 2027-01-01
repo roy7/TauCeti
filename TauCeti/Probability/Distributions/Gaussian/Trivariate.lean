@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Bivariate.Basic
+import TauCeti.Probability.Distributions.Gaussian.Bivariate.Basic
 
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Probability.Concentration.WeightedEventCount
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trivariate normal orthant probability

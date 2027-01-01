@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Elementary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Elementary
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Corner.Conjugation
 import TauCeti.LinearAlgebra.Matrix.IdealEntries
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.RingTheory.StableRange.Commutative
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Normalizer
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm
+public import TauCeti.GroupTheory.LeftMultipliers
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 
 /-!
 # The last interchange in rank two

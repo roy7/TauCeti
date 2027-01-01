@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Metabolic
-public import TauCeti.KnotTheory.TristramLevine.Alexander
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Metabolic
+import TauCeti.KnotTheory.TristramLevine.Alexander
+public import TauCeti.KnotTheory.TristramLevine.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The signature obstruction for metabolic Seifert matrices

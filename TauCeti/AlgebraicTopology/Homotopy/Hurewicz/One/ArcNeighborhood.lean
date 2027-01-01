@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Topology.Homotopy.LocallyContractible
 public import Mathlib.Topology.Separation.CompletelyRegular
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Supported
 import TauCeti.Topology.Connected.LocallyPathConnected
 import TauCeti.Topology.Homotopy.Path
 import TauCeti.Topology.Path.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # One-cycles near a finite union of arcs

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GTree.JSJ
-public import TauCeti.GroupTheory.GTree.Refinement
+import TauCeti.GroupTheory.GTree.Refinement
 
 /-!
 # Standard refinements of group actions on trees

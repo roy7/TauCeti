@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.Analysis.Semigroups.Generator.Invariance
+import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 
 /-!
 # The generator of a strongly continuous group

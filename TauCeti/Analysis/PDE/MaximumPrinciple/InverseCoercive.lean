@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem.Trace
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Drift
+import TauCeti.Analysis.PDE.DirichletProblem.Trace
+import TauCeti.Analysis.PDE.MaximumPrinciple.Drift
 import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.Analysis.PDE.FredholmAlternative
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet problem for inverse-coercive operators with a bounded drift

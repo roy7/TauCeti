@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction.Invariance
-public import TauCeti.Combinatorics.SimpleGraph.Degree
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction.Invariance
+import TauCeti.Combinatorics.SimpleGraph.Degree
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Deformation
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Parity
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Parity
 import TauCeti.Data.List.ProdOfFn
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.WordPairing
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Non-formal loop deformations of zigzag algebras

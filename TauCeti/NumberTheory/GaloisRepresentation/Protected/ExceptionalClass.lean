@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Protected.Duality
+import TauCeti.NumberTheory.GaloisRepresentation.Protected.Duality
 public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.UnipotentDetection
+import TauCeti.RepresentationTheory.Homological.ContCohomology.UnipotentDetection
+public import TauCeti.NumberTheory.GaloisRepresentation.Protected
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Exceptional classes ramify at protected places

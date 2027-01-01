@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.ProjectiveLattice.Bounded
 public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 import TauCeti.LinearAlgebra.End.MulGenerator
 import TauCeti.RingTheory.Polynomial.Projective
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Lattices with poles bounded by a monic polynomial, in a finite window

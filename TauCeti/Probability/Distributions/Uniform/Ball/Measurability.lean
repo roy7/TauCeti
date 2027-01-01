@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Uniform.Ball.Basic
 import TauCeti.MeasureTheory.Measure.Measurability
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parameter measurability of uniform ball laws

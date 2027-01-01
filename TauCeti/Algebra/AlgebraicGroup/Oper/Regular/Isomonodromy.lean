@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.RegularConnection
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Groupoid
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Discrete
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.LieAlgebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The isomonodromy groupoid of regular opers

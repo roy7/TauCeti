@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.SliceChart
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Coarse
-public import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
+import TauCeti.Topology.Algebra.GroupAction.SliceChart
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Coarse
+import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
 public import TauCeti.Topology.CategoryTheory.InducedCategory
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+import TauCeti.CategoryTheory.IsomorphismClasses
 
 /-!
 # Slice charts of topological action groupoids

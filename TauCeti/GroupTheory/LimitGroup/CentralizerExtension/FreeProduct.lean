@@ -8,6 +8,11 @@ module
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Iterated
 import TauCeti.GroupTheory.Coprod.Reduced
 import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Transport
+import Mathlib.GroupTheory.FreeGroup.Reduce
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Ring.PUnit
 
 /-!
 # Free products with free and free abelian groups embed in extensions of centralizers

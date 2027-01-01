@@ -15,6 +15,9 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.Convex.Separation
 -- Proof-only: rescaling a set to volume one.
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Quantile
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Equality in Brunn–Minkowski for convex bodies: homothety

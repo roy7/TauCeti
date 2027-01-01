@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.Hom
 public import TauCeti.Algebra.Vertex.Hom
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restriction of weak modules along vertex-algebra morphisms

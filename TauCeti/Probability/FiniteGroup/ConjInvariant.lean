@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Countable
+import TauCeti.MeasureTheory.Group.Convolution.Countable
 public import TauCeti.Probability.FiniteGroup.UpperBoundLemma
+public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
 
 /-!
 # The upper bound lemma for measures constant on conjugacy classes

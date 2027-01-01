@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegerGrading
-public import TauCeti.RingTheory.Kaehler.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegerGrading
+import TauCeti.RingTheory.Kaehler.Basic
 public import TauCeti.RingTheory.Kaehler.MapSemilinear
 public import TauCeti.RingTheory.Derivation.ExtDeriv
 import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
 import TauCeti.Algebra.Homology.DG.Module.Right.Defs
-import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Semilinear.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The algebraic de Rham complex of a commutative algebra

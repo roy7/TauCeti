@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.ZFC.Class.Collapse
+import TauCeti.SetTheory.ZFC.Class.Collapse
+public import Mathlib.Order.WellFounded
 
 /-!
 # Examples: the transitive collapse

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
+import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
+public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.StructurePresheaf
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.CyclicQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections of `𝒪_𝒳` over the image of a wandering open

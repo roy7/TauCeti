@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Submodule.Relation.Regular.Prod
-public import TauCeti.LinearAlgebra.Submodule.Relation.Regular.Shift
+import TauCeti.LinearAlgebra.Submodule.Relation.Regular.Shift
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.Algebra.Algebra.Tower

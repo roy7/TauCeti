@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.ModelTheory.ModelExistence.FragmentType
-public import TauCeti.ModelTheory.Infinitary.EM.Stretching
+import TauCeti.ModelTheory.Infinitary.EM.Stretching
 import Mathlib.Order.Fin.Tuple
+public import TauCeti.ModelTheory.Infinitary.EM.SkolemTemplate
+import TauCeti.ModelTheory.Syntax
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: stretching indiscernibles

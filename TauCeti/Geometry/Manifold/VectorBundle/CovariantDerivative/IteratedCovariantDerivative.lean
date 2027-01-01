@@ -12,6 +12,7 @@ public import TauCeti.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.LinearAlgebra.Matrix.Permanent
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 
 /-!
 # Iterated covariant derivatives

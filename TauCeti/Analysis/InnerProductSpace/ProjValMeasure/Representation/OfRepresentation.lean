@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.MatrixElement
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.MatrixElement
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.BorelOperator
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Integral
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Polarization
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 
 /-!
 # The projection-valued measure of a representation of `C(K, ℂ)`

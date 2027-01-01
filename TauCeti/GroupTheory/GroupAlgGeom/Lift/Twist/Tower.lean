@@ -7,6 +7,11 @@ module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.Lift.BasicSeq
 public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Twist.Lift
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Towers of extensions of centralizers along a sequence of twists

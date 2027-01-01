@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FiniteAbelian.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.GroupTheory.Torsion.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous cohomology of a discrete module is detected on finite sets of values

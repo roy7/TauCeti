@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.GlobalSections
+import TauCeti.AlgebraicGeometry.AbelianScheme.GlobalSections
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rigidity of abelian schemes over a locally Noetherian base

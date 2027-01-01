@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.WeilIndex.Signature
+import TauCeti.Analysis.Fourier.WeilIndex.Signature
+public import TauCeti.Analysis.Fourier.WeilIndex.Real
 
 /-!
 # Checks for the real Weil index of a binary form

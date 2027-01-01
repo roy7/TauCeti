@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Cone
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Decomposition
 import TauCeti.Analysis.InnerProductSpace.Trace.Positive
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
 
 /-!
 # The Ricci pinching cones

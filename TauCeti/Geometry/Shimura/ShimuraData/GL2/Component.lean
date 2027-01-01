@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.ShimuraData.Component
+import TauCeti.Geometry.Shimura.ShimuraData.Component
 public import TauCeti.Geometry.Shimura.ShimuraData.GL2.Topology
 import TauCeti.NumberTheory.ModularForms.Adelization.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The connected components of the domain of the `GL₂` datum

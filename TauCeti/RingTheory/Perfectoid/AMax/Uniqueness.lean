@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.AMax
 import TauCeti.RingTheory.AdicCompletion.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Uniqueness and compatibility of maps out of `A_max` and `B⁺_max`

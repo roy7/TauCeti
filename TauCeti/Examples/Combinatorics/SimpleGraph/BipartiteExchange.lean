@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Bipartite
-public import TauCeti.Examples.Combinatorics.SimpleGraph.ConnectionEnergy
+import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Bipartite
+import TauCeti.Examples.Combinatorics.SimpleGraph.ConnectionEnergy
+public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Regression example: the bipartite exchange on a single edge

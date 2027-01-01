@@ -5,12 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.ChernNumber
-public import TauCeti.Analysis.PDE.SeibergWitten.Reducible
+import TauCeti.Analysis.PDE.SeibergWitten.Product.ChernNumber
+import TauCeti.Analysis.PDE.SeibergWitten.Reducible
 import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Loop
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
 import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The zero perturbation on `(ℝ / pℤ) × Y` is off the wall

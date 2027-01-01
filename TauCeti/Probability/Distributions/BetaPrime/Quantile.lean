@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.BetaPrime.Basic
-public import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.Beta.Quantile
 public import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.Beta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of beta-prime laws

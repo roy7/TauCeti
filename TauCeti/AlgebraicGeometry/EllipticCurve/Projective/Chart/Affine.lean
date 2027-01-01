@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Basic
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
-import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 
 /-!
 # The affine Weierstrass equation as the third projective chart

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
+import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The integral of `√(1 - t²) / (c + r t)`

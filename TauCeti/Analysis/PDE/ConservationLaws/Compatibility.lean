@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Analysis.PDE.ConservationLaws.EntropyPair
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import TauCeti.Analysis.Calculus.DifferentialForm.SimplyConnected
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The compatibility criterion for entropies

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Subgroup.Map
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 import TauCeti.GroupTheory.GroupAction.Orbit.Stabilizer.Weight
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Higman operators on coinduced representations

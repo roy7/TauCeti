@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.BoxLattice.Operators
+import TauCeti.Combinatorics.Young.BoxLattice.Operators
 import Mathlib.Algebra.Polynomial.CoeffList
 import TauCeti.Combinatorics.Young.BoxLattice.RankGeneratingFunction
 

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.IndependentSeries.PartialSum
-public import TauCeti.Probability.MarkovChain.RandomWalk
-public import TauCeti.Probability.MarkovChain.Returns
+import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.MarkovChain.Returns
+import TauCeti.Probability.MarkovChain.Visits
+public import Mathlib.Probability.HasLaw
 
 /-!
 # The return criterion for random walks

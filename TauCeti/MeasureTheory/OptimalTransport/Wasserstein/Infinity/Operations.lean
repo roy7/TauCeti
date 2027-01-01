@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 
 /-!
 # Products and mixtures for the infinite Wasserstein distance

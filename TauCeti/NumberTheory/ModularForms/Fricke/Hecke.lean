@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Hecke
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.Hecke
 public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+import TauCeti.NumberTheory.ModularForms.Fricke.CharacterSpace
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 
 /-!
 # Fricke transport of the good Hecke operators

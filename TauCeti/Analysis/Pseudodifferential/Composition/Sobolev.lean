@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+public import TauCeti.Analysis.Pseudodifferential.Composition.Basic
 
 /-!
 # Composition of quantizations on Sobolev spaces

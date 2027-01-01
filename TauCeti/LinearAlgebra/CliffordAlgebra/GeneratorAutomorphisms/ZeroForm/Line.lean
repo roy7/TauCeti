@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Equivs
-public import TauCeti.Algebra.DualNumber.Automorphism
+import TauCeti.Algebra.DualNumber.Automorphism
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GeneratorAutomorphisms.ZeroForm.Basic
+import TauCeti.Algebra.DualNumber.Map
+public import TauCeti.Algebra.TrivSqZeroExt.MapEquiv
 
 /-!
 # Vector-preserving automorphisms for the zero form on a line

@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.MeanValue
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
-public import TauCeti.MeasureTheory.Integral.EnergyConcentration
+import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
+import TauCeti.Geometry.Symplectic.Floer.Compactness.MeanValue
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
+import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import TauCeti.Geometry.Manifold.ExtChartAt.ClosedBall
 import TauCeti.Geometry.Symplectic.Floer.Compactness.EnergyDensity
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Order.Compact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Limit
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer solutions in a manifold converge off finitely many bubbling points

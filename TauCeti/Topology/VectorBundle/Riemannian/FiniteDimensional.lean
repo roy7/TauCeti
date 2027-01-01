@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import Mathlib.Topology.VectorBundle.Riemannian
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Riemannian metrics on finite-dimensional fibres

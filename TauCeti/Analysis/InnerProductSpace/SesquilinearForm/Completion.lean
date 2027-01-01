@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Completion
 public import Mathlib.RepresentationTheory.Continuous.Basic
 public import TauCeti.Analysis.InnerProductSpace.PairingSpace
 import Mathlib.Analysis.Normed.Operator.Extend
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Hilbert space completion of a hermitian positive definite form

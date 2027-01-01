@@ -7,6 +7,9 @@ module
 
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.FirstCongruence
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.SymmetricPower
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regression examples: symmetric powers on the first congruence subgroups

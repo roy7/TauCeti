@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.GroupAction.FixingSubgroup
 public import TauCeti.GroupTheory.Coxeter.Geometric.Integral
 public import TauCeti.GroupTheory.Presentation.Coxeter
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The T246 reflection group modulo two

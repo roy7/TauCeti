@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Basic
-public import TauCeti.Analysis.Normed.Module.BoundedCoefficients
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.Analysis.Normed.Module.BoundedCoefficients
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Phase bounds and contraction of finite random sums

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # The sphere-quotient model of `CPⁿ` and the projectivization `ℙ ℂ (Fin (n + 1) → ℂ)`

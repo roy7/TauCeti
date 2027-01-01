@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
-public import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
 -- `FDRep.character_mem_irreducibleCharacters` is stated for a simple object of `FDRep k G`.
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
 import TauCeti.RepresentationTheory.AsModule
 -- Non-public: independence of characters without an assumption on the characteristic.
 import TauCeti.RepresentationTheory.Character.LinearIndependent
@@ -22,6 +22,15 @@ import TauCeti.RepresentationTheory.Irreducible
 -- Non-public: a linear character is the character of its line `Representation.ofLinearCharacter`.
 import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+public import TauCeti.Algebra.Group.Conj
+import Mathlib.RepresentationTheory.Maschke
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The character table of a finite group

@@ -11,6 +11,8 @@ import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.Algebra.Module.GradedModule.Polynomial
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The `ε`-class summands of the flavor homologies and the bottoms of their towers

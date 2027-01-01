@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.StringMap
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.StringMap
 import TauCeti.LinearAlgebra.Matrix.Triangular.TwoSided
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Maps that agree with the string map, and twists by the Bessel groups

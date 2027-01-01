@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.Height.ProjectiveTuple
 
 import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
 import TauCeti.NumberTheory.Height.Kronecker
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Coefficient height of the forms for large unit-equation solutions

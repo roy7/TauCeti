@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Geometry.Manifold.VectorField.Related
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The curvature of an Ehresmann connection

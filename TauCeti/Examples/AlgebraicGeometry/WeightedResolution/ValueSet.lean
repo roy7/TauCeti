@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeightedResolution.ValueSet
+import TauCeti.AlgebraicGeometry.WeightedResolution.ValueSet
 
 import Mathlib.Tactic.NormNum
 

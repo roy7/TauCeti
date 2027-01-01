@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
 public import TauCeti.Analysis.SpecialFunctions.Gamma.Real
-public import TauCeti.Analysis.SpecialFunctions.Log.Pi
+import TauCeti.Analysis.SpecialFunctions.Log.Pi
 public import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.SpecialFunctions.Gamma.SectorialDigamma
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.Analysis.SpecialFunctions.Log.Limits
 import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
 
 /-!
 # An explicit bound for the real-place gamma term on `[1, 3]`

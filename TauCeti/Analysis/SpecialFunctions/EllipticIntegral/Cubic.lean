@@ -16,8 +16,10 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
 import TauCeti.Analysis.Calculus.RealCharts
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.AGM.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Integrals of the inverse square root of a real cubic with three real roots

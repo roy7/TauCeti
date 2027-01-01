@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Forgetful projections between simultaneous moduli schemes

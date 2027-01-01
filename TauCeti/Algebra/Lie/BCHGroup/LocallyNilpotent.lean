@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BCHGroup
-public import TauCeti.LinearAlgebra.End.Exp
+import TauCeti.LinearAlgebra.End.Exp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponentiating locally nilpotent representations by the BCH formula

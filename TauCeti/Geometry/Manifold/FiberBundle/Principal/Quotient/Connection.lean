@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
-public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.LeftAction
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
+import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.LeftAction
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import Mathlib.RepresentationTheory.Stabilizer
 
 /-!
 # Connection forms of free proper quotients

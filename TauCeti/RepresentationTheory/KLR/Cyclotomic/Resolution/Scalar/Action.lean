@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Scalar.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Evaluation
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Evaluation
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Action
 public import Mathlib.Algebra.Ring.Regular
 public import Mathlib.Algebra.GroupWithZero.Action.Regular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Compression of the cyclotomic resolution scalar

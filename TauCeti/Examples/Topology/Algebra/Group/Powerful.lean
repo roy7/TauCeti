@@ -10,6 +10,9 @@ import Mathlib.GroupTheory.SpecificGroups.Dihedral
 import Mathlib.Topology.Instances.ZMod
 import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
 import TauCeti.Topology.Algebra.Group.Powerful
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Regression examples: groups that are not powerful

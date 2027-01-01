@@ -7,6 +7,7 @@ module
 
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Int.Notation
 
 /-!
 # Positive integer solutions of `αβ + γδ = 4`

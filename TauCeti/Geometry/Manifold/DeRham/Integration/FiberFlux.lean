@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
-public import TauCeti.Geometry.Manifold.DeRham.Map
-public import TauCeti.Geometry.Manifold.DeRham.Wedge
+import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
+import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.DeRham.Wedge
 public import TauCeti.Geometry.Manifold.Orientation.Prod
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.Complex.Orientation
@@ -20,6 +20,8 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.ModelSpace
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 
 /-!
 # The fibre flux of a closed current and its pairing with a taming form

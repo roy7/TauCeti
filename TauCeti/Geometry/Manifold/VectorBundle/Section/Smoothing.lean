@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Smoothing
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth sections are dense in the `C^N` sections of a vector bundle

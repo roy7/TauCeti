@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.DerivedTensor
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.DerivedTensor
+import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # The derived tensor product on `D(𝒪_X)`

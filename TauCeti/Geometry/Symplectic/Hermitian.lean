@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.InnerProductSpace.Defs
-public import TauCeti.Geometry.Symplectic.CompatibleMetric
+import TauCeti.Geometry.Symplectic.CompatibleMetric
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
 

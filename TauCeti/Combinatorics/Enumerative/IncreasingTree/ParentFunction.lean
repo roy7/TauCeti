@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.IncreasingTree.Flip
+import TauCeti.Combinatorics.Enumerative.IncreasingTree.Flip
 public import TauCeti.Combinatorics.Enumerative.IncreasingTree.OneTwo
+public import TauCeti.Data.Tree.Flip
+public import TauCeti.Combinatorics.Enumerative.IncreasingTree.Binary
 
 /-!
 # The parent function of an increasing binary tree

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
 -- Non-public: the closure of the conditional predicate under a coordinatewise map is used only to
 -- produce the directing measure of a reindexed array.
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
 -- Non-public: the Giry-measurability of a pushforward is used only inside the proofs below.
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+import TauCeti.Probability.Process.PathLaw.Array
+public import TauCeti.Probability.Process.PathLaw.Joint
 
 /-!
 # The directing measure of a separately exchangeable array is equivariant

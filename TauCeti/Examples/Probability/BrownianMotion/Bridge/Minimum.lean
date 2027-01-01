@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Bridge.Minimum
+import TauCeti.Probability.BrownianMotion.Bridge.Minimum
 
 /-!
 # Examples for the minimum of the Brownian bridge

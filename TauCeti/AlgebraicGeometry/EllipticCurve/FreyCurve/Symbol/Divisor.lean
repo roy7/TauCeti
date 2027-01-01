@@ -12,6 +12,10 @@ public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 -- Proof-only: the divisors of lines.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Line
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Line
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Three functions on the curve `y² = x (x + 1) (x + u²)`

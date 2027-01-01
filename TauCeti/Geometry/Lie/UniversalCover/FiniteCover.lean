@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Prod.Quotient
-public import TauCeti.Geometry.Lie.Subgroup.Center
-public import TauCeti.Geometry.Lie.UniversalCover.DerivedFactor
-public import TauCeti.Topology.Algebra.Group.Quotient.Prod
+import TauCeti.Geometry.Lie.Subgroup.Center
+import TauCeti.Geometry.Lie.UniversalCover.DerivedFactor
+import TauCeti.Topology.Algebra.Group.Quotient.Prod
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Geometry.Lie.Exponential.Commute
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Geometry.Lie.UniversalCover.Splitting
+import TauCeti.Geometry.Lie.UniversalCover
+public import TauCeti.Geometry.Manifold.Instances.UniversalCover
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.AlgebraicTopology.UniversalCover.Countable
+import TauCeti.Topology.Algebra.Group.Covering
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # The finite cover of a compact connected Lie group by a torus times a compact group

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.L2.BlockAverages
+import TauCeti.Probability.Exchangeability.L2.BlockAverages
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Probability.Exchangeability.Map
 import Mathlib.MeasureTheory.Function.L2Space
+import TauCeti.Probability.Process.BlockAverage.Measure
+public import TauCeti.Probability.Process.BlockAverage.Basic
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # L¹ convergence of Cesàro averages of a contractable process

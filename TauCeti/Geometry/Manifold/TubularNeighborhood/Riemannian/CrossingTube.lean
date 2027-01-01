@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
 public import TauCeti.Topology.VectorBundle.SphereBundle.RadialCover
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The crossing cover of a tubular neighbourhood

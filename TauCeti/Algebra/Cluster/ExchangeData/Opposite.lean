@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Cluster.ExchangeData.Numerator
 
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
+public import TauCeti.Algebra.Cluster.CoefficientSystem.ExchangePolynomial
 
 /-!
 # Opposite exchange data

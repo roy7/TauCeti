@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Comparison
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Comparison
 import TauCeti.CategoryTheory.Abelian.Injective.SimpleSocle
 import TauCeti.CategoryTheory.Abelian.SimpleDetection
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Proper costandards from proper standards

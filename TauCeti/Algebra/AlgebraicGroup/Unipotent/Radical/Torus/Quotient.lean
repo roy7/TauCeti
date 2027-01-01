@@ -9,13 +9,21 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Exactness
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Recognition
 import TauCeti.Algebra.AlgebraicGroup.Torus.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Diagonalizable.Quotient
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unipotent radical when the quotient is a torus

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Basic
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
 
 /-!
 # Edge connectivity from ear decompositions

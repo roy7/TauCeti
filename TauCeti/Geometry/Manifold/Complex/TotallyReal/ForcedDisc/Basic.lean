@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.OpenSet.Closure
-public import TauCeti.Analysis.Holder.OpenSet.Const
+import TauCeti.Analysis.Holder.OpenSet.Const
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.Basic
 import TauCeti.Analysis.Complex.UnitDisc.TotallyRealBoundary.Nonlinear
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Straightening
+import TauCeti.Analysis.Holder.OpenSet.Superposition
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.FieldTheory.Tower
 
 /-!
 # Forced holomorphic discs near a constant disc

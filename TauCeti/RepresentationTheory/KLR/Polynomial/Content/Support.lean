@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Content.Representation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The polynomial representation for arbitrary colour sets

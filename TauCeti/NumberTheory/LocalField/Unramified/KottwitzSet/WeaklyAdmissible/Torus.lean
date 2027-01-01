@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Torus
+import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Torus
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet.Torus
 import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
 import TauCeti.RingTheory.Finiteness.Nakayama.SMul
+public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Basic
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Pairing
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Weakly admissible pairs for unramified tori

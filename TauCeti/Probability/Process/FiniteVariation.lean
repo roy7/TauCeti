@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.NNNorm
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.LocalProperty
 public import TauCeti.Probability.Process.Variation
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.EMetricSpace.BoundedVariation.RightContinuous

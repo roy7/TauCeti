@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.IntegrallyClosed
+import TauCeti.Algebra.MonoidAlgebra.IntegrallyClosed
 public import TauCeti.AlgebraicGeometry.MonoidAlgebra.BaseChange
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
+public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality of affine semigroup schemes and their integral models

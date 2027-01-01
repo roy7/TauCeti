@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.Conjugation
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
 
 /-!
 # Complex conjugation of pseudodifferential operators on a manifold

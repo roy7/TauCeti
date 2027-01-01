@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Product
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Product
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.Algebra.Bialgebra.Tensor.Product
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.Bialgebra.Tensor.Product
 
 /-!
 # The diagonalizable group of a product

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RingTheory.Huber.BanachModule.ProductNorm
+import TauCeti.RingTheory.Huber.BanachModule.ProductNorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Checks for the nonarchimedean product seminorm and completed product norm

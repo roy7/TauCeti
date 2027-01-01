@@ -7,15 +7,20 @@ module
 
 public import Mathlib.AlgebraicTopology.ModelCategory.Basic
 public import Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant
-public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
+import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
 
 import Mathlib.Algebra.Homology.Factorizations.CM5b
-import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.Algebra.Homology.HomotopyCofiber
 import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Kernel
+import TauCeti.Algebra.Homology.ModelCategory.Injective
+import Mathlib.Algebra.Homology.GrothendieckAbelian
+public import Mathlib.Algebra.Homology.Factorizations.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
+import Mathlib.CategoryTheory.Abelian.Exact
 
 /-!
 # The injective model structure on unbounded cochain complexes

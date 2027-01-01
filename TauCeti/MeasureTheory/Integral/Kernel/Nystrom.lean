@@ -14,6 +14,8 @@ import Mathlib.Topology.UniformSpace.Ascoli
 import Mathlib.Topology.UrysohnsLemma
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.ContinuousMap.Ascoli
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Nyström method

@@ -7,8 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
 import TauCeti.RingTheory.MvPolynomial.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The symmetric functions as a self-dual Hopf algebra

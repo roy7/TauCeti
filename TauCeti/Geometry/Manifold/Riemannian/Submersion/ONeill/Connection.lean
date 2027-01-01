@@ -10,6 +10,7 @@ import TauCeti.Geometry.Manifold.Distribution.Kernel
 import TauCeti.Geometry.Manifold.Riemannian.Submersion.Connection
 import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Levi-Civita decomposition and covariant derivatives of O'Neill's tensors

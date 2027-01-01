@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
-public import TauCeti.Analysis.PDE.Parabolic.SineSeries
+import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
+import TauCeti.Analysis.PDE.Parabolic.SineSeries
 import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.InnerProductSpace.Parseval
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.PDE.IntervalDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The heat flow of the sine series `∑ₖ sin (k x) / k` on `(0, π)`

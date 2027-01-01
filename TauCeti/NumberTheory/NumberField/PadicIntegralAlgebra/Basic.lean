@@ -15,9 +15,9 @@ public import TauCeti.NumberTheory.NumberField.TotallyPositive
 public import TauCeti.NumberTheory.Padics.PrincipalUnits
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 public import TauCeti.RingTheory.Norm.Units
-public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 public import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.RingTheory.Filtration
@@ -35,6 +35,7 @@ import TauCeti.RingTheory.NormTrace.Pi
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.Topology.Algebra.Algebra.Norm.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # The integral `p`-adic algebra of a number field

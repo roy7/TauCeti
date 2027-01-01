@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
-public import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 
 /-!
 # Christoffel symbols in a coordinate frame

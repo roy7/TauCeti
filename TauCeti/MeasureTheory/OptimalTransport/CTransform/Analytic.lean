@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.EReal.Residuation
-public import TauCeti.MeasureTheory.MeasurableSpace.Analytic
+import TauCeti.MeasureTheory.Function.EReal.Residuation
+import TauCeti.MeasureTheory.MeasurableSpace.Analytic
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.CyclicalMonotonicity
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Extended
 

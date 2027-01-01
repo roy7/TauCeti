@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Order.Monotone.Basic
 import TauCeti.Probability.Martingale.SecondMoment
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Second moments of martingale increment sums

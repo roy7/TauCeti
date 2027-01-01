@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
-public import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
 public import TauCeti.Algebra.Homology.SpectralSequence.ExactCouple.Hom
 
 /-!

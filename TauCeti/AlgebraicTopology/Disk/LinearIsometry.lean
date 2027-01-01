@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Determinant
 import TauCeti.Topology.Homotopy.LinearIsometryEquiv
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Orthogonal maps of the Euclidean disk

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Action.Pairing
 public import TauCeti.CategoryTheory.Monoidal.Comod.Basic
-public import TauCeti.CategoryTheory.Monoidal.Mod.Comap
+import TauCeti.CategoryTheory.Monoidal.Mod.Comap
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualComonoid
+public import Mathlib.CategoryTheory.Monoidal.Mod
 
 /-!
 # Modules over a monoid are comodules over its dual

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation
 public import TauCeti.Geometry.Symplectic.Floer.Manifold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
@@ -21,6 +21,7 @@ import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Order.Monotone.Basic
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The energy of Floer cylinders in a manifold and the action of their loops

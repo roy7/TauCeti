@@ -6,12 +6,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Interpolation
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Extending the metric pulled back by the exponential map

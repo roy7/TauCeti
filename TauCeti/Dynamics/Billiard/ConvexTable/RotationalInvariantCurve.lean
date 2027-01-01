@@ -12,6 +12,8 @@ import TauCeti.Dynamics.Annulus.GraphTheorem
 import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
 import TauCeti.Dynamics.Billiard.ConvexTable.NonwanderingSet
 import TauCeti.Dynamics.Billiard.ConvexTable.TwistLift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotational invariant curves of convex billiards are graphs

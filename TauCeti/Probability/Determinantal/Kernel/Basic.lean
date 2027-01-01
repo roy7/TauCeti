@@ -12,6 +12,8 @@ public import Mathlib.MeasureTheory.Function.SpecialFunctions.RCLike
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Hypotheses on the kernels of determinantal point processes

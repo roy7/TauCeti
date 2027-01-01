@@ -13,6 +13,11 @@ import TauCeti.FieldTheory.Finite.Card
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.WittVector.Teichmuller.Basic
 import TauCeti.RingTheory.WittVector.Teichmuller.Orthogonality
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The letters of a chart

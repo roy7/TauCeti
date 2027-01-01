@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.RingTheory.Nullstellensatz
+import TauCeti.RingTheory.Nullstellensatz
 import Mathlib.Algebra.Module.Torsion.Field
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.Polynomial.Basic
@@ -15,6 +15,8 @@ import TauCeti.RingTheory.Artinian.Finite
 import TauCeti.RingTheory.Localization.AtPrime.Quotient
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The multiplicity of a point of a polynomial ideal

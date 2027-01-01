@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Rep.Trivial.Tensor
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.RingTheory.Norm.Quadratic
 import TauCeti.Algebra.Group.Units.Basic
+public import TauCeti.RepresentationTheory.Cyclic.Automorphism
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import TauCeti.FieldTheory.Galois.Basic
+public import TauCeti.RingTheory.Norm.Units
+public import TauCeti.Data.ZMod.MonoidHomEquiv
 
 /-!
 # The first cohomology of the quadratic norm-one torus and of its products

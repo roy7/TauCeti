@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.Generator.Basic
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 import TauCeti.Analysis.Semigroups.Group.Resolvent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Resolvents of generators of C⋆-algebra actions

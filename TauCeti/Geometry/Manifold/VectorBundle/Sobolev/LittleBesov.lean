@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Besov
 import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Analysis.Normed.Lp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Little Besov spaces of distributions on bundle tests

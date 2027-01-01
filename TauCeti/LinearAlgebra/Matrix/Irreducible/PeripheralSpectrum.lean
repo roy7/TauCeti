@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.Irreducible.CyclicClasses
 import TauCeti.LinearAlgebra.Matrix.Irreducible.SpectralRotation
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Primitive
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # The peripheral spectrum of an irreducible matrix

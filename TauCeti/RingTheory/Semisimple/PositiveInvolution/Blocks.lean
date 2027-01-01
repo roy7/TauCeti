@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Semisimple.PositiveInvolution.Matrix
-public import TauCeti.RingTheory.Semisimple.Wedderburn.Real
+import TauCeti.RingTheory.Semisimple.PositiveInvolution.Matrix
+import TauCeti.RingTheory.Semisimple.Wedderburn.Real
 import TauCeti.Algebra.Star.Basic
 import TauCeti.RingTheory.CentralIdempotent
 import TauCeti.RingTheory.Semisimple.Star.Basic
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.LinearAlgebra.Complex.Module
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Positive involutions on finite-dimensional real algebras, block by block

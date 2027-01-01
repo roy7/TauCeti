@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Coproduct
+import TauCeti.AlgebraicTopology.Cellular.Coproduct
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # The homology of the cellular chain complex

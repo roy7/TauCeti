@@ -8,10 +8,14 @@ module
 public import Mathlib.CategoryTheory.GradedObject
 public import Mathlib.CategoryTheory.Pi.Basic
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
+import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.Ring
+public import TauCeti.Algebra.Homology.Embedding.Add
+public import Mathlib.Algebra.Homology.Embedding.Restriction
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 # Complexes with independent parity

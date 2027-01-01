@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Malliavin.Chaos.Derivative
+import TauCeti.Probability.Malliavin.Chaos.Derivative
 public import TauCeti.Probability.Malliavin.OrnsteinUhlenbeck
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
 import TauCeti.Analysis.Calculus.MeanValue.Lipschitz
@@ -16,6 +16,9 @@ import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.Malliavin.ChainRule
 import TauCeti.Probability.Stein.ConditionalPositivity
+import TauCeti.Probability.Malliavin.Decomposition
+public import TauCeti.Probability.Malliavin.Derivative.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Malliavin integration by parts and the random variance

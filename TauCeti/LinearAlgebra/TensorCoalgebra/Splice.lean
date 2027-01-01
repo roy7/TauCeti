@@ -8,7 +8,7 @@ module
 public import TauCeti.Data.Fin.Tuple.Duplicate
 public import TauCeti.LinearAlgebra.Graded.Insertion
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
+import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
 
 /-!
 # Collapsing a block of a tensor word to a single letter

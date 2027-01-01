@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.RingTheory.LocalRing.Pullback
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 public import TauCeti.RingTheory.Pullback.Opposite
 
 /-!

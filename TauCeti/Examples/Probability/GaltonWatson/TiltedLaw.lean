@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.ConditionedTree
-public import TauCeti.Probability.GaltonWatson.TiltedLaw.Critical
+import TauCeti.Probability.GaltonWatson.ConditionedTree
+import TauCeti.Probability.GaltonWatson.TiltedLaw.Critical
 import TauCeti.Analysis.PSeries
 import TauCeti.Probability.GaltonWatson.GeometricOffspring
+import TauCeti.Probability.GaltonWatson.TiltedLaw.Mean
+public import TauCeti.Probability.GaltonWatson.TiltedLaw.Basic
+public import TauCeti.Combinatorics.Tree.Plane.Weight
 
 /-!
 # Examples: tilted laws of weight sequences and their critical tilts

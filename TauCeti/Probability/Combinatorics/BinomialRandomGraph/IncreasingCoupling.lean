@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.ConditionalProbability
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Independence.DisjointBlocks
 
 /-!
 # The binomial random graph conditioned on containing a graph

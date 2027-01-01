@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
-public import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.RingTheory.RingHom.FaithfullyFlat
 
 import TauCeti.RingTheory.Affinoid.FiniteQuotient
 import TauCeti.RingTheory.Flat.QuotientPow
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Flatness of affinoid subdomains

@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.End.JordanChain.Partition
-public import TauCeti.LinearAlgebra.End.Nilpotent.Basic
-public import TauCeti.RingTheory.Polynomial.Truncated.Centralizer
+import TauCeti.LinearAlgebra.End.Nilpotent.Basic
+import TauCeti.RingTheory.Polynomial.Truncated.Centralizer
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 import TauCeti.Algebra.Algebra.Subalgebra.MulOpposite
 import TauCeti.Algebra.BigOperators.Finset.LayerCake
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.RingTheory.Polynomial.Truncated.Module
+import TauCeti.LinearAlgebra.End.Centralizer.Basic
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Centralizer dimensions of nilpotent endomorphisms

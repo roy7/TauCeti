@@ -7,7 +7,10 @@ module
 
 public import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 public import Mathlib.RingTheory.Valuation.Integral
-public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import TauCeti.FieldTheory.FunctionField.Place.Adic
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+public import TauCeti.RingTheory.Valuation.Center
 
 /-!
 # Affine models: a place finite on a Dedekind subring is one of its height one primes

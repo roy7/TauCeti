@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Basic
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
 import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
 import Mathlib.Data.Fintype.Perm
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+public import TauCeti.GroupTheory.BigPowers
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The radical of the conjugacy equation `z⁻¹ c z d = 1`

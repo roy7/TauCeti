@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberProduct.Associativity
+import TauCeti.Geometry.Manifold.FiberProduct.Associativity
 public import TauCeti.Geometry.Manifold.FiberProduct.TransverseAssociativity
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Composition
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Composition
+import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Transverse
+public import TauCeti.Geometry.Manifold.FiberProduct.Composition
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Associativity of transverse composition of Lagrangian correspondences

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.Basic
-public import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev
-public import TauCeti.Analysis.Sobolev.Wkp.Exponent
+import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev
+import TauCeti.Analysis.Sobolev.Wkp.Exponent
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # Aleksandrov–Bakelman–Pucci comparison on balls

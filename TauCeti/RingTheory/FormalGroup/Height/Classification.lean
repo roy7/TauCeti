@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.RingTheory.FormalGroup.Frobenius.Factorization
-public import TauCeti.RingTheory.FormalGroup.Logarithm.InfiniteHeight
+import TauCeti.RingTheory.FormalGroup.Frobenius.Factorization
+import TauCeti.RingTheory.FormalGroup.Logarithm.InfiniteHeight
 import TauCeti.RingTheory.FormalGroup.Hom.Defect
 import TauCeti.RingTheory.FormalGroup.Obstruction
 import TauCeti.RingTheory.MvPowerSeries.Order
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.RingTheory.FormalGroup.Height.Basic
 
 /-!
 # Classification of formal group laws by height

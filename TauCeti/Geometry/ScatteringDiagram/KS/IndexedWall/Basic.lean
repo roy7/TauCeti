@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.Ray.Completion
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Cone
-public import TauCeti.Geometry.ScatteringDiagram.KS.Ray
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Cone
+import TauCeti.Geometry.ScatteringDiagram.KS.Ray
 public import TauCeti.Geometry.ScatteringDiagram.Path.Completed
+public import TauCeti.Geometry.ScatteringDiagram.KS.Space
+public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
+import TauCeti.Algebra.PositiveDegrees.Ray.Commensurable
+public import TauCeti.Algebra.Lie.Graded.Ray.Abelian
 
 /-!
 # Indexed walls and abelian-ray presentations of KS diagrams

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.BesselPotential
+import TauCeti.Analysis.Pseudodifferential.Symbol.BesselPotential
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
 import TauCeti.Data.Int.Cast.Basic
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Remainder
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
 
 /-!
 # Exponent classes of classical symbols

@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Analysis.Normed.Module.Complemented
-public import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Characterization
+import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Characterization
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.GeneralizedInverse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Abstract normal forms

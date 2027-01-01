@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Amplification
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trace of a block matrix of operators

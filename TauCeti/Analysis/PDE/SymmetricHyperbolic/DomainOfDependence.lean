@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
-public import TauCeti.Analysis.PDE.HalfSpaceDomain
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.LocalUniqueness
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
+import TauCeti.Analysis.PDE.HalfSpaceDomain
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.LocalUniqueness
 import TauCeti.Algebra.Order.Archimedean.Induction
 import Mathlib.Analysis.Calculus.TangentCone.Prod
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.UniformSpace.HeineCantor
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Quasilinear
+public import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
 
 /-!
 # Uniqueness on domains of dependence for quasilinear symmetric hyperbolic systems

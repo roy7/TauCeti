@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Tower.LimitTopology
 public import TauCeti.Algebra.Category.ModuleCat.Tower.TensorProduct
 public import TauCeti.Topology.Algebra.Module.ContractionTopology
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Finite free coefficient extension of a limit with topological stages

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Chain.BaseChange
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.MonomialDegree
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change for monomial-degree supported submodules of `GC⁻`

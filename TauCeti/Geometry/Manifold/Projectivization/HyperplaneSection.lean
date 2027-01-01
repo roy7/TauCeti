@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Polynomial
+import TauCeti.Geometry.Manifold.RegularValue.Polynomial
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Compact
 import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.Topology.Algebra.Projectivization
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Perfect
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Hyperplane sections meet every connected component

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fredholm.ContinuousFamily
 public import TauCeti.Topology.Algebra.Monoid.ZerothHomotopy
 import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Analysis.Normed.Operator.NormedSpace
 
 /-!
 # The monoid of Fredholm operators and the index on its path components

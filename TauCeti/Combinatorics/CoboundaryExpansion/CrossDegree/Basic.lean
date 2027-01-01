@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Perm.Support.Finset.Card
 public import Mathlib.Order.Prod.Lex.Basic
-public import TauCeti.GroupTheory.Perm.DistErr.Invariance
+import TauCeti.GroupTheory.Perm.DistErr.Invariance
 import Mathlib.Algebra.Order.Group.CompleteLattice
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Fintype.Fin
@@ -18,6 +18,8 @@ import Mathlib.Tactic.Ring
 import TauCeti.Combinatorics.Optimization.Replication
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import TauCeti.GroupTheory.Perm.DistErr.Basic
+import TauCeti.Data.Fintype.BigOperators
 
 /-!
 # Cross-degree pair costs, degree-3 baselines, fiber bounds, and lexicographic replication

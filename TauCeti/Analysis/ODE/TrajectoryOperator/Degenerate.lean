@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Operator.ClosedRange
 import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trajectory operator with a degenerate limit is not Fredholm

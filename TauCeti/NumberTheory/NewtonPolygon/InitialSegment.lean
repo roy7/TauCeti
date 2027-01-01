@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Entire
-public import TauCeti.Analysis.Convex.Sequence.Minkowski.InitialSegment
+import TauCeti.NumberTheory.NewtonPolygon.Entire
+import TauCeti.Analysis.Convex.Sequence.Minkowski.InitialSegment
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Initial Newton slopes of entire products

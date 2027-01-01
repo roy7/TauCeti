@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.RingTheory.Finiteness.Ideal
 public import Mathlib.RingTheory.Noetherian.Basic
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.Algebra.Module.Submodule.Finite
-public import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.Algebra.Module.Submodule.Finite
+import TauCeti.LinearAlgebra.End.Basic
 public import TauCeti.LinearAlgebra.End.OrbitSpan
 import TauCeti.LinearAlgebra.End.LocallyNilpotent
 

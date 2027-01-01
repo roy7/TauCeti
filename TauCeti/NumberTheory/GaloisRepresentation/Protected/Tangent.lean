@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Protected
-public import TauCeti.NumberTheory.GaloisRepresentation.UnipotentInertia.Tangent
+import TauCeti.NumberTheory.GaloisRepresentation.UnipotentInertia.Tangent
 import TauCeti.Algebra.CharP.LinearMaps
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.LinearAlgebra.Matrix.Commute
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import TauCeti.RepresentationTheory.OfGL.SpecialLinear
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
+public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
 
 /-!
 # The tangent line of the unipotent-inertia condition at a protected place

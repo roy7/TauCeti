@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.Stable.JackLaplaceBeltrami
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Jack symmetric functions of degree two as eigenvectors

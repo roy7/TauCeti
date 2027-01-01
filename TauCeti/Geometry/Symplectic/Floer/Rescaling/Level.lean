@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Soft
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.WholePlane
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Soft
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.WholePlane
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Geometry.Symplectic.Floer.Compactness.RemovableSingularity.Discrete
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
@@ -14,6 +14,13 @@ import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import TauCeti.MeasureTheory.Integral.SoftRescaling
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Algebra.Order.Field
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The levels of the bubble tree at a bubbling point

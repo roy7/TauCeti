@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.Gram
-public import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Orthogonal splitting of integral lattices

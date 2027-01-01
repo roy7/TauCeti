@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.Floer.Plane.UnitChain.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
 import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The unit chain at a maximum

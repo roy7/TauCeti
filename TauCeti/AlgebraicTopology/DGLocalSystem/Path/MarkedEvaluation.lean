@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.QuasiIso
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
+import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.MarkedEvaluation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
+public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Changing the collapse map and the basepoint of a twisting cocycle over the Moore loops

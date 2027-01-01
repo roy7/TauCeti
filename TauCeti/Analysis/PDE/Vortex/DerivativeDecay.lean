@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Decay
+import TauCeti.Analysis.PDE.Vortex.Decay
 import TauCeti.Analysis.InnerProductSpace.Laplacian.DerivativeDecay
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.PDE.Regularity.PlanarGradientEstimate
@@ -15,6 +15,12 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.Log.Deriv
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Exponential decay of the derivatives of a plane vortex

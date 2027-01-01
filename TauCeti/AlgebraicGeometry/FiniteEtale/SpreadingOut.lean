@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.NoetherianSpace
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Gluing
-public import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.FiniteEtale.Gluing
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
 public import TauCeti.AlgebraicGeometry.Limits.Affine.Localization
 public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
 import TauCeti.AlgebraicGeometry.FiniteEtale.CofilteredLimit
 import TauCeti.Topology.Sober
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.RingTheory.Etale.Localization
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Spreading out finite étale covers, and extension across points where purity holds

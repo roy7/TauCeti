@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Attachment
+import TauCeti.Topology.VectorBundle.Attachment
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Attaching a single disc bundle and its Thom-pair homology and cohomology

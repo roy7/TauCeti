@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ChangeBasis
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.ChangeBasis
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ChangeBasis
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.ChangeBasis
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import Mathlib.RingTheory.HopfAlgebra.Convolution
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Transport
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Finite-dimensional unitary comodules

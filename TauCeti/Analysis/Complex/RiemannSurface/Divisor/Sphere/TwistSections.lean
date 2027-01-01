@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle.Sections
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.LinearAlgebra.Projectivization.OnePoint
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sheaf
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Divisor-sheaf sections of the native sphere twist

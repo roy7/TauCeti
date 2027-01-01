@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Frame.RankBound
-public import TauCeti.LinearAlgebra.Dimension.BaseChange
+import TauCeti.Analysis.InnerProductSpace.Frame.RankBound
+import TauCeti.LinearAlgebra.Dimension.BaseChange
 import Mathlib.RingTheory.Finiteness.Descent
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rank of a sum of images from a nearly tight frame at one place

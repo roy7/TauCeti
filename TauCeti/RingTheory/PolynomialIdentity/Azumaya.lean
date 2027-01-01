@@ -18,6 +18,7 @@ import TauCeti.RingTheory.PolynomialIdentity.AmitsurLevitzki
 import TauCeti.RingTheory.PolynomialIdentity.BaseChange
 import TauCeti.RingTheory.PolynomialIdentity.Minimality
 import TauCeti.RingTheory.PolynomialIdentity.Multilinearization
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The polynomial identities of an Azumaya algebra

@@ -9,6 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Chi.Moments
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments of the norm of a standard Gaussian vector

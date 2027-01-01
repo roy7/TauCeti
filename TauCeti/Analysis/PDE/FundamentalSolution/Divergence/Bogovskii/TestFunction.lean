@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.Divergence
-public import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Bogovskii.L2
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.StarConvex
+import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Bogovskii.L2
+import TauCeti.Analysis.Sobolev.LipschitzDomain.StarConvex
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import TauCeti.Analysis.Convex.Star
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+public import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Bogovskii.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 
 /-!
 # Solving the divergence equation on star-shaped patches

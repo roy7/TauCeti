@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
-public import TauCeti.RingTheory.DedekindDomain.LocallyFree.ScalarChange
+import TauCeti.RingTheory.DedekindDomain.LocallyFree.ScalarChange
+public import TauCeti.RingTheory.DedekindDomain.LocallyFree.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The locally free class group of an order

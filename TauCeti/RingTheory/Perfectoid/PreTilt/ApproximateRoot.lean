@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
-public import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.Perfectoid.Untilt
+public import Mathlib.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Approximate roots in the tilt

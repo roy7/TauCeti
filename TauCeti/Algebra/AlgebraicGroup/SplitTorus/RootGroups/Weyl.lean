@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.RootDatum
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Reflection
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.RootDatum
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Reflection
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.ConjugatesBy.Cocharacter
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.WeightSpace
 import TauCeti.LinearAlgebra.RootSystem.Base.Integral
 import TauCeti.RingTheory.Localization.Away.Polynomial
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
+public import TauCeti.Algebra.GroupAction.TypeTags
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weyl elements of a system of root groups

@@ -13,6 +13,8 @@ import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
 import TauCeti.Analysis.InnerProductSpace.Positive.Similarity
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Gram
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Adjoints and moduli of symbols between Hermitian bundles

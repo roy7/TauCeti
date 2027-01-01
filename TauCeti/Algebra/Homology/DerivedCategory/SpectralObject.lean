@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 public import TauCeti.Algebra.Homology.SpectralObject.Edge
 public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
 public import TauCeti.CategoryTheory.Triangulated.TStructure.SpectralObject
+public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!
 # The hypercohomology spectral sequence of a homological functor

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricPower.Coordinates
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.SU2.Weight
+import TauCeti.LinearAlgebra.SymmetricPower.Coordinates
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.SU2.Weight
+public import TauCeti.RepresentationTheory.SU2.SymmetricPower
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The symmetric powers of the standard representation of `SU(2)` are irreducible

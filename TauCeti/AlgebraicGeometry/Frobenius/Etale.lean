@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+public import TauCeti.AlgebraicGeometry.Frobenius.Twist
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
 
 /-!
 # The relative Frobenius of an étale morphism is an isomorphism

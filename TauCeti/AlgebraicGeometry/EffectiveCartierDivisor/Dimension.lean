@@ -15,6 +15,7 @@ import Mathlib.RingTheory.KrullDimension.Regular
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.Sober
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The dimension of an effective Cartier divisor

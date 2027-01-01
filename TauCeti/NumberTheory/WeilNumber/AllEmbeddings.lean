@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.WeilNumber.Pure
 import TauCeti.Analysis.Complex.AlgebraicOrbit
 import TauCeti.FieldTheory.AlgebraicClosure
 import TauCeti.FieldTheory.IsAlgClosed.Embedding
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Weil numbers from `ι`-purity at every complex embedding

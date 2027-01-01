@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Block.Basic
-public import TauCeti.Analysis.Fourier.Hardy.BrownHalmos
-public import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
+import TauCeti.Analysis.Fourier.Hardy.BrownHalmos
+import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.Analysis.InnerProductSpace.Compression
 import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
+import TauCeti.Analysis.Fourier.AddCircle
+public import TauCeti.Analysis.InnerProductSpace.Amplification
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Block Toeplitz operators and the block Brown–Halmos theorem

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.Proper
-public import TauCeti.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.SeparatedMap
+import TauCeti.Topology.VectorBundle.Orientation.Proper
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.SeparatedMap
+public import TauCeti.Topology.VectorBundle.Orientation.Cover
 
 /-!
 # The orientation double cover of a manifold

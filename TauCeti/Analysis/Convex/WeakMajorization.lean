@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.HardyLittlewoodPolya
+import TauCeti.Analysis.Convex.HardyLittlewoodPolya
 import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Analysis.Convex.DoublyStochasticMatrix
+public import TauCeti.Algebra.Order.BigOperators.Majorization
 
 /-!
 # Weak majorization

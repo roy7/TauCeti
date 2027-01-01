@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
 import Mathlib.RingTheory.Finiteness.Cardinality
+import TauCeti.Topology.Algebra.Group.Profinite.DualRank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Mazur's finiteness condition `Φ_p`

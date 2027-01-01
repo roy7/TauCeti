@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Basic
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Projection
 import TauCeti.Analysis.PDE.SeibergWitten.Reducible
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reducible Seiberg–Witten configurations and the wall

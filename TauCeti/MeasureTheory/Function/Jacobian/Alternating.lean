@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Signed change of variables for alternating-form coefficients

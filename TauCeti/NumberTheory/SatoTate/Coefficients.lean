@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
 public import TauCeti.NumberTheory.SatoTate.Ambient
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
@@ -15,6 +15,10 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Symplectic
 import TauCeti.Logic.Function.Extend
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.NewtonPolynomial
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # The coefficient map on `U(d)`

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Basic.Complex.Basic
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Representation
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SchemeProperties
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SchemeProperties
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 
 import Mathlib.GroupTheory.SpecificGroups.Alternating.Simple
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Check: Lie–Kolchin needs connectedness

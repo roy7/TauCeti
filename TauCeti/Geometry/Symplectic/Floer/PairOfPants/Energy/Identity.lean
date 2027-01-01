@@ -15,6 +15,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy identity on the pair of pants

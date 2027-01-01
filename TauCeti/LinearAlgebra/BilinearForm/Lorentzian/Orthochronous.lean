@@ -8,6 +8,8 @@ module
 public import Mathlib.GroupTheory.Index
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.TimeCone
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orthochronous isometries of a Lorentzian form

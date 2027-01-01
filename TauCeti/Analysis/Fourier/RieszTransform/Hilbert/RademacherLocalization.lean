@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Averaging
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Averaging
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.RandomizedInterval
+import TauCeti.Analysis.Fourier.Multiplier.Indicator
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.OperatorLocalization
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 
 /-!
 # Randomized localization of operator-valued symbols

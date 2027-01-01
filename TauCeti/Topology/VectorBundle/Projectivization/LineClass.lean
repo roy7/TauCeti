@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.InjectiveMap
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.RealProjective
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.RealProjective
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
 public import TauCeti.Topology.VectorBundle.Projectivization.Tautological
 import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Restriction
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.Data.ZMod.Two
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.Topology.VectorBundle.Projectivization.NonzeroVector
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Ring
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import TauCeti.Topology.VectorBundle.Thom.Class
+public import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The line class of a real projective bundle

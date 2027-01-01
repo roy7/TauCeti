@@ -8,12 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
 import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # Higher direct image base change on affine opens

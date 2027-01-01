@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
-public import TauCeti.Algebra.TemperleyLieb.Star
+import TauCeti.Algebra.TemperleyLieb.Star
 public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
 public import TauCeti.RingTheory.Ideal.Quotient.Star
 public import TauCeti.RingTheory.TraceFunctional.Star

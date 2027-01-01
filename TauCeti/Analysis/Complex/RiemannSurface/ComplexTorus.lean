@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.DiscreteSubgroupStabilizer
+import TauCeti.Analysis.Normed.Field.DiscreteSubgroupStabilizer
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import Mathlib.Algebra.Module.ZLattice.Basic
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Log
@@ -21,6 +21,10 @@ import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Geometry.Diffeomorphism.RelativeCongr
 import TauCeti.Topology.Covering.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Holomorphic maps and automorphisms of one-dimensional complex tori

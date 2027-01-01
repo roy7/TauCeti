@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!

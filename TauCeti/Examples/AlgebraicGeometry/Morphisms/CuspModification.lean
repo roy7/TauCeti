@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import TauCeti.Examples.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.RingTheory.Conductor
+import TauCeti.RingTheory.Conductor
 import TauCeti.RingTheory.Polynomial.Cusp
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The normalization of the cuspidal cubic is a finite modification

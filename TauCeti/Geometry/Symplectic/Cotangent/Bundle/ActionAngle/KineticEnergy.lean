@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.RegularValue
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.RegularValue
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The flat kinetic energy on `T*Tⁿ`

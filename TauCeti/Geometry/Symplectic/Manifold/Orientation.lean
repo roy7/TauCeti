@@ -7,20 +7,21 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
-public import TauCeti.Geometry.Manifold.Orientation.Prod
+import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Restriction
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.Rescale
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.Geometry.Symplectic.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Orientation
 public import TauCeti.Topology.VectorBundle.Complex.Orientation
 
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import TauCeti.Analysis.Normed.Module.Alternating.Tame
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 import TauCeti.Geometry.Symplectic.ExistsCompatible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic orientation of a symplectic manifold and the complex orientation of an almost

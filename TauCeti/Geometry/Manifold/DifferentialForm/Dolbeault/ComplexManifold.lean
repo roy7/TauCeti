@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.Analysis.Calculus.FDeriv.AlmostComplexType
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Calculus.DifferentialForm.AlmostComplexPoincare
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Dolbeault operators on a complex manifold

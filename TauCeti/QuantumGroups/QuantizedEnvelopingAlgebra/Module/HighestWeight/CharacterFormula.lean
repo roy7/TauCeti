@@ -15,6 +15,7 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BraidOperator.Bas
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Vector
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Verma.Expansion
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Weyl–Kac character formula for the quantized enveloping algebra

@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NegSourceTheta
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NegSourceTheta
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.SplitWeil
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.OrthogonalSum.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.Neg
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Neg
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Hom
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ThetaFunctional
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The doubled datum

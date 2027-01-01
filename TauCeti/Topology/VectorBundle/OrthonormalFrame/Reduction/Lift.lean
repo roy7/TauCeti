@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Action.TotalSpace
+import TauCeti.Algebra.Group.Action.TotalSpace
 public import TauCeti.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.FiberBundle.MapFiber
+import TauCeti.Topology.FiberBundle.MapFiber
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Basic
 

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.MDP.Bellman
 public import Mathlib.Order.Filter.Extr
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # The linear programs of a discounted Markov decision process

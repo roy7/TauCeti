@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
-public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.Analysis.Calculus.FDeriv.Homothety
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak solutions under homotheties

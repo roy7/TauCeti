@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.LinearAlgebra.Trace
 import TauCeti.Analysis.InnerProductSpace.Projection.Trace
 import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The quadratic trace invariant near a multiple of a projection

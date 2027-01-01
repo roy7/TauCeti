@@ -7,13 +7,20 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Monodromy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Fibration
-public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Monodromy
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Monodromy
 import Mathlib.LinearAlgebra.Matrix.Dual
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.LevelSet
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.PeriodLattice
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.RotationAngle
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Motion
+import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linear monodromy of the spherical pendulum

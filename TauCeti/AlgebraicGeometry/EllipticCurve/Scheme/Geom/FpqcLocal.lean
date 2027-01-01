@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Descent
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Local
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.BaseChange
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pointed schemes which are elliptic curves on a cover

@@ -15,6 +15,7 @@ import TauCeti.Analysis.Complex.NormSq
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.Probability.Kernel.Matrix.Spectral
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
 
 /-!
 # Kemeny's constant and the eigenvalues of the transition matrix

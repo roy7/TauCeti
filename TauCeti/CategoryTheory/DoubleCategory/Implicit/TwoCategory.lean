@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Functor
-public import TauCeti.CategoryTheory.DoubleCategory.Bicategory
+import TauCeti.CategoryTheory.DoubleCategory.Bicategory
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.OfBicategory.Basic
 
 /-!

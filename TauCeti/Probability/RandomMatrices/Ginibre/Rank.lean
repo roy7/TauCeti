@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.Ginibre.Density
+import TauCeti.Probability.RandomMatrices.Ginibre.Density
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.MeasureTheory.Measure.Matrix.Basic
-public import TauCeti.Probability.HasLaw
+import TauCeti.MeasureTheory.Measure.Matrix.Basic
+import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Distributions.Wishart.Agreement
+public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exact rank of Gaussian Gram matrices

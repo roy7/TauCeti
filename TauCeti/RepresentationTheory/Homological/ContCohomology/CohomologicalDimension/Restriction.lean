@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomological dimension and subgroups with injective restriction

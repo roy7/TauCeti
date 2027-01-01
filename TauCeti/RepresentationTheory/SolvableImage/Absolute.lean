@@ -11,6 +11,7 @@ import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RepresentationTheory.SolvableImage
 import TauCeti.RepresentationTheory.SolvableImage.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rank-two representations with nonsolvable image are absolutely irreducible

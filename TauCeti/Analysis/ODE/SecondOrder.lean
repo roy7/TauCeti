@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.Gronwall.TwoSided
+import TauCeti.Analysis.ODE.Gronwall.TwoSided
 public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Quantitative bounds for second-order trajectories

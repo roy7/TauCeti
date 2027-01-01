@@ -12,6 +12,10 @@ public import TauCeti.CategoryTheory.Monoidal.Braided.Adjunction
 public import TauCeti.RingTheory.Almost.Elements
 import TauCeti.CategoryTheory.Localization.Monoidal.Preadditive
 import TauCeti.CategoryTheory.Monoidal.Braided.Reflection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The symmetric monoidal structure on almost modules

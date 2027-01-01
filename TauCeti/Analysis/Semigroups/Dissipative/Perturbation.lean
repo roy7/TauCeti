@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.LinearPMap.Shift
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Perturbation
+import TauCeti.Analysis.Normed.Operator.Resolvent.Perturbation
 public import TauCeti.Analysis.Semigroups.Dissipative.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dissipativity under a bounded perturbation

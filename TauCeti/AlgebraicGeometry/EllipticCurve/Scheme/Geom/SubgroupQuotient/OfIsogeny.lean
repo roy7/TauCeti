@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Kernel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.EllipticCurve
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Pointed
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Isogenies of elliptic curves are quotients by their kernels

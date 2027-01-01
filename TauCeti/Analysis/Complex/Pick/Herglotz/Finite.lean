@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Pick.Herglotz.Basic
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
 import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Herglotz representations with a decaying imaginary-axis bound

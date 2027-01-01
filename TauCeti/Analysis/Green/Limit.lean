@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.AbsolutelyContinuous
+import TauCeti.Analysis.Green.AbsolutelyContinuous
 public import TauCeti.Analysis.Green.WindingWeight.Basic
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Convergence
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Convergence
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Green.Basic
+import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Passage to the limit in the two Green integrals

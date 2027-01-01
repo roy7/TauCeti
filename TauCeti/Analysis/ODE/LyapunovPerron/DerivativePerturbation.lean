@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LyapunovPerron.Smooth
+import TauCeti.Analysis.ODE.LyapunovPerron.Smooth
 import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
+public import TauCeti.Analysis.ODE.LyapunovPerron.Graph
+import TauCeti.Analysis.ODE.LyapunovPerron.Linear
 
 /-!
 # Perturbing the derivatives of Lyapunov--Perron graphs

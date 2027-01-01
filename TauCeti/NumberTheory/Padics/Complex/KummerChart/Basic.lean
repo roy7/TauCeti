@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.KummerChart.FixingGroup
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 
 /-!
 # Kummer charts of a group over `Gal(PadicAlgCl p / ℚ_[p])`

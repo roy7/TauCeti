@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
+import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.MultiplicativeType
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Torus affine group schemes

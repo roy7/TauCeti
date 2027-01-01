@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.MixedIID.Implications
+import TauCeti.Probability.Exchangeability.MixedIID.Implications
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.Probability.IdentDistrib
+public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # An i.i.d. sequence is mixed i.i.d., exchangeable, and contractable

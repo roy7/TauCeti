@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pulling Sobolev `(0,1)`-forms back along a biholomorphism

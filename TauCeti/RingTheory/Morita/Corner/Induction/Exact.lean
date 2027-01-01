@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Morita.Corner.Induction
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Exact
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Exact
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 
 /-!

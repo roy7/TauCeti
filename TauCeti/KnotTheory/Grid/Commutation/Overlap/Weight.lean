@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Right
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weights of the overlap recuts for grid commutation

@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Data.Nat.Totient
 public import Mathlib.NumberTheory.SelbergSieve
-public import TauCeti.NumberTheory.ArithmeticFunction.EulerProduct
+import TauCeti.NumberTheory.ArithmeticFunction.EulerProduct
 
 import TauCeti.Data.Nat.Totient
 import TauCeti.NumberTheory.SelbergSieve.UnitWeight
+import TauCeti.NumberTheory.Divisors
 
 /-!
 # Lower bounds for finite Selberg normalizers

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+public import TauCeti.RingTheory.DividedPowers.Associative
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral multiplication in a five-dimensional Heisenberg algebra

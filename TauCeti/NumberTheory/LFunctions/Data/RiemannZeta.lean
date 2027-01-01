@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.Harmonic.ZetaAsymp
 public import TauCeti.NumberTheory.LFunctions.Data.Series
 public import TauCeti.NumberTheory.LFunctions.Data.Growth
-public import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
 
 /-!
 # The completed L-function card of the Riemann zeta function

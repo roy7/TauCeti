@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-public import TauCeti.Analysis.Calculus.Bilinear
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Linearization of changes of indefinite quadratic coordinates

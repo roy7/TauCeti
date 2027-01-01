@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness
+import TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness
 public import TauCeti.Analysis.CStarAlgebra.Stinespring.Basic
-public import TauCeti.Analysis.InnerProductSpace.ProdL2
+import TauCeti.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import TauCeti.Analysis.CStarAlgebra.GNS.Basic
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Unitary uniqueness of minimal Stinespring dilations

@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import TauCeti.Algebra.Module.Projective.LinearMap
 public import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.RepresentationTheory.BaseChange.Intertwiner
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Extension of scalars commutes with the operations on continuous representations

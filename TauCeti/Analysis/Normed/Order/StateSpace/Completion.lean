@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Order.StateSpace.Basic
-public import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
+public import Mathlib.Analysis.Normed.Group.Completion
+public import Mathlib.Topology.Algebra.LinearMapCompletion
 
 /-!
 # Completion of an order-unit space

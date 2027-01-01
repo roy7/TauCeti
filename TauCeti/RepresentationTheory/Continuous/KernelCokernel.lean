@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.RepresentationTheory.Continuous.InvariantComplement
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 public import TauCeti.Topology.Algebra.Module.Quotient
+public import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 
 /-!
 # Kernel and cokernel representations of intertwining maps

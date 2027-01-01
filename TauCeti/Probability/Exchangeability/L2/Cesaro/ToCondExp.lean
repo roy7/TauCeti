@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.CondExp
-public import TauCeti.Probability.Exchangeability.L2.TailMeasurability
+import TauCeti.Probability.Exchangeability.CondExp
+import TauCeti.Probability.Exchangeability.L2.TailMeasurability
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+import TauCeti.Probability.Process.BlockAverage.Measure
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import TauCeti.Probability.Process.Tail.Basic
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
+import TauCeti.MeasureTheory.Function.ConditionalExpectation
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 /-!
 # The Cesàro limit of an observable is its conditional expectation given the process tail

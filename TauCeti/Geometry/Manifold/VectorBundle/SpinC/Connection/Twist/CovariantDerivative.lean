@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.FiberProd
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.FiberProd
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The covariant derivatives of a twisted `Spinᶜ` connection

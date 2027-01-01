@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
+import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
 public import TauCeti.Analysis.NeuralNetwork.ReLU.Breakpoints
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Algebra.Group.Nat.Even
@@ -14,6 +14,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Order.Floor.Digits
 import TauCeti.Analysis.Real.AffineOffFinset
+public import TauCeti.Analysis.NeuralNetwork.ReLU.Basic
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # The tent map and its iterates

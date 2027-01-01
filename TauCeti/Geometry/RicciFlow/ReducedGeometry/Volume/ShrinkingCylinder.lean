@@ -5,12 +5,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Einstein.Basic
-public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Einstein
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Cylinder
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Einstein.Basic
+import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Einstein
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Cylinder
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.TimeTranslation
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
+public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Basic
+public import TauCeti.Geometry.RicciFlow.Einstein
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Reduced volume of Einstein cylinders

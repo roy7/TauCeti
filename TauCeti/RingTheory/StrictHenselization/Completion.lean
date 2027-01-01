@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
-public import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.StrictHenselization.Local
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Completed strict henselizations

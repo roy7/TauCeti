@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
-public import TauCeti.NumberTheory.ModularForms.SlashAdjugate
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+import TauCeti.NumberTheory.ModularForms.SlashAdjugate
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
+public import TauCeti.NumberTheory.HeckeRing.Basic
+public import TauCeti.NumberTheory.ModularForms.SlashActionRat
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adjugates of the Hecke coset representatives

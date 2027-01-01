@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Corner
+import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Corner
+public import TauCeti.RingTheory.Jacobson.Semilocal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Heredity chains in the opposite ring

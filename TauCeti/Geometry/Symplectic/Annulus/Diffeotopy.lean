@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.MappingClassGroup.Annulus
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
 import TauCeti.Geometry.Diffeomorphism.MappingClassGroup.Annulus.Boundary
 import TauCeti.Geometry.Manifold.Orientation.AddCircle

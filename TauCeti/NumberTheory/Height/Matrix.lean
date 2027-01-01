@@ -9,6 +9,7 @@ public import Mathlib.Data.Matrix.Mul
 public import TauCeti.NumberTheory.Height.ScalarSum
 import Mathlib.NumberTheory.Height.MvPolynomial
 import TauCeti.NumberTheory.NumberField.AdjoinPair
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Entry heights of matrices

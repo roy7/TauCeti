@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Translation
+import TauCeti.Analysis.PDE.Parabolic.Holder.Translation
 import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.Matrix.Contraction
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spatial derivatives of solutions of the parabolic Cauchy problem

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 public import Mathlib.Analysis.InnerProductSpace.Orthonormal
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Coefficients in orthonormal local frames

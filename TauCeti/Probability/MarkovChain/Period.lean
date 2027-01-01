@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Dynamics.PeriodicPts.Defs
 public import Mathlib.Probability.Kernel.Irreducible
-public import TauCeti.NumberTheory.FrobeniusNumber
+import TauCeti.NumberTheory.FrobeniusNumber
 public import TauCeti.Probability.Kernel.ClosedClass.Basic
+import TauCeti.Probability.Kernel.Composition.Power
+public import Mathlib.NumberTheory.FrobeniusNumber
 
 /-!
 # The period of a state of a Markov chain

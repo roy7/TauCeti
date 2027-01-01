@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.MaurerCartan
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Lie.MaurerCartan
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartitionOfUnity
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 /-!
 # Principal connections

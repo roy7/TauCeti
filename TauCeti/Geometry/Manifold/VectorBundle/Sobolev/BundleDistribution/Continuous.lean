@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartCutoffs
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the evaluations of Sobolev sections as distributional sections

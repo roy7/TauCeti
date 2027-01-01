@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 public import TauCeti.Geometry.Manifold.Riemannian.BlowUp
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Topology
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Small spheres in a star-shaped domain and their blow-up

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.ACris.Basic
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Action
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Filtration
+import TauCeti.RingTheory.Perfectoid.BDeRham.Filtration
 
 import TauCeti.Algebra.Algebra.SMulDistribClass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `B_dR` as an algebra over `A_inf`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary orientations of regular sublevels and bands

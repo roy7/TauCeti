@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Polynomial.OfFn
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Complex.Conjugation
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-!

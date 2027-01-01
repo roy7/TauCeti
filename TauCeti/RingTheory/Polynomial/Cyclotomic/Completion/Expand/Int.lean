@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent
 
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Reflect
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Integer power maps and the involution `q ↦ q⁻¹` of cyclotomic completions

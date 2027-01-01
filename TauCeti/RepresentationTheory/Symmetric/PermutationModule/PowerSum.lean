@@ -7,9 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.Symmetric.Partitions
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Monomial
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+public import TauCeti.Combinatorics.Enumerative.Partition.MergeCount
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The power sums and the permutation characters of `Sₙ`

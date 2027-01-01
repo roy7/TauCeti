@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 
 /-!
 # The tautological point of a coordinate pullback

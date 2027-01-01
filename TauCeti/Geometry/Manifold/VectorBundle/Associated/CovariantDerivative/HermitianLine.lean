@@ -7,13 +7,18 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.SurfaceIntegral
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.SurfaceIntegral
 import TauCeti.Analysis.Complex.Inner
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rank-one Chern–Weil for principal bundles through a complex plane representation

@@ -8,14 +8,15 @@ module
 public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.AdicCompletion.Basic
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import TauCeti.RingTheory.AdicCompletion.Pi
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Adic systems of modules and their limits

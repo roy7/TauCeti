@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import Mathlib.Algebra.Category.ModuleCat.EpiMono
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Category.ModuleCat.Subobject
-public import TauCeti.CategoryTheory.Subobject.Equivalence
-public import TauCeti.Order.CompactlyGenerated
+import TauCeti.Algebra.Category.ModuleCat.Subobject
+import TauCeti.CategoryTheory.Subobject.Equivalence
+import TauCeti.Order.CompactlyGenerated
+public import Mathlib.CategoryTheory.Subobject.Basic
 
 /-!
 # Finite generation and projectivity along an equivalence of module categories

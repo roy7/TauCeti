@@ -12,6 +12,9 @@ import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Wishart laws in dimension one

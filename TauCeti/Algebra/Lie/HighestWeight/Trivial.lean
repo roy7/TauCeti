@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Lie.HighestWeight.Basic
 import Mathlib.Algebra.Lie.Basis.Base
 import TauCeti.Algebra.Lie.HighestWeight.Integrability
 import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Highest weight zero and the trivial module

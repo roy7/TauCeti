@@ -5,11 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Triviality
+import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Triviality
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.Pullback.Carrier
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.TwistingSheaf.Basic
+import TauCeti.AlgebraicGeometry.Pullback.Carrier
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.TwistingSheaf.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local classification of line bundles on the projective line over a ring

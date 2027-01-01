@@ -8,9 +8,13 @@ module
 public import Mathlib.Algebra.Algebra.TransferInstance
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 public import Mathlib.Analysis.Normed.Lp.ProdLp
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
+import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+public import Mathlib.Analysis.CStarAlgebra.Multiplier
+public import Mathlib.Topology.ApproximateUnit
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The strict topology on multiplier algebras

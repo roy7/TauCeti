@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Surjectivity
+import TauCeti.RepresentationTheory.Induction.Clifford.Surjectivity
 public import TauCeti.RepresentationTheory.Simple.FDRepClassesOver
+import TauCeti.RepresentationTheory.Induction.Clifford.Injectivity
+public import TauCeti.RepresentationTheory.Induction.Clifford.Correspondence
+public import TauCeti.RepresentationTheory.Induction.Clifford.LiesOver
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Clifford correspondence as a bijection of isomorphism classes

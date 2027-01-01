@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.LocalToGlobal
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
 import TauCeti.Analysis.Normed.Group.Prod
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Convexity
 import TauCeti.Topology.OpenPartialHomeomorph.Germ
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The moment map near a fixed point, read through a weight chart

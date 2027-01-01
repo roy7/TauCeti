@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.GlueData
-public import TauCeti.Geometry.Manifold.ContMDiff.Pullback
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Pullback
+import TauCeti.Geometry.Manifold.ContMDiff.Pullback
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Pullback
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Diffeomorph
+public import TauCeti.Geometry.Manifold.PullbackGroupoid
 
 /-!
 # Transporting glued manifold atlases along homeomorphisms

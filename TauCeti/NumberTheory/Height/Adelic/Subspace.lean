@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.Matrix.Compound
 public import TauCeti.NumberTheory.Height.Adelic.Basic
 public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
 import TauCeti.NumberTheory.Height.Arakelov.Subspace.Extension
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Adelic heights of subspaces

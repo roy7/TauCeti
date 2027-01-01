@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.BlockSum
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.BlockSum
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
 public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge
 import TauCeti.Analysis.InnerProductSpace.ProdL2
+public import TauCeti.Order.DecreasingMerge
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Operator-ideal gauges of orthogonal block sums

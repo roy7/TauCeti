@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.HomotopyFunctor
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental group is left adjoint to the classifying space

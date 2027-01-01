@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Filter.AtTopBot.Basic
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.InfiniteEndpoint
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.InfiniteEndpoint
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Integral.Lebesgue.Indicator
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The identity operator: the Marcinkiewicz constant is not sharp

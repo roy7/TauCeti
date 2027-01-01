@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Connected.LocallyConnected
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import TauCeti.Topology.Homeomorph.SetCongr
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # The idempotent cutting out a connected component

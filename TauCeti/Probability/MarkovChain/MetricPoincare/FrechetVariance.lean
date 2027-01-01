@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.MarkovChain.MetricPoincare.Basic
 public import TauCeti.Topology.MetricSpace.CATZero.CNMidpoint
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Fréchet variance of a finite family of points

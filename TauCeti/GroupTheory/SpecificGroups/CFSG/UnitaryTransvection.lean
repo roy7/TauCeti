@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.SpecialUnitaryFrobenius
-public import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
+import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
 
 /-!
 # Unitary transvections in the finite special unitary groups

@@ -12,6 +12,8 @@ import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 
 /-!
 # Hartogs extension for coherent modules on schemes

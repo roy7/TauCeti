@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Indicator
-public import TauCeti.Probability.DeFinetti.ViaKoopman.Decoupling
+import TauCeti.Algebra.Order.BigOperators.Indicator
+import TauCeti.Probability.DeFinetti.ViaKoopman.Decoupling
+public import TauCeti.Probability.Process.PathLaw.InvariantConditionalLaw
+public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
 
 /-!
 # Factorizing a whole block over an invariant event

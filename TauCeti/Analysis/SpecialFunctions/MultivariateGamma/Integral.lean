@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Sqrt
-public import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Cholesky
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Cholesky
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Cholesky
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Cholesky
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
+public import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Basic
+public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The multivariate Gamma function as a cone integral

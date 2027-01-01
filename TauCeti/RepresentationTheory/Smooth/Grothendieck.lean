@@ -9,7 +9,9 @@ public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Basic
 public import TauCeti.RepresentationTheory.Smooth.Colimits
 import Mathlib.CategoryTheory.Generator.Preadditive
 import TauCeti.Algebra.Category.ModuleCat.AB
-import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Smooth representations form a Grothendieck abelian category

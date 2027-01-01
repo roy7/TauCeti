@@ -10,12 +10,17 @@ public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.Complex.Module
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Prod
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
-public import TauCeti.LinearAlgebra.Complex.RealForm
+import TauCeti.LinearAlgebra.Complex.RealForm
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import TauCeti.LinearAlgebra.TotallyReal.Finrank
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Pi.Map
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+public import Mathlib.RingTheory.IsTensorProduct
 
 /-!
 # Totally real subspaces of complex modules

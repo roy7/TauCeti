@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.MinimallyDegenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Saturation
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.MinimallyDegenerate
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Saturation
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Subgroup
+public import TauCeti.Geometry.Manifold.Morse.MinimallyDegenerate
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.Action.Pointwise.Set
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local convexity and minimal degeneracy are read on the cross-section at the chamber value

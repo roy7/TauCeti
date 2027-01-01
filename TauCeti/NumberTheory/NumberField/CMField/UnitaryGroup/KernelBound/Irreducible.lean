@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.CuspFrame
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortIsotropic.Height
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Stretch
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The kernel sum over rational points with irreducible characteristic polynomial

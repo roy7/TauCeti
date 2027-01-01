@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 import TauCeti.LinearAlgebra.Determinant.Quotient
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The determinant of the adjoint representation

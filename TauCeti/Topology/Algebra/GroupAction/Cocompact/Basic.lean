@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.Group.Cocompact
 import TauCeti.Topology.Maps.Proper.Basic
+public import Mathlib.Topology.Algebra.Group.Quotient
 
 /-!
 # Cocompact actions

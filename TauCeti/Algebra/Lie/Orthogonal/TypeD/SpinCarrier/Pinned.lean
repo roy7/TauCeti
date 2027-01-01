@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Basic
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Pinned
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
-import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The admissible spin lattice for the pinned type-D algebra

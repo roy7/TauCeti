@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Algebra.BigOperators.Finset.Pairs
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
 public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
 
 /-!
 # The Stiefel–Whitney classes of a diagonal form in degrees one and two

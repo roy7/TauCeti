@@ -7,6 +7,7 @@ module
 
 import TauCeti.Algebra.Polynomial.AlternatingSum
 import TauCeti.Geometry.Manifold.Morse.Polynomial
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Examples: the weak Morse inequalities and Euler's equality do not imply the strong ones

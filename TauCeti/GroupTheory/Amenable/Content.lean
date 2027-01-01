@@ -8,6 +8,10 @@ module
 public import TauCeti.GroupTheory.Amenable.Discrete
 public import TauCeti.GroupTheory.Amenable.Finite
 public import TauCeti.Topology.ContinuousMap.Bounded.AddContent
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Means and finitely additive probabilities on discrete groups

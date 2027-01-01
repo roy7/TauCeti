@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Plus
 import TauCeti.Algebra.Module.Torsion.Finite
 import TauCeti.RingTheory.Perfectoid.AMax.Contraction
 import TauCeti.RingTheory.WittVector.Primitive.Torsion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bounded denominators in `B_dR⁺`

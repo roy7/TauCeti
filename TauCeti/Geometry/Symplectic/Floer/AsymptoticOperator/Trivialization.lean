@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.FrameTrivialization
+import TauCeti.Analysis.ODE.FrameTrivialization
 public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
-public import TauCeti.Geometry.Symplectic.FrameTrivialization
+import TauCeti.Geometry.Symplectic.FrameTrivialization
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-!

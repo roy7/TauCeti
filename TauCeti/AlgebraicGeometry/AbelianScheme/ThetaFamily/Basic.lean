@@ -8,12 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.LieChart
-public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.PELData.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.PELData.BaseChange
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.SeparatesPoints
-public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
+import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Structure
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Sections
 public import TauCeti.LinearAlgebra.Matrix.SignatureCondition
+public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.PELData
 
 /-!
 # Theta families

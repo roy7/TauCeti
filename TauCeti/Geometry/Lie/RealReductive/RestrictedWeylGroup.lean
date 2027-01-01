@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Centralizer
-public import TauCeti.Geometry.Lie.RealReductive.RestrictedReflection
+import TauCeti.Geometry.Lie.RealReductive.RestrictedReflection
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Equiv
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Regular
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Lie.RealReductive.Quotient
 import TauCeti.Geometry.Lie.RealReductive.TraceForm
 import TauCeti.Geometry.Lie.Subgroup.FiniteIndex
+public import TauCeti.Geometry.Lie.RealReductive.InvariantForm
+public import TauCeti.LinearAlgebra.BilinearForm.Coroot
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The restricted Weyl group of a real reductive group

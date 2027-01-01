@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.Cohomology
+import TauCeti.Algebra.CrossedProduct.Cohomology
 public import TauCeti.Algebra.CrossedProduct.GaloisCocycle.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
@@ -13,6 +13,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Descent
+public import TauCeti.Algebra.CrossedProduct.Cohomologous
 
 /-!
 # Inflation of crossed-product cocycles

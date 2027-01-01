@@ -9,7 +9,8 @@ public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 public import TauCeti.Analysis.Normed.Lp.ProdLp.Congr
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
-public import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+public import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
 
 /-!
 # The graph space of a transported operator

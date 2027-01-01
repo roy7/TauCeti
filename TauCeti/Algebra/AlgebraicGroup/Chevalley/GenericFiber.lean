@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
-public import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Flat
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Recovering the integral Chevalley scheme from its generic fibre

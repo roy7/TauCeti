@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Sorted
-public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
-public import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Sqrt
 public import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
 public import Mathlib.LinearAlgebra.SesquilinearForm.Star
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Relative eigenvalues of Hermitian matrices

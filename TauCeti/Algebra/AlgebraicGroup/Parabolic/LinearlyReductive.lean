@@ -12,6 +12,15 @@ import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Coinvaria
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.LinearlyReductive
 import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.LinearlyReductive
+import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Linearly reductive subgroups containing a Borel subgroup

@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeMul
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeMul
 
 import TauCeti.Algebra.Module.Primitive.Matrix
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The double coset `SL(2, ℤ) · diag(1, n) · SL(2, ℤ)`

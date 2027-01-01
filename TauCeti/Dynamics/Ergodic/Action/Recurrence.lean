@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Conservative
+import TauCeti.Dynamics.Ergodic.Conservative
+public import Mathlib.Dynamics.Ergodic.Conservative
 
 /-!
 # Recurrence inside a prescribed measurable set

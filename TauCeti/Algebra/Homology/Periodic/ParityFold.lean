@@ -9,7 +9,7 @@ public import Mathlib.Algebra.CharP.Two
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Data.ZMod.Basic
-import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Folding a bounded complex into a two-periodic complex

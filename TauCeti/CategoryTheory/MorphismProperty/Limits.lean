@@ -14,6 +14,7 @@ import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base changes of base changes

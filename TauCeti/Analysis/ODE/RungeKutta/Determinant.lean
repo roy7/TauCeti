@@ -19,6 +19,7 @@ import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 import TauCeti.LinearAlgebra.Matrix.Determinant.RankOne
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # Runge–Kutta methods do not conserve the determinant

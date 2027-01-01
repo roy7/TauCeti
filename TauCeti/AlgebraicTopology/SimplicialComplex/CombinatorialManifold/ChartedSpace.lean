@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Boundary
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Combinatorial
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Boundary
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Combinatorial
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # Charted spaces from combinatorial manifolds

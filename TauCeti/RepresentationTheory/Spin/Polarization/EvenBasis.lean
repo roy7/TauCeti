@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Spin.Polarization.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The hyperbolic basis of an even polarization

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Covering
+import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
+import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Covering
 public import TauCeti.Algebra.Category.CommAlgCat.TensorModule
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.Corepresentable
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.Corepresentable
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 /-!
 # Acyclic covering points for tilt descent
 

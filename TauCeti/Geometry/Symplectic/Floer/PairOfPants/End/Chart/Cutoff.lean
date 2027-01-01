@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Smooth truncation and neck cutoffs on the pair of pants

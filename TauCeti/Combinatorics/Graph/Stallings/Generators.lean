@@ -11,6 +11,8 @@ import TauCeti.Combinatorics.Graph.Stallings.Core
 import TauCeti.Combinatorics.Graph.Stallings.Unbased
 import TauCeti.Combinatorics.Graph.Serre.Dist
 import Mathlib.Data.List.Perm.Subperm
+public import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.Computability.Primrec.List
 
 /-!
 # Primitive-recursive generators of intersections from Stallings graphs

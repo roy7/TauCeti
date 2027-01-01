@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Bott.TrajectorySpace
 import TauCeti.Geometry.Manifold.Morse.Bott.Flow.Related
 import TauCeti.Geometry.Manifold.Morse.Bott.LevelCrossing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Symmetries of a Morse–Bott pseudo-gradient acting on trajectory spaces

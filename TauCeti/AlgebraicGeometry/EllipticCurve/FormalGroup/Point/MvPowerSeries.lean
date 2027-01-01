@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Assoc
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.FormalPoint
 import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
 import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Nonsingular
 
 /-!
 # The formal-point homomorphism over multivariate power series

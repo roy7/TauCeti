@@ -27,6 +27,7 @@ import TauCeti.RingTheory.Noetherian.LinearMap
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 import TauCeti.RingTheory.Spectrum.Prime.Idempotent
 import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Mayer–Vietoris descent and Kummer surjectivity for two charts of a line

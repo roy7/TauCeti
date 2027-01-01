@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Unramified.LocalStructure
 import TauCeti.RingTheory.Etale.Normal
 import TauCeti.RingTheory.QuasiFinite.Basic
 import TauCeti.RingTheory.Valuation.ValuationRing.Criterion
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Valuation rings along étale maps

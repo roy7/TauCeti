@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Geometry.Symplectic.Floer.Translation.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift
 import Mathlib.Analysis.Calculus.Deriv.Prod
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Pullback
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Floer equation and the energy on the end of a PSS plane

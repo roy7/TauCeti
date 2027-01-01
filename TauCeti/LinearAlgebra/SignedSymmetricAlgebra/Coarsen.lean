@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Derivation
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.WordLength
 public import TauCeti.RingTheory.GradedAlgebra.Coarsen
 import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
 
 /-!
 # Coarsening the grading of the signed symmetric algebra

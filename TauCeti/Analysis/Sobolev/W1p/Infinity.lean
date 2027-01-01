@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.Calculus.FDeriv.InfDist
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The distance to the boundary is far from `W^{1,∞}_0`

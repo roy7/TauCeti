@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Thickening

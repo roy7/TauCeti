@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Stable
+import TauCeti.Analysis.Calculus.Morse.Stable
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Dynamics.Flow.LevelCrossing
 import TauCeti.Order.Interval.Set.Basic
+public import TauCeti.Analysis.Calculus.Morse.GradientFlow
+public import TauCeti.Dynamics.Flow.Stable
 
 /-!
 # Level slices of connecting gradient trajectories

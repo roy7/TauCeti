@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Affine
+import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Affine
 
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Basic
+import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # The quasi-compact small Nisnevich site

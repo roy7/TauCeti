@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCol
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Tube
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The signed distance of a hypersurface

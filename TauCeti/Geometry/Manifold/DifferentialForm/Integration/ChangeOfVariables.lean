@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 import TauCeti.Geometry.Manifold.ExtChartAt.Integral
+import TauCeti.MeasureTheory.Function.L1Space.Integrable
 
 /-!
 # Change of variables for top-form integrals

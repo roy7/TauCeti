@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Module
-public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
+import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
+public import TauCeti.Algebra.Homology.DG.Twisted.Complex
 
 /-!
 # Continuation cocycles through a bimodule

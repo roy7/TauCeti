@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Realization
 import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
@@ -14,6 +14,16 @@ import TauCeti.Data.Finsupp.OrderedCoupling.Existence
 import TauCeti.Data.Finsupp.OrderedCoupling.Uniqueness
 import TauCeti.Topology.Category.TopCat.Monoidal
 import TauCeti.Topology.Homeomorph.Sigma
+public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The geometric realization of a product of simplicial sets

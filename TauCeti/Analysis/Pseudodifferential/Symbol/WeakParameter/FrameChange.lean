@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Continuity
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.CoordinateChange
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.SymbolMap
 
 /-!
 # Changes of frame of weakly parameter-dependent symbols

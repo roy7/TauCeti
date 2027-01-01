@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Basic
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Locality of cyclotomic resolution intertwiners

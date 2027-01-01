@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Analysis.SpecialFunctions.Exp.Taylor
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # The squared Gaussian hazard minus the squared argument

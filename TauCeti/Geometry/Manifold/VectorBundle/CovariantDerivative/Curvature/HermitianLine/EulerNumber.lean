@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Degree
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Winding
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Degree
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Winding
 import TauCeti.Geometry.Manifold.Orientation.CoordinateBall
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The curvature integral of a Hermitian line over a closed surface is its Euler number

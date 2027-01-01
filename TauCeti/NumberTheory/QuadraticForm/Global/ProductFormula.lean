@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
-public import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
 import Mathlib.Algebra.Field.Shrink
 import Mathlib.Algebra.Ring.Shrink
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Hilbert.Reciprocity
 import TauCeti.NumberTheory.QuadraticForm.Global.CohomologicalSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.Transport.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Data.Nat.Prime.Basic
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The product formula for the norm-equation Hilbert symbol and for the Hasse invariant

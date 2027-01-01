@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.ChernNumber
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.ChernNumber
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.SpinC
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The curvature integral of the determinant line on `(ℝ / pℤ) × Y`

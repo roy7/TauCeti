@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Dual.Invariants
+import TauCeti.RepresentationTheory.Smooth.Dual.Invariants
 public import TauCeti.RepresentationTheory.Smooth.Dual.Functor
-public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.RepresentationTheory.Smooth.Abelian
 public import Mathlib.CategoryTheory.Adjunction.Limits
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 
 /-!
 # Exactness of the smooth dual

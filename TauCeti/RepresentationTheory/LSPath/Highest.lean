@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Integrality
+import TauCeti.RepresentationTheory.LSPath.Integrality
+public import TauCeti.RepresentationTheory.LSPath.RootOperator
+public import TauCeti.RepresentationTheory.LSPath.Basic
 
 /-!
 # The unique highest Lakshmibai–Seshadri path

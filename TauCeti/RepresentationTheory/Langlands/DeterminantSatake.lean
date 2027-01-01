@@ -5,16 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.DeterminantCharacter
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.DeterminantCharacter
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
 public import TauCeti.RepresentationTheory.Langlands.HeckeSatake
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
 
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.NumberTheory.NumberField.FinitePlace.AbsNorm
-import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.LinearCharacter
+public import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.Character
+public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Satake parameters of the one-dimensional automorphic representations of `GL_n`

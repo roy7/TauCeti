@@ -6,9 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Support
-public import TauCeti.Analysis.Matrix.GramFactorization
-public import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Support
+import TauCeti.Analysis.Matrix.GramFactorization
+import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Topological support of complex Gaussian Gram laws

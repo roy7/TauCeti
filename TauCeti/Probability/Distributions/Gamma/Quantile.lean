@@ -5,8 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.Cdf
 public import TauCeti.Probability.Quantile
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # The inverse regularized gamma function

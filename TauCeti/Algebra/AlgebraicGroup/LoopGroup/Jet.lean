@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
 public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
-public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
 public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 public import TauCeti.RingTheory.RegularFunction
-public import TauCeti.Algebra.HopfAlgebra.DirectLimit
+import TauCeti.Algebra.HopfAlgebra.DirectLimit
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.RingTheory.Polynomial.Truncated.Basic
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import TauCeti.Algebra.Bialgebra.DirectLimit
 
 /-!
 # Jet groups and the positive loop group

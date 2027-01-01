@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Separable
+import TauCeti.Probability.Process.SkorokhodSpace.Separable
 
 import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
 import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
@@ -16,6 +16,7 @@ import TauCeti.Topology.Order.Cadlag
 import TauCeti.Topology.Order.Cadlag.UniformLimit
 import TauCeti.Topology.UniformSpace.Complete
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 /-!
 # Completeness of the Ethier–Kurtz J1 distance, and Polishness

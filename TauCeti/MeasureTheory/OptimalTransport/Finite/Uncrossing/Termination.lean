@@ -7,6 +7,7 @@ module
 
 import Mathlib.Order.Prod.Lex.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Finite.Monotone
+public import TauCeti.MeasureTheory.OptimalTransport.Finite.Uncrossing.Basic
 
 /-!
 # Finite uncrossing of transportation matrices

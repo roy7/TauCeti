@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Data.Fintype.Sum
-public import TauCeti.Combinatorics.DepthFirstForest.Components
+import TauCeti.Combinatorics.DepthFirstForest.Components
+public import TauCeti.Combinatorics.Quiver.StronglyConnectedComponent
+public import TauCeti.Combinatorics.DepthFirstForest.Basic
 
 /-!
 # Two tests for depth-first search on quivers

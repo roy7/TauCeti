@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Basic
-public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
+import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
 
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Algebra.Module.Rat

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Basic
+import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
 import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import Mathlib.RingTheory.Coalgebra.GroupLike

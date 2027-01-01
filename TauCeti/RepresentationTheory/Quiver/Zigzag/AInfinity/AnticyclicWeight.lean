@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.CyclicQuotient
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.WordPairing
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.AnticyclicWeight
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Anticyclic word weights on Dynkin graphs

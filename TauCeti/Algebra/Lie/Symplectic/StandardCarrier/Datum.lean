@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Pinned
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
+import TauCeti.Algebra.Lie.UniversalEnveloping.MatrixRepresentation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard symplectic Chevalley datum of type `C_(n+1)`

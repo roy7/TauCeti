@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.Calculus.SecondDerivative
 
 import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Cutoff products in the Schauder estimates

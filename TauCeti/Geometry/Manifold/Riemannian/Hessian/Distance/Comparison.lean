@@ -5,11 +5,20 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.Radial
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.Radial
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
 public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 public import
   TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 

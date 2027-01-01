@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Linear.Conj
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Commutant
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Changing the representation in a Clifford extension

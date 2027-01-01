@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 public import TauCeti.Analysis.Sobolev.BesselPotential.ComplexOrder
-public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Cpow
+import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Cpow
 import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.Analysis.Fourier.MihlinHormander.Lp
 import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion

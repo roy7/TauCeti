@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Characteristic numbers depend continuously on the curvature

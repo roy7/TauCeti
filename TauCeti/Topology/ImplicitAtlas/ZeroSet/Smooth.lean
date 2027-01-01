@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Topology.ImplicitAtlas.Smooth
 public import TauCeti.Topology.ImplicitAtlas.ZeroSet
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Open
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.RegularValue.Level.Open
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The smooth enhancement of the zero-set atlas

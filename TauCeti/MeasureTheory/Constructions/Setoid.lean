@@ -7,8 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
-public import TauCeti.MeasureTheory.PiSystem
+import TauCeti.MeasureTheory.PiSystem
 public import TauCeti.Topology.Instances.Setoid
+import TauCeti.Data.Setoid.Nat
+import TauCeti.Data.Setoid.Finite
 
 /-!
 # The σ-algebra on equivalence relations

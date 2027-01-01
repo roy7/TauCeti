@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Extension
-public import TauCeti.CategoryTheory.Exact.FullSubcategory
+import TauCeti.CategoryTheory.Exact.FullSubcategory
 public import TauCeti.CategoryTheory.Exact.Frobenius
+import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Ext
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The Frobenius category of Gorenstein-projective objects

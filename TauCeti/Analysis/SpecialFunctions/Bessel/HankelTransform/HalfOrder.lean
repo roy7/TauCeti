@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Fourier.CosineSine
 public import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Basic
 import TauCeti.Analysis.SpecialFunctions.Bessel.HalfOrder
 import TauCeti.Analysis.SpecialFunctions.Pow.TwoDivPi
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hankel transforms of orders `∓1/2`

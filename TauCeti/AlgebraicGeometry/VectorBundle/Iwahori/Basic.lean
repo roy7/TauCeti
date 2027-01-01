@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.HasZeroIdeal.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
-public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.Modules.Stalk
 public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 public import Mathlib.Algebra.Order.Group.Int
@@ -21,6 +21,8 @@ import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Retract
 import TauCeti.CategoryTheory.MorphismProperty.Finsupp
 import TauCeti.CategoryTheory.Thin
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Iwahori bundles

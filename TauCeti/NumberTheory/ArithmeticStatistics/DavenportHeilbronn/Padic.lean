@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import TauCeti.NumberTheory.ArithmeticStatistics.DavenportHeilbronn.Basic
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 public import TauCeti.Topology.Algebra.Polynomial.Cubic
 
 /-!

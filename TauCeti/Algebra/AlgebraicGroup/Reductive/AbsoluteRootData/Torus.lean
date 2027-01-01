@@ -8,8 +8,13 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
+import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
 public import TauCeti.LinearAlgebra.RootSystem.Empty
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The absolute root datum of a torus

@@ -9,6 +9,11 @@ import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.NumberTheory.ModularForms.Integral.Hecke.Basic
 import TauCeti.NumberTheory.ModularForms.Integral.Span
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Subfield
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Checks for the weight-one lattice of forms integral at every cusp

@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Analysis.InnerProductSpace.Projection.Chord
 
 /-!
 # Regular level sets have locally finite surface measure

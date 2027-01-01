@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Polynomial.Degree.Defs
 public import TauCeti.Combinatorics.Young.PlanePartition.Solid
 public import TauCeti.Combinatorics.Young.Rect.PlanePartition
 import Mathlib.Algebra.Polynomial.BigOperators
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Plane partitions in a box

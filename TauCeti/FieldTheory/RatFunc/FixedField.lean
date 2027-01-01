@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Lifts
+import TauCeti.Algebra.Polynomial.Lifts
 public import TauCeti.FieldTheory.RatFunc.Map
-public import TauCeti.FieldTheory.RatFunc.NumDenom
+import TauCeti.FieldTheory.RatFunc.NumDenom
 
 /-!
 # Descent of rational functions under coefficient endomorphisms

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.SymbolGroup
-public import TauCeti.RingTheory.MilnorK.Grading
+import TauCeti.RingTheory.MilnorK.Grading
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.MaxDivisible
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Kernel
 import TauCeti.RingTheory.MilnorK.UniqueDivisibility
+public import TauCeti.RingTheory.MilnorK.Basic
 
 /-!
 # Unique divisibility of the norm-residue kernel away from the residue characteristic

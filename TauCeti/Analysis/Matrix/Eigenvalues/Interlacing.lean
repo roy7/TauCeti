@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.Analysis.Polynomial.Interlacing.Basic
-public import TauCeti.Order.Fin.Interlacing
+import TauCeti.Order.Fin.Interlacing
 import TauCeti.Analysis.InnerProductSpace.TightInterlacing
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 

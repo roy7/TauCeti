@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Normalizer
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Normalizer
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normalizers of the standard parabolic subalgebras

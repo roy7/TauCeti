@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
 
 import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.GroupTheory.DoubleCoset.Identity
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 
 /-!
 # Partial minuscule cosets for `GL_n` over a discrete valuation ring

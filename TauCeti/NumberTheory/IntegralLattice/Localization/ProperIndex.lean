@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Stabilizer
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Subgroup
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Subgroup
 import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.TensorProduct.Free
 
 /-!
 # The index of the proper local stabilizer

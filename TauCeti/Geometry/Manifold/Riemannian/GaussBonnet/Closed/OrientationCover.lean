@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.GaussBonnet.Closed.Basic
+import TauCeti.Geometry.Manifold.Riemannian.GaussBonnet.Closed.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Covering
 import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
@@ -13,6 +13,13 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
 import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Gauss–Bonnet theorem for closed surfaces, orientable or not

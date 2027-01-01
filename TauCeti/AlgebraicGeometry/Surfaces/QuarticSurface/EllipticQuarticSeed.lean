@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.Analysis.MvPolynomial.Jacobian
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # A smooth quartic surface containing two disjoint lines

@@ -8,8 +8,9 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # The scheme of primitive `n`th roots of unity

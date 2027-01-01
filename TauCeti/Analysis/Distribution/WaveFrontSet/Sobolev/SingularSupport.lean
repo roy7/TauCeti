@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
+public import TauCeti.Analysis.Distribution.SingularSupport
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Basic
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The projection of the Sobolev wave front set and the local Sobolev order

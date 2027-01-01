@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Ambient tangent coordinates on the bordered unit disc

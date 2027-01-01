@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Determinant.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Native determinant Whitney clients

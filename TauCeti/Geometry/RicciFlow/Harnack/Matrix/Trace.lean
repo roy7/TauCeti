@@ -6,10 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Basic
-public import TauCeti.Geometry.RicciFlow.Scalar.Evolution
+import TauCeti.Geometry.RicciFlow.Scalar.Evolution
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Family
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Family
-public import TauCeti.Geometry.Manifold.Riemannian.Harnack.Trace
+import TauCeti.Geometry.Manifold.Riemannian.Harnack.Trace
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Trace
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trace of Hamilton's matrix Harnack expression

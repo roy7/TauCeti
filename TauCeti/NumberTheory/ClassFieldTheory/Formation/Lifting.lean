@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoefficientMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.InflationRestriction
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.InflationRestriction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Lifting second cohomology along a map of formations after a refinement

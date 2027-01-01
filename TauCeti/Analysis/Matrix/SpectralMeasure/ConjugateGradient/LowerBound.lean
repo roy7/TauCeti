@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Chebyshev
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
 public import TauCeti.Analysis.Polynomial.LebesgueConstant
 import TauCeti.Analysis.Matrix.SpectralMeasure.EnergyNorm
 import TauCeti.Analysis.Matrix.SpectralMeasure.Vector.Diagonal
@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.MeasureTheory.Integral.Bochner.Dirac
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 
 /-!
 # A lower bound for Krylov methods, and the sharpness of the Chebyshev bound

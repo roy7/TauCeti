@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SpectralCoordinates
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SpectralCoordinates
+public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # The represented operator of a compact form pair in an eigenbasis

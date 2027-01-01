@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.PiLp
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Analysis.SpecialFunctions.Exp.PiLp
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Distributions.MultivariateLogNormal.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import Mathlib.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Support and singularity of multivariate log-normal laws

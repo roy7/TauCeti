@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
 public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Subst
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.RingTheory.MvPolynomial.Tower

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.Algebra.Group.ConjFinite
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 public import Mathlib.Algebra.MonoidAlgebra.Basic
+public import Mathlib.Algebra.Group.ConjFinite
 
 /-!
 # Class sums in a finite group algebra

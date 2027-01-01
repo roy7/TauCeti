@@ -10,6 +10,7 @@ import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The renormalisation event of a union of balls

@@ -5,10 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Separated
+import TauCeti.AlgebraicGeometry.GroupScheme.Separated
 public import TauCeti.AlgebraicGeometry.Fibers.SubsetOpen
 public import TauCeti.AlgebraicGeometry.Pullback.Over
-public import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Fiber
+import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Fiber
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
 import TauCeti.Topology.JacobsonSpace
+import TauCeti.AlgebraicGeometry.Fibers.Finite
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Affine covers from finite families of translates

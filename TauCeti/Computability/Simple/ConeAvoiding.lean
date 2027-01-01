@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Simple.Restrained
-public import TauCeti.Computability.Priority.Agreement.Stabilization
-public import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Priority.Agreement.Stabilization
+import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Priority.Agreement.Basic
+public import TauCeti.Computability.SingleOracle.Agreement
 
 /-!
 # A simple set avoiding the cone above a noncomputable c.e. set

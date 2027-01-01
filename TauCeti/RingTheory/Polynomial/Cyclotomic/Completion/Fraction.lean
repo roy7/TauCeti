@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Localization.AsSubring
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent
 import TauCeti.RingTheory.Localization.Defs
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Cyclotomic fractions of a cyclotomic completion

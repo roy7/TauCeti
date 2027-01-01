@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Subsemiring.Pointwise
+import TauCeti.Algebra.Ring.Subsemiring.Pointwise
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.Algebra.Group.Submonoid.MulAction
 import TauCeti.Algebra.Group.Units.Basic
+public import Mathlib.Algebra.Ring.Subsemiring.Pointwise
+public import Mathlib.Algebra.Ring.Action.ConjAct
 
 /-!
 # Skew Laurent adjunctions to a subsemiring

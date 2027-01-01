@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
 
 /-!
 # The composite of the residue sequence lies in the square of the radical

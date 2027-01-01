@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.OrbitSeparation
+import TauCeti.RepresentationTheory.SymmetricAlgebra.OrbitSeparation
 import TauCeti.LinearAlgebra.End.Basic
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 
 /-!
 # Homogeneous invariants vanish at scaled eigenvectors

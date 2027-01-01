@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Expanders.RotationMap.Complete
+import TauCeti.Combinatorics.Expanders.RotationMap.Complete
 public import TauCeti.Combinatorics.Expanders.RotationMap.Replacement.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The replacement product of the complete graph with loops on two vertices

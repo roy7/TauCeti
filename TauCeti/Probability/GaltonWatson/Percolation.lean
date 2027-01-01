@@ -12,6 +12,7 @@ public import TauCeti.Probability.Percolation.Tree.Basic
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Probability.GaltonWatson.ClusterTree
 import TauCeti.Probability.GaltonWatson.GenerationSize
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The percolation probability of a Bienaymé–Galton–Watson tree

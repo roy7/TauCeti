@@ -8,11 +8,15 @@ module
 public import TauCeti.Dynamics.Flow.Stable
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Basic
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
-public import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero
+import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero
 import TauCeti.Dynamics.Flow.Stable.Trapping
 import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Flow
 import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Graph
 import TauCeti.Geometry.Manifold.ExtChartAt
+public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Embedded stable and unstable sets of gradient-like flows

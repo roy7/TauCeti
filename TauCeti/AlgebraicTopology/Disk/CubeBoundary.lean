@@ -11,6 +11,7 @@ public import TauCeti.Analysis.InnerProductSpace.OrthogonalLast
 public import TauCeti.Geometry.Sphere.LinearIsometry
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Radial cube boundaries and the last-coordinate equator

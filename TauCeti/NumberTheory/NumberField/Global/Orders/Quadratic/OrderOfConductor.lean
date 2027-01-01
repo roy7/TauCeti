@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Orders.ClassNumber
+import TauCeti.NumberTheory.NumberField.Global.Orders.ClassNumber
 public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conductor
-public import TauCeti.NumberTheory.NumberField.Quadratic.ResidueUnits
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conductor
+import TauCeti.NumberTheory.NumberField.Quadratic.ResidueUnits
 public import TauCeti.NumberTheory.QuadraticOrder.Embedding
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
 import TauCeti.Data.Nat.Totient
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import Mathlib.NumberTheory.NumberField.ClassNumber
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The order of conductor `f` in a quadratic field

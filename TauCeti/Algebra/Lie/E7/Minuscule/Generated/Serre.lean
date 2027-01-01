@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.RootWeight
-public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coroot
-public import TauCeti.Algebra.Lie.Presentation.Serre.IntegralCast
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coroot
+import TauCeti.Algebra.Lie.Presentation.Serre.IntegralCast
+public import TauCeti.Algebra.Lie.Matrix.IntegralCast
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Serre generators in the Lie algebra of the generated E₇ group

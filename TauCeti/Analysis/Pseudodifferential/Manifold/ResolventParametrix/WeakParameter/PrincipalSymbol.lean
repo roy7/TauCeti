@@ -12,6 +12,12 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol.ChartQuantiz
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.HomogeneousAbove
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart.Frequency
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Remainder
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Classical
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # The principal symbols of the powers of a positive elliptic operator

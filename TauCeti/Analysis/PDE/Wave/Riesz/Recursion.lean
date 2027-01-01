@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Wave.Riesz.Holomorphy
+import TauCeti.Analysis.PDE.Wave.Riesz.Holomorphy
 public import TauCeti.Analysis.PDE.Wave.Operator
 import TauCeti.Geometry.Hyperbolic.Hyperboloid.Tangent
 import TauCeti.Analysis.Calculus.ContDiff.Puncture
@@ -18,6 +18,10 @@ import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Analysis.PDE.Wave.Riesz.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The recursion `□R(α + 2) = R(α)` for Minkowski Riesz functions

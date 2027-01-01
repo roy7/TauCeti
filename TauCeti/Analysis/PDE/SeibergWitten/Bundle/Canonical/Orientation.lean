@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
+public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The orientation induced by the canonical `Spinᶜ` structure

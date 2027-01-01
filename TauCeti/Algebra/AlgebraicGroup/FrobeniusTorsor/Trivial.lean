@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Cofree
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Algebra.AlgebraicGroup.Trivial
 import TauCeti.CategoryTheory.Functor.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The trivial torsors with a Frobenius

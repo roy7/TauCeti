@@ -11,6 +11,7 @@ public import Mathlib.Algebra.Homology.QuasiIso
 import TauCeti.Algebra.Homology.Single.Cokernel
 import TauCeti.CategoryTheory.Exact.Resolution.OfChainComplex
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Additive functions along a finite resolution

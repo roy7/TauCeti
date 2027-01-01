@@ -12,6 +12,11 @@ import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.NatCastValuation
 import TauCeti.RingTheory.RamificationInertia.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Norm-residue symbols at the depth of a level

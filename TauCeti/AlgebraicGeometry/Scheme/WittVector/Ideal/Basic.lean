@@ -9,7 +9,8 @@ public import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 public import TauCeti.AlgebraicGeometry.Scheme.WittVector.Basic
 import TauCeti.CategoryTheory.Sites.EpiMono
 public import TauCeti.RingTheory.WittVector.Ideal.Basic
-public import TauCeti.Topology.Sheaves.Exact
+import TauCeti.Topology.Sheaves.Exact
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Witt ideal sheaves

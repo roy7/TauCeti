@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.DoubleCoset.Basic
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Isometry
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Isometry
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Isometric transport of finite adelic class sets

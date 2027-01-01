@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
 import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.OrthogonalComplement
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.UnimodularFrame
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Jacobi's identity for an orthogonal complement over the integral finite adeles

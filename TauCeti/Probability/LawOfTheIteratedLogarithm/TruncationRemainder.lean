@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.TruncationResidual
+import TauCeti.Probability.Moments.TruncationResidual
 import TauCeti.Analysis.SpecialFunctions.Log.LogLog
+public import TauCeti.Probability.Moments.CenteredTruncation
 
 /-!
 # The unbounded parts in the Hartman–Wintner law

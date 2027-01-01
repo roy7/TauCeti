@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Catalan.Basic
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
-public import TauCeti.Combinatorics.NoncrossingPartition.Interval
+import TauCeti.Combinatorics.Enumerative.Catalan.Basic
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.NoncrossingPartition.Interval
 public import TauCeti.Combinatorics.NoncrossingPartition.Kreweras
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # The Möbius function of the lattice of noncrossing partitions

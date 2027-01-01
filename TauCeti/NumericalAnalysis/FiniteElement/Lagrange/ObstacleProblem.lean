@@ -12,6 +12,10 @@ import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.GlobalInterpolation
 import TauCeti.NumericalAnalysis.FiniteElement.VanishingBoundary
 import TauCeti.NumericalAnalysis.Galerkin.ObstacleProblem
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Piecewise linear approximation of the obstacle problem

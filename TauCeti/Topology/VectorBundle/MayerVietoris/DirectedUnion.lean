@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.DirectedUnion
+import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.Cohomology.DirectedUnion
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.VectorBundle.ModelFiber
+import TauCeti.Topology.VectorBundle.Thom.Class
+public import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!
 # Thom-pair vanishing and gluing over arbitrary bases

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.FringeSubtree
+import TauCeti.Probability.GaltonWatson.FringeSubtree
 public import Mathlib.Probability.ConditionalProbability
 import TauCeti.MeasureTheory.Group.Convolution.Nat
 import TauCeti.Probability.Distributions.Geometric.Basic

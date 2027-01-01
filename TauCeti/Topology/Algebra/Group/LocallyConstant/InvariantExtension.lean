@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Topology.Algebra.Ring.Subring.ResidueClass
-public import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Ring.Subring.ResidueClass
+import TauCeti.Topology.LocallyConstant.CompactSupport
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # Invariant locally constant extensions

@@ -15,6 +15,7 @@ import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Analysis.Matrix.Trace.SpecialOrthogonal
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ordinary Procrustes analysis

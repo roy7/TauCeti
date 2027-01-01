@@ -17,6 +17,7 @@ import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
 import TauCeti.RepresentationTheory.Homological.TateCohomology.SplittingModule
 import TauCeti.RepresentationTheory.NormInvariants
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The abelianization of a group extension under Tate's hypotheses

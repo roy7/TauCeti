@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.CoverAction
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Action
-public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
 
 /-!
 # Automorphisms of a cover acting on derived étale cohomology

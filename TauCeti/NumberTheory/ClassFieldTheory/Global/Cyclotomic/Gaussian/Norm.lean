@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Basic
-public import TauCeti.NumberTheory.SumTwoSquares
+import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Basic
+import TauCeti.NumberTheory.SumTwoSquares
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.RingTheory.Norm.Quadratic
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
+public import Mathlib.NumberTheory.Cyclotomic.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 
 /-!
 # Norms from the Gaussian rational field

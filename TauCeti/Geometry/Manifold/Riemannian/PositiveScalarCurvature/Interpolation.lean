@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
 
 /-!
 # Interpolation near a metric of positive scalar curvature

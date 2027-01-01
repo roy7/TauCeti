@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Rotation
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Rotation
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Stabilizer
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.UnitTangent
 import TauCeti.FieldTheory.IsAlgClosed.Units

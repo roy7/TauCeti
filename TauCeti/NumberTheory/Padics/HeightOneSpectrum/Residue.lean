@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Residues modulo a prime in the completed integers of `ℚ`

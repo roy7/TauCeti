@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.BaseChange
-public import TauCeti.LinearAlgebra.SesquilinearForm.Separating
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
+import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Base change of signed hermitian spaces

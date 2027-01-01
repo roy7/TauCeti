@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Multiplicity
-public import TauCeti.Analysis.Polynomial.RealRoots.Descent
+import TauCeti.Analysis.Polynomial.Puiseux.Multiplicity
+import TauCeti.Analysis.Polynomial.RealRoots.Descent
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Real roots on the exceptional hyperplane of a Puiseux splitting

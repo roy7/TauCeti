@@ -10,6 +10,7 @@ import TauCeti.Algebra.Order.Star.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Algebra.Star.PartialIsometry
 
 /-!
 # The comparison theorem for projections

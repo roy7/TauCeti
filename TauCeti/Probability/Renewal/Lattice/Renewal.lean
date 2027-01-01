@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 public import TauCeti.Probability.Renewal.Lattice.Basic
 public import TauCeti.Probability.Renewal.Measure
-public import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
+import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
 
 /-!
 # Lattice renewal measures and their increments

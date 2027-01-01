@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Conservative
-public import TauCeti.Topology.Algebra.Module.End.Eigenspace
+import TauCeti.Dynamics.Ergodic.Conservative
+import TauCeti.Topology.Algebra.Module.End.Eigenspace
 import TauCeti.Topology.Algebra.Module.End.Unipotent
-public import TauCeti.Dynamics.Ergodic.Action.InvariantFamily
+import TauCeti.Dynamics.Ergodic.Action.InvariantFamily
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.MeasureTheory.Group.Action
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Almost everywhere constancy of equivariant subspaces

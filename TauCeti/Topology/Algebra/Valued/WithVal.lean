@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Valuation.ValuationRing
 public import Mathlib.Topology.Algebra.Valued.WithVal
-public import TauCeti.Algebra.GroupWithZero.Range
-public import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.Algebra.GroupWithZero.Range
+import TauCeti.RingTheory.Valuation.Integers
 public import TauCeti.RingTheory.Valuation.RingEquiv
 public import TauCeti.Topology.Algebra.UniformRing
 

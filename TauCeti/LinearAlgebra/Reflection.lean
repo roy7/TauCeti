@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import Mathlib.LinearAlgebra.Reflection
 public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 public import TauCeti.QuantumGroups.QuantumInteger.TwoColored
-public import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import Mathlib.Tactic.Module
 import TauCeti.LinearAlgebra.Dual.Basis

@@ -10,6 +10,9 @@ public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Basic
 import TauCeti.GroupTheory.BranchTuple.Hurwitz.Pure
 import Mathlib.Tactic.FinCases
 import TauCeti.GroupTheory.OrderOfElement.Basic
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Braid equivalence of generating vectors

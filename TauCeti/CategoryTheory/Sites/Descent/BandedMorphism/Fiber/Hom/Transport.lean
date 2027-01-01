@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.Sheaf
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Restriction
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Sections of the fibre morphism sheaves as transported isomorphisms

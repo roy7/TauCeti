@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
-public import TauCeti.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.Limits
 public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
 
 /-!

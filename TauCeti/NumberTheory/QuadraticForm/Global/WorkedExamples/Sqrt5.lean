@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.CompleteInvariant
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.NumberTheory.QuadraticForm.Global.Realization.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.RealPlace
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
 
 /-!
 # A mixed-signature global form over `ℚ(√5)`

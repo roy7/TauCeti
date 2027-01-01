@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
-public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Geometry
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Geometry
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hexagon shapes in a mixed-side recut

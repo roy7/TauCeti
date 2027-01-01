@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Dual.Recoupling
+import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Dual.Recoupling
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Quadruple.Recoupling
+public import TauCeti.QuantumGroups.UqSl2.Dual.LadderModule
+import TauCeti.Algebra.HopfAlgebra.Module.Tensor.Dual
 
 /-!
 # Rigid duality of complete fourfold recoupling

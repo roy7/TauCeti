@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import TauCeti.RingTheory.FormalGroup.Hom.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Isogenies of formal group laws

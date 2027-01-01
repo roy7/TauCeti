@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Decomposition
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tensor multiplicities of irreducible modules

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.HookLength.Formula
-public import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import TauCeti.Combinatorics.Young.HookLength.Formula
+import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+public import TauCeti.Combinatorics.Young.HookLength.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The hook-length formula for the rank of a Specht module

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fin.Tuple.Reflection
-public import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Semantics
 public import TauCeti.ModelTheory.SetTheory
+public import Mathlib.ModelTheory.Semantics
 
 /-!
 # The axioms of ZFC as first-order sentences

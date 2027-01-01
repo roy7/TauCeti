@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Coarea.Basic
-public import TauCeti.MeasureTheory.Function.Coarea.Measurability
+import TauCeti.MeasureTheory.Function.Coarea.Basic
+import TauCeti.MeasureTheory.Function.Coarea.Measurability
 public import Mathlib.Analysis.Convex.Function
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.Convex.Continuous
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weighted and Bochner coarea on the regular part

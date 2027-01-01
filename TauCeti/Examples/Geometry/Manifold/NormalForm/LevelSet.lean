@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Orthogonal
-public import TauCeti.Analysis.Calculus.NormalForm.Abstract
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Analysis.Calculus.NormalForm.Abstract
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 public import TauCeti.Geometry.Manifold.NormalForm.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Calculus.NormalForm.Index
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.NormalForm.LevelSet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks of level sets in normal-form charts

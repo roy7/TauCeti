@@ -7,10 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.Topology.Instances.NNReal.Lemmas
-public import TauCeti.Analysis.QuadraticSums.BoundedVariation
-public import TauCeti.Order.Fin.Clamp
+import TauCeti.Analysis.QuadraticSums.BoundedVariation
+import TauCeti.Order.Fin.Clamp
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Quadratic sums and continuous finite-variation perturbations

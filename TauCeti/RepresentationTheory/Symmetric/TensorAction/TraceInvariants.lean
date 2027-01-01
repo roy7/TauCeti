@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import Mathlib.Data.Matrix.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.Adjoin.Basic
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Power
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.GeneralLinear
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Power
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.GeneralLinear
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Module.Rat

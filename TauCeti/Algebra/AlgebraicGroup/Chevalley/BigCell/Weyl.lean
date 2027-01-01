@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Lattice
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.LeadingMinors
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Lattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.LeadingMinors
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Word
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weyl words in the matrix big cell

@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 
 /-!
 # Exterior algebras of subspaces

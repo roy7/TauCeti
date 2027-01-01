@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.NonUnitalSubring.Defs
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.MonoidAlgebra.Supported
 import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Laurent polynomials with only negative exponents

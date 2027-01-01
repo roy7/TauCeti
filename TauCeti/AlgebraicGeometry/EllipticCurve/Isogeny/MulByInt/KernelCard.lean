@@ -12,6 +12,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.AlgClo
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
 -- Proof-only: `sepDeg [n] = n ²` for `n` invertible in the base field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of `[n]` has `n ²` points

@@ -15,6 +15,7 @@ public import Mathlib.Topology.Compactness.SigmaCompact
 import Mathlib.Topology.Compactness.LocallyCompact
 import TauCeti.Topology.Algebra.Module.DualContinuity
 import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Module topology in coordinates and presentations

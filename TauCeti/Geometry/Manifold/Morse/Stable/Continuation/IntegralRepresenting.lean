@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Orientation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Orientation
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Representing
 import TauCeti.Data.Set.Image
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Corner
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.OrientedChainSystem
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.ContinuousMap.CodRestrict
+import TauCeti.Data.Set.Prod
 
 /-!
 # Integral representing continuation chain systems of the Morse continuation spaces

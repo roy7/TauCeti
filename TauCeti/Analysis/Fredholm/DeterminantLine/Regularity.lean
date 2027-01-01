@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
 public import TauCeti.Analysis.Fredholm.Regularity
 import TauCeti.Analysis.Fredholm.Stabilization
+public import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.LinearAlgebra.Ray
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Determinant lines of Fredholm operators on a scale of spaces

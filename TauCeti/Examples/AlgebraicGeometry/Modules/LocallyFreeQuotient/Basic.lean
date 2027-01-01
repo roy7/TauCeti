@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
+import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
 public import Mathlib.AlgebraicGeometry.AffineSpace
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks for locally free quotients of the differentials

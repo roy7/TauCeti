@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Corner.Basic
-public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 import TauCeti.Geometry.Manifold.Instances.EuclideanProd
+import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
+public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products with a half-space factor, charted on a half-space

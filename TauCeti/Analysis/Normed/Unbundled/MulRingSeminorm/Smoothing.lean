@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm
 public import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
 
 import Mathlib.Analysis.Normed.Unbundled.SeminormFromConst

@@ -6,6 +6,46 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.GL2Coefficient
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.SymmetricPower
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Dual
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+import TauCeti.RepresentationTheory.MatrixCoefficients
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
+import TauCeti.RepresentationTheory.ClassicalGroups.Torus
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+import TauCeti.LinearAlgebra.PiTensorProduct.GeneralLinear
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Multilinear
+import TauCeti.RepresentationTheory.Tensor.Pi.Basic
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.LinearAlgebra.SymmetricPower.Lift
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Invariant
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Basis.Diagonal
+import TauCeti.Order.Hom.PowersetCard
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.GetD
+import TauCeti.Data.List.Zip
+import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # The coefficient `Sym²(Std)` of `GL₂` and its contragredient

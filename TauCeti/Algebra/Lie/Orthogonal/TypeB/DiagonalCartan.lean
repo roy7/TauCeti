@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The diagonal Cartan subalgebra of the split orthogonal Lie algebra of type B

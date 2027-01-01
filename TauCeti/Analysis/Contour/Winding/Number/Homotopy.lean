@@ -18,6 +18,7 @@ import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
 import TauCeti.Analysis.Contour.Winding.Number.Affine
 import Mathlib.Analysis.SpecialFunctions.Bernstein
 import Mathlib.MeasureTheory.Integral.CircleIntegral
+import TauCeti.Analysis.Contour.NullHomologous
 
 /-!
 # Homotopy invariance of the winding number

@@ -11,9 +11,12 @@ public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.Logic.Equiv.Fin.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import TauCeti.Topology.Algebra.Module.Equiv.Fin
 public import TauCeti.Logic.Equiv.Fin.ProdFin
 import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+public import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Kronecker products of operators on finite coordinates

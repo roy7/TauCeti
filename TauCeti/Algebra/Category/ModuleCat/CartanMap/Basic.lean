@@ -13,7 +13,7 @@ public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.RingTheory.Finiteness.Prod
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
-public import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.Algebra.Category.FGModuleCat.Exact
 public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
@@ -21,6 +21,7 @@ public import TauCeti.Algebra.Module.Projective.Complement
 public import TauCeti.Algebra.Module.Submodule.Finite
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.CategoryTheory.Functor.RingEquivEnd
+public import TauCeti.CategoryTheory.Exact.Projective
 
 /-!
 # The Cartan map of a ring

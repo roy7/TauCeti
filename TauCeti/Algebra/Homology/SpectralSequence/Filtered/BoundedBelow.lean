@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
 public import TauCeti.Algebra.Homology.SpectralObject.ClassicalConvergence
-public import TauCeti.Algebra.Homology.SpectralObject.Image
-public import TauCeti.CategoryTheory.Thin
+import TauCeti.Algebra.Homology.SpectralObject.Image
+import TauCeti.CategoryTheory.Thin
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Convergence for filtrations bounded below

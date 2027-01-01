@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
 
 /-!
 # The adjoint of a matrix between two sesquilinear forms

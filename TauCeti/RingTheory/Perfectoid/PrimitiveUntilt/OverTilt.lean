@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Perfectoid.Plus
 import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.OfTilt
 import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Perfectoid
 import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Theta.Kernel
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Untilting perfect rings over the tilt of a perfectoid ring

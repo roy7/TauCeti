@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.NumberTheory.LocalField.Uniformizer
 import Mathlib.Data.Fintype.Order
 import TauCeti.Order.Filter.Pi
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Coordinate boxes over a nonarchimedean local field

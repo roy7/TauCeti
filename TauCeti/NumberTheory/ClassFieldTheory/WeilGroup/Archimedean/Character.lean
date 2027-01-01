@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Characters of the real Weil group

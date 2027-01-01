@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
 public import Mathlib.Topology.Category.TopCat.Opens
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The adic spectrum of `A⟨T/s⟩` is an open subspace of `Spa (A, A⁺)`

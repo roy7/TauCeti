@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Topology.MetricSpace.Thickening
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalInverse
+import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalInverse
 import TauCeti.Geometry.Manifold.Immersion.ShapeOperator
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nearest points in a Euclidean tubular neighbourhood

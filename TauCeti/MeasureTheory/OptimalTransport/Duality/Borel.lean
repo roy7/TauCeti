@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
+import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
 
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.Tactic.Linarith
@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Add
 import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
 
 /-!
 # Strong Kantorovich duality for bounded Borel costs

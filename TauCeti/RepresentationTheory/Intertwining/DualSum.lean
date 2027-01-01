@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Charpoly
-public import TauCeti.RepresentationTheory.Intertwining.Cancellation
-public import TauCeti.RepresentationTheory.Intertwining.KrullSchmidt
+import TauCeti.RepresentationTheory.Intertwining.Cancellation
+import TauCeti.RepresentationTheory.Intertwining.KrullSchmidt
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.RingTheory.FiniteLength
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # A representation plus its dual, up to Krull–Schmidt

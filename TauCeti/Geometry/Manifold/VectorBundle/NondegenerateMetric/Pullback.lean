@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signatu
 
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling back nondegenerate metrics

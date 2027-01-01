@@ -6,9 +6,9 @@ Authors: Codex, The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Adjoint
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 public import TauCeti.Algebra.Lie.Filtration.Eigenvalue
 import Mathlib.Algebra.DirectSum.Decomposition
@@ -17,6 +17,17 @@ import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.Order.SupIndep
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Coefficients
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Adjoint weights of dynamic tangent spaces

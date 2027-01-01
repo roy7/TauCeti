@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Degree-zero forms as sections

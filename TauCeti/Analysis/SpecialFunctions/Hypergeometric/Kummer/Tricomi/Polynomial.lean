@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Transformation
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Transformation
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.Complex.IntegerCompl
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Polynomial
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Basic
 
 /-!
 # Polynomial cases of Tricomi's function

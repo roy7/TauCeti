@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.GL2.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.KType
+import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.KType
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Induced.IndexTwo
 public import TauCeti.RepresentationTheory.DiscreteSeries.GL2
 import TauCeti.LinearAlgebra.Dimension.Prod
+public import TauCeti.RepresentationTheory.Continuous.RotationWeight.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The `SO(2)`-types of the discrete series of `GL(2, ℝ)`

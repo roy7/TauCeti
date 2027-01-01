@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.Analysis.Normed.Group.RelativeApproximation
+import TauCeti.Analysis.Normed.Group.RelativeApproximation
 
 /-!
 # Cauchy–Schwarz with a relative norm bound

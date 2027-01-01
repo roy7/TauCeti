@@ -12,6 +12,7 @@ import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.Diffeomorph.Family
 import TauCeti.Geometry.Manifold.Instances.HalfLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Diffeotopies of a cylinder moving points along their depth segments

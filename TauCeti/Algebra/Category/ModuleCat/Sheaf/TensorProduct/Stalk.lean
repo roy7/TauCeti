@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.TensorProduct.Stalk.Equiv
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.TensorProduct.Stalk.Equiv
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.TensorProduct.Stalk.Basic
 
 /-!
 # Tensor products and stalks of sheaves of modules

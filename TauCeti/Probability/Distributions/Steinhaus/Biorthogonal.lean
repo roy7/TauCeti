@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Steinhaus.Basic
-public import TauCeti.Probability.Independence.Integration
+import TauCeti.Probability.Independence.Integration
 
 /-!
 # Self-biorthogonality of independent phases

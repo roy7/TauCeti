@@ -7,6 +7,10 @@ module
 
 import TauCeti.ModelTheory.RelationalConfiguration.Functional.Reconstruct
 import Mathlib.ModelTheory.Graph
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Graph axioms and reconstruction for a constant symbol

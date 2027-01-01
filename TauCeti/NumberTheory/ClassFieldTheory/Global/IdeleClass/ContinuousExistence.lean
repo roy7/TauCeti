@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteExistence
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteExistence
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.UnitFiltration
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Continuous existence theorem on the finite ideles

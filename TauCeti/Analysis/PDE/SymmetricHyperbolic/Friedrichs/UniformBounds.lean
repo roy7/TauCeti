@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.DifferenceQuotient
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Energy
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Energy
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.HigherNorm
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Sobolev
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Sobolev
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!

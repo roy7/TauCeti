@@ -13,8 +13,9 @@ import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Analysis.Normed.Module.Dual.Basic
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
-import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.DominatedApproximation
+import Mathlib.MeasureTheory.VectorMeasure.Variation.Basic
 
 /-!
 # Functionals on Bochner spaces under the Radon–Nikodým property

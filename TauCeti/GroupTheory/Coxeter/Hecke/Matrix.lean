@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Hecke.Operator
-public import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
+import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Topology.Instances.Matrix
+import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Regular Hecke matrices on a fixed carrier

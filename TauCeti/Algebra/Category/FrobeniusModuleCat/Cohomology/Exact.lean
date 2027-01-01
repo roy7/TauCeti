@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Extension
 public import TauCeti.Algebra.Module.SnakeLemma
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # The six-term exact sequence of difference cohomology

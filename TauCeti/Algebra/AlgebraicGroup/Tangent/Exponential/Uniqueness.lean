@@ -5,8 +5,12 @@ Authors: pi
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.OneParameter.Basic
+import TauCeti.Algebra.AlgebraicGroup.OneParameter.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Uniqueness of intrinsic exponential curves

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+public import TauCeti.Algebra.Lie.E7.Minuscule.BaseChange
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The intrinsic weight-torus ideal of the E₇ minuscule carrier

@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.IdAddComp
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Equivariant
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.RepresentationTheory.Continuous.FunctionalCalculus
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.RepresentationTheory.Continuous.Intertwining
 
 /-!
 # Changing the order of an equivariant elliptic operator keeps its equivariant index

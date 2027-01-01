@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
 public import Mathlib.CategoryTheory.Pi.Basic
 public import TauCeti.Topology.PathComponent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # DG local systems

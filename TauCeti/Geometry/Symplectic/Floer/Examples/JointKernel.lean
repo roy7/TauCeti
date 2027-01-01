@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Examples.DensePeriod
 public import TauCeti.Geometry.Symplectic.Floer.NovikovRing
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The joint kernel and the orientation of the product class on `S² × S²`

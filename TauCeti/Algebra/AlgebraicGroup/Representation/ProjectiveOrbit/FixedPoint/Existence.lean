@@ -5,9 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FixedPoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FixedPoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedOrbit
 import TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Translation
+public import Mathlib.Topology.JacobsonSpace
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Borel fixed points in projective representations

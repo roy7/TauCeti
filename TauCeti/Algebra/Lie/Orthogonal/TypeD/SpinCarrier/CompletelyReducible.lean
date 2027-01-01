@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.TorusWeights
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.TorusWeights
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Root.Basis
 import TauCeti.Data.List.Involutive
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.StandardComodule
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Levi
+import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 
 /-!
 # Complete reducibility of the type-D spin carrier representation

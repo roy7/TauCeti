@@ -10,6 +10,7 @@ public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Unifo
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Hom
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Fiber.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The complex Lie group of a uniformised group scheme

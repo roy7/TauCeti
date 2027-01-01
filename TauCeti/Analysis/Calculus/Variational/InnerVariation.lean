@@ -21,6 +21,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Topology.Algebra.Module.Determinant
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # The first inner variation of a gradient energy

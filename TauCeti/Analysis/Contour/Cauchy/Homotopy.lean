@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.Homotopy
+import TauCeti.Analysis.Contour.Winding.Number.Homotopy
 import TauCeti.Analysis.Contour.HomologyCauchy
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import Mathlib.Topology.Homotopy.Path
 
 /-!
 # Cauchy's theorem for null-homotopic contours

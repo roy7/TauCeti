@@ -15,6 +15,7 @@ import Mathlib.CategoryTheory.Sites.Coverage
 import Mathlib.CategoryTheory.Sites.Hypercover.SheafOfTypes
 import TauCeti.CategoryTheory.Sites.Over.Basic
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Prestack restriction, gluing, and closure properties

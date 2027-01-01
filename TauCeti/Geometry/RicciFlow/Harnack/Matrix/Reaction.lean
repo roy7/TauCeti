@@ -6,13 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Positivity
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Contraction
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Contraction
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.ArraySymmetry
 import TauCeti.LinearAlgebra.Matrix.Gram.Contraction
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
 import TauCeti.Algebra.BigOperators.Finset.SumComm
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Basic
 
 /-!
 # Reaction contractions for Hamilton's quadratic form

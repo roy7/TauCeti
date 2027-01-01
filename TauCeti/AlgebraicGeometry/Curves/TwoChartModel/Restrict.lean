@@ -11,6 +11,10 @@ public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Place.Hom
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Morphisms of two-chart models act on points by restricting places

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.PDE.Regularity.Interval
+import TauCeti.Analysis.PDE.Regularity.Interval
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The divergence-form Schauder estimate on an interval

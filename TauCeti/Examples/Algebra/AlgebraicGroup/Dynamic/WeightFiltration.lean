@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Weight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
 
 /-!
 # The stabilizer of a line in the standard representation of `GL₂`

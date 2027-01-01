@@ -5,7 +5,10 @@ Authors: The Tau Ceti authors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.Topology.Algebra.Group.Matrix
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # Properly discontinuous actions of Fuchsian groups

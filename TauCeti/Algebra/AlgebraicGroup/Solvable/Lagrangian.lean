@@ -5,9 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.InvariantForm
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import TauCeti.Algebra.AlgebraicGroup.Representation.InvariantForm
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Subcomodule
+public import TauCeti.RepresentationTheory.InvariantForm
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Invariant Lagrangians for connected solvable groups

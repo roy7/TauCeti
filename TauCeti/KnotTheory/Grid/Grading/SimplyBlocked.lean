@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
-public import TauCeti.KnotTheory.Grid.Chain.Complex
+import TauCeti.KnotTheory.Grid.Chain.Complex
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+public import TauCeti.KnotTheory.Grid.SimplyBlocked.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigraded simply blocked grid complex

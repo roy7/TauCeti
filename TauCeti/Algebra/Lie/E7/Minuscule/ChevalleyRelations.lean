@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
-public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.NestedCommutator
+import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.NestedCommutator
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.ChevalleyRelations
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Chevalley relations between simple-root subgroups of the type-E₇ minuscule carrier

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Submodule
+import TauCeti.MeasureTheory.Function.Lp.Submodule
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Finite representability passes to Bochner spaces

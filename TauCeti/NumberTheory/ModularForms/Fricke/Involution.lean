@@ -6,6 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The Fricke operator is an involution up to a scalar

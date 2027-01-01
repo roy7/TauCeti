@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Semigroups.Group.Unitary
 import Mathlib.LinearAlgebra.Complex.Module
 import TauCeti.Analysis.Normed.Operator.Exponential
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The bounded part of Stone's theorem

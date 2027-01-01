@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.E6.Minuscule.PositiveSubsystem.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Subsystem.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
 
 /-!
 # Base change of the positive E6 minuscule subsystem

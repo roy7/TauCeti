@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.TruncatedParametrix
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
-import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # The right parametrix of a differential operator with parameter

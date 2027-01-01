@@ -9,11 +9,13 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.SymplecticGroup
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Order.Prod.Lex.Basic
 import Mathlib.Logic.Equiv.Prod
 import TauCeti.LinearAlgebra.Complex.Determinant
+public import Mathlib.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # The realification of a matrix over an RCLike field

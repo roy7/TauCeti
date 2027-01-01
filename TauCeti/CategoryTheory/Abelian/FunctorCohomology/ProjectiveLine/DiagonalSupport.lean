@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.IdealFamily.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ProjectiveLine.ChernClass
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The classes of `𝒪(1)` along a sum of two points are supported on their diagonal

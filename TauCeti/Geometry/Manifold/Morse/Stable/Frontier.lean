@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Trajectories into a critical point of index `n - 1` from every critical point of index `n`

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Inverse
-public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.LeastChange
-public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.PosDef
+import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Inverse
+import TauCeti.LinearAlgebra.Matrix.QuasiNewton.LeastChange
+import TauCeti.LinearAlgebra.Matrix.QuasiNewton.PosDef
 public import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # The BFGS and DFP updates: examples

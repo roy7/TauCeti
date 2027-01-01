@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Poisson.Remainder
+import TauCeti.Analysis.Fourier.Poisson.Remainder
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+import TauCeti.Algebra.Module.ZLattice.Covolume
+public import TauCeti.Algebra.Module.ZLattice.Dual
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gaussian mass of a translated dual lattice

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Curve.AbsolutelyContinuous.Metric
+import TauCeti.Geometry.Manifold.Curve.AbsolutelyContinuous.Metric
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Lipschitz.Basic
+public import TauCeti.Geometry.Manifold.Curve.AbsolutelyContinuous
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lorentzian length

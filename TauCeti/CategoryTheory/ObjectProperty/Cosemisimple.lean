@@ -9,6 +9,9 @@ public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FactorThrough
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 import TauCeti.CategoryTheory.Preadditive.Radical.Functor
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Cosemisimple full subcategories

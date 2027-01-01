@@ -6,7 +6,8 @@ Authors: Jincheng Guu
 module
 
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Induction
-public import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
+import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Examples of scalar weak-form induction

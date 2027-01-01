@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FixedSubgroup.Factorization
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+import TauCeti.GroupTheory.FixedSubgroup.Factorization
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Fixed points of an endomorphism of a Tits system

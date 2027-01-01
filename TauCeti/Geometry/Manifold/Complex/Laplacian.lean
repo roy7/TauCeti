@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 import TauCeti.Geometry.Manifold.Riemannian.CriticalHessian
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
 import Mathlib.LinearAlgebra.Complex.Module
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The complex Laplacian for a parallel complex structure

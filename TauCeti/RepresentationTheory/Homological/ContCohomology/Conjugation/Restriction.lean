@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
-import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction and conjugation in explicit continuous cohomology

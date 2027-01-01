@@ -16,6 +16,7 @@ import TauCeti.RingTheory.WittVector.Ideal.ConstantCoeff
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Tensor.Product
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Witt modules of constant type

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
 public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
-public import TauCeti.RingTheory.LaurentSeries.Multiplication
+import TauCeti.RingTheory.LaurentSeries.Multiplication
 public import Mathlib.LinearAlgebra.DirectSum.Basis
 public import Mathlib.RingTheory.TensorProduct.Finite
+import TauCeti.Algebra.DirectSum.FiniteSupport
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Laurent-series graded dimension

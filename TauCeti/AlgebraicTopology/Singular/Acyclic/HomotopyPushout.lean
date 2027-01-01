@@ -14,6 +14,9 @@ import TauCeti.AlgebraicTopology.GraphOfSpaces.Segment.OpenCover
 import TauCeti.AlgebraicTopology.Singular.Acyclic.FundamentalGroup
 import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Pushout
 import TauCeti.Topology.Category.TopCat.Pullback
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Homotopy pushouts of acyclic maps

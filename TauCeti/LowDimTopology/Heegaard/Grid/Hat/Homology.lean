@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Finsupp
-public import TauCeti.Algebra.Module.GradedModule.Homology
-public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Invariance
-public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.InternalGrading
+import TauCeti.Algebra.Module.GradedModule.Finsupp
+import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Invariance
+import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.InternalGrading
 public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Differential
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+public import TauCeti.KnotTheory.Grid.Move.Basic
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The hat homology of the Heegaard diagram of a grid diagram

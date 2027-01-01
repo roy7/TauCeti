@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.IndexNotDvd
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.IndexNotDvd
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The `p`-cohomological dimension of a profinite group is that of a Sylow subgroup

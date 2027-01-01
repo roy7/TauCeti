@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.ExteriorPower
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.ExteriorPower
 public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
+public import TauCeti.RepresentationTheory.ExteriorPower
+public import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The determinant form preserved by the special linear group

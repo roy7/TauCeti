@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Weight
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.BaseChange
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Triangular
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Quotient.BaseChange
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The module `U_A 1_μ` and the left ideal of `μ` in `U_v`

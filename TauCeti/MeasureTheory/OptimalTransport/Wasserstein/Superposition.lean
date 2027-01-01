@@ -20,6 +20,9 @@ import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
 import TauCeti.Topology.Instances.Real.DyadicGrid
 import TauCeti.Topology.MetricSpace.Kuratowski
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import TauCeti.Topology.CompactOpen
 
 /-!
 # Lisini's superposition principle

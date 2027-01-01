@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Examples.Disk.Basic
-public import TauCeti.Analysis.Green.Comparison.Boundary.Components
+import TauCeti.Analysis.Green.Examples.Disk.Basic
+import TauCeti.Analysis.Green.Comparison.Boundary.Components
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+public import TauCeti.Analysis.Green.Examples.Disk.Boundary
+public import TauCeti.Geometry.Manifold.Orientation.ClosedBall
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Two genuine components in the manifold boundary comparison

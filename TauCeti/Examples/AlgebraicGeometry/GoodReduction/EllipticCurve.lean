@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples
-public import TauCeti.AlgebraicGeometry.GoodReduction.EllipticCurve
+import TauCeti.AlgebraicGeometry.GoodReduction.EllipticCurve
 public import TauCeti.RingTheory.Localization.Away.FractionRing
 import Mathlib.Tactic.NormNum
 import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.Curve37a1
 import TauCeti.AlgebraicGeometry.GoodReduction.Sections
+public import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AffineSection
+import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Good and bad reduction of pairs of points on `y² + y = x³ - x`

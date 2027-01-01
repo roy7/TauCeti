@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Spray
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The geodesic spray of a Riemannian metric

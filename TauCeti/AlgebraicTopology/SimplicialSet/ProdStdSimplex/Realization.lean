@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.ProdStdSimplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Points of the geometric realization of `Δ[p] ⊗ Δ[q]`

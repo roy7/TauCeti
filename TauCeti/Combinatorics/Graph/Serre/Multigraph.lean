@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Component
-public import TauCeti.Combinatorics.Graph.Isomorphism.Basic
-public import TauCeti.Combinatorics.Graph.OfEndpoints
+import TauCeti.Combinatorics.Graph.Isomorphism.Basic
+import TauCeti.Combinatorics.Graph.OfEndpoints
 public import TauCeti.Combinatorics.Graph.Serre.Iso
 
 /-!

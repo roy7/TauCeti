@@ -5,9 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.LKJ.Symmetry
+import TauCeti.Probability.Distributions.LKJ.Symmetry
 public import TauCeti.Probability.Distributions.LKJ.CoordinateIntegral
-public import TauCeti.Analysis.Matrix.PartialCorrelation.GramPowers
+import TauCeti.Analysis.Matrix.PartialCorrelation.GramPowers
 public import TauCeti.Analysis.Matrix.PartialCorrelation.Polynomial
 public import Mathlib.Probability.Distributions.Beta
 import TauCeti.Algebra.BigOperators.Pi
@@ -17,6 +17,11 @@ import TauCeti.Probability.Distributions.Beta.Polynomial
 import TauCeti.Probability.Distributions.LKJ.Cholesky.Moments
 import TauCeti.Probability.Distributions.LKJ.Marginal
 import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
+public import TauCeti.Probability.Distributions.LKJ.Basic
+import TauCeti.Probability.Distributions.Beta.Symmetric
+public import TauCeti.Analysis.Matrix.PartialCorrelation.Powers
+public import TauCeti.LinearAlgebra.Matrix.Triangular.GramMonomial
+import TauCeti.Probability.Distributions.Beta.Reflection
 
 /-!
 # Mixed entry moments of LKJ correlation matrices

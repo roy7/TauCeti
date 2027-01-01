@@ -7,8 +7,9 @@ Authors: The Tau Ceti contributors, Archon Horizon (claude+codex), Axel Delaval,
 module
 
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.PathELength
-public import TauCeti.Geometry.Manifold.Riemannian.PiecewisePath
+import TauCeti.Geometry.Manifold.Riemannian.PathELength
+import TauCeti.Geometry.Manifold.Riemannian.PiecewisePath
+public import TauCeti.Geometry.Manifold.PiecewisePath
 
 /-!
 # The piecewise smooth description of the Riemannian distance

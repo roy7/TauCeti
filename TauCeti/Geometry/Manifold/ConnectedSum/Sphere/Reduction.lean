@@ -6,13 +6,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.ConnectedSum.Sphere.Basic
-public import TauCeti.Geometry.Manifold.ConnectedSum.Congr
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Manifold.ConnectedSum.Congr
+import TauCeti.Geometry.Manifold.Orientation.Basic
 
 import TauCeti.Geometry.Manifold.Orientation.CoordinateBall
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import TauCeti.Geometry.Manifold.SmoothIsotopy.Orientation
 import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Removing sphere factors from smooth connected sums

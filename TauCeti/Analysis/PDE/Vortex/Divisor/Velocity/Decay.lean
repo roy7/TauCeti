@@ -18,6 +18,8 @@ import TauCeti.Analysis.PDE.Vortex.FramedGauge.WindowBound
 import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.UniformDerivativeDecay
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay of the gauge velocity and the kernel fields of the normalized plane vortices

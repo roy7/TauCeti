@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar.Prod
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Scalar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Scalar matrices of ideles

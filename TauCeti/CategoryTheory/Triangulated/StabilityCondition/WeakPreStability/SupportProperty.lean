@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.SupportProp
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.WeakPreStability
 public import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.Topology.Algebra.QuadraticForm.NegDefKernel
 
 /-!
 # The support property of weak pre-stability conditions

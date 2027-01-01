@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Riemann's theorem and the genus

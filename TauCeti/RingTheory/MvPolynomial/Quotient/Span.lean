@@ -5,10 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
-public import TauCeti.RingTheory.Flat.Generators
-public import TauCeti.RingTheory.Support.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.Flat.Generators
+import TauCeti.RingTheory.Support.BaseChange
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Spanning loci for polynomial quotients

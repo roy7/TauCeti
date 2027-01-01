@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Dunkl.Basic
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Dunkl pairing on polynomials

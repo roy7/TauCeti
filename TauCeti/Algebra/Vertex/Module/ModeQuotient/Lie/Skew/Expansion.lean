@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
 import TauCeti.Algebra.Vertex.SkewSymmetry
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # State skew symmetry on mode generators

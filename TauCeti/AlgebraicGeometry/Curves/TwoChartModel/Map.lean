@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
-public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Extension
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Extension
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant.AffineChart
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The morphism of two-chart models induced by an extension of function fields

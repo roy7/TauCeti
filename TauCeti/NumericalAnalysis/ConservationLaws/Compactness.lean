@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.TimeCompactness
+import TauCeti.Analysis.BoundedVariation.TimeCompactness
 public import TauCeti.MeasureTheory.Function.L1ContinuousOn
+public import TauCeti.Analysis.BoundedVariation.TotalVariation
 
 /-!
 # Compactness in `C([0, T]; L¹_loc)` for conservation laws on the line

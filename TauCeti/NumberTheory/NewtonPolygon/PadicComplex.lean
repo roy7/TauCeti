@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Normalization
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Normalization
+import TauCeti.NumberTheory.NewtonPolygon.Roots
 public import TauCeti.NumberTheory.Padics.Complex.Valuation
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.RingTheory.Valuation.AddValuation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Newton polygons, slopes, and roots over `ℂ_p` and `ℚ_p`

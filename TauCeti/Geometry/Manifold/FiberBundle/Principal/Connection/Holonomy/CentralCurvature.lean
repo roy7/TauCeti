@@ -7,15 +7,17 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Tangent.Bracket
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Flat
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Holonomy
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
 public import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.Geometry.Lie.Adjoint.Intertwiner
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward.Naturality
 import TauCeti.Geometry.Manifold.Instances.UniversalCover
+public import TauCeti.Topology.FiberBundle.Principal.Extension
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The adjoint holonomy representation of a connection with central curvature

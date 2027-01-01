@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.ForwardDiff
 public import Mathlib.Algebra.Order.Ring.Abs
 public import Mathlib.Algebra.Polynomial.FieldDivision
-public import TauCeti.LinearAlgebra.Pi.Iterate
+import TauCeti.LinearAlgebra.Pi.Iterate
 
 /-!
 # Polynomials in the shift of sequences

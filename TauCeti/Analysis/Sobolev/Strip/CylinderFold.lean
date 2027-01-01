@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Analysis.Sobolev.Strip.Frame
-public import TauCeti.Analysis.Sobolev.Strip.W1p
+import TauCeti.Analysis.Sobolev.Strip.Frame
+import TauCeti.Analysis.Sobolev.Strip.W1p
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.MeasureTheory.Function.Lp.Precomposition
 import TauCeti.MeasureTheory.Measure.Real

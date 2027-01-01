@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.RestrictScalars
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.RestrictScalars
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-!
 # Habiro-completeness over Laurent polynomials and change of coefficients

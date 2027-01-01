@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.Optimization.LineSearch
-public import TauCeti.Analysis.Optimization.UnitStep
-public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.PosDef
+import TauCeti.Analysis.Optimization.UnitStep
+import TauCeti.LinearAlgebra.Matrix.QuasiNewton.PosDef
 import TauCeti.Analysis.Matrix.LogDet.TraceInequality
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.QuasiNewton.TraceDet
+public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Basic
 
 /-!
 # Runs of the BFGS method with a Wolfe line search

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
 import Mathlib.Tactic.NoncommRing
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # The essential commutant of a set of operators

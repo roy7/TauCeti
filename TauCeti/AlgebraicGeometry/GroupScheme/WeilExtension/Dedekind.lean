@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.WeilExtension.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.WeilExtension.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
 import TauCeti.AlgebraicGeometry.Scheme.Normal.ConnectedComponent
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extension of morphisms into proper group schemes over a Dedekind base

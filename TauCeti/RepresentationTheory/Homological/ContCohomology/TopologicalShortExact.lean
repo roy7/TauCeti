@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.GroupAction.QuotientAddGroup
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The connecting map `H¹(G, C) → H²(G, A)` for topological coefficients

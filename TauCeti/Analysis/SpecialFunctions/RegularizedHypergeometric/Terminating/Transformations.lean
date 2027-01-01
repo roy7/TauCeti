@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Saalschutz
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Saalschutz
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Terminating.Dougall
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Terminating.Basic
 
 /-!
 # Whipple's and Sheppard's transformations of terminating series

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelatorFunctional
+import TauCeti.Topology.Algebra.Group.Profinite.Free.RelatorFunctional
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
 
 /-!
 # Labute's criterion: the one-relator pro-`p` groups that are Demushkin

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
+import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
 import TauCeti.Data.List.TakeDrop
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The last-strand Mackey spanning theorem for quiver Hecke algebras

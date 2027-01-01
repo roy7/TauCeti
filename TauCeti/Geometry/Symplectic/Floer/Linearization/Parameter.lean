@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The derivative of the Floer operator in a parameter of the data

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.PontryaginThom.FiniteCore
-public import TauCeti.Geometry.Manifold.PontryaginThom.Framing
+import TauCeti.Geometry.Manifold.PontryaginThom.FiniteCore
+import TauCeti.Geometry.Manifold.PontryaginThom.Framing
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.Geometry.Manifold.PontryaginThom.Point
+public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import TauCeti.Geometry.Sphere.Connected
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Pontryagin–Thom collapse of two framed points of the circle

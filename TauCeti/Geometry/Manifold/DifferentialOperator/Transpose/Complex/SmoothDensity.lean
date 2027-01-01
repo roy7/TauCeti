@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.SmoothDensity
+import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.SmoothDensity
 import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
 import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable.Complex
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrals of complex differential operators for a smooth positive density

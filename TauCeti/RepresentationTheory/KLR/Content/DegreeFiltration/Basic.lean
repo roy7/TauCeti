@@ -7,7 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Grading
 public import TauCeti.RepresentationTheory.KLR.Content.Spanning
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
+public import TauCeti.RingTheory.Idempotents.Corner.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degree straightening in fixed-content quiver Hecke algebras

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Order.Group.End
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Induction.Conjugate
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Induction.Conjugate
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction to a normal subgroup preserves semisimplicity

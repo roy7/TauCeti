@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Place
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.AdeleTensor.SchwartzBruhat
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Places
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.AdeleTensor.SchwartzBruhat
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Places
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Finite.Places
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Pi
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Haar
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # The Fourier transform of products over the places on `V_𝔸`

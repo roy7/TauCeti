@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Subalgebra.Basic
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.Algebra.Module.FreeClassIndex
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.RingTheory.IntegralOrder.Basic
 import TauCeti.LinearAlgebra.Pi
 

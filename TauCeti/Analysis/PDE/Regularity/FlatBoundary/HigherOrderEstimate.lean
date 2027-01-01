@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.FlatBoundary
+import TauCeti.Analysis.PDE.Regularity.FlatBoundary
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.PDE.Ellipticity.Extension
@@ -13,6 +13,13 @@ import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Analysis.PDE.Regularity.HalfSpace.HigherOrder.Estimate
 import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
 import TauCeti.Analysis.Sobolev.W1p.Localization
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The local `H^{m+2}` estimate at a flat boundary, uniformly in the coefficients

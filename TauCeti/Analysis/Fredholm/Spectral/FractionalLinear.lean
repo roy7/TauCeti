@@ -11,6 +11,7 @@ import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Resolvent
 import TauCeti.Analysis.Normed.Algebra.OneAddSmulInverse
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
 
 /-!
 # Spectral flow under a fractional linear change of operator

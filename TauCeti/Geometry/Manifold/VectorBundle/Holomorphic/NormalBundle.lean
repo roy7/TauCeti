@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.Complex.Analytic
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.DefiningEquation
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.DefiningEquation
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.DefiningFunctions
 public import TauCeti.Geometry.Manifold.VectorBundle.HypersurfaceLineBundle
 import TauCeti.Geometry.Manifold.Immersion.NormalSpace.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Normal line bundles of complex hypersurfaces and the real-hypersurface obstruction

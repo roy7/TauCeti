@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Signature
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Signature
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Quotient
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Saturation
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Ranks and saturation of square-zero cycles

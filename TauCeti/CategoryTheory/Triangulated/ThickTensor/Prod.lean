@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Prod
+import TauCeti.CategoryTheory.Monoidal.Prod
 public import TauCeti.CategoryTheory.Triangulated.Prod
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # The kernel of the first projection as a principal thick tensor ideal

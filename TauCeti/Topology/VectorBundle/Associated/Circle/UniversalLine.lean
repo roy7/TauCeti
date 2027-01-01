@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Topology.FiberBundle.Principal.FiberwiseExtension
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
-public import TauCeti.Topology.VectorBundle.Associated.Equiv
-public import TauCeti.Topology.VectorBundle.Associated.Pullback
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
+import TauCeti.Topology.VectorBundle.Associated.Equiv
+import TauCeti.Topology.VectorBundle.Associated.Pullback
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.PointIncidence
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+public import TauCeti.CategoryTheory.Linear.Int
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The universal line of charge one

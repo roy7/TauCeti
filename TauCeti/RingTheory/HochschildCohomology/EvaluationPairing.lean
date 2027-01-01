@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Derivation.Basic
-public import TauCeti.Algebra.Homology.Kronecker
+import TauCeti.Algebra.Homology.Kronecker
 public import TauCeti.RingTheory.HochschildCohomology.Commutative
 public import TauCeti.RingTheory.HochschildHomology.Commutative
 import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+public import Mathlib.Algebra.Homology.LinearYonedaObj
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The evaluation pairing of Hochschild cohomology with Hochschild homology

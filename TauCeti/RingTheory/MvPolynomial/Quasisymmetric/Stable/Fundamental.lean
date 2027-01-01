@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Basis
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import TauCeti.LinearAlgebra.Finsupp.VectorSpace
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The fundamental basis of the quasisymmetric functions

@@ -6,10 +6,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 public import Mathlib.AlgebraicGeometry.PullbackCarrier
 public import Mathlib.AlgebraicGeometry.Properties
-public import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
 import TauCeti.AlgebraicGeometry.Restrict
 
 /-!

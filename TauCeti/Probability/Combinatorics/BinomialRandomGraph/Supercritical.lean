@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
 public import Mathlib.Analysis.Asymptotics.Defs
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Order.Field.GeomSum
@@ -13,6 +13,13 @@ import Mathlib.Order.Interval.Finset.Floor
 import TauCeti.Analysis.SpecialFunctions.Exp.Chord
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Distributions.Binomial.Chernoff
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Analysis.SpecialFunctions.Log.Bennett
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Components of intermediate size in a supercritical binomial random graph

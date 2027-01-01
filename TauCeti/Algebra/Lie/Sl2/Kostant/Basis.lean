@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Kostant.Span
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
-public import TauCeti.RingTheory.Polynomial.Binomial.Basis
-public import TauCeti.RingTheory.DividedPowers.Basis
+import TauCeti.Algebra.Lie.Sl2.Kostant.Span
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
+import TauCeti.RingTheory.Polynomial.Binomial.Basis
+import TauCeti.RingTheory.DividedPowers.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.Lie.Sl2.Kostant.Multiplication
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # The integral PBW basis of the rank-one Kostant form

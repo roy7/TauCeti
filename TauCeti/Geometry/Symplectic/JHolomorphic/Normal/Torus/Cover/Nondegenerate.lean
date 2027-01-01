@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Operator
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.TwistSign
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.TwistSign
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
 import TauCeti.Geometry.Manifold.Complex.CoveringLift
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.LineTrivialization
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.PhaseFrame
 import TauCeti.Topology.SeparatedMap
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LineFrame
+public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Cover
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tori that are nondegenerate on all finite covers

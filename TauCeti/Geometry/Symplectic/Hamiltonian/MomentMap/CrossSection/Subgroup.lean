@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
-public import TauCeti.Geometry.Manifold.GroupAction.Restrict
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
+import TauCeti.Geometry.Manifold.GroupAction.Restrict
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Transverse
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Transverse
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Wall
 
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
+public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Subgroup actions on symplectic cross-sections

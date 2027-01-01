@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
-public import TauCeti.Analysis.Matrix.Polar
+import TauCeti.Analysis.Matrix.Polar
 
 import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # The unitary polar factor of a matrix as a linear map

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Monomial
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Monomial
 import TauCeti.Combinatorics.Enumerative.Composition
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Symmetric polynomials in the monomial quasisymmetric polynomials

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.MonomialWord
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.MonomialWord
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Seminorm
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
 
 /-!
 # Word seminorms are bounded by Sobolev seminorms

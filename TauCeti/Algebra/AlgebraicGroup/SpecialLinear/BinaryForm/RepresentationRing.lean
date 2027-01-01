@@ -7,15 +7,16 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Chebyshev
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.EssentiallySmall
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.ConstantForms
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.SplitSimpleFamily
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.TensorDecomposition
 import TauCeti.CategoryTheory.Linear.SplitSimpleFamily.PolynomialRing
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 
 /-!
 # The representation ring of `SL₂` in characteristic zero

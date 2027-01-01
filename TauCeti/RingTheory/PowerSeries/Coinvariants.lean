@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basis
-public import TauCeti.RingTheory.PowerSeries.Ideal
+import TauCeti.RingTheory.AdicCompletion.Regular.Basis
+import TauCeti.RingTheory.PowerSeries.Ideal
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 import TauCeti.Algebra.Module.Torsion.Finite
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.QuotSMulTop
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Invariants and coinvariants of a power series module

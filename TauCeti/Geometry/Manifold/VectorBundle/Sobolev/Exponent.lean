@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Exponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lowering the integrability exponent of Sobolev sections

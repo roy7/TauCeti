@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.JacobiSOR
-public import TauCeti.Analysis.Matrix.WeakRegularSplitting
+import TauCeti.Analysis.Matrix.WeakRegularSplitting
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.MMatrix
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # The Jacobi and SOR iterations for nonsingular M-matrices

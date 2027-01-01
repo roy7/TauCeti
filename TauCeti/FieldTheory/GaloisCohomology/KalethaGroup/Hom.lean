@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Reciprocity
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Reciprocity
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
 
 /-!
 # Homomorphisms out of Kaletha's group `u`

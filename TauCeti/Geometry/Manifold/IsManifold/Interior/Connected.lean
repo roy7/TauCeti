@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Topology
-public import TauCeti.Geometry.Manifold.IsManifold.Interior.Boundary
+import TauCeti.Geometry.Manifold.IsManifold.Interior.Boundary
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 
 /-!
 # Preconnectedness of the manifold interior

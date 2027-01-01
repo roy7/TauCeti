@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Nullhomotopy
+import TauCeti.Analysis.Complex.PlaneSeparation.Nullhomotopy
 public import TauCeti.Topology.Circle.Degree.Disc
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies
+public import TauCeti.Topology.FilledHull
 
 /-!
 # Relative disc filling for planar Jordan curves

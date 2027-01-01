@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Field.NormalizedTrace.Basic
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+import TauCeti.Analysis.Normed.Operator.Completion
 
 /-!
 # Surjectivity on normalized trace kernels and their completions

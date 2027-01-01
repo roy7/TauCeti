@@ -5,9 +5,13 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.CycleLemma
-public import TauCeti.Probability.Exchangeability.IID
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Combinatorics.Enumerative.CycleLemma
+import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Independence.ConvolutionPower
+public import TauCeti.Probability.Exchangeability.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Power
+public import Mathlib.Probability.IdentDistrib
+import TauCeti.Algebra.BigOperators.Finset.Periodic
 
 /-!
 # The hitting-time theorem for skip-free random walks

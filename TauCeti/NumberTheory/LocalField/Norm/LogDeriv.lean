@@ -5,6 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
+import Mathlib.RingTheory.LocalRing.Defs
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 public import TauCeti.NumberTheory.LocalField.CharacterWeight
 public import TauCeti.NumberTheory.LocalField.Norm.Basic
 public import Mathlib.RingTheory.Trace.Basic
@@ -12,6 +15,7 @@ import Mathlib.FieldTheory.Normal.Closure
 import TauCeti.RingTheory.Trace.NormalClosure
 import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.NumberTheory.LocalField.Logarithm
 
 /-!
 # The logarithmic derivative of the norm

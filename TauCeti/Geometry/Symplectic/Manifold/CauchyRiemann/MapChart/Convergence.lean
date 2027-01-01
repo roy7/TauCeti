@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Exponential
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Compactness.Autonomous
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Convergence
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `W^{1,p}` convergence of pseudoholomorphic curves is `C¹` convergence

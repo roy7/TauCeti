@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Approximation
+import TauCeti.Analysis.Sobolev.Wkp.Approximation
 public import TauCeti.Analysis.Sobolev.Wkp.Mollification
 public import TauCeti.Analysis.Sobolev.Wkp.Zero
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.MeasureTheory.Function.Lp.LocalApproximateIdentity
 
 /-!
 # Local smooth approximation in higher-order Sobolev spaces

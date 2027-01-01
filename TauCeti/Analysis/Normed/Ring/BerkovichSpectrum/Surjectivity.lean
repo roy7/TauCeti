@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
 
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Units
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.LocalProperties.Fiber
+public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
+public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
 
 /-!
 # Surjectivity is detected on the completed residue fields

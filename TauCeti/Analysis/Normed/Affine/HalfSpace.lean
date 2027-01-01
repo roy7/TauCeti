@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Affine.Convex
-public import TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional
+import TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional
 
 /-!
 # Simplex neighbourhoods in a closed half-space

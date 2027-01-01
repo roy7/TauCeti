@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.StandardFiniteAdeleHaar
 import Mathlib.NumberTheory.NumberField.Discriminant.Different
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The self-dual Haar measure on the adeles of a number field

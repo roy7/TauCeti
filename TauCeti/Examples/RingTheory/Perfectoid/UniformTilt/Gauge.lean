@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import TauCeti.RingTheory.Perfectoid.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the spectral gauge on a tilt

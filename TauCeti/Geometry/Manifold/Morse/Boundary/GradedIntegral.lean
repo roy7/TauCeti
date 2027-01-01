@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Data.Finsupp.MapDomain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The graded integral Morse boundary

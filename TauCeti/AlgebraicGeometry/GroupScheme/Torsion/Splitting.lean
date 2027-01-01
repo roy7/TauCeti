@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Splitting
+import TauCeti.AlgebraicGeometry.FiniteEtale.Splitting
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.GroupTheory.ExponentPrime.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Splitting finite étale `ℓ`-torsion over a field

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Convex.Along
 public import TauCeti.Analysis.GradientFlow.RelaxedSlope
-public import TauCeti.Data.EReal.Operations
+import TauCeti.Data.EReal.Operations
 public import TauCeti.Topology.MetricSpace.CATZero
 public import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
 

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.FormallyEtale
+import TauCeti.RingTheory.Derivation.FormallyEtale
 public import TauCeti.RingTheory.Kaehler.MapSemilinear
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Basic
 public import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.RingTheory.LaurentSeries.ContinuousDerivation
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Continuous one-forms of étale extensions of Laurent series

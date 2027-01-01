@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Kernel.CondDistrib
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
 public import TauCeti.Probability.Moments.CrossCovariance
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Independence.Conditional
+public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian conditioning through an uncorrelated residual

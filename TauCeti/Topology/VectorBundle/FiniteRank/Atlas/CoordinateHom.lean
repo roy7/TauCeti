@@ -8,9 +8,11 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 public import Mathlib.CategoryTheory.EssentialImage
-public import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.CategoryTheory.EqToHom
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Coordinate morphisms, strata, and constant-rank comparison for bundle atlases

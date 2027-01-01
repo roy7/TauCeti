@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.Poisson.Quantile
-public import TauCeti.Probability.Distributions.Zero.Truncation
+import TauCeti.Probability.Distributions.Poisson.Quantile
+import TauCeti.Probability.Distributions.Zero.Truncation
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import TauCeti.Probability.Distributions.Poisson.Tail
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # The zero-truncated Poisson distribution

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BracketNorm
-public import TauCeti.Algebra.Lie.InvariantForm.Positive
+import TauCeti.Algebra.Lie.InvariantForm.Positive
 public import Mathlib.Algebra.Lie.Semisimple.Basic
 import TauCeti.Algebra.Lie.Submodule.Decomposition
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+public import Mathlib.Algebra.Lie.InvariantForm
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # The norm of the Lie bracket for an invariant inner product

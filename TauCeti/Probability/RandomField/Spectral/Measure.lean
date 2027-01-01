@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.RandomField.MeanSquareContinuity
 import TauCeti.Analysis.Bochner.CharFun.Bochner
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.NegInvariant
+import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # The spectral measure of a stationary random field

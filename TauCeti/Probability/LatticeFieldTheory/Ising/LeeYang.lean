@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.Probability.Distributions.Rademacher.Int
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
 
 /-!
 # The Lee–Yang theorem for the finite Ising model

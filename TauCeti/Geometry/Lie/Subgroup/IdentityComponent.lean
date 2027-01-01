@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 
 import TauCeti.Geometry.Lie.Exponential.Generation
 import TauCeti.Geometry.Lie.Subgroup.Embedded

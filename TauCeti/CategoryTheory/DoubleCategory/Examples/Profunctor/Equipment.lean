@@ -8,10 +8,12 @@ module
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Mate
 public import TauCeti.CategoryTheory.DoubleCategory.Examples.Profunctor.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.Opposite
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
+import TauCeti.CategoryTheory.FiberedCategory.Opposite
 public import TauCeti.CategoryTheory.Profunctor.Adjunction
 import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
+public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Companions, conjoints, and fibrations in `ProfDbl`

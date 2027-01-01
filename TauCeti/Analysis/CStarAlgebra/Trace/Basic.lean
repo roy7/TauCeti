@@ -9,6 +9,8 @@ public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 public import Mathlib.RingTheory.TwoSidedIdeal.Basic
 public import TauCeti.Analysis.CStarAlgebra.TracialFunctional
 import TauCeti.Algebra.Star.Polarization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Traces on C⋆-algebras and their square-integrable ideal

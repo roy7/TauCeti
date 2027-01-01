@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 public import TauCeti.Topology.ClusterSet
-public import TauCeti.Topology.Connected.FiniteComponents
+import TauCeti.Topology.Connected.FiniteComponents
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Convex.ClusterSet
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected components of a Lipschitz domain

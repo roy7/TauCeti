@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
-public import TauCeti.Geometry.Manifold.Morse.PoincareHopf
+import TauCeti.Geometry.Manifold.Morse.PoincareHopf
 public import TauCeti.Topology.VectorBundle.Section.Turaev
 import TauCeti.Analysis.Normed.Group.BallSphere
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.FiniteSubsetBall
 import TauCeti.Geometry.Manifold.VectorField.Zero.Removal
+public import TauCeti.Geometry.Manifold.VectorField.Zero.Index
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The class of vector fields obtained from a Morse gradient by cancelling critical points

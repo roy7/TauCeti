@@ -5,10 +5,12 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Continuous.Valuation
+import TauCeti.RingTheory.Huber.Continuous.Valuation
 public import TauCeti.RingTheory.Valuation.CharacteristicGroup
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.RingTheory.Valuation.SpanPow
+public import TauCeti.RingTheory.Huber.Basic
+public import TauCeti.RingTheory.Valuation.Continuous.Basic
 
 /-!
 # Cofinal values on a generating set make a valuation continuous

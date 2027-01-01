@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.ParametricFDeriv
 public import Mathlib.Analysis.Calculus.ContDiff.Bounds
 public import TauCeti.Analysis.Normed.Operator.NormedSpace
-public import TauCeti.Analysis.ODE.Gronwall.TwoSided
+import TauCeti.Analysis.ODE.Gronwall.TwoSided
 
 import Mathlib.Analysis.Calculus.Deriv.Prod
 

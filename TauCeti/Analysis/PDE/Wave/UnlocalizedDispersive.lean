@@ -12,6 +12,7 @@ import TauCeti.Analysis.PDE.Wave.Scaling
 import TauCeti.MeasureTheory.Function.Lp.Adjoint
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Bounded
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddHaar
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The half-wave propagator is not bounded from `L¹` to `L^∞`

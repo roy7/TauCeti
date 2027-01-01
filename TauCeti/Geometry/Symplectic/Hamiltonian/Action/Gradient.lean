@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.FirstVariation
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.FirstVariation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Action.FirstVariation
+import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.FirstVariation
 public import TauCeti.Geometry.Symplectic.TameMetric
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The weak gradient of the action for tame almost complex structures

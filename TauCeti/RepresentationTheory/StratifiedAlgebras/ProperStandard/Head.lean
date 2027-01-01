@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Basic
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
+import TauCeti.Algebra.Module.Submodule.Superfluous
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Simple heads of proper standards

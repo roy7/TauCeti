@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.PDeriv
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
 import TauCeti.Data.Fin.Basic
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The polynomial symmetrizer

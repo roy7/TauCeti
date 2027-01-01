@@ -10,9 +10,10 @@ public import Mathlib.Algebra.Notation.Indicator
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.Topology.LocallyConstant.Algebra
 import Mathlib.LinearAlgebra.Dimension.ErdosKaplansky
 import TauCeti.Algebra.Group.Indicator
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # Functions given by their values on the connected components of a set

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Kernels of global sections of a flat pullback on affine schemes

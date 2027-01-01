@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 public import Mathlib.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Inner
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import Mathlib.Basic.Real.Sign
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The multiplier `ξ (1 + ξ²)^{-1/2}` and the Hilbert transform

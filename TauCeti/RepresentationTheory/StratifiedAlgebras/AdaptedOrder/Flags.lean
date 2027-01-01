@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Essential
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Comparison
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Comparison
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Flag
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Filtered classes of adapted orders

@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.OnePoint
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite-energy planes in a closed manifold are pseudoholomorphic spheres

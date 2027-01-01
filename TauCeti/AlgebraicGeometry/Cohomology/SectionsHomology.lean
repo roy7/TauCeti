@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.Boundaries
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
+import TauCeti.Algebra.Homology.Boundaries
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+public import Mathlib.AlgebraicGeometry.AffineScheme
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Global sections and the cohomology sheaves of a complex

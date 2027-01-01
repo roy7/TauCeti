@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The frame topology on sections of trivial bundles

@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.AlgebraicTopology.Singular.BettiNumber
 public import TauCeti.Geometry.Manifold.Morse.Perfect
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Index
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Darboux
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
-public import TauCeti.Geometry.Toric.Delzant.Simplex
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.Basis
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Index
+import TauCeti.Geometry.Toric.Delzant.Quotient.Darboux
+import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
+import TauCeti.Geometry.Toric.Delzant.Simplex
+import TauCeti.Geometry.Toric.Delzant.FacetRing.Basis
 import TauCeti.Geometry.Manifold.Algebra.TypeTags
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
 import TauCeti.Geometry.Toric.Delzant.Quotient.Topology
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Vertex
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Betti numbers of a Delzant toric manifold

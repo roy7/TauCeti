@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Map
 import TauCeti.Analysis.Normed.Module.Annihilator
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Analytic families, functoriality, and exact interpolation for the complex method

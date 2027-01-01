@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.C0DirectSum
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Sum
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Sum
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
 
 /-!
 # `K₀` of `c₀` direct sums

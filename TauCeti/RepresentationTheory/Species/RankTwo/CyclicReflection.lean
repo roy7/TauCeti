@@ -7,6 +7,11 @@ module
 
 public import Mathlib.Data.Nat.ModEq
 public import TauCeti.RepresentationTheory.Species.RankTwo.Index
+public import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
+import TauCeti.RepresentationTheory.Species.Necessity.Reflection
+import TauCeti.RepresentationTheory.Species.AdjointReflection
+import TauCeti.CategoryTheory.Skeletal
+public import Mathlib.Algebra.Ring.Periodic
 
 /-!
 # Cyclic displacement of rank-two indecomposables

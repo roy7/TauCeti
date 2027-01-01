@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.FiberBundle.Associated.Map
-public import TauCeti.Topology.FiberBundle.Associated.Principal
-public import TauCeti.Topology.FiberBundle.Associated.Pullback
-public import TauCeti.Topology.FiberBundle.Pullback
+import TauCeti.Topology.FiberBundle.Associated.Principal
+import TauCeti.Topology.FiberBundle.Associated.Pullback
+import TauCeti.Topology.FiberBundle.Pullback
 
 /-!
 # Maps of associated bundles over a map of bases

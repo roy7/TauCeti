@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.MinimalCoupling.Bundle
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.HaarAverage
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.HaarAverage
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LinearBundleAction.Connector
+public import TauCeti.Topology.VectorBundle.LinearAction
 
 /-!
 # Invariance of the minimal coupling form

@@ -10,12 +10,12 @@ public import Mathlib.Algebra.Homology.Double
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomotopyCategory.Plus
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.Algebra.Homology.EssentiallySmall
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.EssentiallySmall
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.LimitsOfShape
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.CategoryTheory.ObjectProperty.Small
+import TauCeti.CategoryTheory.ObjectProperty.LimitsOfShape
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.Small
 import Mathlib.CategoryTheory.Localization.OfQuotient
 
 /-!

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Elementary
+import TauCeti.Probability.BrownianMotion.Integral.Elementary
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+public import TauCeti.Probability.BrownianMotion.Filtered
 
 /-!
 # Conditional isometry for elementary Brownian integrals

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.StringProjection
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Divisibility
 
 /-!

@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Lazard
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Colimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
 import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Factorization
 
 /-!
 # Pure epimorphisms and the Lazard–Govorov characterization of flat modules

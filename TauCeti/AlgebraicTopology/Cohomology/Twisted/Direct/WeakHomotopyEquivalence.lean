@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Coefficients
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Coefficients
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Hom
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
-public import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Exact
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Hom
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
+import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.LocalCoefficient.Exact
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weak homotopy equivalences and cohomology with values in a local system

@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import Mathlib.Analysis.SpecificLimits.Basic
 public import Mathlib.Order.Filter.Ultrafilter.Basic
 public import Mathlib.Topology.Compactness.Compact
-public import TauCeti.Topology.Algebra.Group.Separation
+import TauCeti.Topology.Algebra.Group.Separation
 import Mathlib.Analysis.Calculus.FDeriv.Add
 
 /-!

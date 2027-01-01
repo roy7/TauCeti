@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Finite
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Finite
 public import TauCeti.Algebra.Module.EvenFunction
 import TauCeti.LinearAlgebra.Trace.Negation
 import TauCeti.RepresentationTheory.Intertwining.Trace
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Parity commutes with finite Weil operators

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.Real
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Sequential
+import TauCeti.Analysis.CStarAlgebra.Hom
 
 /-!
 # Elliott's approximate intertwining of sequential C⋆-systems

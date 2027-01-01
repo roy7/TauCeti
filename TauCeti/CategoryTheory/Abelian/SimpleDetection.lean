@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
 public import TauCeti.CategoryTheory.Projective.Cover
 import TauCeti.CategoryTheory.Projective.Opposite
 import TauCeti.CategoryTheory.Simple.Opposite
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # Detecting simple subquotients by covers and envelopes

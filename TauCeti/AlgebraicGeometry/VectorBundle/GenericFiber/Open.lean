@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.GenericFiber.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Coherence
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Generic fibers of vector bundles on nonempty opens

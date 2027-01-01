@@ -16,6 +16,7 @@ import TauCeti.Probability.GaltonWatson.Inherited
 import TauCeti.Probability.GaltonWatson.Percolation
 import TauCeti.Probability.GaltonWatson.Thinning
 import TauCeti.Probability.Percolation.Tree.Lyons
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The branching number, critical probability and growth rate of Bienaymé–Galton–Watson trees

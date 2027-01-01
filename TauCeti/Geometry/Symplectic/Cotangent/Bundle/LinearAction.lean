@@ -8,7 +8,8 @@ module
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
-public import TauCeti.Geometry.Symplectic.Cotangent.MomentMap
+import TauCeti.Geometry.Symplectic.Cotangent.MomentMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cotangent moment map of a linear Lie group action

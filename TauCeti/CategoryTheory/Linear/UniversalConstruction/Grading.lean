@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Linear.UniversalConstruction.Basic
 public import TauCeti.CategoryTheory.Linear.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Monoidal
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Quotient
 
 /-!
 # Graded state spaces from outgoing tests

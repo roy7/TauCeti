@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.SemiFredholm
+import TauCeti.Analysis.Fredholm.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 import TauCeti.Analysis.Calculus.ContDiff.Prod

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictScalars
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
+import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Restricted roots of `𝔰𝔩_n(ℂ)` viewed as a real Lie algebra

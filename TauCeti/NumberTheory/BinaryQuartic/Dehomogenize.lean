@@ -11,8 +11,9 @@ public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
 public import TauCeti.NumberTheory.BinaryQuartic.Action
 public import TauCeti.RingTheory.Polynomial.Resultant.FormDiscriminant
-public import TauCeti.RingTheory.Polynomial.RootEnumeration
+import TauCeti.RingTheory.Polynomial.RootEnumeration
 import Mathlib.Algebra.Polynomial.Degree.Lemmas
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 
 /-!
 # The discriminant of a binary quartic as a polynomial discriminant

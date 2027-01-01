@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.ImplicitAtlas.Trace.Basic
 public import TauCeti.Topology.ImplicitAtlas.VirtualComplex.Reindex
 import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Homology.Linear
 
 /-!
 # The global trace under reindexing of the virtual dimension

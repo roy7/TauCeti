@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
+import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
 public import TauCeti.Algebra.LieRinehartAlgebra.Cohomology
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Alternating
-public import TauCeti.LinearAlgebra.Alternating.RestrictScalars
+import TauCeti.LinearAlgebra.Alternating.RestrictScalars
 import TauCeti.Algebra.Lie.AlternatingMap
 import TauCeti.Algebra.Lie.Cohomology.Cup
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension

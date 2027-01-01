@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 
 /-!
 # Extensions and factors of finite flags

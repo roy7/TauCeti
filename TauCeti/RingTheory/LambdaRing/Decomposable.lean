@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LambdaRing.Adams
+import TauCeti.RingTheory.LambdaRing.Adams
 public import TauCeti.RingTheory.LambdaRing.Special
 import TauCeti.RingTheory.LambdaRing.FreeSpecial
 import TauCeti.RingTheory.MvPolynomial.Ideal.Monomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The λ-operations modulo decomposable elements

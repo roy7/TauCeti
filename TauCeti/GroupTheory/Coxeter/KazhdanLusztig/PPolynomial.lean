@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.PConditions
-public import TauCeti.Algebra.Polynomial.Reverse.Truncation
+import TauCeti.Algebra.Polynomial.Reverse.Truncation
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Reciprocity
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Degree
+import TauCeti.Algebra.Polynomial.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Construction of Kazhdan–Lusztig polynomials

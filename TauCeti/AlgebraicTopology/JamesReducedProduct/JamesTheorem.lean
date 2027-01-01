@@ -22,6 +22,10 @@ import TauCeti.Topology.Constructions.UnreducedSuspension.Reduced
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
+import TauCeti.AlgebraicTopology.Singular.GeneratedBy
+import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Relative
+import TauCeti.Topology.Convenient.CompactlyGenerated
+public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!
 # The James theorem

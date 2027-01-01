@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
-public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Abelianization
+import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
+import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Abelianization
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Graded
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.RingTheory.Valuation.FinsetDvd
+import Mathlib.Topology.Algebra.Ring.Ideal
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # The abelianization of a Demushkin group and Labute's `q`-invariant

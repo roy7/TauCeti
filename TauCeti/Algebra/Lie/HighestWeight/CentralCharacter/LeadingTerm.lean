@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Killing.CartanRestriction
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Basic
 -- Non-public: commutators lower the PBW degree, used only inside the proofs.
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The leading term of the Harish-Chandra projection

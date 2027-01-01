@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Leibniz
-public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
-public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
 
 /-!
 # Checks: the sign of a torus tiling

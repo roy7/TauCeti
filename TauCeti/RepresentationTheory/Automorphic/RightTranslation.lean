@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.OrbitQuotient
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Feature
+import TauCeti.MeasureTheory.Constructions.BorelSpace.OrbitQuotient
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Feature
 public import TauCeti.MeasureTheory.Group.Action
 public import TauCeti.RepresentationTheory.Automorphic.Kernel
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman.RightTranslation
 public import TauCeti.RepresentationTheory.Continuous.Unitary.DiscreteDecomposition
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Group.QuotientMeasure.Discrete
-import TauCeti.MeasureTheory.Integral.Bochner.Orbit
+public import TauCeti.MeasureTheory.Integral.Bochner.Orbit
 import TauCeti.MeasureTheory.Integral.PeakFunction
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `L²(Γ \ G)` for a cocompact discrete subgroup

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Tate tilt of the p-adic complex numbers

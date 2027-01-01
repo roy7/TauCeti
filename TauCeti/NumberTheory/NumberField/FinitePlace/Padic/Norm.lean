@@ -8,12 +8,14 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import Mathlib.RingTheory.Norm.Transitivity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.Ideal.PrimesOver
 
 /-!
 # Local norms and p-adic embeddings of a number field

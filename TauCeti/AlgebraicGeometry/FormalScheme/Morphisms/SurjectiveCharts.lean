@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.FormalScheme.Codimension
 public import TauCeti.AlgebraicGeometry.FormalScheme.Dimension
 import TauCeti.Data.ENat.Lattice
 import TauCeti.RingTheory.CohenMacaulay.Codimension
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 
 /-!
 # Codimension at closed points of formal schemes

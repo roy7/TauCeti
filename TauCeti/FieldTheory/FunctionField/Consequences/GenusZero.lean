@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
 -- Proof-only: a divisor of degree one forces the constant field to be exact.
 import TauCeti.FieldTheory.FunctionField.Divisor.ConstantField
 -- Proof-only: inseparable parameters of prime degree are `p`-th powers.
@@ -16,6 +16,14 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import Mathlib.FieldTheory.RatFunc.Luroth
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Genus-zero function fields with a divisor of degree one

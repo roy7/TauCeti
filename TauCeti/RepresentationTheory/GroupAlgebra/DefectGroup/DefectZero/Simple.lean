@@ -7,9 +7,12 @@ module
 
 public import Mathlib.RingTheory.SimpleModule.IsAlgClosed
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Algebra
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Basic
-public import TauCeti.RingTheory.Idempotents.Corner.Central
-public import TauCeti.RingTheory.Semisimple.CentralIdempotent
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Central
+import TauCeti.RingTheory.Semisimple.CentralIdempotent
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.RepresentationTheory.Maschke
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Block algebras of defect zero are simple

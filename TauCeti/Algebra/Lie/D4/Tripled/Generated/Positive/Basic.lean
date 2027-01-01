@@ -6,9 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.Connected
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # The positive subgroup of the generated tripled D₄ carrier

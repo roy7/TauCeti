@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Smooth functions on disjoint unions of manifolds

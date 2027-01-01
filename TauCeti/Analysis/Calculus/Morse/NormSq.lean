@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
@@ -13,6 +13,11 @@ import TauCeti.Analysis.Calculus.Morse.Prod
 import TauCeti.Analysis.Calculus.Morse.ScalarComposition
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.SecondDerivative
+public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hessian of the squared norm

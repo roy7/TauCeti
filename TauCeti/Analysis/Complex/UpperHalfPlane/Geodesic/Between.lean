@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
 
 /-!
 # The geodesic line through two points of the upper half-plane

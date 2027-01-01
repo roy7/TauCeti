@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.GramMatrix
 import TauCeti.NumberTheory.LFunctions.Zeros.BombieriLagarias.Criterion
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Li's criterion for the Riemann hypothesis

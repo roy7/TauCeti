@@ -7,7 +7,9 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Computational
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
-public import TauCeti.LinearAlgebra.Finsupp.VectorSpace
+import TauCeti.LinearAlgebra.Finsupp.VectorSpace
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Forgetting the quantum grading of the Khovanov complex

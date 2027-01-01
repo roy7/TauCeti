@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Translation
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Translation
 import TauCeti.Analysis.Fredholm.Constraint
 import TauCeti.Analysis.Normed.Operator.BoundedLinearMaps
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Sobolev.Strip.Glued.Translate
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 
 /-!
 # The linearized Floer operator along a long neck, with one condition on each side

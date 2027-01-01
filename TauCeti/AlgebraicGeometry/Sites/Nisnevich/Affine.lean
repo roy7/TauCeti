@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Basic
-public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
 

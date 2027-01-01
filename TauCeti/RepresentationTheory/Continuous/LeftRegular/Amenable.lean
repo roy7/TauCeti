@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
-public import TauCeti.GroupTheory.Amenable.FreeGroup
-public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Foelner
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.GroupTheory.Amenable.FreeGroup
+import TauCeti.RepresentationTheory.Continuous.LeftRegular.Foelner
 public import TauCeti.RepresentationTheory.Continuous.SpectralGap
 import TauCeti.Topology.Algebra.InfiniteSum.Order
+public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Basic
+import TauCeti.GroupTheory.Amenable.Reiter
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Almost invariant vectors of the discrete regular representation

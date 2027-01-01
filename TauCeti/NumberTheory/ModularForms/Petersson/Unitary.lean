@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 public import TauCeti.NumberTheory.ModularForms.Petersson.Orthogonal
 import Mathlib.Analysis.Normed.Ring.Finite
 import TauCeti.NumberTheory.ModularForms.Petersson.Adjoint
+import TauCeti.NumberTheory.Modular
 
 /-!
 # The Petersson product is unitary under a normalising slash

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.RandomWalk
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.Tail.ShiftInvariant
 import TauCeti.Probability.Process.Tail.Comap
+public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+public import TauCeti.Probability.Process.Tail.Basic
 
 /-!
 # Left translation of the path law of a random walk

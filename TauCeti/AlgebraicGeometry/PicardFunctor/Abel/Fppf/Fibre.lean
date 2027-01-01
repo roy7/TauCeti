@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fibre
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fibre
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
 
 /-!
 # Fibres of the Abel map after fppf sheafification

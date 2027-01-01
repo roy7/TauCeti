@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Periodic
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Periodic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # `Tₚ` and the degeneracy operator `V_d`

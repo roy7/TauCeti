@@ -5,9 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Twist
+import TauCeti.AlgebraicGeometry.Curves.Degree.Twist
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pointwise degrees of twists of relative Picard representatives

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
-public import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # Certifying a generator of the units modulo torsion in rank one

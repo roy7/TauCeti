@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.QuantumDimension
+import TauCeti.Algebra.TemperleyLieb.QuantumDimension
 public import TauCeti.RingTheory.TraceFunctional.Radical
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+public import TauCeti.Algebra.TemperleyLieb.Trace.Basic
+import TauCeti.Algebra.TemperleyLieb.Tower
+public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Trace radicals in the Temperley–Lieb tower

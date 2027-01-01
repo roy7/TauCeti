@@ -16,7 +16,14 @@ import TauCeti.RingTheory.Huber.Pair.Complete
 import TauCeti.RingTheory.Huber.Pair.Reduction
 import TauCeti.RingTheory.Perfectoid.Pair
 import TauCeti.RingTheory.WittVector.MapEquiv
-import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Huber pair structure and Fontaine kernel of primitive untilts

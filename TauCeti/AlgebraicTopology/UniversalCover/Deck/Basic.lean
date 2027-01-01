@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Covering.Deck
 public import Mathlib.Topology.Homeomorph.Lemmas
-public import TauCeti.Logic.Function.Fiber
+import TauCeti.Logic.Function.Fiber
 
 /-!
 # Deck transformations of a map

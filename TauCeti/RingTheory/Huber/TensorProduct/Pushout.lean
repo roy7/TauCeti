@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Pair
-public import TauCeti.CategoryTheory.Adjunction.PushoutCocone
+import TauCeti.CategoryTheory.Adjunction.PushoutCocone
 public import TauCeti.RingTheory.Huber.Completion.Category
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.PullbackCone
 
 /-!
 # Completed pushouts of Huber pairs

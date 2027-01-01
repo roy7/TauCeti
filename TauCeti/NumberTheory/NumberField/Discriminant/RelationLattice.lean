@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
-public import TauCeti.LinearAlgebra.Basis.ToMatrix
-public import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
-public import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
-public import TauCeti.RingTheory.Trace.EmbeddingsMatrix
+import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
+import TauCeti.LinearAlgebra.Basis.ToMatrix
+import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.RingTheory.Trace.EmbeddingsMatrix
+public import TauCeti.Algebra.Module.ZLattice.RationalSubspace
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The lattice of integer relations among algebraic integers

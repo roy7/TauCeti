@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
-public import TauCeti.FieldTheory.FunctionField.Place.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Equiv
 import TauCeti.RingTheory.LocalRing.ResidueField.Map
 
 /-!

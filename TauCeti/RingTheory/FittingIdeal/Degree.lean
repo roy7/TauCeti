@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Prod
-public import TauCeti.RingTheory.FittingIdeal.PruferDomain
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.FittingIdeal.Prod
+import TauCeti.RingTheory.FittingIdeal.PruferDomain
+import TauCeti.RingTheory.Valuation.AddValuation
 
 import TauCeti.RingTheory.FractionalIdeal.Divisibility
+import TauCeti.RingTheory.FittingIdeal.Extension
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.Algebra.Module.FinitePresentation
+public import Mathlib.RingTheory.Valuation.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Fargues's degree of a finitely presented torsion module

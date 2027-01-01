@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.ContinuousMapGroup
-public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Classifying
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Classifying stacks of sheaves of continuous maps to topological groups

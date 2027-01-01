@@ -13,6 +13,12 @@ import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Algebra.OpenSubgroup
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weyl group of a maximal torus is finite

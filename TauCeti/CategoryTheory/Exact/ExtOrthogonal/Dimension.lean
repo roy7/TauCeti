@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
-public import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
-public import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Opposite
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Opposite
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Detection
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Dimension bounds from closure of Ext orthogonals

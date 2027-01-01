@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import TauCeti.CategoryTheory.Sites.Descent.Representation.Pullback
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Representations in a pseudofunctor with additive structure

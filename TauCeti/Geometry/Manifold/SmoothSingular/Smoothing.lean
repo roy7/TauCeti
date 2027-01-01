@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.Singular.Reduced
-public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
+import TauCeti.Geometry.Manifold.SmoothSingular.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.MayerVietoris
 
 import TauCeti.Algebra.Homology.DerivedCategory.KProjective
@@ -22,6 +22,10 @@ import TauCeti.Geometry.Manifold.SmoothSingular.ChainMap
 import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.MayerVietoris
+import TauCeti.Geometry.Manifold.SmoothSingular.Subdivision
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Subcomplex
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The smoothing theorem for smooth singular chains

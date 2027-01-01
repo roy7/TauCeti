@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Amenable.Int
 public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Amenable
 public import TauCeti.RepresentationTheory.Continuous.Unitary.WeakContainment.Compact
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Weak containment: checks

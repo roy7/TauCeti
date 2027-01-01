@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Homotopy.Basic
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Homotopy
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Homotopy
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homotopy invariance of `K₀` and `K₁` for homotopies of star homomorphisms

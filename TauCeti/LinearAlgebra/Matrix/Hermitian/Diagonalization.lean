@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Basis
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Basis
 public import Mathlib.LinearAlgebra.Matrix.Basis
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
 import TauCeti.LinearAlgebra.SesquilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.Matrix.Hermitian
 
 /-!
 # Diagonalising hermitian matrices by congruence

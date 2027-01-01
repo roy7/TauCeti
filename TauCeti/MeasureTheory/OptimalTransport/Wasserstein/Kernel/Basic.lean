@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Kernel.Invariance
-public import TauCeti.MeasureTheory.Function.Lp.Kernel
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.Compact
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Duality
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+import TauCeti.MeasureTheory.Function.Lp.Kernel
+import TauCeti.MeasureTheory.OptimalTransport.Duality.Compact
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Duality
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
 import TauCeti.Probability.Kernel.Composition.Power
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Wasserstein distance under Markov kernels

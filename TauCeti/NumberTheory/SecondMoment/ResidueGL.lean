@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.SecondMoment.Filling
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The finite residue group of filling data

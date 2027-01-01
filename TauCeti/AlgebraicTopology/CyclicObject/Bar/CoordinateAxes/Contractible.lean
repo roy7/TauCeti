@@ -6,13 +6,28 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.CyclicObject.Bar.CoordinateAxes.Simplices
-public import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology.WeaklyContractible
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Realization
+import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Realization
 import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Rank
 import TauCeti.AlgebraicTopology.SimplicialObject.Pointed
 import TauCeti.Data.List.Chain
 import TauCeti.Data.List.DropRight
 import TauCeti.Data.List.OfFn
+public import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology
+public import Mathlib.AlgebraicTopology.SingularSet
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Contractibility of the word parts with a cyclic repetition

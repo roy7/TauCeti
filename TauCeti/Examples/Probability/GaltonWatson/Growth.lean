@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.Growth
+import TauCeti.Probability.GaltonWatson.Growth
 
 /-!
 # Examples: the growth rate of a Bienaymé–Galton–Watson tree

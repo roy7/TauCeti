@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
 public import TauCeti.Analysis.HeisenbergModel.Fock.PosBlockHom
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.StackedDet
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.StackedDet
 
 /-!
 # The unitary pair action of the positive block on polynomial vectors

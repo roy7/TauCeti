@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Gluing.GlueData
 public import TauCeti.Topology.Category.TopCat.GlueData.Map
 public import Mathlib.Geometry.Manifold.ContMDiffMap
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Smooth maps out of an open gluing

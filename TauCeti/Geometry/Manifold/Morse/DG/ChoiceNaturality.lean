@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Twisted
-public import TauCeti.Geometry.Manifold.Morse.DG.Classical
+import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Twisted
+import TauCeti.Geometry.Manifold.Morse.DG.Classical
 public import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
 public import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classical recovery is natural in the choices

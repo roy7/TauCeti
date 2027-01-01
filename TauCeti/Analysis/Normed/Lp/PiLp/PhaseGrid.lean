@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.PiLp
 public import Mathlib.Analysis.Normed.Operator.Basic
-public import TauCeti.Analysis.Complex.RootsOfUnity.Norming
+import TauCeti.Analysis.Complex.RootsOfUnity.Norming
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Complex ℓ¹ embeddings by phase grids

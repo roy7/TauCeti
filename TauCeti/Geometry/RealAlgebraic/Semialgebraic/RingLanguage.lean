@@ -7,9 +7,14 @@ module
 
 public import Mathlib.FieldTheory.IsRealClosed.Real
 public import Mathlib.ModelTheory.Algebra.Ring.Definability
-public import TauCeti.Geometry.RealAlgebraic.CAD.Existence
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.QuantifierElimination
-public import TauCeti.ModelTheory.Order
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.QuantifierElimination
+import TauCeti.ModelTheory.Order
+public import Mathlib.ModelTheory.Order
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semialgebraic sets are the sets definable in the field language

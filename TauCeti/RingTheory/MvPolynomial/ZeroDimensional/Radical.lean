@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Minpoly.Squarefree
+import TauCeti.FieldTheory.Minpoly.Squarefree
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # The radical of a zero-dimensional ideal

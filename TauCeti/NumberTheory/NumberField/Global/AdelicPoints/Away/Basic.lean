@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Decomposition
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Decomposition
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
+import TauCeti.Topology.Algebra.PointTopology.Prod
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Splitting off finitely many places from adelic points

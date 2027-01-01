@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Topology.Sheaves.Flasque.Resolution
 public import TauCeti.Topology.Sheaves.Godement.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Godement sections compute derived global sections

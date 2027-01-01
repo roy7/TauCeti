@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
-public import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.Analysis.Complex.QuadraticLeviForm
+public import TauCeti.Analysis.Complex.LeviForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Levi form of `-log (1 - ‖g‖²)`

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.MvPolynomial.DirectionalOrder
-public import TauCeti.Analysis.Polynomial.Order
-public import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import TauCeti.Topology.Algebra.MvPolynomial.DirectionalOrder
+import TauCeti.Analysis.Polynomial.Order
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Analytic preparation along a fixed direction

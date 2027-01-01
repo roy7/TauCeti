@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Basic
 public import TauCeti.Geometry.Symplectic.Floer.ConjWirtingerGraph
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
@@ -13,6 +13,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.Analysis.Calculus.ContDiff.Puncture
 import TauCeti.Analysis.Complex.Wirtinger.Radial
 import TauCeti.Analysis.SpecialFunctions.Log.InvLog
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `log log` example: a `W^{1,∞}` pseudoholomorphic graph that is not `W^{2,∞}`

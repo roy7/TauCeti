@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.NovikovSeries.Map
 public import TauCeti.RingTheory.NovikovSeries.Multiplication
 public import Mathlib.Algebra.MonoidAlgebra.Grading
 public import Mathlib.Algebra.Group.Torsion
+import TauCeti.Algebra.Order.Hom.Basic
 
 /-!
 # Homogeneous Novikov series

@@ -5,12 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Jet
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Compactness
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Jet
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Compactness
 import TauCeti.Analysis.Calculus.IteratedFDeriv.FDerivApply
 import TauCeti.Analysis.Calculus.IteratedFDeriv.PointwiseConvergence
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
 
 /-!
 # Curvature convergence of metrics on a common coordinate domain

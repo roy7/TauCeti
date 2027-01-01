@@ -10,8 +10,13 @@ public import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Parameter
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
-public import TauCeti.FieldTheory.RatFunc.Map
+import TauCeti.FieldTheory.RatFunc.Map
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FractionField
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Models of algebraic Belyi pairs and fields of definition

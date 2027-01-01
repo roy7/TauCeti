@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Multilinear.Product
-public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Multilinear.Product
+import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+public import TauCeti.Analysis.Normed.Module.Multilinear.Pairing
+public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Multilinear.Pow
+public import TauCeti.Topology.Algebra.Module.Multilinear.Symmetrize
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evaluating a multilinear map on the wedge powers of a smooth form

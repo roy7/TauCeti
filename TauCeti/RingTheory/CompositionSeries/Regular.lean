@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # Simple modules occur in the regular module

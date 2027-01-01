@@ -9,6 +9,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Spec
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.HighestWeight
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Primitive
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Generators
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ordinary generators on modules with short strings

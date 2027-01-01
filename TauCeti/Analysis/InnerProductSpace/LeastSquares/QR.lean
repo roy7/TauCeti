@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LeastSquares.Matrix
+import TauCeti.Analysis.InnerProductSpace.LeastSquares.Matrix
 public import TauCeti.Analysis.Matrix.QR
+public import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Least-squares solutions by QR factorization

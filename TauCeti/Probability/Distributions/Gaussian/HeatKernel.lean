@@ -11,6 +11,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Density
 
 import TauCeti.Analysis.PDE.HeatKernel.Bounds
 import TauCeti.Analysis.PDE.HeatKernel.Derivatives
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The isotropic Gaussian density is the heat kernel

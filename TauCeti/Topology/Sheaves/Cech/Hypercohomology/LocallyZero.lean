@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.CohomologyPresheaves
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.CohomologyPresheaves
 public import TauCeti.Topology.Sheaves.Cech.Hypercohomology
-public import TauCeti.Topology.Sheaves.Cech.LocallyZero
+import TauCeti.Topology.Sheaves.Cech.LocallyZero
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
+public import Mathlib.CategoryTheory.Sites.Spaces
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Locally acyclic complexes have no Čech hypercohomology

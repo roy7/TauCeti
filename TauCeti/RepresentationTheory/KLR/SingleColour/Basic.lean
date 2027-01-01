@@ -7,11 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Parameters.Restrict
-public import TauCeti.Algebra.NilHecke.Vanishing
+import TauCeti.Algebra.NilHecke.Vanishing
 
 import TauCeti.RepresentationTheory.KLR.BraidPolynomial
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NoncommRing
+import TauCeti.Logic.Embedding.Basic
+public import TauCeti.Algebra.NilHecke.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Single-colour quiver Hecke algebras

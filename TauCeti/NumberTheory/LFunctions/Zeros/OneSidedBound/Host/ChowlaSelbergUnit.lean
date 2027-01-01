@@ -8,9 +8,11 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale
-public import TauCeti.NumberTheory.NumberField.Quadratic.ChowlaSelberg.Conjugate
+import TauCeti.NumberTheory.NumberField.Quadratic.ChowlaSelberg.Conjugate
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Ideal
 import TauCeti.NumberTheory.NumberField.Quadratic.DedekindZeta
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Chowla–Selberg unit of the CM Taylor scale

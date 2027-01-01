@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+public import TauCeti.Geometry.Manifold.VectorBundle.Translate
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
 
 /-!
 # Examples: fibre translation by `dθ` on the cotangent bundle of a circle

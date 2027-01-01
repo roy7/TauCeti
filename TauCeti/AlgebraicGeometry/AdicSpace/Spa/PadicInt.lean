@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.DiscreteValuationRing
-public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.DiscreteValuationRing
+import TauCeti.RingTheory.Huber.Padic.Basic
 
 import Mathlib.NumberTheory.Padics.RingHoms
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
 /-!
 # The adic spectrum of `ℤ_p`

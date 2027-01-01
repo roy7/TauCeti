@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr
 import TauCeti.Algebra.HopfAlgebra.Antipode
 import TauCeti.Geometry.Manifold.Morse.DG.Cochain.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Umkehr map of a Morse–Smale map on the component at the maximum

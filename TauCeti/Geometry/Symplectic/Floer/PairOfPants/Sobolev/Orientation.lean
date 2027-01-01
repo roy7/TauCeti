@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Orientation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Invariance
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Orientation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport for the pair-of-pants operator along paths of data and maps

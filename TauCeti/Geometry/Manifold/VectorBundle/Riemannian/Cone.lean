@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.VectorBundle.Bilinear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Closure and openness of the metric cone

@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Instances.Shrink
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.GenusZero
-public import TauCeti.Geometry.Manifold.Complex.DiffeomorphAnalytic
-public import TauCeti.Geometry.Manifold.Complex.Orientation
-public import TauCeti.Geometry.Manifold.ChartedSpace
+import TauCeti.Topology.Instances.Shrink
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.GenusZero
+import TauCeti.Geometry.Manifold.Complex.DiffeomorphAnalytic
+import TauCeti.Geometry.Manifold.Complex.Orientation
+import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
+import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Compact uniformization: the Riemann sphere

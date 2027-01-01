@@ -7,6 +7,14 @@ module
 
 public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Frobenius under the decomposition-group equivalence

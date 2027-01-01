@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Sort
-public import TauCeti.Data.Finsupp.OrderedCoupling.Uniqueness
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Uncrossing.Basic
+import TauCeti.Data.Finsupp.OrderedCoupling.Uniqueness
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Uncrossing.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
 
 /-!
 # Monotone finite transportation matrices

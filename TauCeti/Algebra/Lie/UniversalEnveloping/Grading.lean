@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Lie.Graded
 public import Mathlib.Algebra.Lie.UniversalEnveloping
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 

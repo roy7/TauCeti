@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Antipode
+import TauCeti.Algebra.Coalgebra.Comodule.Antipode
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
-public import TauCeti.RingTheory.TensorProduct.Module
+import TauCeti.RingTheory.TensorProduct.Module
 
 /-!
 # Descent of relative Hopf modules along Hopf–Galois extensions

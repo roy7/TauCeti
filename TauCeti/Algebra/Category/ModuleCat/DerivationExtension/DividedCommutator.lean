@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.LieRinehart
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.LieRinehart
 public import TauCeti.Algebra.Lie.Derivation.DividedCommutator.Outer
+public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Outer
 
 /-!
 # Self-extensions of modules attached to differentials of the center

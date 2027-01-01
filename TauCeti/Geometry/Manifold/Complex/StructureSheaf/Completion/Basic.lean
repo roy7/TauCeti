@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Analytic.MultiIndex.TaylorCoeff
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.MaximalIdeal
 public import Mathlib.RingTheory.MvPowerSeries.Inverse
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
-public import TauCeti.RingTheory.AdicCompletion.MvPowerSeries
+import TauCeti.RingTheory.AdicCompletion.MvPowerSeries
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Noetherian
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.Data.Finsupp.Interval
 import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The completion of a holomorphic stalk is a formal power series ring

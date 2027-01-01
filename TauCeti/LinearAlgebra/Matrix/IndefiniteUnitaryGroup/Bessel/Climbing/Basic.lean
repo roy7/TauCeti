@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.CellRank
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Discriminant
-public import TauCeti.LinearAlgebra.Span.LeadingPairs
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Discriminant
+import TauCeti.LinearAlgebra.Span.LeadingPairs
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.LinearAlgebra.Matrix.RowPad
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cell ranks of Bessel translates whose flags climb

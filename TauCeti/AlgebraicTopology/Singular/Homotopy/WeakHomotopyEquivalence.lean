@@ -15,6 +15,10 @@ import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
 import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Retraction
 import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Compression
 import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Homotopy
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Weak homotopy equivalences induce isomorphisms on singular homology

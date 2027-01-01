@@ -8,17 +8,21 @@ module
 public import Mathlib.LinearAlgebra.SpecialLinearGroup
 public import Mathlib.RepresentationTheory.Coinvariants
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Tensor.External
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
-public import TauCeti.RepresentationTheory.Invariants
-public import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RingTheory.PicardGroup.Contraction
 import Mathlib.LinearAlgebra.PerfectPairing.Basic
 import TauCeti.Algebra.Module.Torsion.Free.Quotient
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.SpecialLinearGroup
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.LinHom.Basic
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Invariants of the dual representation

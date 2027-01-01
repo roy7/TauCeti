@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock
 public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.StandardBlock
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.TensorProduct.Finite
+import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.DegreeSum
 
 /-!
 # Filtered morphisms out of a standard Frobenius block

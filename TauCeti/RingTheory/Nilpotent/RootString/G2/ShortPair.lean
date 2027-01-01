@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.DividedPowers.RootString.G2.ShortPair
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.Ring.Commutator.G2
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The exponential relation for the short pair in type `G₂`

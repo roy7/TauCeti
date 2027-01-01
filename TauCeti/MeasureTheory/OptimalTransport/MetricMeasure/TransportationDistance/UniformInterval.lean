@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.TransportationDistance.Point
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.TransportationDistance.Point
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
-public import TauCeti.Probability.Distributions.Uniform.Moments
+import TauCeti.Probability.Distributions.Uniform.Moments
 import TauCeti.Probability.Distributions.Uniform.Affine
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.TransportationDistance.Basic
+public import TauCeti.Probability.Distributions.Uniform.Basic
 
 /-!
 # Quadratic Sturm distance from a uniform interval to a point

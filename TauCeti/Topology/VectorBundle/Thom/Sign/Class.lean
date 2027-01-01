@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Thom.Connectivity
+import TauCeti.Topology.VectorBundle.Thom.Connectivity
 public import TauCeti.Topology.VectorBundle.Thom.TwistedRankDegreeHomology
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Kronecker
 
 /-!
 # The Thom class with coefficients in the orientation system

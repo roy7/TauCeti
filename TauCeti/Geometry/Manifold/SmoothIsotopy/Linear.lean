@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
+import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Geometry.Manifold.Instances.Icc
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Linear isotopies fixing the origin

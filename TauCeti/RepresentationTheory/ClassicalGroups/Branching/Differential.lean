@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BlockSucc
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BlockSucc
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rationality
 public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.Embedding
 
 /-!
 # Differentiating a rational representation restricted along the block inclusion

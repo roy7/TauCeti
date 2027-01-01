@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Conormal
-public import TauCeti.AlgebraicGeometry.IdealSheaf.QuotientSequence
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Conormal
+import TauCeti.AlgebraicGeometry.IdealSheaf.QuotientSequence
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 import TauCeti.AlgebraicGeometry.IdealSheaf.Power
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Products in the vanishing filtration of an exceptional curve

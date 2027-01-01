@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.ExponentialIntegrators.PropagatorFamily
+import TauCeti.Analysis.ODE.ExponentialIntegrators.PropagatorFamily
 public import TauCeti.Examples.Analysis.ODE.Propagator.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import Mathlib.Tactic.FinCases
 import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Analysis.ODE.ExponentialIntegrators.EvolutionFamily
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples of one-sided growth bounds

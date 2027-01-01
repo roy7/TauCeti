@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.CategoryTheory.Sites.Subsheaf
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Stabilizer
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Affine
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Stabilizer
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 
 /-!
 # Orbits of the positive loop group on the loop Grassmannian

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.LocalRing
+import TauCeti.LinearAlgebra.BilinearForm.LocalRing
 public import Mathlib.Algebra.DirectSum.Module
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Submodule.Compl
 import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Binary decomposition of even unimodular forms

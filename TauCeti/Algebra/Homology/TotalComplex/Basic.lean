@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.HomEquiv
+import TauCeti.Algebra.Homology.Embedding.HomEquiv
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Homology.TotalComplexSymmetry
 public import Mathlib.CategoryTheory.GradedObject.Monoidal
 public import TauCeti.Algebra.Homology.ComplexShape.Signs
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Total complexes of first-quadrant bicomplexes

@@ -12,6 +12,11 @@ import TauCeti.Algebra.Polynomial.HasseDeriv
 import TauCeti.Algebra.Polynomial.Taylor.LinearIndependent
 import TauCeti.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Taylor
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # The polynomial part of Yu's auxiliary functions

@@ -6,7 +6,7 @@ Authors: Claude
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Softmax.Basic
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.Calculus.MeanValue
@@ -21,6 +21,8 @@ import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.Combinatorics.WeightedGraph.Laplacian.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Lipschitz bounds for softmax

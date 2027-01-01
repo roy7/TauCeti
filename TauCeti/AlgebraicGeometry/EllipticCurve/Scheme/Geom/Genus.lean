@@ -11,6 +11,10 @@ public import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ConstantExtension
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The genus of an elliptic curve over a field

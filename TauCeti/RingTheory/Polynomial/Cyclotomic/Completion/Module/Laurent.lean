@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Polynomial.Module.Laurent
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Laurent map of a completed polynomial module

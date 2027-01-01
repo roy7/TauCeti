@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
 import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
 import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Rellich theorem for the Sobolev spaces of a square chart partition

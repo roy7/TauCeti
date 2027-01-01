@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.Ring.CyclicDilog.KummerValue
 public import TauCeti.FieldTheory.Kummer.Exponent
-public import TauCeti.FieldTheory.Kummer.PowerClassDescent
-public import TauCeti.RingTheory.RootsOfUnity.ZMod
+import TauCeti.FieldTheory.Kummer.PowerClassDescent
+import TauCeti.RingTheory.RootsOfUnity.ZMod
 import Mathlib.Data.Nat.Periodic
 import TauCeti.Algebra.Group.Pow
 import TauCeti.Algebra.Ring.QPochhammer.CyclicHypergeom

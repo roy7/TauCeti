@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Multiplier
 public import TauCeti.Analysis.CStarAlgebra.Action.Ideal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Quotient descent of covariant representations and multiplier homomorphisms

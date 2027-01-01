@@ -10,8 +10,11 @@ public import Mathlib.CategoryTheory.Category.Cat.CartesianClosed
 public import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
 public import Mathlib.CategoryTheory.Monoidal.Closed.Functor
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.EssImage
-public import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.EssImage
+import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+public import Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
 
 /-!
 # The homotopy category of an internal hom

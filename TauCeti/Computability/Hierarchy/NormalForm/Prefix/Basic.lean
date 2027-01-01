@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.Hierarchy.Closure
+public import TauCeti.Computability.Hierarchy.Basic
 
 /-!
 # Alternating quantifier prefixes for arithmetical normal forms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex
 import Mathlib.Dynamics.PeriodicPts.Lemmas
 import Mathlib.Order.Minimal
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.GaussBonnet
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Height
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Polygons cut out by finitely many half-planes

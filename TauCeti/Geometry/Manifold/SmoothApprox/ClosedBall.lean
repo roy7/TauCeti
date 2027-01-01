@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothApprox.Basic
-import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smoothing a continuous closed ball near its boundary

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
-public import TauCeti.Analysis.Contour.Residue.Basic
+import TauCeti.Analysis.Contour.Residue.Basic
 import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Origin
 

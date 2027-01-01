@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Host
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Host
 
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Size
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale
 
 /-!
 # The logarithmic jet coefficient on admissible data

@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
 public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
-public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
+import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
 import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
 import TauCeti.Analysis.InnerProductSpace.Polar.Smooth
 import TauCeti.Analysis.Normed.Operator.Banach
@@ -21,6 +21,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.LinearAlgebra.LinearMap.Segment
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Gram
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The polar decomposition of a symbol between Hermitian bundles

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum
 import TauCeti.Analysis.CStarAlgebra.InfiniteSum
 import TauCeti.Logic.Function.Extend
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 
 /-!
 # Maps between Hilbert direct sums of Hilbert C⋆-modules

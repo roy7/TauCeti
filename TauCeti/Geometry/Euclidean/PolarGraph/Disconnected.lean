@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.PolarGraph.Descent
+import TauCeti.Geometry.Euclidean.PolarGraph.Descent
+public import TauCeti.Geometry.Euclidean.PolarGraph.Basic
 
 /-!
 # Failures of adjacent-sheet tests on disconnected polar domains

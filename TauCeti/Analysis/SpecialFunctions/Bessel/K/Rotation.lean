@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.IntegerCompl
+import TauCeti.Analysis.Complex.IntegerCompl
 public import TauCeti.Analysis.SpecialFunctions.Bessel.K.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
 import TauCeti.Analysis.SpecialFunctions.Bessel.Rotation
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+public import Mathlib.Analysis.Complex.IntegerCompl
 
 /-!
 # `K_ν` across the cut: rotation of the argument and conjugation

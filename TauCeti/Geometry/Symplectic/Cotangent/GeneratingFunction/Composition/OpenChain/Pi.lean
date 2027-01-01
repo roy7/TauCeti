@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Manifold
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Manifold
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.OpenChain
-public import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Data.Fin.Fold
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
+public import TauCeti.Geometry.Manifold.Morse.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Elimination of the internal vertices of an open chain of generating functions on a manifold

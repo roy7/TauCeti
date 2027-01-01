@@ -8,12 +8,15 @@ module
 public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 public import Mathlib.RingTheory.AdicCompletion.LocalRing
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.AdicCompletion.Noetherian
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.RegularLocalRing.Flat
 
 import TauCeti.RingTheory.AdicCompletion.Localization.Basic
 import TauCeti.RingTheory.CohenMacaulay.Flat
+import TauCeti.RingTheory.KrullDimension.Fiber
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Dimension, regularity and depth of the completion of a local ring

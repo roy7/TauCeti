@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Hull
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Distributions.Gamma.PDF
+public import Mathlib.Probability.Distributions.Gamma
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of the gamma distribution

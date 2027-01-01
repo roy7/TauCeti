@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 public import TauCeti.NumberTheory.ModularForms.WeakForm.PrincipalPart
 import TauCeti.RingTheory.HahnSeries.Inverse
 import Mathlib.RingTheory.HahnSeries.Valuation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Laurent expansion and principal part of `Δ⁻¹`

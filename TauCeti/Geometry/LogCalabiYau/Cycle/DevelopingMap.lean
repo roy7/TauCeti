@@ -10,6 +10,12 @@ public import TauCeti.Geometry.LogCalabiYau.Cycle.Monodromy
 import Mathlib.Tactic.FinCases
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Developing a cycle of rational curves

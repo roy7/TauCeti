@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
 
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 import TauCeti.Topology.VectorBundle.Coordinates
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Linearization of a section at a zero

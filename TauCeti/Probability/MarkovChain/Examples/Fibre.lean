@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Combinatorics.VectorPartition.MarkovBasis
 public import TauCeti.Probability.Kernel.Metropolis.Hastings
-public import TauCeti.Probability.MarkovChain.Invariant
+import TauCeti.Probability.MarkovChain.Invariant
 import TauCeti.Probability.Kernel.Invariance
+public import TauCeti.Probability.Kernel.Reachability
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Metropolis–Hastings sampling on a fibre

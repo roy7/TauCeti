@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Weak
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
+import TauCeti.Analysis.Sobolev.Local.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unique continuation for linear Cauchy–Riemann equations with a variable complex structure

@@ -10,6 +10,10 @@ public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Effective
 public import TauCeti.Topology.Algebra.GroupAction.GermKernel
 public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The effective quotient of an action groupoid

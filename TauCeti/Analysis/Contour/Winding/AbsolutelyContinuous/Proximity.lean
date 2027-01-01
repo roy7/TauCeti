@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 public import Mathlib.Analysis.Convex.Segment
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Log
 import TauCeti.Analysis.Complex.SlitPlane
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.Order.Compact
 import Mathlib.Basic.Complex.BigOperators
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Proximity and straight-line homotopy invariance for absolutely continuous curves

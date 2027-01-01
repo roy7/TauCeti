@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Procyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Procyclic
 public import TauCeti.NumberTheory.Padics.IntegerQuotient
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Cyclic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.SplitLocalConditions
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Cyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.SplitLocalConditions
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 import TauCeti.RingTheory.Localization.FractionRing
 import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Cyclic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+public import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction for a twisted p-adic quotient

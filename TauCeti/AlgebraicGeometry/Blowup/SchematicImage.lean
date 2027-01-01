@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Blowup.Pullback
 public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # Schematic images under admissible blowups

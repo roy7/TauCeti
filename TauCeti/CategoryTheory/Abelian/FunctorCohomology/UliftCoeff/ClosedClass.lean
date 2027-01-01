@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.FiniteLerayHirsch
+import TauCeti.Algebra.Homology.Ext.FiniteLerayHirsch
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
-public import TauCeti.Algebra.Homology.Ext.Total
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+import TauCeti.Algebra.Homology.Ext.Total
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 
 /-!
 # Raising coefficients on `Ext` out of a closed class

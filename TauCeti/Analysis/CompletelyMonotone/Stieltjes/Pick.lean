@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Nevanlinna
+import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Nevanlinna
 import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Holomorphic
 import TauCeti.Analysis.Complex.Pick.Boundary
+public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompleteBernstein
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Pick characterization of complete Bernstein functions

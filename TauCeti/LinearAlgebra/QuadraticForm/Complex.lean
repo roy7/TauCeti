@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 public import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.FieldTheory.IsCi.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scalar representation and isotropy over algebraically closed fields

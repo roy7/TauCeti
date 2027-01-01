@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.SimpleCountingPath
-public import TauCeti.Probability.Process.Poisson.Augmentation
+import TauCeti.Probability.Process.Poisson.Augmentation
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Probability.Distributions.Poisson.SmallRate
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Process.MonotoneAE
 import TauCeti.Probability.Process.Poisson.Microscopic
 import TauCeti.Topology.Instances.NNReal.Dyadic.Grid
+public import TauCeti.Probability.Process.Poisson.Filtered
 
 /-!
 # Regularization of filtered Poisson processes

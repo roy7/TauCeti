@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Wronskian
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Partial-degree bounds for generalized Wronskians

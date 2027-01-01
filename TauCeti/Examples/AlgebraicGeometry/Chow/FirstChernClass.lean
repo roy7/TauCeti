@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.ClassGroup
-public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.Degree
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.Basic
+import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.ClassGroup
+import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Place
+public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.ChowGroup
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+import TauCeti.AlgebraicGeometry.Scheme.Regular
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Examples of the first Chern class on curves

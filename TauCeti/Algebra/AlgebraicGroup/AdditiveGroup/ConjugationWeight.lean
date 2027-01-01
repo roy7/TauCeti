@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.DividedPower
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Coalgebra.CoassocSimps
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The divided-power operators of a homomorphism from the additive group shift weights

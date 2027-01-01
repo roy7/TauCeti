@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Analysis.Real.Sqrt
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The standard bivariate normal density

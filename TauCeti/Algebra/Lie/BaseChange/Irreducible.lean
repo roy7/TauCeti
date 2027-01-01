@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 public import Mathlib.Algebra.Lie.BaseChange
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # Absolute irreducibility from a full enveloping-algebra image

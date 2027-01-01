@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Minkowski.SlopeData
-public import TauCeti.Analysis.Convex.Sequence.Vertex
+import TauCeti.Analysis.Convex.Sequence.Minkowski.SlopeData
+import TauCeti.Analysis.Convex.Sequence.Vertex
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Analysis.Convex.Sequence.Minkowski.Face
+public import TauCeti.Analysis.Convex.Sequence.Minkowski.Basic
 
 /-!
 # Newton polygons of products

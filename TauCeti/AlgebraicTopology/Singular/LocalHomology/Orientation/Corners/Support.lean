@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Corners.Basic
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Interior
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Interior
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 
 /-!
 # The support isomorphism of the orientation local system of a manifold with corners

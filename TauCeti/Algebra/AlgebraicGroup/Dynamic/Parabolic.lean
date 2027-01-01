@@ -10,6 +10,11 @@ public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
 import Mathlib.Algebra.Group.End
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Algebra.Tower
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The dynamic parabolic, unipotent and Levi subgroups of a cocharacter

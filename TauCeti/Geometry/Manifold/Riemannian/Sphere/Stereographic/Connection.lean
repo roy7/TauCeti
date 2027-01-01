@@ -6,8 +6,11 @@ Authors: Yangyang Li
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Christoffel
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Christoffel
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 
 /-!
 # Native round-sphere connection in stereographic coordinates

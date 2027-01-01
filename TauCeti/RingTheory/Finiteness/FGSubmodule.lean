@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Noetherian.Basic
-import Mathlib.Data.SetLike.Fintype
+public import Mathlib.Data.SetLike.Fintype
 import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.Order.Hom.Set
 

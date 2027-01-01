@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds.Closed
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Orbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Orbit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Center
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of the associativity family breaks off a periodic orbit at each end

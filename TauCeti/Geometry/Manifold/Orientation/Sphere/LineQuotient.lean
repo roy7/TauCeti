@@ -6,9 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Instances.Sphere.LineQuotient
-public import TauCeti.Geometry.Manifold.Orientation.Quotient
+import TauCeti.Geometry.Manifold.Orientation.Quotient
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.IntUnitsReal
+import TauCeti.Geometry.Manifold.Instances.Sphere.IntUnitsAction
+public import TauCeti.Geometry.Manifold.Orientation.Basic
 
 /-!
 # Orientation of the antipodal sphere-line quotient

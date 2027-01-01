@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Measurable
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Topology.Order.Cadlag
+public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 /-!
 # Time reversal of càdlàg paths

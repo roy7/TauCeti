@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.OffNodeChart
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rechart
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rechart
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Weierstrass
 import Mathlib.RingTheory.AdjoinRoot
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback

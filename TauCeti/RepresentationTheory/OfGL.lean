@@ -12,7 +12,7 @@ public import Mathlib.RepresentationTheory.Subrepresentation
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
-public import TauCeti.RepresentationTheory.Intertwining.Conj
+import TauCeti.RepresentationTheory.Intertwining.Conj
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLin

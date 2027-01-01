@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Density
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Density
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Null
@@ -19,6 +19,9 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Section.Family
 import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Section.Cover
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman density over free values and for effective actions

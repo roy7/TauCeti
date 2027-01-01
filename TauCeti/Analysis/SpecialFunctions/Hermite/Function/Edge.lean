@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Airy.Real
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Tail
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Tail
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.Analysis.SpecialFunctions.Stirling
@@ -15,6 +15,10 @@ import TauCeti.Analysis.SpecialFunctions.Exp.ImaginaryTaylor
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Fourier.Integral
 import TauCeti.Analysis.SpecialFunctions.Pow.ForwardDiff
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Dilation
+public import TauCeti.Analysis.Asymptotics.SuperexponentialDecay
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hermite functions at the turning point

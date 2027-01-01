@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
-public import TauCeti.LinearAlgebra.Eigenspace.Diagonal
+import TauCeti.LinearAlgebra.Eigenspace.Diagonal
 
 /-!
 # The root space decomposition of `gl n R`

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Distribution.TestFunction
 public import TauCeti.Analysis.Complex.ZeroMultiplicity
-public import TauCeti.Analysis.PDE.Vortex.Decay
+import TauCeti.Analysis.PDE.Vortex.Decay
 public import TauCeti.Analysis.PDE.Vortex.FieldSpace
-public import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.PDE.Vortex.Zeros
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.BigOperators.Finprod
@@ -21,6 +21,10 @@ import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The flux of a plane vortex

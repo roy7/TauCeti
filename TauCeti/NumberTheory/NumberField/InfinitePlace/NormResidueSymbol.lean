@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.InfinitePl
 import TauCeti.FieldTheory.Kummer.Character
 import TauCeti.FieldTheory.Kummer.Degree
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Norm-residue symbols at the infinite places of a field

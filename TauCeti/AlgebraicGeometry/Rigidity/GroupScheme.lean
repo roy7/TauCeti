@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
-public import TauCeti.AlgebraicGeometry.Rigidity.Relative
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+import TauCeti.AlgebraicGeometry.Rigidity.Relative
+import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.AlgebraicGeometry.GroupScheme.Separated
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.CategoryTheory.Monoidal.CommGrp_
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pointed morphisms, uniqueness of group laws, and commutativity of proper flat group schemes

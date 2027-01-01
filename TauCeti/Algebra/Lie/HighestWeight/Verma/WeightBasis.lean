@@ -18,6 +18,8 @@ import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Quotient.Subquotient
 import TauCeti.LinearAlgebra.Span.Triangular
+import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weight bases of modules with Verma flags

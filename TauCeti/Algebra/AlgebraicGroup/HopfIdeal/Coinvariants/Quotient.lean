@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
-public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+import TauCeti.Algebra.HopfAlgebra.Subalgebra
 
 /-!
 # The quotient of an affine group by a normal subgroup

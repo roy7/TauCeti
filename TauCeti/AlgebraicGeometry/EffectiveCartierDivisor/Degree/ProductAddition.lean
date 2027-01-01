@@ -11,6 +11,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Finite.SurjectiveDescent
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.FiniteFlatDescent
 import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Addition of relative effective Cartier divisors

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Trace.Matrix.Basic
 public import TauCeti.Examples.Analysis.CStarAlgebra.Matrix.Order
-public import TauCeti.Examples.Analysis.CStarAlgebra.TracePairing.Basic
+import TauCeti.Examples.Analysis.CStarAlgebra.TracePairing.Basic
+import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the matrix amplification of a trace

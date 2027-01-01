@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.TopNilpotentPoint.Hom
-import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.FormalGroup.TopNilpotentPoint.Hom
+public import TauCeti.RingTheory.AdicCompletion.Topology
 import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.RingTheory.FormalGroup.TopNilpotentPoint.Basic
+public import TauCeti.RingTheory.FormalGroup.Hom.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Points of a formal group law in adically complete algebras

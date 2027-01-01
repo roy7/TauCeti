@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Free.Enveloping
-public import TauCeti.Algebra.Lie.Subalgebra.LieSpan
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Dynkin
+import TauCeti.Algebra.Lie.Free.Enveloping
+import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+import TauCeti.Algebra.Lie.UniversalEnveloping.Dynkin
 import Mathlib.Algebra.Lie.Graded
+public import TauCeti.Algebra.Lie.Free.Grading
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Grading
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dynkin–Specht–Wever bracketing for free Lie algebras

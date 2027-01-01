@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Prescrib
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.ExtendedOperator
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.FloerPairsOfPants
 
 /-!

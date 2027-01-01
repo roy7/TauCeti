@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Marking
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Isotopy.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # From the marked-surface quotient to the almost complex isotopy quotient

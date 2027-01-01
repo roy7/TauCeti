@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Generation.FiniteQuotient
-public import TauCeti.NumberTheory.LocalField.GeneratorRank
-public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.NumberTheory.LocalField.Generation.FiniteQuotient
+import TauCeti.NumberTheory.LocalField.GeneratorRank
+import TauCeti.Topology.Algebra.Group.Generation.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Generation
+public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
 
 /-!
 # Topological finite generation and the generator rank of a local absolute Galois group

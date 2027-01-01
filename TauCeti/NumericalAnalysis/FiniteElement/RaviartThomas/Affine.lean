@@ -8,7 +8,9 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Interpolation
 import TauCeti.Analysis.MvPolynomial.RaviartThomas.Affine
 import TauCeti.Geometry.Euclidean.Volume.Affine
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Affine transport of the Raviart–Thomas interpolant

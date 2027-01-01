@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Algebra.Defs
 public import TauCeti.Algebra.Homology.DG.Module.Defs
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Curved differential graded left modules

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.StarConvex
-public import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.StarConvex
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Sobolev.Wkp.Polynomial
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Point evaluation on `W^{k,p}(Ω)` above the critical exponent

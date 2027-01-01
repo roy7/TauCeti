@@ -9,6 +9,8 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
 public import TauCeti.Topology.VectorBundle.Coordinates
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The bundle of `1`-jets is the first-jet bundle

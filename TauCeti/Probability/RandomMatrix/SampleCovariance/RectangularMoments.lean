@@ -11,6 +11,7 @@ public import Mathlib.Probability.Independence.Integration
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Moment
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Word
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Integrability
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The rectangular trace-word method for sample covariance moments

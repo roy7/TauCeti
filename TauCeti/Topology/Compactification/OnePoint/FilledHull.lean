@@ -11,6 +11,8 @@ public import Mathlib.Topology.MetricSpace.Defs
 public import Mathlib.Topology.MetricSpace.ProperSpace
 public import TauCeti.Topology.FilledHull
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bounded complementary components in the one-point compactification

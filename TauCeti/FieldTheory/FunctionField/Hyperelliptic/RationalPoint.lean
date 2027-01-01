@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
 -- Proof-only: every place of `k(x)` has a place of `F` above it.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 -- Proof-only: the action of `Aut(F / k(x))` on places.
@@ -13,6 +13,12 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
 import TauCeti.FieldTheory.FunctionField.Place.Extension.RatFunc
 -- Proof-only: the involution `y ↦ -y` of `F / k(x)`.
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
+public import TauCeti.FieldTheory.FunctionField.Radical.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rational place of an affine point of `y² = f(x)`

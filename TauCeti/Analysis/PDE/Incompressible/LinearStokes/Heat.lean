@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.WeakFDeriv
+import TauCeti.Analysis.PDE.HeatKernel.WeakFDeriv
 public import TauCeti.Analysis.PDE.Incompressible.LinearStokes
-public import TauCeti.Analysis.PDE.Incompressible.StokesSemigroup
+import TauCeti.Analysis.PDE.Incompressible.StokesSemigroup
 import TauCeti.Analysis.Semigroups.Orbit.Algebra
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat flow of weak solutions of the linear Stokes system

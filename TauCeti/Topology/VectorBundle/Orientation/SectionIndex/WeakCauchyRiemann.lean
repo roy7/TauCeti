@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.DifferentialInequality
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.DifferentialInequality
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The zero count for sections solving a weak Cauchy–Riemann inequality

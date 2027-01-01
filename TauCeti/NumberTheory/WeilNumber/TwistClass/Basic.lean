@@ -7,9 +7,11 @@ module
 
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import Mathlib.GroupTheory.Torsion
-public import TauCeti.NumberTheory.WeilNumber.Embedding
+import TauCeti.NumberTheory.WeilNumber.Embedding
 
 import TauCeti.FieldTheory.IsAlgClosed.Units
+public import TauCeti.NumberTheory.WeilNumber.IotaWeight
+public import TauCeti.NumberTheory.WeilNumber.Basic
 
 /-!
 # Twist classes: nonzero numbers modulo Weil numbers of integer weight

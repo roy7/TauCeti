@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.Circle.Schoenflies
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+import TauCeti.AlgebraicTopology.Sphere.Zero
 
 /-!
 # The complementary domains of a bicollared sphere

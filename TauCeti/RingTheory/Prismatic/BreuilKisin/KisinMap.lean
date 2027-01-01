@@ -7,8 +7,10 @@ module
 
 public import TauCeti.RingTheory.Prismatic.BreuilKisin.Basic
 public import TauCeti.RingTheory.WittVector.Action
-public import TauCeti.RingTheory.WittVector.KisinMap.Eisenstein
+import TauCeti.RingTheory.WittVector.KisinMap.Eisenstein
 import TauCeti.RingTheory.WittVector.KisinMap.Action
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Kisin map on `𝔖[1/E]`

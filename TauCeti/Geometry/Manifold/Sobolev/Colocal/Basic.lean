@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Geometry.Manifold.Measure.AEMeasurableMap
-public import TauCeti.Geometry.Manifold.Sobolev.FirstOrder
+import TauCeti.Geometry.Manifold.Sobolev.FirstOrder
 public import TauCeti.Geometry.Manifold.Sobolev.Map
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.ChainRule

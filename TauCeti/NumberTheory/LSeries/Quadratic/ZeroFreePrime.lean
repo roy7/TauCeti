@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Quadratic.LegendreTwistSelection
+import TauCeti.NumberTheory.LSeries.Quadratic.LegendreTwistSelection
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import TauCeti.NumberTheory.LSeries.Quadratic.Density
 import TauCeti.NumberTheory.LSeries.Quadratic.ThetaTail.JacobiAverage
+public import TauCeti.NumberTheory.LSeries.Quadratic.TwistSelection
+public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.LegendreTwist
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # Zero-free quadratic twists in a residue class

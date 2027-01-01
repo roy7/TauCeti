@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable
 import Mathlib.Analysis.Convex.Segment
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convex billiard tables: the stadium and the clockwise circle

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.SelfInjective
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Defect
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.SelfInjective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Defect
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Preprojective
 
 /-!
 # The Koszul defect of the preprojective algebra of `D₄`

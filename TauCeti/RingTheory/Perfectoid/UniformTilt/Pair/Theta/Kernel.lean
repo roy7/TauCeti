@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.KerRingEquiv
-public import TauCeti.RingTheory.Perfectoid.Pair
+import TauCeti.RingTheory.Ideal.KerRingEquiv
+import TauCeti.RingTheory.Perfectoid.Pair
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Theta.Basic
 import Mathlib.Algebra.CharP.Subring
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Huber.Pair.Complete
+public import TauCeti.RingTheory.Perfectoid.Basic
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-!
 # The kernel of Fontaine's map of a perfectoid Huber pair and its base change

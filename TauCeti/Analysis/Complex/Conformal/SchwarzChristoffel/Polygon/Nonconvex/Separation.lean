@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.LongTurn
-public import TauCeti.Analysis.Complex.PlaneSeparation.Segment
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.LongTurn
+import TauCeti.Analysis.Complex.PlaneSeparation.Segment
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
 
 /-!
 # A nonconvex separation test for Schwarz--Christoffel sides

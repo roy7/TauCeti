@@ -9,6 +9,9 @@ public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import TauCeti.LowDimTopology.Plumbing.Cohomology.Basic
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Algebra.Polynomial.DivX
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Némethi's lattice cohomology of a single vertex

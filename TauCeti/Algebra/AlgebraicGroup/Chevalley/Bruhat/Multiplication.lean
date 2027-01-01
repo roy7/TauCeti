@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Root
-public import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Root
+import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Parabolic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Rank-one double-coset multiplication for a Chevalley datum

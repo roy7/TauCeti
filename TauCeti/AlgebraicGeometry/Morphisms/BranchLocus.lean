@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
 import TauCeti.Topology.Sober
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lifting minimal branch points to minimal ramification points

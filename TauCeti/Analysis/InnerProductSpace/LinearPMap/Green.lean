@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
-public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Inverse
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # The Green operator of a self-adjoint operator with compact resolvent

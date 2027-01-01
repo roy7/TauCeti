@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Degree
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Rank
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Length
+import TauCeti.AlgebraicGeometry.VectorBundle.FreeSubsheaf
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree of the dual of a vector bundle on a curve

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Pointed.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Injectivity
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Injectivity
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Line
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Line
 import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Algebra.Group.MapMulMulEqOne
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.XCoordinate
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Uniformization
 
 /-!
 # The Tate uniformisation is a group homomorphism

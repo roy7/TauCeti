@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.StandardPosition
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.StationaryPosition
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.StandardPosition
+import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.StationaryPosition
 public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Steep
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Basic
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Length
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A point of bounded Bessel length at a stationary position

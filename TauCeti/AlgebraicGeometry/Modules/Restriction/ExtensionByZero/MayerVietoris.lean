@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.Basic
-public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+public import Mathlib.Algebra.Homology.CommSq
 
 /-!
 # The short exact sequence of extension by zero over two opens

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Adjoint
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.InnerProductSpace.Dual
-public import TauCeti.Analysis.InnerProductSpace.Variational.Fredholm
+import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.InnerProductSpace.Dual
+import TauCeti.Analysis.InnerProductSpace.Variational.Fredholm
 import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # The compatibility condition for Gårding forms

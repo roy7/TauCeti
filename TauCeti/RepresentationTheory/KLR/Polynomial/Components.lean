@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Braid
 public import Mathlib.LinearAlgebra.Pi
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Matrix components of coloured polynomial crossings

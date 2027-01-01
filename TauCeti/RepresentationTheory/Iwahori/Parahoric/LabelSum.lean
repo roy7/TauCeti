@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.CharacterSum
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.CharacterSum
 public import TauCeti.RepresentationTheory.Iwahori.Parahoric.ParahoricType
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Idempotent
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Twist
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Twist
 public import TauCeti.NumberTheory.MulChar.ThetaChar.MulEquiv
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwist.Basic
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Irreducible
 import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.GroupTheory.Coset.Fiber
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The label sum of a vector of parahoric type

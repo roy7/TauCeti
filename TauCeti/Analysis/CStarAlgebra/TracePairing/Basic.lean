@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.TracialFunctional
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.TracePairing
+import TauCeti.RingTheory.GrothendieckRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The pairing of positive tracial functionals with `K₀`

@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Homology
 public import TauCeti.LowDimTopology.Heegaard.Grading
 public import TauCeti.LowDimTopology.Heegaard.Stabilization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stabilization of the flavored complexes and of the Maslov gradings

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 public import TauCeti.FieldTheory.FunctionField.Place.Residue
 public import TauCeti.FieldTheory.RatFunc.Basic
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
 import TauCeti.FieldTheory.RatFunc.LeadingCoeff
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Local factors at the places of the rational function field

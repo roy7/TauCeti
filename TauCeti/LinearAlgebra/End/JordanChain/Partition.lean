@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
 public import TauCeti.LinearAlgebra.End.JordanChain.Basic
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate

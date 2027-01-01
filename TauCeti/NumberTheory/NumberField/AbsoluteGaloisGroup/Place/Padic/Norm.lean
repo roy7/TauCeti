@@ -8,6 +8,11 @@ module
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ConjugateSubgroups
 import TauCeti.RingTheory.Norm.Equiv
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Norms and the local Artin map at a place

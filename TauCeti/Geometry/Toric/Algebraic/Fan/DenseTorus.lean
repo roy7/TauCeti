@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.DenseTorus
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Scheme
+public import TauCeti.Geometry.Convex.Cone.Face.Basic
 
 /-!
 # The dense torus of a toric fan

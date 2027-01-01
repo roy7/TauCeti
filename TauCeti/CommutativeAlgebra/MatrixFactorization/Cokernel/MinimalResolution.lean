@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Free
-public import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Syzygy
-public import TauCeti.Algebra.Homology.Periodic.Minimal
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Syzygy
+import TauCeti.Algebra.Homology.Periodic.Minimal
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.PeriodicResolution
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Reduced
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.MaximalCohenMacaulay
+import TauCeti.Algebra.Homology.GorensteinProjective.Projective
+import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Uniqueness
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 
 /-!
 # Eventual periodicity of minimal resolutions over a hypersurface

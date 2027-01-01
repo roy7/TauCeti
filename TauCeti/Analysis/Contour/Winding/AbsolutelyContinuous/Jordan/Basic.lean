@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
-public import TauCeti.Analysis.Normed.Module.FilledHull
-public import TauCeti.Topology.MetricSpace.Arclength.SimpleClosed
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Topology.MetricSpace.Arclength.SimpleClosed
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Reparam
@@ -20,6 +20,19 @@ import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Circle
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.JordanCurve
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.NonzeroDeriv
 import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+public import TauCeti.Topology.FilledHull
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.LocallyConstant
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Jordan index theorem and orientation sign for absolutely continuous and rectifiable curves

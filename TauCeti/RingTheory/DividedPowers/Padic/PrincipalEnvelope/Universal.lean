@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
+import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
 
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Nat.Factorial.Basic
 import TauCeti.RingTheory.DividedPowers.Basic
 import TauCeti.RingTheory.Regular.PadicInt
+public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.CompletedDividedPowers
+public import TauCeti.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The universal property of the principal Fontaine divided power envelope

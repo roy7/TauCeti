@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Basic
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The quasisymmetric functions of a fixed degree

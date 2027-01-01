@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.RingTheory.Coalgebra.CoassocSimps
-public import TauCeti.Algebra.Coalgebra.Comodule.Hom
+import TauCeti.Algebra.Coalgebra.Comodule.Hom
 public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Matrix coefficients of comodules

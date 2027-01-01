@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Iterated weak gradient chains of `W^{k,p}`

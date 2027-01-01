@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.Clarkson
 import TauCeti.Analysis.InnerProductSpace.Positive.Superadditive
 import TauCeti.Analysis.InnerProductSpace.SingularValues.SchurHorn
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Clarkson's inequality for singular values

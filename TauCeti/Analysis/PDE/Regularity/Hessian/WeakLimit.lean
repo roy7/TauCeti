@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Module.WeakDual
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
-public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Topology.Algebra.Module.Trace
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.Lp.Trace
 import TauCeti.MeasureTheory.Function.Lp.WeakConvergence
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak limits of strong solutions of non-divergence-form equations

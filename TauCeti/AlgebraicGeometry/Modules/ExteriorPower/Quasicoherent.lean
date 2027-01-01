@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Affine
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Affine
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Basic
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Restriction
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Restriction
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Endofunctor
 

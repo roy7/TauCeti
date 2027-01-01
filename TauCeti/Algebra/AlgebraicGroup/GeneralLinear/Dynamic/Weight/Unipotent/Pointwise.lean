@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Unipotent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotence of represented weight-cocharacter subgroups

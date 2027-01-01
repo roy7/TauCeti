@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.CrossingWord.Basic
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Symbols
+import TauCeti.RepresentationTheory.KLR.Polynomial.Symbols
+public import TauCeti.RepresentationTheory.KLR.Polynomial.Filtration
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Filtered polynomial crossing words and their symbols

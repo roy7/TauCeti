@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Prod
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Lie
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
 import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
+public import TauCeti.Algebra.Lie.OnRange
 
 /-!
 # Coefficient maps on ranges, products and smooth functions

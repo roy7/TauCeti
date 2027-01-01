@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane
 import Mathlib.Algebra.Algebra.Hom.Rat
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma0.Moduli
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Complex points of the rational modular plane normalization

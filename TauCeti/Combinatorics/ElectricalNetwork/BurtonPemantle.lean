@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
 public import TauCeti.Probability.Determinantal.BasisMeasure
 import TauCeti.Data.Set.PowersetCard
 import TauCeti.LinearAlgebra.Matrix.Minor
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.MatrixTree
+import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # The transfer-current theorem

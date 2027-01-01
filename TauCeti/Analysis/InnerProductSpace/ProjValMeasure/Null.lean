@@ -5,10 +5,12 @@ Authors: Jon Crall, GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Additivity
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Additivity
 public import Mathlib.MeasureTheory.OuterMeasure.AE
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 
 /-!
 # Null sets of a projection-valued measure

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.StarAlgebra.GNS.Normed
+import TauCeti.Analysis.StarAlgebra.GNS.Normed
+import TauCeti.Analysis.StarAlgebra.GNS.AutomaticContinuity
+public import TauCeti.Analysis.StarAlgebra.GNS.Bounded
 
 /-!
 # The GNS representation of a positive functional on a Banach star algebra

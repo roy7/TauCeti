@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Reversal.Basic
 public import TauCeti.Algebra.Group.AutomorphyFactor.Functor
-public import TauCeti.Algebra.Group.AutomorphyFactor.WordTransport
+import TauCeti.Algebra.Group.AutomorphyFactor.WordTransport
 public import TauCeti.Topology.OpenPartialHomeomorph.Path.Transport
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.GroupTheory.FreeGroup.WordTransport
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.FreeGroup.Basic
 
 /-!
 # Commuting time directions and q-zero curvature

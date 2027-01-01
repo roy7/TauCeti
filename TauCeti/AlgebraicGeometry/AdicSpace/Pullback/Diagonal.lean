@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.ClosedImmersion
-public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.ClosedImmersion
+import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.LocallyClosed
 public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Chart
 public import TauCeti.RingTheory.Huber.TensorProduct.Multiplication
+public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Affinoid
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
 
 /-!
 # The diagonal of an adic space over affinoid charts

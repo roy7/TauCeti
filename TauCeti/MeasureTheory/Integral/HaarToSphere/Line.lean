@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Polar coordinates along the lines through the origin

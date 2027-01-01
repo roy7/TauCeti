@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Ihara.PrimeCycle
 public import TauCeti.Combinatorics.SimpleGraph.Ihara.Zeta
-public import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.RingTheory.PowerSeries.EulerTransform
 import TauCeti.RingTheory.PowerSeries.PiTopology
 import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # The Euler product of the Ihara zeta function

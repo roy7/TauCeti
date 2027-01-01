@@ -7,9 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import TauCeti.LinearAlgebra.Matrix.SylvesterMap.Basic
-public import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.OfReal
 import Mathlib.Tactic.Abel
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # The Lyapunov operator on matrices

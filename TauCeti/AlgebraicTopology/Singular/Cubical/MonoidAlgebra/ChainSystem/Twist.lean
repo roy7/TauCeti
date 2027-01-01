@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Map
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ContinuationChainSystem
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist.Pairing
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.TwistingChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist.Pairing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.TwistingChainSystem
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist
 
 /-!
 # Twisting chain systems weighted by a multiplicative character of the spaces

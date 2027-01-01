@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Intertwining.DirectSum
+import TauCeti.RepresentationTheory.Intertwining.DirectSum
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of a map out of a direct sum

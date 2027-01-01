@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 

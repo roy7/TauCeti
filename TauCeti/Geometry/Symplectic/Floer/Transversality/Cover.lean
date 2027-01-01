@@ -14,6 +14,7 @@ import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Cover
 import TauCeti.Geometry.Symplectic.Floer.Transversality.Surjective
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.Topology.UniformSpace.Equicontinuity.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # One finite family of Hamiltonian variations for a compact set of Floer cylinders

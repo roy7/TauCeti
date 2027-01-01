@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Repartition
-public import TauCeti.Combinatorics.Hypergraph.Triadic.PairRecoloring
+import TauCeti.Combinatorics.Hypergraph.Polyad.Repartition
+import TauCeti.Combinatorics.Hypergraph.Triadic.PairRecoloring
+public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Top regularity after rebalancing vertex cells

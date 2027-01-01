@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Associahedron
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Tensor
 import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Pentagon
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The tensor functor and natural associator of the model of pre-F-symbols

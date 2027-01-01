@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
-public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Reverse
+import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Reverse
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reversal fixes seminormal path idempotents

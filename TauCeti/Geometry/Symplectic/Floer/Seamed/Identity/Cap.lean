@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Action
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Identity
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Smooth caps are reference cylinders of the identity

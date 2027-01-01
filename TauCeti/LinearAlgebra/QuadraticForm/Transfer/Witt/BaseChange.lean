@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Witt.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class.BaseChange
+public import TauCeti.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Base change of Scharlau transfer on Witt rings

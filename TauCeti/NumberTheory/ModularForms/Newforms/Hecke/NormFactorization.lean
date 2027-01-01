@@ -14,6 +14,9 @@ import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.BigOperators
 import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
 import TauCeti.RingTheory.Norm.Charpoly.Embeddings
+public import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Norm factorization of Hecke characteristic polynomials

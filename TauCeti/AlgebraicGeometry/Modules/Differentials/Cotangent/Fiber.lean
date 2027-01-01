@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Sequence
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.CokernelPullback
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
 import TauCeti.CategoryTheory.Comma.Over.OverClass
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # Relative differentials restricted to fibers

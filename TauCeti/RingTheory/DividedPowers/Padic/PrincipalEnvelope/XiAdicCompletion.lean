@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.CompletedAugmentation
-public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
+import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
 public import Mathlib.RingTheory.Regular.RegularSequence
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.BoundedQuotient
 import TauCeti.RingTheory.AdicCompletion.Quotient
 import TauCeti.RingTheory.Regular.Pair
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # From the completed principal envelope to the `ξ`-adic completion of `A[1/p]`

@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Sphere.Stiefel.DoubleLoop
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 public import TauCeti.Geometry.Manifold.Instances.Stiefel.Fiber
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Geometry.Sphere.LinearIsometry
 public import TauCeti.Topology.MappingSpace.Evaluation
 public import TauCeti.Topology.MappingSpace.Sphere.Basic
 public import TauCeti.Topology.Sphere.Suspension

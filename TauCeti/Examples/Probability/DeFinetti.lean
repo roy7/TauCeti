@@ -6,6 +6,57 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Probability.DeFinetti
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Probability.Exchangeability
+import TauCeti.Probability.Exchangeability.ConditionallyIID.DirectingMap
+import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Ergodic
+import TauCeti.Probability.Exchangeability.PathSpace.Law.ZeroOne
+import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
+import TauCeti.Probability.DeFinetti.ViaL2.ConditionallyIID
+import TauCeti.Probability.DeFinetti.ViaKoopman.CylinderMass
+import TauCeti.Probability.DeFinetti.ViaKoopman.BlockFactorization
+import TauCeti.Probability.DeFinetti.ViaKoopman.Decoupling
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Unique
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Moments
+import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
+import TauCeti.Probability.Exchangeability.ConditionallyIID.StrongLaw
+import TauCeti.Probability.Exchangeability.MixedIID.Const
+import TauCeti.Probability.Process.IIDMixture.Coding
+import TauCeti.Probability.DeFinetti.Barycenter
+import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.DeFinetti.JointRectangle
+import TauCeti.Probability.DeFinetti.ConditionalCommonEnding
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.DeFinetti.BlockFactorization
+import TauCeti.Probability.DeFinetti.DirectingMeasure.Coord
+import TauCeti.Probability.Process.Tail.ConditionalLaw.Integral
+import TauCeti.MeasureTheory.Integral.ENNRealProd
+import TauCeti.Probability.Exchangeability.MixedIID.Congr
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+import TauCeti.MeasureTheory.Group.CountableAction
+import TauCeti.Probability.Exchangeability.Congr
+import TauCeti.Probability.Exchangeability.FullyExchangeable
+import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.MixedIID.Implications
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Distributions.Multinomial.Measurability
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+import TauCeti.MeasureTheory.Measure.ProductKernel
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Kernel.ProbabilityMeasure
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Algebra.Order.BigOperators.Indicator
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.Probability.Cdf
+import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import TauCeti.Data.List.Zip
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Worked examples: the de Finetti public API

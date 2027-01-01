@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Range
-public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Highest
-public import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Highest
+import TauCeti.Algebra.Ring.Int.Units
 public import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Basic
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.RelativeWeight
-public import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.RelativeWeight
+import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 public import Mathlib.Basic.Complex.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of joint harmonics

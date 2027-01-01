@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Homotopy.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
+import TauCeti.Analysis.Pseudodifferential.Homotopy.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
 public import TauCeti.RepresentationTheory.Compact.Haar
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 import TauCeti.Topology.MetricSpace.ContinuousRadius
 import TauCeti.Topology.Semicontinuity.CompactInfimum
+public import TauCeti.Analysis.Pseudodifferential.Elliptic
+public import Mathlib.RepresentationTheory.Continuous.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Smooth equivariant homotopies of elliptic homogeneous symbols

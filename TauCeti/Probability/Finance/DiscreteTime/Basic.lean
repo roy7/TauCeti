@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L1Space.Finite
+import TauCeti.MeasureTheory.Function.L1Space.Finite
 public import TauCeti.Probability.Finance.Arbitrage
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Discrete-time markets with finitely many assets

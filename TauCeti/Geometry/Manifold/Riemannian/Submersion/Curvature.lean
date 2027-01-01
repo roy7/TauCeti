@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Riemann
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.Geometry.Manifold.Riemannian.Submersion.Connection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.Basic
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
 
 /-!
 # O'Neill's horizontal curvature equations for a Riemannian submersion

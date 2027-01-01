@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.Basic
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.BDeRham
 import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.HodgeFrame
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Hodge–Tate frames and jump multisets of potentially `B_max`-admissible representations

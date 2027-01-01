@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
 import TauCeti.LinearAlgebra.Trace.Exchange
 import TauCeti.LinearAlgebra.Trace.Idempotent
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.TensorPower
 import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # The character of a Weyl module as a sum of power sums

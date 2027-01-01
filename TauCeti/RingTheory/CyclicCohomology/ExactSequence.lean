@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CyclicCohomology.Periodicity.Comparison
+import TauCeti.RingTheory.CyclicCohomology.Periodicity.Comparison
 import TauCeti.Algebra.Algebra.NatCast
+public import TauCeti.RingTheory.CyclicCohomology.Periodicity.Basic
+public import TauCeti.RingTheory.CyclicCohomology.Periodicity.Cochain
 
 /-!
 # Connes' operator `B` and the exactness of the SBI sequence

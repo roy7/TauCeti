@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Matrix.Basic
 public import TauCeti.Algebra.OreExtension.Basic
-public import TauCeti.RingTheory.Derivation.TwistedLeibniz
+import TauCeti.RingTheory.Derivation.TwistedLeibniz
 
 import Mathlib.Data.Matrix.Mul
+import Mathlib.Data.ZMod.Defs
 
 /-!
 # Skew derivations from triangular matrix representations

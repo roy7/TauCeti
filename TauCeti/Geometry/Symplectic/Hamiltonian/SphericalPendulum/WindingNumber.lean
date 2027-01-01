@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.LinearMonodromy
-public import TauCeti.Topology.Homotopy.Punctured.StarConvex
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.LinearMonodromy
+import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Fibration
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Monodromy
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.RotationAngle
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Motion
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Monodromy
+public import TauCeti.Topology.Circle.Degree
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The monodromy of the spherical pendulum along every loop of regular values

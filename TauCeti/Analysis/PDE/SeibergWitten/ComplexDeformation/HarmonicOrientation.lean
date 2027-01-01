@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.HomologyOrientation
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.HomologyOrientation
+public import TauCeti.Topology.VectorBundle.Complexification
+public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Decomposition
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Eigenbundle
+public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Orientation
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The canonical orientation of `δ₀` read through harmonic forms

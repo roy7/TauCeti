@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
 public import TauCeti.FieldTheory.FunctionField.Place.Residue
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed points of a Weierstrass curve with coordinates in an extension field

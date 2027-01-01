@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Real.NormOne
+import TauCeti.NumberTheory.ClassFieldTheory.Real.NormOne
 public import TauCeti.RepresentationTheory.Langlands.RealNormOneTorus.Basic
-public import TauCeti.Algebra.Module.CharacterModule.Cyclic
+import TauCeti.Algebra.Module.CharacterModule.Cyclic
 import TauCeti.Algebra.CharZero.OrderOfNegOne
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import TauCeti.FieldTheory.GaloisCohomology.Norm.One
+public import TauCeti.FieldTheory.Galois.Complex
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Duality for the real norm-one torus

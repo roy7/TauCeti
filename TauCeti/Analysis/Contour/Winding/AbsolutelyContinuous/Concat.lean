@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.Number.Concat
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Concatenation of winding numbers for absolutely continuous curves

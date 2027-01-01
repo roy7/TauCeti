@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Subfunctor.OfSection
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.ConstantPoint
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
 public import TauCeti.Algebra.Category.CommAlgCat.CutsOutLocus
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
-public import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.CategoryTheory.Subfunctor.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # The complement of a set of rational points

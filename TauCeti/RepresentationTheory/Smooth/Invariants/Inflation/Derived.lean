@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
-public import TauCeti.RepresentationTheory.Smooth.Invariants.Inflation
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.RepresentationTheory.Smooth.Invariants.Inflation
 public import TauCeti.RepresentationTheory.Smooth.Res.Exact
 import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 /-!
 # Full faithfulness of derived inflation

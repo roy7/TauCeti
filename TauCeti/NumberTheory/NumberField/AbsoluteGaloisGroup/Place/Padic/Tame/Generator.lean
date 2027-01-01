@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embeddin
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Exponent
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Existence of tame generators at the places of the algebraic closure of a number field

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
-public import TauCeti.Topology.VectorBundle.SpinStructure.TwoForm
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
+import TauCeti.Topology.VectorBundle.SpinStructure.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Clifford map of a `Spinᶜ` structure as a smooth bundle map

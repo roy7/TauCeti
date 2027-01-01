@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Prescrib
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Cylindrical
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Identity
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
 
 /-!
 # The actions at the ends bound the energy of a Floer pair of pants

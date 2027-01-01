@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LinearMultistep.FirstBarrier
+import TauCeti.Analysis.ODE.LinearMultistep.FirstBarrier
 public import TauCeti.Examples.Analysis.ODE.LinearMultistep.AStability.Barrier
 public import TauCeti.Examples.Analysis.ODE.LinearMultistep.GStability
 import Mathlib.Tactic.NormNum.BigOperators

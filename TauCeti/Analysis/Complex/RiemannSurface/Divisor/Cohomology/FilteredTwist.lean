@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
-public import TauCeti.Topology.Sheaves.Cech.DisjointUnion
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
+import TauCeti.Topology.Sheaves.Cech.DisjointUnion
 import TauCeti.Algebra.Homology.ShortComplex.Basic
 import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+public import TauCeti.Topology.Sheaves.Cech.Colimit
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sheaf
+import TauCeti.Topology.Sheaves.Cohomology.Instances
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # High twists of filtered sheaves on compact Riemann surfaces

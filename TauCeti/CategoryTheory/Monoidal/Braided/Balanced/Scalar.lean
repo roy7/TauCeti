@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Linear
-public import TauCeti.CategoryTheory.Linear.Automorphism
+import TauCeti.CategoryTheory.Linear.Automorphism
 public import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The scalar of the twist

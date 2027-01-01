@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.PassingFilter
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Index
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Lift
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.VectorSpace.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.ModuliSpace
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Rigid.Index
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Finite
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import Mathlib.Topology.Compactness.CountablyCompact
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 
 /-!
 # The compactified moduli space of Floer pairs of pants

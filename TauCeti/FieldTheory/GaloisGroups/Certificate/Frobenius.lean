@@ -11,6 +11,12 @@ import Mathlib.FieldTheory.KummerPolynomial
 import Mathlib.Tactic.NormNum.IsSquare
 import TauCeti.FieldTheory.GaloisGroups.Certificate.Routes
 import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Pure
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Pure quintics and the Frobenius certificate for `X⁵ - 2`

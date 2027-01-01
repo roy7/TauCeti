@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.HalfPlane.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.HalfPlane.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
 import TauCeti.Analysis.Sobolev.Local.Multiplication.HalfDisc.Higher
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bilinear
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.HomMultiplication
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Rellich
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact multiplication at higher Sobolev orders on bordered surfaces

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CovariancePseudoInverse
+import TauCeti.Analysis.Matrix.CovariancePseudoInverse
 public import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.MeasureTheory.Function.L2Space
 

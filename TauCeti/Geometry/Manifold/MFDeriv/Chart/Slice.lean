@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Geometry.Manifold.ImmersionDiff
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Chart slices

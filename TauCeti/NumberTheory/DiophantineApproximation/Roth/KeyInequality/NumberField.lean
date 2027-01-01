@@ -13,6 +13,9 @@ import TauCeti.NumberTheory.DiophantineApproximation.Roth.ValueBounds
 import TauCeti.NumberTheory.Height.Basic
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.RingTheory.MvPolynomial.Abv.Taylor
+import TauCeti.RingTheory.MvPolynomial.Abv.Coeff
+import TauCeti.RingTheory.MvPolynomial.Abv.Eval
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The key inequality of Roth's theorem over a number field

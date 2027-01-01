@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Cuspidal
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.LevelCut
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.LevelCut
 import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!

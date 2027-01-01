@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.GrowthScale
 import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.CoefficientBound
@@ -13,6 +13,9 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Local
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Repulsion
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Principal
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.Dirichlet
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.Analysis.Meromorphic.Order
 
 /-!
 # Deuring–Heilbronn repulsion for Dirichlet L-functions

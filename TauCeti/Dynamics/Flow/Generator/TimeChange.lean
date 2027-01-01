@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Integral
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Time changes of flows on manifolds

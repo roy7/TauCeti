@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Comma.Over
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Lift.Presheaf
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 
 import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 

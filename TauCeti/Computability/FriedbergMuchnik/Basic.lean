@@ -8,10 +8,12 @@ module
 public import TauCeti.Computability.FriedbergMuchnik.Construction
 public import TauCeti.Computability.Jump.Basic
 public import TauCeti.Computability.Priority.Injury.Monitored
-public import TauCeti.Computability.Priority.Preservation
+import TauCeti.Computability.Priority.Preservation
 import TauCeti.Computability.Priority.Injury.Causes
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Order.Filter.AtTopBot.Basic
+import TauCeti.Computability.SingleOracle.Limit
+public import Mathlib.Order.Filter.AtTopBot.Defs
 
 /-!
 # Verification of the original Friedberg–Muchnik theorem

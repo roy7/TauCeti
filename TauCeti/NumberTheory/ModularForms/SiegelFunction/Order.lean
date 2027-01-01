@@ -8,6 +8,11 @@ module
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.ModularUnit
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LogarithmicOrder
 import TauCeti.Data.Int.Cast.Divisibility
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Asymptotics
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Transform
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 
 /-!
 # Orders of Siegel modular units at cusps

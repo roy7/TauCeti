@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Graph.Basic
 import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The graph structure of a function `ℂ → ℂ`

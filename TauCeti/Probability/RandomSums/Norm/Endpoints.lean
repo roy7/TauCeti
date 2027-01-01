@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm
+import TauCeti.Probability.RandomSums.Norm
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.Distributions.Steinhaus.Moment
+import TauCeti.Probability.Distributions.Steinhaus.Moment
 import TauCeti.Probability.Independence.Sign
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Endpoint estimates for unimodular random sums

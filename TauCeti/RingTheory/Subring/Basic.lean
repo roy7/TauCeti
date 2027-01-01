@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Defs
 public import Mathlib.Algebra.Ring.Subring.Basic
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Algebra.Group.Submonoid.Defs
 import Mathlib.Data.Fintype.Order
 import Mathlib.RingTheory.Ideal.Nonunits
 import TauCeti.Algebra.Field.LinearFractional

@@ -10,12 +10,13 @@ public import Mathlib.Algebra.Group.Subgroup.Finite
 public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
-public import TauCeti.Algebra.Group.Action.End
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.GroupTheory.DoubleCoset.Basic
-public import TauCeti.GroupTheory.DoubleCoset.Finite
-public import TauCeti.GroupTheory.DoubleCoset.Orbits
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.GroupTheory.DoubleCoset.Finite
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.QuotientGroup.Basic
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # The Mackey subgroup

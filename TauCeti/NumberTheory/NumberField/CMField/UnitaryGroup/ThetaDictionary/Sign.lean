@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaDictionary
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TraceCoordinates
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TraceCoordinates
 import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ArchimedeanCoordinates
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The signs of the semicharacter on the standard lattice

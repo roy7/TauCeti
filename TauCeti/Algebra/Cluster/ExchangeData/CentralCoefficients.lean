@@ -10,6 +10,7 @@ public import Mathlib.Basic.Finite.Sum
 public import Mathlib.Order.Preorder.Finsupp
 
 import Mathlib.Data.Finsupp.Order
+public import TauCeti.Algebra.MonoidAlgebra.Units
 
 /-!
 # Absorbing frozen rows into exchange coefficients

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Normalization
+import TauCeti.Analysis.InnerProductSpace.Spectral.Normalization
+public import TauCeti.LinearAlgebra.BilinearForm.RelativeEigenspace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing a nondegenerate bilinear form on a finite-dimensional real vector space

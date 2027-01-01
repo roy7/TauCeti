@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Exact
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.FiniteFree
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Quotient
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.FiniteModuleTopology
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Exact
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.FiniteFree
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Quotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.FiniteModuleTopology
 import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Topology.MetricSpace.Ultra.Pi
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Norm
+public import TauCeti.Analysis.Normed.Module.Quotient
+public import TauCeti.Analysis.Normed.Group.Quotient
 
 /-!
 # Presentations of module-valued restricted series

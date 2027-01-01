@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Lie.AffineLine
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Basic
 public import TauCeti.RingTheory.MvPolynomial.AffineStar
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ordered products for the Rees algebra of the affine Lie algebra

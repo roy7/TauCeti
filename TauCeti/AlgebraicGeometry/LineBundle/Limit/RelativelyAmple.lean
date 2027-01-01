@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
 import TauCeti.AlgebraicGeometry.Limits.BaseChange
 import TauCeti.AlgebraicGeometry.Limits.Descent
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+import TauCeti.AlgebraicGeometry.Limits.Affine.OpensDiagram
+import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Relative ampleness at a finite stage of a limit

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.SliceChart
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
+import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic orbifold charts on the quotients of simple and labeled polytopes

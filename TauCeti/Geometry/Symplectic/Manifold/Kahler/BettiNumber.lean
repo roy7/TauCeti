@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Kahler.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Kahler.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.Kahler
 import TauCeti.Geometry.Manifold.DeRham.Map
 import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The first Betti number of a compact Kähler surface is even

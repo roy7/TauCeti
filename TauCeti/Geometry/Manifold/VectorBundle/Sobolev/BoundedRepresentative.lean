@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HolderEmbedding
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections with continuous representatives are bounded

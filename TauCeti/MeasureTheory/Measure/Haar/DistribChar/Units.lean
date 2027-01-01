@@ -7,7 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 public import Mathlib.MeasureTheory.Measure.WithDensity
-public import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Powers of the modulus as densities on the units

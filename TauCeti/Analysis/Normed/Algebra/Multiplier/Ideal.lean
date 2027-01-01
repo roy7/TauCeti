@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
+import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
 public import TauCeti.Algebra.Star.Basic
 public import TauCeti.Analysis.Normed.Group.Star
+public import Mathlib.Analysis.CStarAlgebra.Multiplier
 
 /-!
 # Canonical multiplier homomorphism for star ideals

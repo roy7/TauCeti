@@ -8,7 +8,18 @@ module
 import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 import TauCeti.RepresentationTheory.Spin.Polarization.Irreducible
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.HighestWeight
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.HighestWeight
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Killing
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+public import TauCeti.Algebra.Lie.Basis.Root
+public import TauCeti.Algebra.Lie.Basis.Cartan
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The type-D half-spin fundamental representations

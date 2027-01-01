@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Patching chart estimates for pseudodifferential operators between vector bundles

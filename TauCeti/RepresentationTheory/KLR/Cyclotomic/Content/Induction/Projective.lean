@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Concatenation
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Projective
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Projective
 public import TauCeti.RingTheory.Morita.Corner.Induction
+import TauCeti.Algebra.Module.Projective.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Projectivity of fixed-content cyclotomic induction bimodules

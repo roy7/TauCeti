@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
-public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.CompactOpen
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
 public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Right
-public import TauCeti.Topology.Algebra.RestrictedProduct.Map
+import TauCeti.Topology.Algebra.RestrictedProduct.Map
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Finite adelic orthogonal, special orthogonal, and Spin groups

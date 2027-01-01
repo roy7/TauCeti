@@ -13,6 +13,7 @@ import TauCeti.Algebra.Module.GradedModule.HomogeneousGenerators
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading cyclotomic quiver Hecke algebras over a graded coefficient ring

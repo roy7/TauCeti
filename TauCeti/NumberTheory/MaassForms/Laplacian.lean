@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.Basic
 public import TauCeti.NumberTheory.MaassForms.Automorphic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The hyperbolic Laplacian on automorphic functions

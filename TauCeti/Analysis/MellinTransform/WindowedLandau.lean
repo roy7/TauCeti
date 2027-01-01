@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
-public import TauCeti.Analysis.LaplaceTransform.WindowedLandau
-public import TauCeti.Analysis.MellinTransform.Windows
+import TauCeti.Analysis.LaplaceTransform.WindowedLandau
+import TauCeti.Analysis.MellinTransform.Windows
 import TauCeti.Analysis.LaplaceTransform.Mellin
 import TauCeti.Analysis.LaplaceTransform.Window.Landau
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar
+public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
+public import TauCeti.Analysis.Contour.Residue.Basic
 
 /-!
 # Windowed Landau theorem for upper Mellin transforms

@@ -6,11 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Flat
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.LinearlyReductive
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Flat
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.InvariantTheory
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine homogeneous quotients by linearly reductive subgroups

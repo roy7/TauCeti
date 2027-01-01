@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Injectivity of slice maps of proper actions, and slice charts of orbit spaces

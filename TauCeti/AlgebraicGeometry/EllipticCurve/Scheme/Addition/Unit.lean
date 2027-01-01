@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Unit
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Unit
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Comm
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Morphism
 
 /-!
 # The unit law for the projective Weierstrass addition morphism

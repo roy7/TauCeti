@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.Measurability
+import TauCeti.MeasureTheory.VectorMeasure.Measurability
 public import Mathlib.MeasureTheory.VectorMeasure.Variation.Basic
 public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
-public import TauCeti.Topology.Order.ProjIcc
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.Order.ProjIcc
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
-import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
+public import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
 
 /-!
 # Finite-horizon Stieltjes vector measures

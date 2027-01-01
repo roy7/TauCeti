@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.Matrix
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Path sums along three-block upper-triangular matrices

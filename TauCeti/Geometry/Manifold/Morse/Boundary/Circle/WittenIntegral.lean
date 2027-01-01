@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Witten
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
+import TauCeti.Geometry.Manifold.DeRham.Witten
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
 public import TauCeti.Geometry.Manifold.Morse.Boundary.WittenIntegral
 import TauCeti.Geometry.Manifold.Morse.Boundary.WittenIntegral.DegreeZero
+import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The degree-zero Witten comparison for `δ cos (2 (θ - r))` on the circle

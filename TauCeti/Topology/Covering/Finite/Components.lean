@@ -6,7 +6,8 @@ Authors: Riccardo Brasca
 module
 
 public import Mathlib.Topology.Connected.CardComponents
-public import TauCeti.Topology.Covering.Proper
+import TauCeti.Topology.Covering.Proper
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Components of finite covers

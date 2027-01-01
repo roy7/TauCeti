@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.RingHom.Basic
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
-public import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
 import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Augmentation
 import TauCeti.RingTheory.Idempotents.Corner.Local
+public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
+import TauCeti.RingTheory.Jacobson.Basic
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Local vertex corners in a bound quiver algebra

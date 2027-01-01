@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
+import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.ScottZhang.Basic
-public import TauCeti.NumericalAnalysis.FiniteElement.TraceEstimate
+import TauCeti.NumericalAnalysis.FiniteElement.TraceEstimate
 import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.L2Space.Integral
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
 import TauCeti.MeasureTheory.Measure.Hausdorff
+import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scaled bounds for polynomial moments on shape-regular cells

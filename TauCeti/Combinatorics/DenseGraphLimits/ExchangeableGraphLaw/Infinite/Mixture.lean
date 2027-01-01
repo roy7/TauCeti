@@ -6,7 +6,9 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Correspondence
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Measurable
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Measurable
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Exchangeable laws on infinite graphs are integrals of joint sampling laws

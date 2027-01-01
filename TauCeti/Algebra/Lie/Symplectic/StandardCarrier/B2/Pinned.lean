@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Basic
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Chevalley
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Chevalley
 import TauCeti.Algebra.Lie.Symplectic.Coordinates
 import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.LieGeneration
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The pinned type-B₂ algebra as four-by-four symplectic matrices

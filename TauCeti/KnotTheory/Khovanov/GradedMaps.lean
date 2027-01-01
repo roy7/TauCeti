@@ -11,6 +11,7 @@ public import TauCeti.KnotTheory.Khovanov.QuantumGrading
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.GradedObject
 import Mathlib.LinearAlgebra.TensorProduct.Submodule
 import TauCeti.CategoryTheory.GradedObject.MonObj
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quantum-graded Frobenius maps

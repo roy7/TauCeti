@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.SimplyBlocked
-public import TauCeti.KnotTheory.Grid.Commutation.Grading.Map
+import TauCeti.KnotTheory.Grid.Commutation.Grading.Map
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
+public import TauCeti.KnotTheory.Grid.Commutation.Grading.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigrading of the simply blocked commutation map

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.Product
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Direct sums and the group law of the K-groups

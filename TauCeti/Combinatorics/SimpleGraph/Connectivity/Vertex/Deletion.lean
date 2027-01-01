@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Subgraph
-public import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.SimpleGraph.Paths
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!

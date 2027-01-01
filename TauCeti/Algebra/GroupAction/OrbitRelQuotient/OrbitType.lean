@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Conjugates
+import TauCeti.Algebra.Group.Subgroup.Conjugates
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.GroupTheory.GroupAction.SubMulAction

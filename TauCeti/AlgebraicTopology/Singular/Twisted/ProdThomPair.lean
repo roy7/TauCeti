@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
-public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.SubspaceCompl
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Relative
+import TauCeti.AlgebraicTopology.Singular.Twisted.SubspaceCompl
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 /-!
 # The Thom pair of a product bundle with local coefficients

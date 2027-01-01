@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.CodRestrict
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.ContinuousMap.CodRestrict
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Weak homotopy equivalences

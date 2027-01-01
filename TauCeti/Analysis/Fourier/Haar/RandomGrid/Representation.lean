@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Fourier.Haar.RandomGrid
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Binary coding of nested dyadic grids

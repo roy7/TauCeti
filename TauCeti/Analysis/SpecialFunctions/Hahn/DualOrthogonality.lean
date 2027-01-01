@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hahn.Orthogonality
+import TauCeti.Analysis.SpecialFunctions.Hahn.Orthogonality
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.LinearAlgebra.Matrix.SemiringInverse
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.Analysis.SpecialFunctions.Hahn.Basic
 
 /-!
 # Dual orthogonality of the Hahn polynomials

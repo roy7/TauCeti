@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.GeneralizedPareto.Basic
-public import TauCeti.Probability.HasLaw
+import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Threshold stability of generalized Pareto laws

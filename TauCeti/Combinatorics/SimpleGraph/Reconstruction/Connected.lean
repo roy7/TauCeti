@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Reconstruction.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Deletion
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Deletion
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Hypomorphic graphs have the same connectedness

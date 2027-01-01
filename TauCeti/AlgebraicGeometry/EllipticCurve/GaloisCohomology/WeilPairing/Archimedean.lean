@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Orthogonality
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Orthogonality
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.Duality
 import TauCeti.Algebra.Module.ZMod.Annihilator
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Real
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Cardinality
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Isogeny.Local
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.KummerComparison
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Brauer
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Kummer
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.Hom.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
+public import TauCeti.Algebra.Algebra.NatCast
 
 /-!
 # Archimedean local Tate duality for elliptic torsion and isogeny kernels

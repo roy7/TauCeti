@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.W1p
-public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.JetOperator
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Analysis.Sobolev.Conformal.Cutoff
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Function.Lp.WeightedPrecomposition
 import TauCeti.MeasureTheory.Integral.Dilation
+import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Patching right inverses of first-order operators on `W^{1,p}`

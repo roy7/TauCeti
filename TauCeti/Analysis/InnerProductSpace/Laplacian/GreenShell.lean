@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
-public import TauCeti.Geometry.Euclidean.Volume.Divergence
+import TauCeti.Geometry.Euclidean.Volume.Divergence
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
 import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.Topology.MetricSpace.EBall
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Green's second identity on spherical shells

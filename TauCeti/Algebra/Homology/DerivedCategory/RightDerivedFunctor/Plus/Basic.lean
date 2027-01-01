@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlus
-public import TauCeti.Algebra.Homology.HomologicalComplex.Acyclic
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomologicalComplex.Acyclic
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
 -- The component formula `Functor.rightDerivedFunctorPlusUnit_app` mentions auxiliary proofs
 -- that are private to its module.
 import all Mathlib.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlus
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Bounded below right derived functors from adapted complexes

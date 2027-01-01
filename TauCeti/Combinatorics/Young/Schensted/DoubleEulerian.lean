@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Schensted.Descent
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MajorIndex
+import TauCeti.Combinatorics.Young.Schensted.Descent
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MajorIndex
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.DoublePrincipalSpecialization
+public import TauCeti.Algebra.Ring.QInteger
+public import TauCeti.Combinatorics.Enumerative.Descent
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The generating functions of the double Eulerian polynomials

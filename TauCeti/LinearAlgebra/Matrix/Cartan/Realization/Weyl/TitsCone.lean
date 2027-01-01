@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Coxeter
 public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
 public import Mathlib.GroupTheory.GroupAction.Quotient
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental domain of a Cartan realization

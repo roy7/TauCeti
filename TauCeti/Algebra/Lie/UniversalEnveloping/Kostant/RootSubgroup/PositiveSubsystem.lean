@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Subsystem
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Triangular
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Triangular
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
 -- The coordinate comparison between `kostantRootSubgroupParam` and its basis matrix is used only
 -- in the containment proof, so it is not re-exported.
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Coordinate
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Upper-unitriangular positive Kostant subsystem groups

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MappingTorus.Covering
-public import TauCeti.Topology.Circle.Loop
-public import TauCeti.Topology.MappingTorus.LocalProduct
+import TauCeti.Topology.Circle.Loop
+import TauCeti.Topology.MappingTorus.LocalProduct
 public import TauCeti.Topology.MappingTorus.Refl
 public import TauCeti.Topology.PathSpace.Seamed.Basic
 import TauCeti.Algebra.AddCircle

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transgression for extensions inside the Frattini subgroup

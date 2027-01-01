@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import Mathlib.LinearAlgebra.Matrix.Gershgorin
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Algebra.Spectrum
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Jacobi and Gauss–Seidel iterations under diagonal dominance

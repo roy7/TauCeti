@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.ListStatistics
+import TauCeti.Combinatorics.Enumerative.ListStatistics
 import Mathlib.Data.List.Permutation
 import Mathlib.Data.Set.Finite.Basic
 import TauCeti.Data.List.Count
+public import TauCeti.Data.List.BlockRotation
+public import TauCeti.Combinatorics.Enumerative.Descent
 
 /-!
 # Foata's map on words

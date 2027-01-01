@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.Poincare.Tensorization
+import TauCeti.Probability.Concentration.Poincare.Tensorization
+public import TauCeti.Probability.Concentration.Poincare.LogSobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Optimal Poincaré constants and finite products

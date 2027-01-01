@@ -15,6 +15,7 @@ import Mathlib.Algebra.Polynomial.Eval.Defs
 import TauCeti.Algebra.Lie.Orthogonal.Basic
 import TauCeti.Analysis.Matrix.Resolvent.HermitianDilation
 import TauCeti.Data.Matrix.Block
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Traces of off-diagonal block resolvents

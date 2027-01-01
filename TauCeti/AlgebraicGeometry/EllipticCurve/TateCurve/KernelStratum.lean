@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Strata
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Strata
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Uniformization
 import Mathlib.Topology.MetricSpace.Contracting
 import TauCeti.Analysis.Normed.Group.Ultra

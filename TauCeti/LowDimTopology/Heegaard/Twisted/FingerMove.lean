@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.FingerMove.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.FingerMove.HatDifferential
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Transport
+public import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The twisted hat differential between old generators after a finger move

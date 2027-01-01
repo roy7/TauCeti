@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import TauCeti.Analysis.Calculus.Clarke.SmoothConvex
 import TauCeti.Analysis.Convex.Cone.Extension
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Topology.Algebra.Module.NhdsProdNhdsGT
 
 /-!
 # The chain rule for Clarke's generalized gradient

@@ -10,6 +10,10 @@ public import Mathlib.AlgebraicGeometry.EllipticCurve.NormalForms
 public import TauCeti.FieldTheory.FunctionField.Elliptic.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Map
 import TauCeti.AlgebraicGeometry.EllipticCurve.PoleRelation
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass equation of an elliptic function field

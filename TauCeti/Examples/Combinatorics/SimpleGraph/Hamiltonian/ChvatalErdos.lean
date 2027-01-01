@@ -8,6 +8,7 @@ module
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Bipartite
 import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.ChvatalErdos.Path
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Sharpness of the Chvátal–Erdős theorem

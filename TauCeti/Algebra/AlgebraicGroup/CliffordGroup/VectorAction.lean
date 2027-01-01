@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CliffordGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The vector action `ρ : GPin(q) ⟶ O(q)` as a morphism of group schemes

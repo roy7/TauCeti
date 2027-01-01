@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quasiregular.InnerOuter
+import TauCeti.Analysis.Quasiregular.InnerOuter
 import TauCeti.MeasureTheory.OuterMeasure.AE
 import TauCeti.Topology.Instances.ENNReal.OfRealBiInf
+public import TauCeti.Analysis.Quasiregular.Euclidean
+public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 
 /-!
 # Outer, inner and maximal dilatation of a Euclidean quasiregular map

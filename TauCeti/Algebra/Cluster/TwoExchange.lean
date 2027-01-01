@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Subring.AdjoinInv
+import TauCeti.RingTheory.Subring.AdjoinInv
 public import TauCeti.RingTheory.Subring.UnitConstantTerms
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The interacting two-exchange intersection

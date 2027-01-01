@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Category
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
-public import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.Category
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
 public import TauCeti.AlgebraicGeometry.Curves.Stability
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Stable.Basic
+public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Prestable
+import TauCeti.RingTheory.Nagata
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The identity of the projective line as a prestable map

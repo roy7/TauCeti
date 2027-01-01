@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.WeylCriterion
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.WeylCriterion
 public import TauCeti.Examples.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.PointMass
 import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # Weyl's criterion on worked operators

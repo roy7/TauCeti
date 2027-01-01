@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Hessian
-public import TauCeti.Geometry.Manifold.Morse.Trajectory
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.Morse.Trajectory
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
@@ -18,6 +18,12 @@ import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Morse.Examples.ExponentialConvergence
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Gradient trajectories of the quadratic well

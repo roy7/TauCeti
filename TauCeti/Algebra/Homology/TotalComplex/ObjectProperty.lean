@@ -8,8 +8,9 @@ module
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
-public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 public import TauCeti.Algebra.Homology.TotalComplex.Functor
+import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 
 /-!
 # Total complexes of diagrams whose columns satisfy a property

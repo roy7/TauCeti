@@ -9,9 +9,15 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.Homotopy
-import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
+public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.RingTheory.LocalProperties.Fiber.Splitting
+import TauCeti.RingTheory.LocalProperties.Fiber.Splitting
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Splitting degree-zero cohomology off a nonnegative complex

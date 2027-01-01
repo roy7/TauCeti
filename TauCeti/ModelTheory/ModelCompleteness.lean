@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Tactic.TFAE
-public import TauCeti.ModelTheory.QuantifierElimination.Models
+import TauCeti.ModelTheory.QuantifierElimination.Models
 import TauCeti.ModelTheory.Satisfiability
 import TauCeti.ModelTheory.Semantics
+public import TauCeti.ModelTheory.QuantifierElimination
+import TauCeti.ModelTheory.Equivalence
+import TauCeti.ModelTheory.Complexity
 
 /-!
 # Model completeness and Robinson's test

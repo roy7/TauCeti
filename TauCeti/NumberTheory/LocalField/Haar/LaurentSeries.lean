@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Haar.Basic
 public import TauCeti.RingTheory.LaurentSeries.LocalField
+public import TauCeti.RingTheory.Huber.LaurentSeries
 
 /-!
 # Normalized additive Haar measure and character on `F⸨X⸩`

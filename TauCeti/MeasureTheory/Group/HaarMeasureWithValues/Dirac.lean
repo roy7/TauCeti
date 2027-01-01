@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
 public import TauCeti.Topology.LocallyConstant.Distribution.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+public import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Integral
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Basic
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Dirac distributions and Haar densities

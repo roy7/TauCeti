@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.MeasureTheory.Group.TypeTags
 public import TauCeti.RepresentationTheory.Compact.Character.Basic
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.RepresentationTheory.Compact.Semisimple
 import TauCeti.RepresentationTheory.Continuous.Transport
 import TauCeti.RepresentationTheory.FDRep.Continuous
+public import Mathlib.Analysis.Fourier.AddCircle
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The circle group: Fourier monomials are its finite-dimensional irreducible representations

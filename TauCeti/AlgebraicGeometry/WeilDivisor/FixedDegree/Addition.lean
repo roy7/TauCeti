@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Sym.Basic
+import TauCeti.Data.Sym.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Basic
 
 /-!

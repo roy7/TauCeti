@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Closed.Types
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Cat
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Comparison
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Expansion
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Extraction.Basic
+import TauCeti.CategoryTheory.Monoidal.Closed.Types
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Cat
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Comparison
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Expansion
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Extraction.Basic
+public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Ordinary
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Cat
+public import Mathlib.CategoryTheory.Monoidal.Closed.Types
 
 /-!
 # The Kelly–Street isomorphism on currying adjunctions

@@ -11,6 +11,18 @@ import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
 import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.Idempotents.Corner.Grading
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exhausting graded projectives with homogeneous idempotents

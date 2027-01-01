@@ -8,11 +8,14 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.KoszulComplex.Augmentation
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
-public import TauCeti.RingTheory.KoszulComplex.Regular
+import TauCeti.RingTheory.KoszulComplex.Regular
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.KoszulComplex.Exact
 import TauCeti.AlgebraicGeometry.Modules.Epi
 import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Exact
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Koszul resolutions on a scheme

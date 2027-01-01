@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Base change at finitely many places

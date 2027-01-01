@@ -11,6 +11,10 @@ public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finitenes
 import TauCeti.AlgebraicGeometry.Curves.GlobalGeneration.Family
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative global generation on a fixed curve

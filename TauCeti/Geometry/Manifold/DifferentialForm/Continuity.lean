@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Coordinate continuity of regular differential forms

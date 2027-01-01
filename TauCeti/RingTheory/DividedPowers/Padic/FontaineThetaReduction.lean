@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Maps through Fontaine's `θ` into quotients by `factorialDvdPowIdeal`

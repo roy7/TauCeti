@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.LambdaRing.WittenTheta
 public import TauCeti.Topology.KTheory.Conjugate
 public import TauCeti.Topology.KTheory.ExteriorPower
+public import TauCeti.Topology.KTheory.Ring
 
 /-!
 # The series `Θ_q` in topological `K⁰`

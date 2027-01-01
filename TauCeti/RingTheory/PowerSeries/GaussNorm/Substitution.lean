@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
+import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
 import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Analysis.Normed.Group.Ultra
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.RingTheory.PowerSeries.Substitution
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Normed.Ring.Basic
 
 /-!
 # Recovering coefficient bounds from a substitution

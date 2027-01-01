@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GKModule.Compatible.Constructions
-public import TauCeti.RepresentationTheory.GKModule.Tensor.Trivial
+import TauCeti.RepresentationTheory.GKModule.Compatible.Constructions
+import TauCeti.RepresentationTheory.GKModule.Tensor.Trivial
+public import TauCeti.RepresentationTheory.GKModule.Tensor.Basic
+public import TauCeti.RepresentationTheory.GKModule.Trivial
+public import TauCeti.RepresentationTheory.GKModule.Compatible
 
 /-!
 # Compatibility on the tensor product with a trivial factor

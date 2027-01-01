@@ -12,6 +12,9 @@ import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
 import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
 import TauCeti.NumberTheory.IntegralLattice.Binary.NormOne
 import TauCeti.NumberTheory.IntegralLattice.Neighbor
+import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
+import TauCeti.NumberTheory.IntegralLattice.Binary.Orientation
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 
 /-!
 # The genus of the binary lattice of determinant 23

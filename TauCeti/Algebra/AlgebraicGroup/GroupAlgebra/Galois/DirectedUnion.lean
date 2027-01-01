@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Map
 public import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Augmentation
 import TauCeti.Data.Set.Finite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Directed unions of invariant group algebras

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DecisionTree.Nisan
+import TauCeti.Combinatorics.DecisionTree.Nisan
+public import TauCeti.Combinatorics.DecisionTree.Sensitivity
 
 /-!
 # Decision-tree complexity from certificates and block sensitivity

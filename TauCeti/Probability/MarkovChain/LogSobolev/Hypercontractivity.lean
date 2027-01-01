@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Entropy.Finite.LpNorm
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.LpNorm
 public import TauCeti.Probability.MarkovChain.LogSobolev.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The derivative of `‖g‖_q` along the generator of a reversible chain

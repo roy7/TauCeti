@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The tautological line of a projective bundle

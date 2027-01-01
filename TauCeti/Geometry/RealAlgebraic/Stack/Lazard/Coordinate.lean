@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
 import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Product
 import TauCeti.Geometry.RealAlgebraic.Stack.Sign
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lazard delineation of the distinguished coordinate

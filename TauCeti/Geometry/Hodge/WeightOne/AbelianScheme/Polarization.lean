@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.AbelianScheme
 public import TauCeti.Geometry.Hodge.WeightOne.AbelianScheme
-public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
-public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Homological
+import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
+import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Homological
 import TauCeti.AlgebraicGeometry.AbelianVariety.Projectivity
 import TauCeti.Geometry.Hodge.SelfDuality
+public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
 
 /-!
 # Polarizations of the Hodge structures of a complex abelian scheme

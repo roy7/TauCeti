@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Orbit
-public import TauCeti.Topology.Algebra.CliffordAlgebra.RealForm
+import TauCeti.Topology.Algebra.CliffordAlgebra.RealForm
 public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The compact real Spin unit level as a Euclidean sphere

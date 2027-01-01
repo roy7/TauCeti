@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The quantile functional along bounded tilts

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import TauCeti.RingTheory.MvPolynomial.LocalOrder
 import TauCeti.RingTheory.MvPolynomial.FirstJet
 import TauCeti.RingTheory.MvPolynomial.Ideal.Point
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Chinese remainder theorem for multivariate polynomial Taylor jets

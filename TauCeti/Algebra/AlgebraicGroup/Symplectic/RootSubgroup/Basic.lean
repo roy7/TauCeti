@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup
 -- The symplectic scheme and its point equivalence identify the target of the root maps.
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Scheme
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lie
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 
 /-!
 # Root subgroups of the symplectic group

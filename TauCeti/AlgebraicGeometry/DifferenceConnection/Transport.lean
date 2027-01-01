@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.Relative.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Transport
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transport of relative difference connections

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Set.Image
+import TauCeti.Data.Set.Image
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Supports and principal unitary levels

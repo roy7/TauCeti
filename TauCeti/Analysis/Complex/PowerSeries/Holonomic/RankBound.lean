@@ -16,6 +16,9 @@ import TauCeti.Analysis.Complex.PowerSeries.RankBound
 import TauCeti.Analysis.Convex.SimplyConnected
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # The holonomic rank bound of Calegari, Dimitrov and Tang

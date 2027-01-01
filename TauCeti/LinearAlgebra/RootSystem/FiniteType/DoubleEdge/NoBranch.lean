@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Branchless
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Branchless
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Data.Int.MulEqTwo
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.ForkedDoubleEdge
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.TwoDoubleEdges
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # A finite-type component with a double edge has no branch vertex

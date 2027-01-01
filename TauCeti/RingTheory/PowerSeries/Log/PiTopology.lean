@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
-public import TauCeti.RingTheory.PowerSeries.PiTopology
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+public import Mathlib.RingTheory.PowerSeries.Log
 
 /-!
 # The logarithm of a power series in the coefficientwise topology

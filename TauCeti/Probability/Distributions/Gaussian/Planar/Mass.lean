@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Probability.Cdf.Hypograph
+import TauCeti.Probability.Cdf.Hypograph
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+public import Mathlib.Probability.CDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian masses of planar sets and hypographs

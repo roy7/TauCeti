@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import Mathlib.RingTheory.IsTensorProduct
 
 /-!
 # Base change of the dual Weyl module

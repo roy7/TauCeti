@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.CoveringNumber
-public import TauCeti.NumberTheory.NumberField.SUnits.ScalarHeightNorm
+import TauCeti.Analysis.Normed.Module.CoveringNumber
+import TauCeti.NumberTheory.NumberField.SUnits.ScalarHeightNorm
 
 import Mathlib.Basic.Rel.Cover
 import TauCeti.Basic.Rel.Separated
 import TauCeti.NumberTheory.NumberField.SUnits.FinitelyGenerated
+public import TauCeti.NumberTheory.Height.ScalarSum
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Packing groups of `S`-unit tuples of finite rank by the scalar height

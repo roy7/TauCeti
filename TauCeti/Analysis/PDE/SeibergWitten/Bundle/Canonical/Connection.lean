@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.UnitSection
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.UnitSection
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Taubes's canonical connection of the canonical spinor

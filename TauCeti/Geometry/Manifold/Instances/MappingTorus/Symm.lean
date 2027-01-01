@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
 public import TauCeti.Topology.MappingTorus.Symm
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Reversing time on the smooth mapping torus

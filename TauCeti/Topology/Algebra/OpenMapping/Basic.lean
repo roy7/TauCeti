@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Pointwise
+import TauCeti.Topology.Algebra.Group.Pointwise
 public import TauCeti.Topology.Algebra.ZeroSequenceOfUnits
 public import Mathlib.Topology.GDelta.Basic
 public import Mathlib.GroupTheory.GroupAction.Pointwise
+public import Mathlib.Topology.Algebra.ConstMulAction
+public import Mathlib.Topology.Algebra.Group.Defs
 
 /-!
 # Steps toward Henkel's open mapping theorem

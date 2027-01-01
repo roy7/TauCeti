@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 public import TauCeti.LinearAlgebra.End.Centralizer.BaseChange
 public import TauCeti.LinearAlgebra.PELDatum.Rational
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The centralizer algebra of a rational PEL datum

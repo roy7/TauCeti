@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Hecke.ChangeModulus
-public import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannHypothesis
+import TauCeti.NumberTheory.LFunctions.Hecke.ChangeModulus
+import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannHypothesis
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Rat
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Riemann hypotheses in half-plane form over number fields

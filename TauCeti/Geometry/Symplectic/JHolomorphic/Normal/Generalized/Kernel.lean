@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Naturality
 import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel of the normal Cauchy–Riemann operator

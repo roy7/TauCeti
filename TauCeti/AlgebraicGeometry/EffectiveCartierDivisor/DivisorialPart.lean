@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Colon
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Multiplicities
@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
 import TauCeti.RingTheory.DiscreteValuationRing.Length
 import TauCeti.RingTheory.Length
 import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The divisorial part of an ideal sheaf on a locally factorial scheme

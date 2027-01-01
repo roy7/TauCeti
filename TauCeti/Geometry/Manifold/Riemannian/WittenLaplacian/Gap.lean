@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Coordinates
-public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
+import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Coordinates
+import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.HarmonicOscillator
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Localization
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Noncritical
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.HarmonicOscillator
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Localization
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Noncritical
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Coordinates
+public import TauCeti.Analysis.Calculus.WittenLaplacian.Quadratic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The linear-in-`t` gap of the Witten Laplacian in isometric Morse charts

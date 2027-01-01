@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
 public import TauCeti.RingTheory.Derivation.Matrix.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 
 /-!
 # The gauge action of the general linear group on connection matrices

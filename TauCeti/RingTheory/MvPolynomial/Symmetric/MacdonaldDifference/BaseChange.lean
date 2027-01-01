@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Macdonald's difference operators under a change of coefficients

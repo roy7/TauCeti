@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.OnCover.AtomlessApproximation
-public import TauCeti.Probability.Martingale.DyadicApproximation
+import TauCeti.Probability.Martingale.OnCover.AtomlessApproximation
+import TauCeti.Probability.Martingale.DyadicApproximation
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+public import TauCeti.MeasureTheory.Measure.DyadicLevel
+public import TauCeti.Probability.Martingale.OnCover
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Dyadic approximation on a set of positive finite measure

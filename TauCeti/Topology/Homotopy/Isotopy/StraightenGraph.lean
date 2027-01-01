@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Segment
-public import TauCeti.Topology.Homotopy.Isotopy.Push
+import TauCeti.Topology.Homotopy.Isotopy.Push
 import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.Topology.Order.ProjIcc
 import TauCeti.Topology.Algebra.Module.Complement
 import TauCeti.Topology.Homotopy.AmbientIsotopyConj
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Straightening a graph onto the zero section

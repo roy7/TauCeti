@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.Subalgebra
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
 
 import TauCeti.Algebra.HopfAlgebra.Subalgebra.Adjoin

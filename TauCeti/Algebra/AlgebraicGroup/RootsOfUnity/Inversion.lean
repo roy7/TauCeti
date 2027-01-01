@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Inclusion
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Equalizer
 public import TauCeti.Algebra.MonoidAlgebra.MapDomain
-public import TauCeti.Algebra.MonoidAlgebra.Smooth
+import TauCeti.Algebra.MonoidAlgebra.Smooth
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Augmentation
+import TauCeti.Algebra.MonoidAlgebra.Etale
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Fixed-point subgroup of `𝔾ₘ` under inversion is `μ₂`

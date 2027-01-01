@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Perturbation
-public import TauCeti.Algebra.Homology.Contraction.TensorTrick.Filtration
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Filtration
 public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
+public import TauCeti.Algebra.Homology.Contraction.TensorTrick
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 
 /-!
 # Perturbing the tensor trick preserves the coalgebra structure

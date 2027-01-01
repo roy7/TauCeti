@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.Periodization
+import TauCeti.Analysis.Sobolev.Cylinder.Periodization
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 import TauCeti.Analysis.Calculus.FDeriv.Periodization
 import TauCeti.Analysis.Calculus.FDeriv.TranslateLimit
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Weak derivatives of the elements of `W^{1,p}` of the cylinder

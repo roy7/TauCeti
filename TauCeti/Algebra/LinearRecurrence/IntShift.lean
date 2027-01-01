@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.Algebra.Group.ForwardDiff.Basic
-public import TauCeti.LinearAlgebra.Pi.Iterate
+import TauCeti.Algebra.Group.ForwardDiff.Basic
+import TauCeti.LinearAlgebra.Pi.Iterate
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Group.ForwardDiff
 
 /-!
 # The shift on functions on `ℤ`

@@ -7,12 +7,12 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Geometry.Manifold.Instances.Cylinder
+import TauCeti.Geometry.Manifold.Instances.Cylinder
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Rotational
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Conformal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Conformal.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
@@ -20,6 +20,8 @@ import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Radial
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Analysis.Normed.MulAction
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The torpedo metric

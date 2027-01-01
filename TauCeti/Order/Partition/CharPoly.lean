@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Pochhammer
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.CharPoly
-public import TauCeti.Order.Partition.Grade
+import TauCeti.Order.Partition.Grade
 public import TauCeti.Order.Partition.Lattice
-public import TauCeti.Order.Partition.Refinement
+import TauCeti.Order.Partition.Refinement
 
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.FallingFactorial
 import TauCeti.Data.Setoid.Finite
+import TauCeti.RingTheory.Polynomial.Pochhammer
 
 /-!
 # The characteristic polynomial of the partition lattice

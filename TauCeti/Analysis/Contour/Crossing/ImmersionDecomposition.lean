@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Crossing.Decomposition
-public import TauCeti.Analysis.Contour.Crossing.ExitWindow
+import TauCeti.Analysis.Contour.Crossing.Decomposition
+import TauCeti.Analysis.Contour.Crossing.ExitWindow
 public import TauCeti.Analysis.Contour.Crossing.Finiteness
 import TauCeti.Analysis.Contour.Crossing.Windows
+public import TauCeti.Analysis.Contour.Crossing.FiniteExcision
+public import TauCeti.Analysis.Contour.RegularityConditions
 
 /-!
 # The winding decomposition of an immersed contour

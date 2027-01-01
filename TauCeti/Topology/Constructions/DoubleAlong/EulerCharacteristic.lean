@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ClosedAnnulus
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ClosedBall
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ClosedAnnulus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ClosedBall
 public import TauCeti.Topology.Constructions.DoubleAlong.Annulus
 public import TauCeti.Topology.Constructions.DoubleAlong.Disc
+public import TauCeti.Topology.CWComplex.Classical.ClosedAnnulus
+public import TauCeti.Topology.CWComplex.Classical.ClosedBall
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Euler characteristics of the doubled disc and the doubled annulus

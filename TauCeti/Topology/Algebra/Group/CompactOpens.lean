@@ -14,6 +14,7 @@ public import TauCeti.Topology.ContinuousMap.CocompactMap
 public import TauCeti.Topology.Sets.CompactOpens
 import TauCeti.GroupTheory.Coset.Card
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.MulAction.Discrete
 
 /-!
 # Translates of compact open sets and compact open subgroups

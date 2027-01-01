@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Module.LocallyConvex
 public import Mathlib.Topology.Instances.AddCircle.Real
-public import TauCeti.Topology.Algebra.Group.Quotient.LocallyPathConnected
+import TauCeti.Topology.Algebra.Group.Quotient.LocallyPathConnected
 
 /-!
 # Real additive circles are locally path-connected

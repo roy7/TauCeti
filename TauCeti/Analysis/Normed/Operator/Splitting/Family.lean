@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
 public import TauCeti.Analysis.Normed.Operator.Splitting.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Topology.Algebra.Module.FiniteDimension

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+public import Mathlib.NumberTheory.ModularForms.DedekindEta
 
 /-!
 # The Siegel functions of level three

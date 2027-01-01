@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Scheme.Basic
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Smoothness of diagonalizable groups

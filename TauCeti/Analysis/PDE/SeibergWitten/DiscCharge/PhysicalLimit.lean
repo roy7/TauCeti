@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Limit
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Limit
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Limit
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Limit
 import TauCeti.MeasureTheory.Function.VagueCompactness
 import TauCeti.Order.CompleteLattice.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import TauCeti.Topology.Sets.KuratowskiLimit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The zero sets, framed charges, cutoff currents and defect measures along one subsequence

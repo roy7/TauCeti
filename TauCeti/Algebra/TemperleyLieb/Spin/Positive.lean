@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
-public import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+import TauCeti.LinearAlgebra.Matrix.Trace.Positive
 public import Mathlib.Analysis.Matrix.Order
 import Mathlib.Analysis.SpecialFunctions.Arcosh
 

@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSect
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth sections as a subspace of the distributional sections

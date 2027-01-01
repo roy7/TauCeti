@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
-public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+public import Mathlib.NumberTheory.NumberField.CMField
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Inertness in a CM field through complex conjugation

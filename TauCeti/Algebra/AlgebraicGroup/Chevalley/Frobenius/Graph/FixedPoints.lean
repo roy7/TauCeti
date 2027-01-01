@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Fixed points of graph–Frobenius maps on the simply connected Chevalley group

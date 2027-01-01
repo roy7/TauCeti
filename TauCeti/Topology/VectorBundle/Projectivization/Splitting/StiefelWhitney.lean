@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.InjectiveMap
-public import TauCeti.Topology.VectorBundle.Projectivization.Splitting
+import TauCeti.AlgebraicTopology.Cohomology.InjectiveMap
+import TauCeti.Topology.VectorBundle.Projectivization.Splitting
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Subbundle
+public import TauCeti.Topology.VectorBundle.Subbundle.LineSplitting
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Stiefel–Whitney classes and the splitting principle

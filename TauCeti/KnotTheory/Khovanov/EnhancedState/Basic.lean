@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
 public import TauCeti.KnotTheory.PDCode.Jones.Basic
-public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Basic
+import TauCeti.KnotTheory.PDCode.ResolvedCircle.Basic
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.Ring.NegOnePow
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Enhanced states and the Jones polynomial

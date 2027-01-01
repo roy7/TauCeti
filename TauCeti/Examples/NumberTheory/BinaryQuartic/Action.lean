@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuartic.Action
+import TauCeti.NumberTheory.BinaryQuartic.Action
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.NormNum
 

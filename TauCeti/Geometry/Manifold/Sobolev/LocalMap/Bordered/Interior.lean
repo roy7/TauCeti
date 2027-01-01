@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered.Atlas
+import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered.Atlas
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Sobolev.ChartTransition
+public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restriction of bordered local Sobolev maps to the interior

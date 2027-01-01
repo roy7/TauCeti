@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Archimedean
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Local
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Orthogonality
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Restriction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Global reciprocity for the Weil cup product

@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Pullback of test forms and pushforward of currents

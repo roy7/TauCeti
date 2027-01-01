@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.JetAlgebra.Slice
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Subalgebra.Engel
+import TauCeti.RingTheory.JetAlgebra.MvPolynomial
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Invariants on arcs and a Cartan subalgebra

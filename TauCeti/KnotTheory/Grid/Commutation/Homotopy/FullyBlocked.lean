@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.FullyBlocked
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Equation
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Equation
+public import TauCeti.KnotTheory.Grid.Commutation.Hexagon
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fully blocked commutation homotopy

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
-public import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
+import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.MvPolynomial.L1Norm
 import TauCeti.Analysis.MvPolynomial.Jacobian
 import TauCeti.Analysis.Normed.Group.Pi
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Differentiability of polynomial Fock orbits

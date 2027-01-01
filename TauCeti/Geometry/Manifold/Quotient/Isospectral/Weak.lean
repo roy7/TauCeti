@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Quotient.Isospectral
+import TauCeti.Geometry.Manifold.Quotient.Isospectral
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
+public import TauCeti.GroupTheory.AlmostConjugate
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Sunada's theorem for the weak eigenspaces

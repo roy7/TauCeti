@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
-public import TauCeti.Algebra.Homology.Contraction.TensorTrick.Filtration
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Filtration
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
+public import TauCeti.Algebra.Homology.Contraction.TensorTrick
 
 /-!
 # Local nilpotence of the higher bar perturbation

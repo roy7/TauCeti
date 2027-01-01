@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
-public import TauCeti.LinearAlgebra.Complex.Determinant
+import TauCeti.LinearAlgebra.Complex.Determinant
 import Mathlib.Analysis.Normed.Module.Normalize
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Complex.Module
 
 /-!

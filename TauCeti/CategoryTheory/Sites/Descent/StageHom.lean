@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Comma.Over.Opposite
-public import TauCeti.CategoryTheory.Elements.WeightedPresheaf
+import TauCeti.CategoryTheory.Elements.WeightedPresheaf
 public import TauCeti.CategoryTheory.Elements.FilteredColimit
-public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
 public import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
 public import Mathlib.CategoryTheory.Limits.Types.Filtered
 
 import Mathlib.CategoryTheory.Filtered.Final
+public import TauCeti.CategoryTheory.Elements.WeightedColimit.Basic
+import TauCeti.CategoryTheory.Elements.CostructuredArrow
 
 /-!
 # Hom weights of an inverse system of fibres

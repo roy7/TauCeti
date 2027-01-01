@@ -8,6 +8,23 @@ module
 public import TauCeti.LinearAlgebra.FixedSubmodule.BaseChange
 public import TauCeti.LinearAlgebra.WeightedCycle.Family.Signed
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.WeightedCycle.Family.Basic
+import TauCeti.LinearAlgebra.Semisimple
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.Algebra.Module.Torsion.Int
+import TauCeti.Data.Fin.PartialProd
+import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.Algebra.Module.Submodule.Finite
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Scalar extension of signed cycle families

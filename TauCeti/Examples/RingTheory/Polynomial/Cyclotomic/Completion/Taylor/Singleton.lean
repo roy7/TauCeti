@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Singleton
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Singleton
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Image
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Checks for the completion at a single order as a power series ring

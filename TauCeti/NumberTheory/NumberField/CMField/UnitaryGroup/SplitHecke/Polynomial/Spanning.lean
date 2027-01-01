@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Lift
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Polynomial.Basic
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.JointEigenvectors
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 
 /-!
 # Spanning by vectors spherical off a set of places

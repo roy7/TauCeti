@@ -7,11 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 public import Mathlib.Topology.UniformSpace.Real
-public import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.Topology.Algebra.Star.Unitary
 public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
 public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.WeightedSumSquares
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Compactness of positive-definite real special orthogonal groups

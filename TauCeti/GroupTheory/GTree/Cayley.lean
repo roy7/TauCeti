@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Cayley
-public import TauCeti.GroupTheory.FreeGroup.Conjugacy.Basic
+import TauCeti.GroupTheory.FreeGroup.Conjugacy.Basic
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
 public import TauCeti.GroupTheory.GTree.JSJ
-public import TauCeti.GroupTheory.GTree.Restrict
+import TauCeti.GroupTheory.GTree.Restrict
+public import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
 
 /-!
 # The Cayley tree of a free group

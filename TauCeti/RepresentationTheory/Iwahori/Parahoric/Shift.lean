@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Parahoric.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Parahoric.Conj
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Parahoric.Conj
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Shift operators between parahoric invariants of `GL_m(K)`

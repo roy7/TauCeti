@@ -9,6 +9,9 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Modi
 public import TauCeti.RingTheory.Idempotented.LeftAction
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.RingTheory.Idempotents.Module.LocalUnits
+import TauCeti.Algebra.Algebra.Unitization
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.RingTheory.Idempotents.Module
 
 /-!
 # Modules over the modified form

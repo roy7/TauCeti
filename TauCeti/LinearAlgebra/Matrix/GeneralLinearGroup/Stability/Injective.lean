@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 public import TauCeti.RingTheory.StableRange
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Surjective
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Vaserstein's injective stability theorem for general linear groups

@@ -5,13 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.ChernNumber
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.HalfSpinor
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Torsor
+import TauCeti.Analysis.PDE.SeibergWitten.Product.ChernNumber
+import TauCeti.Analysis.PDE.SeibergWitten.Product.HalfSpinor
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Torsor
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
 import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature.AddCircleProd
 import TauCeti.Geometry.Manifold.VectorField.AddCircle
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The unperturbed Seiberg–Witten equations of nonpullback labels on `(ℝ / pℤ) × Y`

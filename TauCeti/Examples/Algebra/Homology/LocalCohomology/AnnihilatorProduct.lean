@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LocalCohomology.AnnihilatorProduct
+import TauCeti.Algebra.Homology.LocalCohomology.AnnihilatorProduct
 
 /-!
 # Annihilator products of local cohomology over `ℤ`

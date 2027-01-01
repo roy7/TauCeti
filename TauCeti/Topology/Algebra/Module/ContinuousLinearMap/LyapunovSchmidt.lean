@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import TauCeti.Algebra.Module.LinearMap.Index
 
 /-!
 # The linear Lyapunov–Schmidt reduction

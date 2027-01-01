@@ -10,7 +10,7 @@ public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Antipode
 public import TauCeti.QuantumGroups.HalfAlgebra.Braiding
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Coproduct
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Flip
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Hopf
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Hopf
 
 import TauCeti.Algebra.Group.AddChar.Nat
 

@@ -4,10 +4,13 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.Geometry.Lie.Exponential.LocalInverse
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Geometry.Lie.CurveProduct
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generation of a Lie group by its exponential image

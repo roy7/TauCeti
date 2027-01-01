@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
+import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
 import TauCeti.Probability.DeFinetti.Subsequence
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Congr
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # Directing measures of strips from a hidden array block

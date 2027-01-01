@@ -5,14 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Statistics.Estimation.RaoBlackwell
-public import TauCeti.Statistics.ExponentialFamily.Completeness
-public import TauCeti.Probability.Moments.Sample.Mean
+import TauCeti.Statistics.Estimation.RaoBlackwell
+import TauCeti.Statistics.ExponentialFamily.Completeness
+import TauCeti.Probability.Moments.Sample.Mean
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Probability.Distributions.Tilted
 import TauCeti.Statistics.ExponentialFamily.Sufficiency
+public import TauCeti.Statistics.Completeness.Basic
+public import TauCeti.Statistics.Sufficiency.Basic
+public import TauCeti.Statistics.Estimation.Unbiased
+public import TauCeti.Statistics.ExponentialFamily.Basic
+public import TauCeti.Analysis.Convex.FiniteMean
 
 /-!
 # Optimal unbiased estimation of a Gaussian mean

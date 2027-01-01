@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Superlinear
-public import TauCeti.Analysis.Convex.Hessian
+import TauCeti.Analysis.Convex.Superlinear
+import TauCeti.Analysis.Convex.Hessian
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
@@ -14,6 +14,13 @@ import TauCeti.Analysis.Convex.ContinuousFDeriv
 import TauCeti.Analysis.Convex.FenchelMoreau
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Analysis.Convex.Legendre.Basic
+import TauCeti.Analysis.Convex.Differentiability
+public import TauCeti.Analysis.Convex.Conjugate.Basic
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import Mathlib.Analysis.Convex.Strong.Basic
+import Mathlib.Analysis.Convex.Continuous
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Smoothness of the real Legendre transform

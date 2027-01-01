@@ -8,9 +8,14 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 public import TauCeti.Geometry.Symplectic.Complex.CoordinateSpace
 public import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
-public import TauCeti.Geometry.Symplectic.Lagrangian.CompatibleMetric
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.Geometry.Symplectic.Lagrangian.CompatibleMetric
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 import Mathlib.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import TauCeti.Geometry.Symplectic.Prod.Basic
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The symplectic form `Im ⟪·, ·⟫` of a complex inner product space

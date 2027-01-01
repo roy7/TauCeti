@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.TypeATwo.Basic
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.TypeATwo.Basic
 
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Algebra.SkewCommute
 import TauCeti.LinearAlgebra.LinearIndependent.Ladder
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Decomposition
 import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Kernel
+public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 /-!
 # The basis of ordered monomials of the half quantum algebra in type `A₂`

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.MvPolynomial.Localization
 public import Mathlib.RingTheory.Polynomial.IsIntegral
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
-public import TauCeti.RingTheory.Localization.LocalizationLocalization
+import TauCeti.RingTheory.Localization.LocalizationLocalization
 import TauCeti.RingTheory.Localization.Normal
 
 /-!

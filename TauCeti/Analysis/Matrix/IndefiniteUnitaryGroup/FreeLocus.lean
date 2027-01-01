@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ProperAction
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ProperAction
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Basic
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
 import Mathlib.Topology.Baire.LocallyCompactRegular
@@ -13,6 +13,12 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Classification.Basic
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.FixedPoints
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Topology
 import TauCeti.GroupTheory.GroupAction.FixedBy
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The free locus of a discrete subgroup of `PU(1, q)`

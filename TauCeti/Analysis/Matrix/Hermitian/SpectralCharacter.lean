@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Algebra.Group.Submonoid.Units
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
 import TauCeti.Algebra.Ring.Idempotent.Basic
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
+public import Mathlib.Algebra.Group.Submonoid.Units
 
 /-!
 # The spectral character of the centralizer of a Hermitian matrix

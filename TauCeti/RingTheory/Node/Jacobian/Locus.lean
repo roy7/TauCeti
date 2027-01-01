@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.Differential
+import TauCeti.RingTheory.Node.Differential
+public import TauCeti.RingTheory.Node.Basic
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The Jacobian locus of a nodal chart

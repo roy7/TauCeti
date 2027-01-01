@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Q
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.UnitFrequency
 import TauCeti.Topology.VectorBundle.FrameReading
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous homogeneous symbols between vector bundles

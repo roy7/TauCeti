@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Probability.Martingale.Difference.Finite
 public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
-public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
+import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import Mathlib.Analysis.LocallyConvex.HahnBanach
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Randomized bounds on finite probability filtrations

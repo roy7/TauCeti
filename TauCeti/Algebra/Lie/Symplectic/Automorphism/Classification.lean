@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.Symplectic.Automorphism.Realization
-public import TauCeti.Algebra.Lie.Symplectic.Automorphism.Uniqueness
+import TauCeti.Algebra.Lie.Symplectic.Automorphism.Realization
+import TauCeti.Algebra.Lie.Symplectic.Automorphism.Uniqueness
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+public import Mathlib.Algebra.Lie.SkewAdjoint
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Automorphisms of the symplectic Lie algebra

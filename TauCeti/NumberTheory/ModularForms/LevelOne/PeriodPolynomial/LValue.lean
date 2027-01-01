@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.CuspForm
-public import TauCeti.NumberTheory.ModularForms.LFunction.Period
+import TauCeti.NumberTheory.ModularForms.LFunction.Period
 import TauCeti.Data.Fin.Rev
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+public import Mathlib.NumberTheory.ModularForms.LFunction
 
 /-!
 # The coefficients of a period polynomial are critical `L`-values

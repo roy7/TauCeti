@@ -5,16 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.GroupTheory.CoprodI
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.GroupTheory.CoprodI
 public import TauCeti.Topology.WedgeSum
-public import TauCeti.Topology.Circle.Punctured
+import TauCeti.Topology.Circle.Punctured
 
 import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
 import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
 import TauCeti.GroupTheory.FreeGroup.Basic
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import TauCeti.Topology.Circle.Degree
+public import Mathlib.GroupTheory.CoprodI
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The fundamental group of a wedge sum

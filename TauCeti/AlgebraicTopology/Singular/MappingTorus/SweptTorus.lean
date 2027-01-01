@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Section
+public import TauCeti.Topology.MappingTorus.Section
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
 
 /-!
 # The Wang boundary of the torus swept by a loop of sections

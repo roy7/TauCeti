@@ -8,8 +8,8 @@ module
 public import Mathlib.GroupTheory.IsPerfect
 public import Mathlib.GroupTheory.RegularWreathProduct
 public import Mathlib.GroupTheory.SemidirectProduct
-public import TauCeti.Data.ZMod.MonoidHomEquiv
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.Two
 public import TauCeti.GroupTheory.SemidirectProduct.CyclicTwo
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.GroupTheory.SemidirectProduct

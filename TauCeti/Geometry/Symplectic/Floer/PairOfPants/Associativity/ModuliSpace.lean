@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ModuliSpace
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity.CapClass
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer solutions on the domains of the associativity family, relative to caps of their orbits

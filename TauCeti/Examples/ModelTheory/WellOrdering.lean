@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.CodedConnectives
+import TauCeti.ModelTheory.Infinitary.CodedConnectives
 public import TauCeti.ModelTheory.Scott.WellOrder
 import TauCeti.ModelTheory.WellOrdering
+import TauCeti.ModelTheory.Order
 
 /-!
 # Well-orders of bounded type

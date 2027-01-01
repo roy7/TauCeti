@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
-public import TauCeti.RingTheory.TensorProduct.LiftEquiv
+import TauCeti.GroupTheory.Coxeter.Hecke.Basis
+import TauCeti.RingTheory.TensorProduct.LiftEquiv
+public import TauCeti.GroupTheory.Coxeter.Hecke.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Base change of Coxeter Hecke algebras

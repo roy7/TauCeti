@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Dilation invariance of harmonic functions

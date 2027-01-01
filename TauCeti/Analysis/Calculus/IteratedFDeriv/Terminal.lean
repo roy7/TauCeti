@@ -12,6 +12,10 @@ public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Terminal
+import TauCeti.Topology.EMetricSpace.Lipschitz
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Smooth terminal values from spatial derivatives

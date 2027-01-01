@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Quasicategory.NullEdge
 public import TauCeti.CategoryTheory.Functor.ProZero
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # Stably pro-zero diagrams

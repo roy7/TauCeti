@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Coinduction.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The left adjunction for coinduction into the centre of a tensor functor

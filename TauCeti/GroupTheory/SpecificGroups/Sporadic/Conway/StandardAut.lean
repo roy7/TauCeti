@@ -7,6 +7,11 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ParkerLoop
+import TauCeti.InformationTheory.Hamming
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The standard automorphisms of the Parker loop and the Leech lattice modulo two

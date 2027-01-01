@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Presentable.Directed
-public import TauCeti.CategoryTheory.Countable
+import TauCeti.CategoryTheory.Countable
+public import Mathlib.CategoryTheory.Countable
 
 /-!
 # Countability of Deligne's finite diagrams

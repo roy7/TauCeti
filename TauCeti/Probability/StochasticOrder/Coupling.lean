@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import TauCeti.MeasureTheory.OptimalTransport.Cost.Constraint
 import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 /-!
 # Ordered couplings on Polish spaces

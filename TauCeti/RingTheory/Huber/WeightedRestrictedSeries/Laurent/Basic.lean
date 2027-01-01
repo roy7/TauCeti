@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Diagonal
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Diagonal
 
 import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
 
 /-!
 # The row `0 → A → A⟨ζ⟩ × A⟨η⟩ → A⟨ζ, ζ⁻¹⟩ → 0`

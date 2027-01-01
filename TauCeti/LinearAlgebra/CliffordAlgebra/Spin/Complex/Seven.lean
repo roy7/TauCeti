@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Complex.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Center
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # The quadratic form of `Spin₇(ℂ)`

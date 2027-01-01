@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.Algebra.Category.GradedModuleCat.Degree.Span
 import TauCeti.Algebra.DirectSum.DegreeTail
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 /-!
 # Truncations and dévissage of bounded-below graded modules

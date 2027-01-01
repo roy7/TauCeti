@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
-public import TauCeti.MeasureTheory.Integral.Bochner.Alternating
+import TauCeti.MeasureTheory.Integral.Bochner.Alternating
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
 import TauCeti.Analysis.Calculus.DifferentialForm.Integral
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.Calculus.DifferentialForm.Wedge
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.LinearAlgebra.Orientation.Basis
 
 /-!
 # The current of a locally integrable form

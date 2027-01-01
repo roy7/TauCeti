@@ -13,6 +13,7 @@ import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
 import TauCeti.NumberTheory.ModularForms.WeakForm.BoundedDenominators
 import TauCeti.RingTheory.LaurentSeries.LinearDisjoint
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 
 /-!
 # `R₂N` and `M₂dN` are linearly disjoint over `M₂N`

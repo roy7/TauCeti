@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
 import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Rank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite diagonalizable group schemes as finite locally free group schemes

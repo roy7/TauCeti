@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.MarkovChain.Inhomogeneous.Basic
 import TauCeti.Probability.MarkovChain.Examples.Cycle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Inhomogeneous chains on two states

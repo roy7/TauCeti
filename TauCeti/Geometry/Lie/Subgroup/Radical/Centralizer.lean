@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Radical.Basic
 import TauCeti.Algebra.Lie.Solvable.Complement
 import TauCeti.Algebra.Lie.Subalgebra.Normalizer
+import TauCeti.Geometry.Lie.Subgroup.Conjugation
+import TauCeti.Topology.Algebra.Group.Units.Conjugation
+public import TauCeti.Algebra.Group.Units.Conjugation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A normal subgroup transverse to a given normal subgroup

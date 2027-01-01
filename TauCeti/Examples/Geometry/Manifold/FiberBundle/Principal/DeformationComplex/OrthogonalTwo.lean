@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Geometry.Lie.Subgroup.OrthogonalTwo
+import TauCeti.Examples.Geometry.Lie.Subgroup.OrthogonalTwo
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Cohomology
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.SecondCohomology.Basic
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.TopCohom
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.GroupCohomology.SurfaceGroup
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Residual
 import TauCeti.Geometry.Symplectic.AtiyahBott.SecondCohomology.Duality
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
+public import TauCeti.Examples.Geometry.Lie.Subgroup.Torus.Stabilizer
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # Checks: the deformation complex of an `O(2)`-bundle over a surface

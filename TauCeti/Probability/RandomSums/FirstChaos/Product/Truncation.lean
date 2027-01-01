@@ -13,6 +13,7 @@ import Mathlib.Order.Filter.AtTopBot.Finset
 import TauCeti.Data.Fintype.Pi
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Probability.Independence.FinsetProd
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Truncating coefficient sums of products of independent coordinates

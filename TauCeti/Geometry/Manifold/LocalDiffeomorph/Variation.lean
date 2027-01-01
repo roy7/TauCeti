@@ -13,6 +13,7 @@ import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Fields along a map as variation fields through a partial diffeomorphism

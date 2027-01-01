@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 import TauCeti.Analysis.CStarAlgebra.Category.Order
+import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Invertible objects of C*-tensor categories have intrinsic dimension one

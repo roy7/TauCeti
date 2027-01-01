@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.MeasureTheory.Function.Holder
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.Pi
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Finite-basis reconstruction in `Lᵖ`

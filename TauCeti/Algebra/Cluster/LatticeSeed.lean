@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Basic
 public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Transvection
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Lattice seeds and their signed mutation

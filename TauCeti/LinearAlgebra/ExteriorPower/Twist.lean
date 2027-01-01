@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 import TauCeti.LinearAlgebra.ExteriorPower.TensorProduct
 import TauCeti.LinearAlgebra.TensorAlgebra.Projection
 import TauCeti.RingTheory.TensorProduct.Basic
 import TauCeti.RingTheory.TensorProduct.SquareZero
+import TauCeti.LinearAlgebra.ExteriorPower.Square
+import Mathlib.LinearAlgebra.ExteriorAlgebra.Grading
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.LinearAlgebra.TensorPower.Basic
 
 /-!
 # Exterior powers of a module twisted by an invertible module

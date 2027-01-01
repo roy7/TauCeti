@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a member of the input-exchange family

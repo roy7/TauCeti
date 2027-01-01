@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Convolution.L1Approximation
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Sequential
+import TauCeti.MeasureTheory.Function.Lp.Convolution.L1Approximation
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Sequential
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.Topology.ContinuousMap.CocompactMap
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import TauCeti.MeasureTheory.Function.Lp.Translation
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Representing translation-invariant scalar L¹ operators by measures

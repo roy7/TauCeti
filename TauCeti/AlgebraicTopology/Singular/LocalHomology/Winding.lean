@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.DirectionDegree
@@ -14,6 +14,11 @@ import TauCeti.Analysis.Complex.Determinant
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Topology.Algebra.Polynomial.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
+import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The local degree of a plane map is the winding number of its boundary loop

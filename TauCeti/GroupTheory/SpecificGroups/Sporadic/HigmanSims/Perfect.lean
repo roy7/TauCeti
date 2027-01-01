@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Basic
-public import TauCeti.GroupTheory.Presentation.Perfect
+import TauCeti.GroupTheory.Presentation.Perfect
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness of the Higman--Sims presentation and permutation model

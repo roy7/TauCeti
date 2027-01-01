@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Naturality
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Naturality
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
+public import TauCeti.InformationTheory.Coding.Basic
+public import TauCeti.InformationTheory.Coding.Equivalence
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Monomial coordinate changes and Construction A

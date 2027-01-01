@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
 import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Orthonormal jets near a broken configuration, along a conformal band chart

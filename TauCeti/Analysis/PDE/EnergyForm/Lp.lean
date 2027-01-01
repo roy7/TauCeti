@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Holder
-public import TauCeti.Analysis.PDE.SymmetricEnergy
+import TauCeti.Analysis.PDE.SymmetricEnergy
+public import TauCeti.Analysis.PDE.EnergyForm.Basic
 
 /-!
 # Constant-coefficient energy forms on `L²` jets

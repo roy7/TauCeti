@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
 public import TauCeti.Geometry.Manifold.Diffeomorph.Pi
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
-public import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Family
 import TauCeti.LinearAlgebra.Basis.Fin
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Geometry.Manifold.ContMDiff.Pi
 
 /-!
 # The coordinate time forms and the volume form of a torus

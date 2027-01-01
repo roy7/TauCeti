@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Topology.Algebra.Module.Determinant
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # The logarithm of the determinant near the identity

@@ -7,6 +7,8 @@ module
 
 import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
 import TauCeti.NumberTheory.ModularForms.Newforms.Conductor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the conductor of a good Hecke eigenform

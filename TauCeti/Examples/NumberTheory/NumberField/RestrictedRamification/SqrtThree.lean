@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Quadratic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Check: a square root of `3` does not lie in `ℚ_S` for `S` the places above `2`

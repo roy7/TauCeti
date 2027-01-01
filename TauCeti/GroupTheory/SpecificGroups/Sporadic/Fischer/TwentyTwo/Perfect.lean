@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Fischer.TwentyTwo.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Presentation
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Fischer.TwentyTwo.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Presentation
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.GroupTheory.Subgroup.NormalGeneration
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Basic
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness and normal generation of the permutation model of `Fi₂₂`

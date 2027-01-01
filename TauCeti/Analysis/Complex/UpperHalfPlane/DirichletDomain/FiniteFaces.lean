@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.UnboundedFaces
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.UnboundedFaces
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Finite face covers of hyperbolic Dirichlet domains

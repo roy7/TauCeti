@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Multiplicity
 public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Spectrum
-public import TauCeti.LinearAlgebra.Matrix.Rank.Hadamard
+import TauCeti.LinearAlgebra.Matrix.Rank.Hadamard
 import TauCeti.LinearAlgebra.Eigenspace.Quadratic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 /-!
 # The absolute bound for strongly regular graphs

@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Span.Basic
 public import Mathlib.Topology.Algebra.Module.Basic
 public import Mathlib.Topology.Instances.Real.Lemmas
 public import TauCeti.Algebra.Module.Submodule.Lineal
-public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.MetricSpace.Sequences
 

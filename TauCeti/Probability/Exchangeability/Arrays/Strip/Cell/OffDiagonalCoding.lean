@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.JointPair
+import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.JointPair
 public import Mathlib.Probability.Independence.Conditional
 import TauCeti.MeasureTheory.Constructions.ProdProjective
 import TauCeti.MeasureTheory.Measure.Map.Ite
@@ -13,6 +13,11 @@ import TauCeti.MeasureTheory.MeasurableSpace.Restrict
 import TauCeti.Probability.Exchangeability.Arrays.Block.Independence
 import TauCeti.Probability.Independence.Conditional
 import TauCeti.Probability.Kernel.ConditionalRandomization
+public import TauCeti.Probability.Process.Array.Context
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+import TauCeti.Probability.Kernel.Randomization
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # One cell kernel codes every off-diagonal pair of a jointly exchangeable array

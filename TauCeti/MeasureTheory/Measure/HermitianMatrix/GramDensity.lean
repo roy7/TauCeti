@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
-public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Corner
+import TauCeti.MeasureTheory.Measure.HermitianMatrix.Corner
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Matrix.GramFactorization.Uniqueness
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Measure.Haar.Matrix.Complex
 import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Lebesgue
 
 /-!
 # The density of the Gram map near the identity, and the volume of `U(n)`

@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
 public import TauCeti.Probability.Distributions.StudentT.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.Analysis.Calculus.RealCharts
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Distributions.StudentT.WeightedIntegral
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
+public import Mathlib.Probability.CDF
 
 /-!
 # The cumulative distribution function of Student's t law

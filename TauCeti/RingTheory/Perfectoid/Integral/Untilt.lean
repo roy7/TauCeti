@@ -11,6 +11,15 @@ public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 import TauCeti.RingTheory.Perfection.MapEquiv
 import TauCeti.RingTheory.Perfectoid.PreTilt.Lift
 import TauCeti.RingTheory.WittVector.Quotient
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Perfection
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral untilts from distinguished Witt vectors

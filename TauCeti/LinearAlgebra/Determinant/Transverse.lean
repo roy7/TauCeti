@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.Exact
 import TauCeti.LinearAlgebra.Determinant.Exact.Naturality
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The determinant line of a hyperplane transverse to a vector

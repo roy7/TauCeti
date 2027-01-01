@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.Product
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.AlgebraicTopology.Cohomology.Local.Product
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+public import TauCeti.AlgebraicTopology.Cohomology.Local.Cross
+public import TauCeti.Topology.VectorBundle.EulerClass
 
 /-!
 # Products of Thom pair classes of direct sums

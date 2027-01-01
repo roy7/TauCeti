@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.HighestWeight.Module
 public import TauCeti.Algebra.Lie.Weights.Pushforward
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalized weight multiplicities of a highest weight module

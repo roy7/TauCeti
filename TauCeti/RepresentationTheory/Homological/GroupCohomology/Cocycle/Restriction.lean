@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.Index
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 import TauCeti.Algebra.Module.Rat
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction to a finite-index subgroup in degree one

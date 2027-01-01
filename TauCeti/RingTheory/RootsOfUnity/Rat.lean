@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.RingTheory.Localization.Defs
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.GroupTheory.Divisible.Rat
+import TauCeti.GroupTheory.Divisible.Rat
 
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable

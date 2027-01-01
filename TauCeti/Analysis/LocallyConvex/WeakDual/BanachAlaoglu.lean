@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.WeakDual
-public import TauCeti.Analysis.LocallyConvex.Polar.Basic
-public import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
+import TauCeti.Analysis.LocallyConvex.Polar.Basic
+import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import Mathlib.Analysis.LocallyConvex.Basic
 
 /-!

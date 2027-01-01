@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.RelevantPair.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The line norm of a relevant pair

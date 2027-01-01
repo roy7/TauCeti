@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CharP.NegOnePow
-public import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
-public import TauCeti.Algebra.Homology.DG.Ungraded
+import TauCeti.Algebra.CharP.NegOnePow
+import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
+import TauCeti.Algebra.Homology.DG.Ungraded
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.LowDimTopology.Bordered.Grading.Basic
+public import TauCeti.Algebra.Homology.DG.Module.Defs
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer lifts of the gradings of type `D` structures

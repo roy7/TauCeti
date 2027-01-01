@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.LinearAlgebra.Dual.Lemmas
-public import TauCeti.RepresentationTheory.Dual
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.DividedDifference
+import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.SymmetricAlgebra.DividedDifference
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polynomial divided differences from pseudoreflections

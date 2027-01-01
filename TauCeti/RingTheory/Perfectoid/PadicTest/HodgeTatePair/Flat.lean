@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Category.Grp.FunctorTensor
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Basic
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Flat values of the generic-ring and exterior-algebra functors on Hodge–Tate pairs

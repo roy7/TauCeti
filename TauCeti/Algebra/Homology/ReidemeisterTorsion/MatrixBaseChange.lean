@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.MatrixBaseChange
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.Algebra.Homology.Periodic.ModuleCat
 
 /-!
 # The torsion of the coordinate base change of a based complex

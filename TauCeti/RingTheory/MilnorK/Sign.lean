@@ -9,9 +9,10 @@ public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.Algebra.Polynomial.Monomial
 public import TauCeti.Algebra.Order.Ring.Units
 public import TauCeti.Data.ZMod.IntUnitsPower
-public import TauCeti.FieldTheory.RealClosure.Root
+import TauCeti.FieldTheory.RealClosure.Root
 public import TauCeti.RingTheory.MilnorK.Grading
 public import TauCeti.RingTheory.MilnorK.ModTwo
+public import Mathlib.FieldTheory.IsRealClosed.Basic
 
 /-!
 # The sign of Milnor symbols over an ordered ring

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Basic
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HermitianDilation
-public import TauCeti.Analysis.Normed.Lp.ProdLp
+import TauCeti.Analysis.Normed.Lp.ProdLp
 import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!

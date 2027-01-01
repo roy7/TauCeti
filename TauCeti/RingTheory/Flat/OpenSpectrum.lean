@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.TorsionFree
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Flatness of an open map from a reduced spectrum

@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Standard
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.CMField
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.ShortEvaluation
 import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Short integral forms span

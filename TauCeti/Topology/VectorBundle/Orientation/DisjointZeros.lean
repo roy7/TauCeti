@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Disjoint
-public import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Disjoint
+import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 
 /-!
 # Euler classes from sections with disjoint zero sets

@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.RingTheory.PowerSeries.GaussNorm
 public import Mathlib.RingTheory.PowerSeries.Restricted
 public import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
-public import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.PowerSeries.Restricted
 import Mathlib.Data.Nat.Choose.Bounds
 import TauCeti.Analysis.SpecificLimits.Normed
+import TauCeti.Analysis.Asymptotics.Lemmas
 
 /-!
 # Hasse derivatives of restricted power series

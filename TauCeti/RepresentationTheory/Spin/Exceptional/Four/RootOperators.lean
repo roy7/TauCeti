@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBivectors
 
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Root operators on the four-dimensional spinor model

@@ -8,8 +8,9 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Copy
 public import Mathlib.SetTheory.Cardinal.Finite
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Counting
+import TauCeti.Combinatorics.SimpleGraph.Counting
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # Homomorphism densities in a finite graph

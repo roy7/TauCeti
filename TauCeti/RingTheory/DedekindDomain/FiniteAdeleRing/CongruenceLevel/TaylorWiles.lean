@@ -12,6 +12,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.LineCongruen
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 -- Non-public: `Matrix.GeneralLinearGroup.map_injective`, used only in the proofs.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Taylor–Wiles levels `K₀(Q) ⊇ K_H(Q) ⊇ K₁(Q)` of `GL_n(𝔸_f)`

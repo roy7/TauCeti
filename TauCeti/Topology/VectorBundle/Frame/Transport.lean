@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.Topology.VectorBundle.Contractible
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
 import TauCeti.LinearAlgebra.Determinant.Basic
 

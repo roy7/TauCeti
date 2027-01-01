@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.Basic
+import TauCeti.Analysis.Calculus.Taylor.Basic
 import TauCeti.Analysis.Calculus.Taylor.UniformOnCompact
 import TauCeti.Analysis.Normed.Group.UniformContinuity
 import Mathlib.Analysis.Asymptotics.Lemmas
+public import Mathlib.Analysis.Calculus.Taylor
 
 /-!
 # Accumulated Taylor remainders

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Calculus.Gradient
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The tangent space of the Wasserstein space

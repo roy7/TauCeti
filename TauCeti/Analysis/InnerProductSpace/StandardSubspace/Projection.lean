@@ -5,8 +5,9 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Basic
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Basic
 public import TauCeti.Analysis.InnerProductSpace.Projection.Complex.Modulus
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The projection difference of a standard real subspace

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Dilation
-public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
+import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 public import TauCeti.Analysis.Fourier.RieszDerivative.L2
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Symmetries and scaling of the Riesz derivative

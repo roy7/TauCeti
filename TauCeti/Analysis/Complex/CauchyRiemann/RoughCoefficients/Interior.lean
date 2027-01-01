@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.OrderZero
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.OrderZero
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import TauCeti.Analysis.Sobolev.Local.SobolevEmbedding
+public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior `W^{1,r}` regularity for real Cauchy–Riemann equations with Sobolev coefficients

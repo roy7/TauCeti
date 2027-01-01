@@ -5,13 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.Comparison
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Bounds
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.SquaredDistance
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bound
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Bound
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Hessian comparison for squared distance

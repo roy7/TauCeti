@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.Algebra.GroupAction.DiagonalOrbits
+import TauCeti.Algebra.GroupAction.DiagonalOrbits
 public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
 public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
-public import TauCeti.RepresentationTheory.HeckeAlgebra.Level
-public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+import TauCeti.RepresentationTheory.HeckeAlgebra.Level
+import TauCeti.RepresentationTheory.HeckeOperator.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Symmetric
+public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
 
 /-!
 # Gelfand's trick for `GL_n` over a valuation subring

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Category.ModuleCat.Finrank
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 
 /-!

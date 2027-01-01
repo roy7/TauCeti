@@ -21,6 +21,12 @@ import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
 import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Slice
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.Trivial
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # An ample class generates the translation-invariant classes

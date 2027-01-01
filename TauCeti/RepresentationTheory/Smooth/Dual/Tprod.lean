@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Intertwining.Tprod
+import TauCeti.RepresentationTheory.Intertwining.Tprod
 public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
 import TauCeti.RepresentationTheory.LinHom.Basic
 

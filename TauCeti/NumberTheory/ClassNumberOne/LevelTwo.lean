@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassNumberOne.ConjugateProduct
+import TauCeti.NumberTheory.ClassNumberOne.ConjugateProduct
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.ClassNumberOne
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Two.Basic
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Level-two Siegel values at `τ_D`, and class number one with `2` not inert

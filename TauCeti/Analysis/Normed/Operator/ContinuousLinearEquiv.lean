@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Normed.Operator.LinearIsometry
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Topology.Algebra.Module.Equiv.Pi
-public import TauCeti.Topology.Algebra.Module.Equiv.SMul
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Real.Sqrt
+public import Mathlib.Topology.Algebra.Module.Equiv.Pi
 
 /-!
 # Normalizing continuous linear equivalences

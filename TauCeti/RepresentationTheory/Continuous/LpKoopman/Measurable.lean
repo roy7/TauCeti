@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.Arithmetic
 public import Mathlib.MeasureTheory.Measure.SeparableMeasure
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Borel
+import TauCeti.RepresentationTheory.Continuous.Unitary.Borel
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Continuous

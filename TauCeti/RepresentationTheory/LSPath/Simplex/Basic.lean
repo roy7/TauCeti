@@ -8,13 +8,14 @@ module
 public import Mathlib.Order.Fin.Basic
 public import TauCeti.Geometry.Convex.ConvexSpace.PrefixSum
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IntervalBondGcd
-public import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
+import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
 
 import Mathlib.Data.Finset.Sort
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Data.Set.Function
 import TauCeti.Geometry.Convex.ConvexSpace.Cardinality
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+public import TauCeti.RepresentationTheory.LSPath.Distinguished
 
 /-!
 # Fixed-chain simplices, monotone face/merge identifications, and LS break integrality

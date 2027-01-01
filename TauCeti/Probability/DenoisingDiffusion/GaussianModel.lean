@@ -7,12 +7,15 @@ module
 
 public import Mathlib.InformationTheory.KullbackLeibler.Basic
 public import TauCeti.Probability.DenoisingDiffusion.Posterior
-public import TauCeti.Probability.DenoisingDiffusion.ScoreMatching
+import TauCeti.Probability.DenoisingDiffusion.ScoreMatching
 public import TauCeti.Probability.Distributions.Gaussian.Location
 
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.InformationTheory.KullbackLeibler.ChainRule
 import TauCeti.InformationTheory.KullbackLeibler.Gaussian
+import TauCeti.Probability.DenoisingDiffusion.Tweedie
+public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian reverse models and noise prediction

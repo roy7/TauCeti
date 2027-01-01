@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Separator
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
 
 /-!
 # Vertex separators of two sets of vertices

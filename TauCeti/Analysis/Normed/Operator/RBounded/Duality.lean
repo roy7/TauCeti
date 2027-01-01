@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Module.Dual.LocalReflexivity
 import TauCeti.Probability.RandomSums.Norm.Dual
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds of biadjoints

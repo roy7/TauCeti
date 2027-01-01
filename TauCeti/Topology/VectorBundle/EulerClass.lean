@@ -7,13 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Topology.VectorBundle.Constructions
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.Topology.Category.TopPair
 public import TauCeti.Topology.Category.TopPair.ContinuousLinearEquiv
 public import TauCeti.Topology.FiberBundle.ModelFiber
 public import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Thom classes and Euler classes of vector bundles

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.PolynomialLaw.BaseChange
 public import TauCeti.RingTheory.PolynomialLaw.Determinant.Comap
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!
 # Scalar extension of determinants

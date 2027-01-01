@@ -11,6 +11,10 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Dynamics.Billiard.PolygonalTable.Frontier
 import TauCeti.Dynamics.Billiard.PolygonalTable.HalfDisc
 import TauCeti.MeasureTheory.Measure.Subtype
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The phase space of a polygonal billiard table

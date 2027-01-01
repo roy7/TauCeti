@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.FinTwo
+import TauCeti.Analysis.Matrix.UnitaryGroup.FinTwo
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.SecondJet.Trivialization
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Analysis.Complex.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The covariant second jet of a Möbius transformation

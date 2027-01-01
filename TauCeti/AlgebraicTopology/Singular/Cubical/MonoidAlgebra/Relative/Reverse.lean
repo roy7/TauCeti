@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Reverse
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Reverse
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Reverse
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The signed reversal of chains representing relative classes

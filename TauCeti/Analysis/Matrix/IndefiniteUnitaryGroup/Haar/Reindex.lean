@@ -10,6 +10,8 @@ import TauCeti.Analysis.Matrix.SkewAdjoint
 public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Reindex
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reindexing the Cayley measure of a unitary group

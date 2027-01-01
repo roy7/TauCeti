@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Semidirect
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.Triple.Even
+public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard automorphisms of the Parker loop

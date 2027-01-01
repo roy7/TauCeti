@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Green.DifferentialForm
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
-public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
+import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circulation in oriented boundary charts

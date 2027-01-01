@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Regularity
+import TauCeti.Analysis.Fredholm.DeterminantLine.Regularity
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.DetLine
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.CanonicalOrientation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Taubes's canonical homology orientation

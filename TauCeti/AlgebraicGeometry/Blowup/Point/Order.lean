@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.AlgebraicGeometry.Blowup.Colon
-public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.RingTheory.Ideal.AssociatedGraded
+import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.RingTheory.Ideal.AssociatedGraded
 import Mathlib.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.AlgebraicGeometry.Blowup.Pullback
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap

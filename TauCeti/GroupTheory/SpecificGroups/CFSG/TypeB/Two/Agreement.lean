@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Two.Basic
 

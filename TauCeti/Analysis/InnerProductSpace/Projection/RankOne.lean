@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 public import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.InnerProductSpace.Frame.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Line projections and orthonormal bases

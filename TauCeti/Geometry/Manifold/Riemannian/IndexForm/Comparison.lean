@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Basic
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
 
 /-!
 # Index minimization and upper Jacobi comparison

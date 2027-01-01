@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
+public import TauCeti.LinearAlgebra.Matrix.Cartan.ColumnReflection
 
 /-!
 # Coefficient reflections in types `A₁` and `B₂`

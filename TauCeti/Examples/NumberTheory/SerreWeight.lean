@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.SerreWeight.ProjectiveInertia
+import TauCeti.NumberTheory.SerreWeight.ProjectiveInertia
 
 /-!
 # Examples of Serre's weight table

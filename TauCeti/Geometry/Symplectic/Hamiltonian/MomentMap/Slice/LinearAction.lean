@@ -11,6 +11,11 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linea
 import TauCeti.Geometry.Lie.Functor
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear.Compact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The slice moment map as the moment map of a linear action

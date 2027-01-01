@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Character.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
 
 /-!

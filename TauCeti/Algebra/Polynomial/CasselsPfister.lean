@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.CasselsPfister
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.RingTheory.Localization.IsSumSq
+import TauCeti.LinearAlgebra.QuadraticForm.PurelyTranscendental
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cassels–Pfister theorem for sums of squares

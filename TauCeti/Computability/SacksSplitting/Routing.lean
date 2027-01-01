@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Primrec.FiniteSet
-public import TauCeti.Computability.Primrec.List
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.List
 public import TauCeti.Computability.Priority.Injury.Basic
+import TauCeti.Computability.Primrec.Bitwise
+public import Mathlib.Computability.Primrec.List
+public import Mathlib.Combinatorics.Colex
 
 /-!
 # The finite routing transition for Sacks splitting

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.Intertwiner
+import TauCeti.RepresentationTheory.BaseChange.Intertwiner
+public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Endomorphism rings of representations under scalar extension

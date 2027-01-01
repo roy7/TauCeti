@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass.Nondegenerate
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass.Nondegenerate
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of pairs of pants with core perturbations at cap classes, uniformly over families

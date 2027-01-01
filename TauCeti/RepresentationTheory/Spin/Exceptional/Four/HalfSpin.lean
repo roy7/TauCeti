@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.MatrixProd
-public import TauCeti.RepresentationTheory.Spin.HalfSpin.Standard
-public import TauCeti.RepresentationTheory.Spin.Structure
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.MatrixProd
+import TauCeti.RepresentationTheory.Spin.HalfSpin.Standard
+import TauCeti.RepresentationTheory.Spin.Structure
+public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The half-spin representations of the four-dimensional Spin group

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.SlashActions
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.FiniteFourier
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.FiniteFourier
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 import TauCeti.Analysis.Fourier.Poisson.Lattice
 import TauCeti.Analysis.SpecialFunctions.Gaussian.FourierTransform
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.DiscriminantGroup
+import TauCeti.Algebra.Module.ZLattice.Covolume
 
 /-!
 # The inversion law of theta series

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
-public import TauCeti.RingTheory.Valuation.Ramification.Immediate
-public import TauCeti.RingTheory.Valuation.Ramification.Tower
+import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
+import TauCeti.RingTheory.Valuation.Ramification.Immediate
+import TauCeti.RingTheory.Valuation.Ramification.Tower
 import TauCeti.RingTheory.Valuation.Ramification.ValuationBasis
+public import TauCeti.RingTheory.Valuation.Ramification.Idx
+public import TauCeti.RingTheory.Valuation.ValuationIndependent
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of an extension along an immediate extension

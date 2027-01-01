@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Coinduced
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Coinduced
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Basic
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded-injective replacements of curved modules

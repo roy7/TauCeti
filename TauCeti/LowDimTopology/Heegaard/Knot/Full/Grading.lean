@@ -12,6 +12,7 @@ public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.LinearAlgebra.Finsupp.LSum
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov grading of the full multi-pointed complex

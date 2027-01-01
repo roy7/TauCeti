@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import Mathlib.MeasureTheory.Function.Jacobian
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # Recentring the output end of the pair of pants

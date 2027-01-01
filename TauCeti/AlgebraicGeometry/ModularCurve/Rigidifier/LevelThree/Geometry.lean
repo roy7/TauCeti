@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cover
-public import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
-public import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Noetherian
 
 /-!
 # The base of the pointed full level-three family

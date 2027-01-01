@@ -14,6 +14,8 @@ import TauCeti.Analysis.Calculus.MetricVariation
 import TauCeti.Order.Monotone.InvFunOn
 import TauCeti.Topology.MetricSpace.Arclength.Basic
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The arclength parametrization on a `C¹` piece

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.Map
-public import TauCeti.Algebra.Order.Ring.Ordering.Semireal
+import TauCeti.Algebra.Order.Ring.Ordering.Map
+import TauCeti.Algebra.Order.Ring.Ordering.Semireal
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 public import Mathlib.Algebra.Ring.Int.Units
 public import Mathlib.Data.Int.Order.Units
@@ -15,6 +15,10 @@ public import Mathlib.Topology.Compactness.Compact
 public import Mathlib.Topology.Connected.Separation
 public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Defs
+public import Mathlib.Algebra.Ring.Semireal.Basic
+import TauCeti.Algebra.Order.Ring.Ordering.Extension
+public import TauCeti.Algebra.Order.Ring.Ordering.Basic
+public import Mathlib.Algebra.Ring.Subsemiring.Order
 
 /-! # The space of orderings of a field
 

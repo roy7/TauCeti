@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
+import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
 
 import TauCeti.AlgebraicGeometry.Cover.Open
 import TauCeti.AlgebraicGeometry.Grassmannian.Proper
@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 
 /-!
 # Closed subschemes of the relative Grassmannian cut out by ideals of points

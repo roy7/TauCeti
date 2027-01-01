@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum
+import TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum
 import TauCeti.Algebra.Algebra.Spectrum
 import TauCeti.Analysis.Normed.Operator.DistanceToNonunits
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Ring.Units
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.CategoryTheory.Category.Basic
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Pseudospectra of bounded operators

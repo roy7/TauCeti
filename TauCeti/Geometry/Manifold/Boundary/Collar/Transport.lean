@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
 public import TauCeti.Geometry.Manifold.Boundary.Diffeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transport of smooth collars along diffeomorphisms

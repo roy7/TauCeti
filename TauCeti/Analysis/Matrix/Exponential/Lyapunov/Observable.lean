@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.ObservableLyapunov
+import TauCeti.LinearAlgebra.Matrix.Control.ObservableLyapunov
 import TauCeti.Analysis.Matrix.Exponential.ReachabilityGramian
+public import TauCeti.LinearAlgebra.Matrix.Control.Observability
+public import TauCeti.Analysis.Matrix.PositivelyStable
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # Positive definite Gramians and Lyapunov stability

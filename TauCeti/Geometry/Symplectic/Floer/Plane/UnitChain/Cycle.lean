@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Rigid.Index
+import TauCeti.Geometry.Symplectic.Floer.Plane.Rigid.Index
 public import TauCeti.Geometry.Symplectic.Floer.Plane.UnitChain.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
 import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.FiniteEnergy
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # When the mod-two unit chain is a cycle

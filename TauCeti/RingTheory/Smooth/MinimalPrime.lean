@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.RingHom.Locally
 public import Mathlib.RingTheory.RingHom.StandardSmooth
-public import TauCeti.RingTheory.Kaehler.Separable
+import TauCeti.RingTheory.Kaehler.Separable
 
 import TauCeti.RingTheory.Ideal.GoingDown
 import TauCeti.RingTheory.Kaehler.BaseChange

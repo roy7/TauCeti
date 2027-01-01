@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovModule.Residue
+import TauCeti.RingTheory.NovikovModule.Residue
 public import TauCeti.RingTheory.NovikovModule.Topology
 public import Mathlib.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.RingTheory.NovikovModule.Grading
 
 /-!
 # Homogeneous components of completed combinations

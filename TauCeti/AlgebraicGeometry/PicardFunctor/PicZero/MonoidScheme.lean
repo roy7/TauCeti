@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.BaseChange
 public import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Monoid
+public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Class
 
 /-!
 # The translation-invariant rigidified Picard functor of a monoid scheme

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
 public import TauCeti.RepresentationTheory.HeckeOperator.Label
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Vectors with a label at a split place

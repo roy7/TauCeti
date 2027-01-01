@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.PeriodKernelCover
+import TauCeti.Geometry.Manifold.DeRham.MappingTorus.PeriodKernelCover
 public import TauCeti.Geometry.Manifold.Instances.KleinBottle.AbelianCover
+public import TauCeti.Geometry.Manifold.DeRham.Period
+import TauCeti.Topology.Covering.Clopen
 
 /-!
 # The period-kernel cover of the Klein bottle and its abelian cover

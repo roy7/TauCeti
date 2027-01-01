@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Regularity
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Regularity
 import TauCeti.Analysis.Matrix.EuclideanLin.BoundedMeanOscillation
 import TauCeti.Analysis.Matrix.EuclideanLin.Measurable
 import TauCeti.Analysis.PDE.DirichletProblem.LpEstimate
@@ -20,6 +20,14 @@ import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+import TauCeti.MeasureTheory.Function.Lp.Duality
+import TauCeti.Analysis.Sobolev.W1p.Density
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.MeasureTheory.Integral.Average
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Krylov's whole-space `W^{1,p}` theorem with a zero-order shift

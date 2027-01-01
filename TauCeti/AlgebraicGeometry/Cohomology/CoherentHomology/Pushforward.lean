@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.CoherentHomology
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Comp
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Id
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Comp
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Id
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
 
 /-!
 # Pushforward on coherent homology

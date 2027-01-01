@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.SkeletonNeighborhood
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Excision
-public import TauCeti.AlgebraicTopology.Singular.Excision
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
+import TauCeti.AlgebraicTopology.Cellular.SkeletonNeighborhood
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Excision
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
 public import TauCeti.Analysis.Normed.Module.Ball.Radial.Push
-public import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The characteristic maps of the `n`-cells induce isomorphisms on relative homology and cohomology

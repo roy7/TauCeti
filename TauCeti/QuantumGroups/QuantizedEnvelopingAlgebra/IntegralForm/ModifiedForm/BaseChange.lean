@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Modi
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Quotient.BaseChange
 import Mathlib.LinearAlgebra.DirectSum.TensorProduct
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Quotient.Generic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Base change of the modified form

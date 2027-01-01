@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Coarsen
+import TauCeti.RingTheory.GradedAlgebra.Coarsen
 
 import Mathlib.Algebra.Module.Submodule.EqLocus
 import Mathlib.LinearAlgebra.TensorAlgebra.Grading
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 
 /-!
 # Gradings and monoidal structure on bicharacter-twisted tensor products

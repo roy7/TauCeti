@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Basic
 
 import TauCeti.Order.Chain
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 
 /-!
 # The realization map of a barycentric subdivision

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CategoryO.HighestWeight
-public import TauCeti.Algebra.Lie.HighestWeight.Separation
+import TauCeti.Algebra.Lie.CategoryO.HighestWeight
+import TauCeti.Algebra.Lie.HighestWeight.Separation
 public import TauCeti.Algebra.Lie.HighestWeight.Verma.SimpleRoot
 -- Non-public: used only in proofs.
 import Mathlib.RingTheory.Finiteness.Nilpotent
 import TauCeti.Algebra.Lie.HighestWeight.Integrability
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.Submodule.Atom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generators and relations for `L(lam)`

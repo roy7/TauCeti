@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 public import TauCeti.LinearAlgebra.Matrix.HorizontalLaurent
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Laurent.Reindex
 import TauCeti.LinearAlgebra.Matrix.Reindex
+public import TauCeti.LinearAlgebra.Matrix.Kronecker.Fin
 
 /-!
 # The category of constant q-difference systems with Laurent morphisms

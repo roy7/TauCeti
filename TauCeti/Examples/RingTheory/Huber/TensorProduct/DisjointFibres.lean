@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Huber.Padic.Field
 public import TauCeti.NumberTheory.Padics.RingHoms
 public import Mathlib.Topology.Instances.ZMod
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.RingTheory.Huber.Padic.Basic
+public import TauCeti.RingTheory.Huber.Pair
+public import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Checks: disjoint fibres and zero factors of completed tensor products

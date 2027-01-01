@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Liouville
-public import TauCeti.NumberTheory.LSeries.Totient
-public import TauCeti.NumberTheory.LSeries.TwoPowOmega
+import TauCeti.NumberTheory.LSeries.Liouville
+import TauCeti.NumberTheory.LSeries.Totient
+import TauCeti.NumberTheory.LSeries.TwoPowOmega
 import TauCeti.NumberTheory.LSeries.Convergence
+public import Mathlib.NumberTheory.ArithmeticFunction.Liouville
+import TauCeti.NumberTheory.LSeries.Moebius
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.NumberTheory.LSeries.Convergence
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
 
 /-!
 # The series of `2^ω`, `μ²`, `λ` and `φ` as quotients of zeta values

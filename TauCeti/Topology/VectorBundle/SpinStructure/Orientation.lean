@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
 public import TauCeti.Topology.VectorBundle.Orientation.OrientedFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 
 import TauCeti.Topology.Covering.BundleMap
 import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation.Continuous
+import TauCeti.Algebra.Group.Action.Opposite
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The orientation and double-cover geometry of a Spin structure

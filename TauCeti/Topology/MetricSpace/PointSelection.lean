@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Order.PointSelection
+import TauCeti.Order.PointSelection
 public import Mathlib.Topology.MetricSpace.ProperSpace
 public import Mathlib.Topology.Order.Compact
 

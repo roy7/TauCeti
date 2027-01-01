@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Sqrt
+import TauCeti.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Algebra.Order.Group.PosPart
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Real.Sqrt
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # A smooth approximation of the absolute value

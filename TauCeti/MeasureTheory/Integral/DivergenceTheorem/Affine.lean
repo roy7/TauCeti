@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Add
 public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Box
-public import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.Topology.Algebra.Module.Determinant
 
 /-!
 # The divergence theorem on affine parallelepipeds

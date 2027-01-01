@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
 public import Mathlib.Algebra.Algebra.Operations
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Order.Interval.Set.Disjoint
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Bounded integral spans of ordered binomial products

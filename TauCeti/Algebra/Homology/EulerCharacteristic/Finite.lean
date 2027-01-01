@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Finrank
-public import TauCeti.Algebra.Category.FGModuleCat.Homology
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Basic
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.CategoryTheory.GrothendieckGroup.EulerCharacteristic
+import TauCeti.Algebra.Category.FGModuleCat.Homology
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Homology.EulerCharacteristic.Basic
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.CategoryTheory.GrothendieckGroup.EulerCharacteristic
 
 import TauCeti.Algebra.Homology.EulerCharacteristic.ComplexShape
 import TauCeti.CategoryTheory.ObjectProperty.ContainsZero
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Euler--Poincaré for complexes of finitely generated modules

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
 
 import TauCeti.Analysis.Normed.Module.CompactGroupAction
 import TauCeti.Analysis.Normed.Module.Connected
@@ -15,6 +15,16 @@ import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.RepresentationTheory.Continuous.InvariantNeighborhood
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Instances.RealVectorSpace
+public import TauCeti.Topology.Algebra.GroupAction.PrincipalPoints
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RepresentationTheory.Basic
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The principal orbit type theorem: principal stabilizers and connectedness

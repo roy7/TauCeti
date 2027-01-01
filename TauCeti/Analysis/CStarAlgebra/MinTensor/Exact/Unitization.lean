@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Unitization
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Nuclear
+import TauCeti.Algebra.Algebra.Unitization
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Nuclear
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
 
 /-!
 # Exactness and the unitization

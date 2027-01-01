@@ -6,11 +6,18 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Analysis.Matrix.CovariancePseudoInverse
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.Probability.Distributions.Gaussian.Projection
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Laws of Gaussian quadratic forms

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Basic
-public import TauCeti.RingTheory.Perfectoid.AMax.Frobenius.Equation
+import TauCeti.RingTheory.Perfectoid.AMax.Frobenius.Equation
 
 import TauCeti.RingTheory.Perfectoid.AMax.MuUnit
+import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
+public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The fundamental period equation on `B_max`

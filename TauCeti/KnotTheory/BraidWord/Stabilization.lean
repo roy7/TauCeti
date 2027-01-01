@@ -8,6 +8,8 @@ module
 public import TauCeti.KnotTheory.BraidWord.PDCode
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 import TauCeti.Data.List.Rotate
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stabilization of a braid word is a first Reidemeister move

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.ODE.Complex.IrregularSingularity.LaurentClassific
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Block
 import TauCeti.RingTheory.PowerSeries.DifferentialEquation
 import TauCeti.RingTheory.PowerSeries.Matrix.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!
 # The formal normal form of a system at an irregular singular point

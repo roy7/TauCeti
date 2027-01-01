@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.PositiveMono
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rescaled action of the positive parahoric monoid on the Schur lattice

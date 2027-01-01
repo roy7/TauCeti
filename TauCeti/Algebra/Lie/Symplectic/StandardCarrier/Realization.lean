@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Datum
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Frobenius
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realizing the standard symplectic Chevalley datum on the explicit carrier

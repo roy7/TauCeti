@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Breaking
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Breaking
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.BrokenLimit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.BrokenLimit
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Tree
 import TauCeti.Geometry.Symplectic.Floer.Rotation
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bubble trees on the levels breaking off along the end of Floer half-cylinders

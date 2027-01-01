@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Constructions
-public import TauCeti.Algebra.Exact.Split
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Algebra.Exact.Split
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Section.Basic
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Splitting exact sequences of vector bundles

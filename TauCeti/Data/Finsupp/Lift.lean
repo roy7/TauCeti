@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.MapRange
+import TauCeti.Data.Finsupp.MapRange
 public import Mathlib.Algebra.Group.Subgroup.Ker
+public import Mathlib.Algebra.BigOperators.Finsupp.Basic
 
 /-!
 # Lifting a finitely supported family with prescribed sum

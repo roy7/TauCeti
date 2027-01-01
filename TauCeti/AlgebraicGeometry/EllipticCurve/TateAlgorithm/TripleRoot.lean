@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Additive
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Additive
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.Algebra.Polynomial.Cubic.TripleRoot
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Tate's algorithm: the triple-root branch

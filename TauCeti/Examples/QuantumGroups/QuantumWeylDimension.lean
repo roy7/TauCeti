@@ -10,6 +10,59 @@ public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension.TypeATwo
 
 import Mathlib.Tactic
+public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.DotAction
+import TauCeti.LinearAlgebra.RootSystem.Rescale
+import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Dimension
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+import TauCeti.LinearAlgebra.RootSystem.InvariantSubmodule
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.Lattice
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Lattice
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.LinearAlgebra.Matrix.Gram.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.Algebra.Polynomial.Laurent.Detection
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RingTheory.PowerSeries.CoeffProd
+import TauCeti.Data.Fin.Basic
 
 /-!
 # The quantum Weyl dimension below Sawin's bound: checks

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.RingTheory.MvPolynomial.FirstJet
-public import TauCeti.RingTheory.TrivSqZeroExt
+import TauCeti.RingTheory.TrivSqZeroExt
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Double points in affine space

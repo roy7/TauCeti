@@ -10,8 +10,10 @@ public import Mathlib.Algebra.Homology.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Topology.Category.TopCat.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalization
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalization
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # The normalized cubical chain complex functor

@@ -15,6 +15,42 @@ import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
 import TauCeti.LinearAlgebra.RootSystem.Positive.Reduction
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.DotAction
+import TauCeti.LinearAlgebra.RootSystem.Rescale
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Algebra.Polynomial.Laurent.Detection
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.LinearAlgebra.Contraction
 
 /-!
 # The quantum Weyl product at a root of unity

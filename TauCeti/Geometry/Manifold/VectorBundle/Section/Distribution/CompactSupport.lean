@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Cutoff
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Support
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Support
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 
 /-!
 # Compactly supported functionals on bundle tests

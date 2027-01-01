@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Energy
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Energy
 import TauCeti.Geometry.Symplectic.Floer.Cap.Monotone
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Cylindrical
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Class
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The energy ceiling for Floer pairs of pants in a monotone manifold

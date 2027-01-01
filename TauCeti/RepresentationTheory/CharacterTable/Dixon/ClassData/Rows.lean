@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Eigenv
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.List.Lex
 import Mathlib.Data.List.OfFn
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Enumerating the modular central-character rows

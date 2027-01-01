@@ -5,13 +5,17 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
+import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
 -- supplies the `Ring (IntegralHeckeRing n)` instance that `Subring` needs for `pLocalSubring`
 public import TauCeti.NumberTheory.HeckeRing.Associativity
 
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.Nat.Factorization.Basic
 import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Conjugation
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Prime decomposition of diagonal Hecke operators

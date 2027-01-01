@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.ProbabilityMassFunction.Marginal
+import TauCeti.Probability.ProbabilityMassFunction.Marginal
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
 
 /-!
 # Finite sums for probability mass functions

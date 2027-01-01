@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.CenterProjection
-public import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Geometry.Lie.Adjoint.CenterProjection
+import TauCeti.GroupTheory.GroupAction.ConjAct
 public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
 import TauCeti.Analysis.Fredholm.Basic
@@ -17,6 +17,11 @@ import TauCeti.Geometry.Manifold.Topology
 import TauCeti.GroupTheory.GroupAction.ConjAct.HomStabilizer
 import TauCeti.RepresentationTheory.BaseChange.Noetherian
 import TauCeti.RepresentationTheory.Invariants
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.Geometry.Lie.Basic
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # The regular locus of a space of representations in a Lie group

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
-public import TauCeti.Algebra.Module.Trace.Projective
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Module.Trace.Projective
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.RingTheory.Jacobson.LeftPerfect
 import TauCeti.Algebra.Module.Projective.Jacobson
 import TauCeti.Algebra.Module.Trace.Ideal
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.ProjectiveCover
+public import TauCeti.Algebra.Module.Trace.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Projectivity from a lower bound on Loewy lengths

@@ -12,6 +12,8 @@ import TauCeti.Algebra.Polynomial.Comp.Descent
 import TauCeti.Algebra.Polynomial.Comp.Translation
 import TauCeti.Algebra.Polynomial.Comp.XPow
 import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.Algebra.Polynomial.Degree.Comp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Descent of Dickson polynomials along a homomorphism of fields

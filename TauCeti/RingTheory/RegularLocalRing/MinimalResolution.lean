@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
+import TauCeti.RingTheory.RegularLocalRing.Basic
 
 /-!
 # Minimal resolutions over regular local rings of dimension at most two

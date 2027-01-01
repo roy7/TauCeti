@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Variational.PolynomialJet.Euler
-public import TauCeti.Geometry.Variational.PolynomialJet.FieldEvaluation
+import TauCeti.Geometry.Variational.PolynomialJet.FieldEvaluation
 import Mathlib.Algebra.MvPolynomial.Monad
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Data.Finsupp.Multiset

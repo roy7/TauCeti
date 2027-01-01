@@ -11,6 +11,8 @@ import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Cartan
 import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Reindex
 import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Split
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The real rank of `𝔰𝔭(p, q)`

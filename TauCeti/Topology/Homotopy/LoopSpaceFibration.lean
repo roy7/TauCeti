@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.Topology.Homotopy.OpenBoxLifting
+import TauCeti.Topology.Homotopy.OpenBoxLifting
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 
 /-!
 # Loop spaces of Hurewicz fibrations

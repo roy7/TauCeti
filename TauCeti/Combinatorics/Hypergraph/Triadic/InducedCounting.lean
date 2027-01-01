@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Hypergraph.Triadic.CountingParameters
-public import TauCeti.Combinatorics.Hypergraph.Triadic.ErrorDecomposition
-public import TauCeti.Combinatorics.Hypergraph.Triadic.PlacedCounting
+import TauCeti.Combinatorics.Hypergraph.Triadic.ErrorDecomposition
+import TauCeti.Combinatorics.Hypergraph.Triadic.PlacedCounting
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
+public import TauCeti.Combinatorics.Hypergraph.Triadic.Nontransversal
 
 /-!
 # Induced counting over a regular triadic complex

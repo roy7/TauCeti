@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The linearized Floer operator read through a conformal band chart

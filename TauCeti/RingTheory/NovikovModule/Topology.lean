@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovModule.Bilinear
-public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 public import Mathlib.Topology.Algebra.Module.TransferInstance
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 

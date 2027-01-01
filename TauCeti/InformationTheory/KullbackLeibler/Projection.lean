@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.InformationTheory.KullbackLeibler.DataProcessing
-public import TauCeti.InformationTheory.KullbackLeibler.ChangeOfReference
-public import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.InformationTheory.KullbackLeibler.ChangeOfReference
+import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
+import TauCeti.MeasureTheory.Measure.WithDensity
 
 /-!
 # Relative-entropy projection onto a prescribed law

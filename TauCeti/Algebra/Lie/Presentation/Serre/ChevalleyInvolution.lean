@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Presentation.Serre.Automorphism
-public import TauCeti.Algebra.Lie.Presentation.Serre.Injective
-public import TauCeti.Algebra.Lie.Presentation.Serre.Killing
+import TauCeti.Algebra.Lie.Presentation.Serre.Automorphism
+import TauCeti.Algebra.Lie.Presentation.Serre.Injective
+import TauCeti.Algebra.Lie.Presentation.Serre.Killing
 import TauCeti.Algebra.Lie.Killing.Basic
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # The Chevalley involution of a Lie algebra with nondegenerate Killing form

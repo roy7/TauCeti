@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.ClosedGenerators
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.ClosedGenerators
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 
 /-!
 # Positive nonsimple long-root subgroups of the short-root G₂ carrier

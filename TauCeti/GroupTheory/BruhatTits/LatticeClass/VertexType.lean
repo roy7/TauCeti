@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.KrullDimension.PID
 public import TauCeti.Algebra.Module.Lattice.LengthIndex
 public import TauCeti.GroupTheory.BruhatTits.LatticeClass
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
+import TauCeti.RingTheory.Length.Determinant
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # The type of a lattice class

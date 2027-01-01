@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.ChartData
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Measure
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Independence of the Sobolev space of sections from the bundle atlas

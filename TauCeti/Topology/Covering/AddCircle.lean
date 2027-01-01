@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Rat
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 import TauCeti.Topology.Circle.AddCircle
 
 /-!

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Binomial.FilteredSpan
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Algebra.Ring.Subgroup
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Integral spans of finitely supported binomial products

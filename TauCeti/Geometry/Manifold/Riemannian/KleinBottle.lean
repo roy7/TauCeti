@@ -9,11 +9,17 @@ public import Mathlib.GroupTheory.SemidirectProduct
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Topology.Covering.Quotient
 public import TauCeti.Algebra.Group.Units.Equiv
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
-public import TauCeti.Geometry.Manifold.Instances.Quotient
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
 import Mathlib.Analysis.Convex.Contractible
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 
 /-!
 # The flat Klein bottle

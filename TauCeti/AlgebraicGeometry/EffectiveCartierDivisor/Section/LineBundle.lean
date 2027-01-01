@@ -5,19 +5,30 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Sum
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Sum
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
 public import TauCeti.AlgebraicGeometry.LineBundle.Power
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The line bundle of a multiple of a section of a smooth curve

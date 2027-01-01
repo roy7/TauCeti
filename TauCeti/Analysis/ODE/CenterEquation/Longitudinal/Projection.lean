@@ -15,6 +15,7 @@ import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The longitudinal projection at a degenerate end

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.Basic
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
 
 /-!
 # The twist of a braided pivotal category

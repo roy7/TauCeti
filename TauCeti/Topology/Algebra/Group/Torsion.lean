@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.GroupTheory.Torsion.Basic
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.ContinuousMap.Algebra
 import Mathlib.Topology.Compactness.Compact
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Torsion and continuous maps in topological groups

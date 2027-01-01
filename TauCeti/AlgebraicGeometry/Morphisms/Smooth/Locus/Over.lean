@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
-public import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.AlgebraicGeometry.Pullback.Over
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Restrict
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Base change of smooth-locus projections

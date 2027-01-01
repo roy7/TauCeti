@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.ProdLp
-public import TauCeti.MeasureTheory.Function.LpSection.BundleMap
+import TauCeti.MeasureTheory.Function.LpSection.BundleMap
 public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
+public import TauCeti.MeasureTheory.Function.LpSection.Basic
 
 /-!
 # `L²` sections of an orthogonal direct sum of Hermitian bundles

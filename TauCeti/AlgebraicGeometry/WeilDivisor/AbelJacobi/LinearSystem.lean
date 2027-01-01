@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.FixedDegree
+import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.FixedDegree
 public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.Sum.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Basic
 
 /-!
 # Abel-Jacobi fibers and complete linear systems

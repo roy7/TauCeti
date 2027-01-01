@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Shimura.AnalyticPoints.DoubleCosetFiber
 public import TauCeti.Geometry.Shimura.AnalyticPoints.RightTranslation
-public import TauCeti.Geometry.Shimura.ShimuraData.Torus
+import TauCeti.Geometry.Shimura.ShimuraData.Torus
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ClassNumber.Torus
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Analytic points of a Shimura datum with one point

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Etale.IndEtale
-public import TauCeti.RingTheory.Etale.Normal
+import TauCeti.RingTheory.Etale.Normal
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.Polynomial.Resultant.FreeMonic
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Normality of local rings that are ind-étale over a normal ring

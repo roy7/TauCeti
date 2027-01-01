@@ -9,7 +9,8 @@ public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Distribution.TemperateGrowth
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
-public import TauCeti.Analysis.Complex.NormSq
+import TauCeti.Analysis.Complex.NormSq
+import TauCeti.Analysis.Matrix.Frobenius
 
 /-!
 # Gaussian orthogonal and unitary ensembles

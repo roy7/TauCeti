@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Linearization
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Linearization
+public import TauCeti.GroupTheory.GroupExtension.Character.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 
 /-!
 # Lifting matrix projective representations over a prescribed extension

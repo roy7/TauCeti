@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Order
 public import TauCeti.Analysis.Analytic.TaylorSeries
 public import TauCeti.Analysis.Complex.Pick.InverseStep
-public import TauCeti.LinearAlgebra.Matrix.PosDef.MoebiusCongruence
+import TauCeti.LinearAlgebra.Matrix.PosDef.MoebiusCongruence
 public import TauCeti.RingTheory.PowerSeries.Matrix.Toeplitz
 import TauCeti.Analysis.RCLike.UnitBall
 

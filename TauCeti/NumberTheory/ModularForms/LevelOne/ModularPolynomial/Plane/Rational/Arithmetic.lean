@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.ArithmeticFunctionField
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.ArithmeticFunctionField
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.RestrictScalars
 import TauCeti.FieldTheory.PrimeField
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ScaledJ.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Compactified
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
+public import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 
 /-!
 # The rational modular equation and rational Fourier coefficients

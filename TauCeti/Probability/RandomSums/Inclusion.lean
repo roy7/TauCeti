@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Coordinates
+import TauCeti.Probability.RandomSums.Coordinates
 public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Probability.RandomSums.Expansion
 import TauCeti.Probability.RandomSums.Realization
@@ -13,6 +13,8 @@ import TauCeti.Probability.RandomSums.Norm.Symmetric
 import TauCeti.Analysis.Normed.Group.InfiniteSum
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Coefficient-preserving inclusions of random sums

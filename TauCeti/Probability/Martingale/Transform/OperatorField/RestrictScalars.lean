@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Extension
+import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Extension
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.LpOperator
 import TauCeti.Probability.Martingale.Convergence.Generated
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Extensions of transforms with scalar-linear coefficients

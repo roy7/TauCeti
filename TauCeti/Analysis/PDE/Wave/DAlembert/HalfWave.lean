@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.RieszProjection
 public import TauCeti.Analysis.PDE.Wave.HalfWave
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Fourier.LpSpace
 

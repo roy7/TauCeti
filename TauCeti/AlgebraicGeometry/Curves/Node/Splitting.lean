@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Blowup
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Splitting
-public import TauCeti.AlgebraicGeometry.IrreducibleComponents.Geometric
+import TauCeti.AlgebraicGeometry.FiniteEtale.Splitting
+import TauCeti.AlgebraicGeometry.IrreducibleComponents.Geometric
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 
 /-!
 # Splitting the nodes, branches and geometric components of a proper nodal curve

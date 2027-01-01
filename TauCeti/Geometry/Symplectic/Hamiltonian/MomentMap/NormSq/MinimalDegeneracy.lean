@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Manifold.Morse.MinimallyDegenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.Analysis.Calculus.Morse.WeightMomentNormSq
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
@@ -16,6 +16,13 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormSq
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Minimal degeneracy of the norm square of a torus moment map

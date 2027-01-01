@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Zygmund.Basic
+import TauCeti.Analysis.Holder.Zygmund.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
 
 /-!
 # The Zygmund class `𝒞¹` is larger than the Lipschitz functions

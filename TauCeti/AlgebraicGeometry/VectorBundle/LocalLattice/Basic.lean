@@ -8,17 +8,18 @@ module
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.AlgebraicGeometry.Modules.GenericSections
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.Algebra.Module.LinearMap.CompHom
-public import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
+import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Subring
 public import TauCeti.AlgebraicGeometry.VectorBundle.GenericFiber.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 
 /-!
 # Local lattices of finite locally free sheaves

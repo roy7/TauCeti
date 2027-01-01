@@ -13,6 +13,9 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.InformationTheory.Hamming
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.EvolutionaryAlgorithm.HammingBound
+import TauCeti.Probability.MarkovChain.HitBefore
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Lower bounds for the time to reach a target by standard bit mutation

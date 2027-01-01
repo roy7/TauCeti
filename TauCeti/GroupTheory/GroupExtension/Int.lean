@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Splitting
+import TauCeti.GroupTheory.GroupExtension.Splitting
 import TauCeti.GroupTheory.GroupAction.ConjAct.Conjugators
 import TauCeti.Algebra.Group.Hom.Conj
 import TauCeti.GroupTheory.GroupExtension.Lift
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Group extensions of the integers

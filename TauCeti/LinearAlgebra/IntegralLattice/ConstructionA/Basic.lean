@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.LinearAlgebra.IntegralLattice.Signature
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 public import TauCeti.InformationTheory.Coding.EuclideanDual
 public import Mathlib.Algebra.Module.ZMod
 
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Construction A and its dual lattice

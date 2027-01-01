@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Topology.UniformSpace.UniformApproximation
 import Mathlib.Topology.Algebra.Monoid
 import Mathlib.Topology.Order.OrderClosed
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.PositiveDefinite.Basic
 
 /-!
 # Limits of positive-definite functions

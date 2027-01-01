@@ -12,6 +12,10 @@ public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Fibers
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.CategoryTheory.EqToHom
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Models over discrete valuation rings

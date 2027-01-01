@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Analytic.Order
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Vanishing orders under a negative point twist

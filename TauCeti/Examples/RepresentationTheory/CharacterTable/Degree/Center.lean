@@ -8,6 +8,41 @@ module
 public import TauCeti.GroupTheory.Perm.FinThree.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Degree.Center
 public import TauCeti.RepresentationTheory.Symmetric.Standard
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Data.Nat.Factorization.PowDvd
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+import TauCeti.RingTheory.Semisimple.CentralCharacter
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation
+import TauCeti.RingTheory.IntegralClosure.Rat
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.LinearAlgebra.End.FiniteOrder
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Regression examples: degrees divide the index of a central subgroup

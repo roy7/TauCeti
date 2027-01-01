@@ -10,6 +10,7 @@ import TauCeti.Analysis.ODE.HyperbolicDecay
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Geometry.Manifold.Sobolev.Path.ContinuousTube
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Trajectories between hyperbolic zeros are Sobolev paths

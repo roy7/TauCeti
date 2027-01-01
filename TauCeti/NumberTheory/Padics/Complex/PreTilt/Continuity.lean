@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
+import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the Galois action on the tilt of `𝓞_ℂ_[p]`

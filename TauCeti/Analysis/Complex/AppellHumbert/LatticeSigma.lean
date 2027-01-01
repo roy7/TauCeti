@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.ComplexLattice
+import TauCeti.Analysis.Complex.AppellHumbert.ComplexLattice
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.ReducedSigma
 public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 import Mathlib.Analysis.Complex.CauchyIntegral

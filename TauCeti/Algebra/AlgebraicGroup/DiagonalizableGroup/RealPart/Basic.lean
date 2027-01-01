@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.WeilNumber.IotaWeight
 import TauCeti.Algebra.Module.Torsion.Hom
 import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
 import TauCeti.Geometry.Lie.Exponential.Units.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The real part of a point of a torus and its polar decomposition

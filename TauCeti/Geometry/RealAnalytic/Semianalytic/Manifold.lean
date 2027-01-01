@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Topology.LocallyFinite
 public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.Analytic
+import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ExtChartAt
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # Semianalytic sets on real analytic manifolds

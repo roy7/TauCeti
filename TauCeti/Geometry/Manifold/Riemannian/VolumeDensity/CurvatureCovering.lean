@@ -5,9 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Guenther
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Ricci
-public import TauCeti.MeasureTheory.Covering.PackingNumber
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Guenther
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Ricci
+import TauCeti.MeasureTheory.Covering.PackingNumber
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+public import Mathlib.Topology.MetricSpace.Cover
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Covering estimates from curvature and injectivity radius bounds

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transport of base-changed Hopf ideals along scalar equivalences

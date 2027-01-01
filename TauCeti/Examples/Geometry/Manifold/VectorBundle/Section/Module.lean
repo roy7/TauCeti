@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Checks for the smooth-function module of sections

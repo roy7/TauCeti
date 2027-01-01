@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
-public import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
-public import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
+import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
+import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
 import TauCeti.RingTheory.Invariant.Finite
-public import TauCeti.RingTheory.Invariant.Minpoly
+import TauCeti.RingTheory.Invariant.Minpoly
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
+public import Mathlib.RingTheory.DedekindDomain.Different
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Hilbert's different formula for discrete valuation rings

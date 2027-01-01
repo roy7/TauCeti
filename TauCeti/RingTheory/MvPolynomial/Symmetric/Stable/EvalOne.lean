@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The monomial symmetric functions at letters equal to `1`

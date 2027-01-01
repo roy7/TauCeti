@@ -7,13 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Along
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
-public import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.UnitSection
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The smooth normal collar of a two-sided compact hypersurface

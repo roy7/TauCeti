@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Group
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Dual
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.NumberTheory.Padics.TensorPrimaryComponent
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The discriminant group of a localized lattice

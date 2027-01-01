@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.AbelianImages
-public import TauCeti.Geometry.Hodge.Mixed.Limits
+import TauCeti.Geometry.Hodge.Mixed.Limits
+public import TauCeti.Geometry.Hodge.Mixed.Kernels
 
 /-!
 # Coimages and images of mixed Hodge morphisms

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.Analysis.Real.PowerClasses
 import TauCeti.FieldTheory.IsAlgClosed.PowerClasses
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Power classes at the places of a number field

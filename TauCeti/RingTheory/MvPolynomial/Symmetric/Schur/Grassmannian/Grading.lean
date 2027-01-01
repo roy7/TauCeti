@@ -8,8 +8,16 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Grassmannian.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.GradedAlgebra
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
-public import TauCeti.Combinatorics.Young.Rect.Partitions
-public import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.Combinatorics.Young.Rect.Partitions
+import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 
 /-!
 # The grading of the Grassmannian Schur quotient

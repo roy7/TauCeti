@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.BesselPotential
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral.RiemannianVolume
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integration by parts for a connection on Sobolev sections

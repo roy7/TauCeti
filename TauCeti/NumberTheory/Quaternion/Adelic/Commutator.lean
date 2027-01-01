@@ -7,8 +7,8 @@ module
 
 public import Mathlib.GroupTheory.Commutator.Basic
 public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
-public import TauCeti.Topology.Algebra.Quaternion.ModuleTopology
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Quaternion.ModuleTopology
 import Mathlib.GroupTheory.Abelianization.Defs
 import Mathlib.Topology.Algebra.Group.ClosedSubgroup
 import Mathlib.Topology.Algebra.Group.Units
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Idempotent
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.Topology.Algebra.Algebra.Idempotent.Cut
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import Mathlib.NumberTheory.NumberField.AdeleRing
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Adelic quaternions of reduced norm one

@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Homeomorph
+public import TauCeti.Topology.PL.Map
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Piecewise-linear radial star homeomorphisms

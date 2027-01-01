@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import Mathlib.Order.Interval.Set.Infinite
 import TauCeti.Order.Interval.Set.Infinite
 import TauCeti.Topology.Maps.Proper.LocallyCompact
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Exhaustion by regular Morse sublevels

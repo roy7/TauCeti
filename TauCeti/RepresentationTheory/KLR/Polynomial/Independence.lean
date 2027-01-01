@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.StdBasis
 
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.Algebra.Algebra.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Independence of polynomial–crossing normal forms

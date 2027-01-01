@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.TorsionBound
+import TauCeti.Algebra.Homology.ModuleCat.TorsionBound
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
 import TauCeti.LinearAlgebra.FreeModule.Int
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Checks for Gabber's bound on the torsion of homology

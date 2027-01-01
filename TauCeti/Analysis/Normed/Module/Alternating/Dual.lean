@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The exterior power as the dual of alternating forms

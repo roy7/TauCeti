@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
-public import TauCeti.Topology.Algebra.ContinuousZModDual
+import TauCeti.Topology.Algebra.ContinuousZModDual
 public import TauCeti.Topology.Algebra.Group.Profinite.MazurFiniteness
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Uniform vanishing of cocycles of bounded exponent

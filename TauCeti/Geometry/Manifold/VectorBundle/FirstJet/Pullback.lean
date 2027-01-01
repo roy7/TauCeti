@@ -8,11 +8,12 @@ module
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 public import TauCeti.Topology.VectorBundle.Coordinates
 public import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Topology.FiberBundle.Pullback
+public import TauCeti.Analysis.Calculus.Jet.FirstOrder
 
 /-!
 # Pullback and restriction of first-jet bundles

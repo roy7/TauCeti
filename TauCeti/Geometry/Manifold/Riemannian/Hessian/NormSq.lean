@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.CriticalHessian
+import TauCeti.Geometry.Manifold.Riemannian.CriticalHessian
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Analysis.InnerProductSpace.SquaredDistance
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hessians of squared norms

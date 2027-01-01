@@ -7,7 +7,9 @@ module
 
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Basic
-public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Quotient
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Quotient
+public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
+import Mathlib.RingTheory.HopfAlgebra.Convolution
 
 /-!
 # Free actions of finite locally free group schemes are torsors over their invariants

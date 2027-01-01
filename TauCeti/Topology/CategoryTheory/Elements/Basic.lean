@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Topology.Maps.Proper.Basic
 public import TauCeti.CategoryTheory.Elements
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.Topology.IsLocalHomeomorph
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Topological action groupoids of equivariant families

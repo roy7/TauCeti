@@ -17,6 +17,7 @@ import TauCeti.Geometry.Euclidean.HamSandwich
 import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
 import TauCeti.Topology.Algebra.MvPolynomial.UniformConvergence
+import TauCeti.MeasureTheory.Constructions.BorelSpace.MvPolynomial
 
 /-!
 # The polynomial ham sandwich theorem

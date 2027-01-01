@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.GaltonWatson.JointLimit
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: heights and Łukasiewicz paths of large conditioned trees

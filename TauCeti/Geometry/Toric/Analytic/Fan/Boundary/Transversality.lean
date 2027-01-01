@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Submersion
-public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
+import TauCeti.Geometry.Manifold.MFDeriv.Submersion
+import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
+public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Transverse local equations for the toric boundary

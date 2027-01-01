@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 public import TauCeti.AlgebraicGeometry.RationalPoint.Galois
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The action of algebra automorphisms on torsion points

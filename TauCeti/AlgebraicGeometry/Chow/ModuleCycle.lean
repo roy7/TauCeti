@@ -8,12 +8,14 @@ module
 public import Mathlib.RingTheory.KrullDimension.Field
 public import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
 public import TauCeti.AlgebraicGeometry.Chow.TopDimension
-public import TauCeti.RingTheory.Length.Support
+import TauCeti.RingTheory.Length.Support
 import Mathlib.Algebra.Module.LocalizedModule.Exact
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Length.Localization
 import TauCeti.RingTheory.Length
+public import TauCeti.RingTheory.KrullDimension.Module
+public import Mathlib.Algebra.Module.LocalizedModule.AtPrime
 
 /-!
 # The cycle of a finite module

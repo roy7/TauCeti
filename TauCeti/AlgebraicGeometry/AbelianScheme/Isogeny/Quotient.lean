@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.Cokernel
 import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.LocalPoints
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 
 /-!
 # Quotients by kernels of homomorphisms of abelian schemes

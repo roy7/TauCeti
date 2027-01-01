@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Quadratic.Transformation
 import TauCeti.Data.Nat.Cast.Field
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Quadratic transformations of the principal branch

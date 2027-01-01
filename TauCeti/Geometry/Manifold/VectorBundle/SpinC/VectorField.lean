@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Turaev
 
 import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Orientation
 import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Spinor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The `Spinᶜ` structures of vector fields on a three-manifold

@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Defect.Functor
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.StableEquivalence
 public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Formula
+import TauCeti.Algebra.Module.Projective.Schanuel
 
 /-!
 # Auslander's defect formula on stable categories

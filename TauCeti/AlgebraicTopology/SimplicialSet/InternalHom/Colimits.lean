@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.CategoryTheory.Limits.Shapes.Products
 import Mathlib.CategoryTheory.Adjunction.Evaluation
 import Mathlib.CategoryTheory.Limits.Types.Limits
 import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+public import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
+public import Mathlib.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # Function complexes out of colimits

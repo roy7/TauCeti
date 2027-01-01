@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
 public import TauCeti.RepresentationTheory.Subrepresentation.GeneratedByInvariants
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariants as Hecke modules, and their left adjoint

@@ -12,6 +12,9 @@ public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 -- Non-public: Artin's independence of characters, used only inside the proof of
 -- `TauCeti.linearIndependent_weightCharHom`.
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Laurent functions on a split torus

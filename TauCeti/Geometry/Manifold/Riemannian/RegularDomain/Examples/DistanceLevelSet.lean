@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.ConcaveLevelSet
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.NormSq
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The distance to a point: level sets concave from the superlevel sets

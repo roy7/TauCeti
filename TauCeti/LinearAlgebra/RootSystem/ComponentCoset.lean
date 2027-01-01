@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.HodgeInvariants
+import TauCeti.LinearAlgebra.RootSystem.HodgeInvariants
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NewtonPoint
 public import TauCeti.RepresentationTheory.Cyclic.ComponentCoset
 import TauCeti.RepresentationTheory.Smooth.Coinvariants
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The component coset of a cocharacter

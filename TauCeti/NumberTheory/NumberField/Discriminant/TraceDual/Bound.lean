@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Pairing
+import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Pairing
 import TauCeti.NumberTheory.NumberField.Ideal.TraceBound
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Ideal.Norm.Annihilator
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
+public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Trace lengths in the dual of a Hermitian lattice

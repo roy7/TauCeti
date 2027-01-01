@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Relative
+import TauCeti.AlgebraicTopology.Singular.Cubical.Relative
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative cubical chains of a product of pairs

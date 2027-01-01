@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
-public import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Topology.Order.Compact
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.InformationTheory.KullbackLeibler.Bernoulli
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The mean-field free energy of the Curie–Weiss model

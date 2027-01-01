@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cuntz.Projection
+import TauCeti.Analysis.CStarAlgebra.Cuntz.Projection
 public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
+public import TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence
 
 /-!
 # Checks for Cuntz subequivalence of projections in `M₂(ℂ)`

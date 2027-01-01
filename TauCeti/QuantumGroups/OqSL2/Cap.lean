@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.OqSL2.FundamentalComodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
 

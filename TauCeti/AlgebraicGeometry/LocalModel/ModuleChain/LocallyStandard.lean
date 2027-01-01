@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Generators
+import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Generators
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Nakayama
 import TauCeti.RingTheory.Localization.Away.ResidueField
+public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Chain
+import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
+public import TauCeti.RingTheory.IntegralOrder.Uniformizer
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Chains of modules are locally isomorphic to the standard chain

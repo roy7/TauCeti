@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicGeometry.Cohomology.QuasiSeparated
+import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Local constancy of the Euler characteristic on the fibres

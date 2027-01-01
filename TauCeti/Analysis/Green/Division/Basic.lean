@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Green.Division.Cell
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite graph-cell divisions

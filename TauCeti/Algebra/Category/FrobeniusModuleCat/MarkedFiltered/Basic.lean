@@ -11,12 +11,12 @@ public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.CategoryTheory.IsomorphismClasses
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 public import Mathlib.Logic.Small.Defs
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Extension
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Exact
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.FiniteExact
-public import TauCeti.CategoryTheory.GrothendieckGroup.Presentation
+import TauCeti.Algebra.Category.FrobeniusModuleCat.FiniteExact
+import TauCeti.CategoryTheory.GrothendieckGroup.Presentation
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic

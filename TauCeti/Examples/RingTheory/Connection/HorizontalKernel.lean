@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.RingTheory.Connection.Quotient
+import TauCeti.RingTheory.Connection.Quotient
 import Mathlib.Algebra.DualNumber
 import Mathlib.Algebra.Module.Torsion.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Derivation.Basic
-import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.RingTheory.Connection.Basic
+public import Mathlib.RingTheory.Kaehler.Basic
 
 /-!
 # The kernel of a horizontal map need not admit a connection

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Cohomology
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Cohomology
 public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 public import TauCeti.Algebra.Homology.Embedding.Regrade
+public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexCohomology
 
 /-!
 # Cohomology of linear Hom complexes

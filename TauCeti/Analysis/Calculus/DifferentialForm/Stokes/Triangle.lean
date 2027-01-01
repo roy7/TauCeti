@@ -5,10 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Basic
-public import TauCeti.Analysis.Green.Affine.Triangle
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Green.Affine.Triangle
 import TauCeti.Analysis.Normed.Module.Alternating.Complex
 import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
+public import TauCeti.Analysis.Green.Polygonal.Geometry
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stokes' theorem on a triangle

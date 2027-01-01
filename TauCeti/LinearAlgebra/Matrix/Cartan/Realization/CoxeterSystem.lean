@@ -12,6 +12,7 @@ import TauCeti.GroupTheory.Coxeter.Dihedral
 import TauCeti.GroupTheory.Coxeter.Length
 import TauCeti.LinearAlgebra.Reflection
 import TauCeti.QuantumGroups.QuantumInteger.TwoColored
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The sign criterion for the Weyl group of a realization

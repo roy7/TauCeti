@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SectionClasses
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import TauCeti.Topology.Algebra.GroupExtension.SectionClasses
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Functoriality of classes of Galois sections

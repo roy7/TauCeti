@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CompletelyMonotone.Laplace.Representation
-public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Mollify
+import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Mollify
 -- Non-public: Bernstein's theorem supplies the representing measures of the smoothings, and
 -- Prokhorov extracts their weak cluster point.
 import TauCeti.Analysis.CompletelyMonotone.Bernstein.Theorem
 import TauCeti.MeasureTheory.Measure.Prokhorov
+public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Basic
 
 /-!
 # The Hausdorff--Bernstein--Widder theorem in finite-difference form

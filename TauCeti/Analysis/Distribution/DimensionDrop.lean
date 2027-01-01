@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Flat.Lipschitz.Pushforward
-public import TauCeti.Analysis.Distribution.Mass.Measure
+import TauCeti.Analysis.Distribution.Mass.Measure
 public import TauCeti.Analysis.Distribution.Rectifiable.Basic
 import TauCeti.Analysis.Distribution.TestFunction.TopDegree
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Pushforwards of currents that lose dimension vanish

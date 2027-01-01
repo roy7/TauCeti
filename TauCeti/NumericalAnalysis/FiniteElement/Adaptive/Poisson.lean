@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.Adaptive.ApproximationClass
-public import TauCeti.NumericalAnalysis.Galerkin.Poisson
+import TauCeti.NumericalAnalysis.Galerkin.Poisson
+public import TauCeti.NumericalAnalysis.Galerkin.DirichletProblem
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Optimal marking and approximation rates for Poisson's equation

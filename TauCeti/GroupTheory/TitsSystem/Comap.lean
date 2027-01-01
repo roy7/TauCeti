@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.TitsSystem.Coxeter
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.TitsSystem.Subgroup
 import Mathlib.Tactic.Group
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
 
 /-!
 # Pulling a Tits system back along a homomorphism

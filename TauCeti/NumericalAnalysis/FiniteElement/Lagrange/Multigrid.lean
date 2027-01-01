@@ -15,6 +15,10 @@ import TauCeti.Analysis.Matrix.IterativeMethods.TwoGrid.Richardson
 import TauCeti.Analysis.Matrix.IterativeMethods.VCycle
 import TauCeti.Analysis.Matrix.IterativeMethods.WCycle.Energy
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Duality
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Multigrid convergence for Lagrange finite elements

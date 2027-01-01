@@ -10,6 +10,9 @@ public import TauCeti.LowDimTopology.Plumbing.Tower
 import TauCeti.LowDimTopology.Plumbing.DiagonalDominance
 import TauCeti.LowDimTopology.Plumbing.TopDegree
 import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The lattice homology of a one-vertex plumbing

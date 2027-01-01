@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Derived.Relations
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Derived.Relations
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Derived.Basic
+import TauCeti.CategoryTheory.Equivalence.Artin
+public import TauCeti.CategoryTheory.Equivalence.Transport
 
 /-!
 # The derived Artin action and supplied-equivalence transfer

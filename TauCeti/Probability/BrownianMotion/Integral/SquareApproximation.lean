@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Filtered
+import TauCeti.Probability.BrownianMotion.Filtered
 import TauCeti.Algebra.BigOperators.Fin
 import Mathlib.Probability.Independence.Integration
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.Probability.BrownianMotion.Basic
 
 /-!
 # Mean-square errors for left-step approximations of squared Brownian motion

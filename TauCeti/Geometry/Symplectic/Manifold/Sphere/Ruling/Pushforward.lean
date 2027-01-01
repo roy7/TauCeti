@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Sphere.HomologyAction
-public import TauCeti.Geometry.Manifold.Degree.DeRham
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
+import TauCeti.Geometry.Diffeomorphism.Sphere.HomologyAction
+import TauCeti.Geometry.Manifold.Degree.DeRham
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductRotation
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Incidence
 import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gromov's group `G₀` acts on incident ruling spheres

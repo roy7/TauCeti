@@ -8,7 +8,14 @@ module
 public import Mathlib.ModelTheory.Complexity
 public import Mathlib.ModelTheory.Definability
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
-public import TauCeti.ModelTheory.Algebra.OrderedRing.SignCondition
+import TauCeti.ModelTheory.Algebra.OrderedRing.SignCondition
+public import Mathlib.ModelTheory.Order
+import TauCeti.ModelTheory.Algebra.Ring.MvPolynomial
+public import Mathlib.ModelTheory.Algebra.Ring.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semialgebraic sets are the quantifier-free definable sets

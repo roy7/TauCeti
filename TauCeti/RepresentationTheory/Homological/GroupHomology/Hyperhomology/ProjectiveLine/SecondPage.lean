@@ -13,6 +13,7 @@ import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.RepresentationTheory.Homological.GroupHomology.BlockTriangular
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.SpectralSequence
 
 /-!
 # The second page of the spectral sequence of `GL₂` acting on the projective line

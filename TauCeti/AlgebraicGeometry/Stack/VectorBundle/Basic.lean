@@ -10,10 +10,12 @@ public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.FixedRank
 public import TauCeti.AlgebraicGeometry.LineBundle.PicardGroupoid.Pseudofunctor
 public import TauCeti.AlgebraicGeometry.Over.Opens.Pullback
 public import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
-public import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Core
 public import TauCeti.CategoryTheory.Sites.Descent.Mapping.Basic
 import TauCeti.CategoryTheory.Functor.Basic
 import TauCeti.CategoryTheory.Sites.Descent.Core
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The stack of vector bundles of rank `n` on a scheme over a base

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylEquiv
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylEquiv
 public import TauCeti.RepresentationTheory.Tensor.Pi.External
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+public import TauCeti.RepresentationTheory.OfGL
 
 /-!
 # Multi-place equivalence between product Schur representations and rational Weyl modules

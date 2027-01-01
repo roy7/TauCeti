@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 public import Mathlib.Algebra.Polynomial.Bivariate
-import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Evaluation of a bivariate polynomial in meromorphic functions

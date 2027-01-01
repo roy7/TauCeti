@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Variation
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Variation
 public import TauCeti.Topology.Algebra.Module.Trace
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Variation of an inverse-metric contraction

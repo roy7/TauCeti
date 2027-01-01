@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Rigid
 public import TauCeti.Algebra.TemperleyLieb.Category.UniversalProperty
-public import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Monoidal.Scalar
 
 /-!
 # The `R`-linear universal property of the Temperley–Lieb category

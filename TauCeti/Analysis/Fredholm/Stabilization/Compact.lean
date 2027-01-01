@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ConstantNullity
+import TauCeti.Analysis.Fredholm.ConstantNullity
 import TauCeti.Analysis.Fredholm.SmallPerturbation
 import TauCeti.Analysis.Fredholm.StabilizedPerturbation
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Topology.Algebra.Module.Complement
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+import TauCeti.Analysis.Fredholm.Stabilization
+import TauCeti.Analysis.Fredholm.Parametric
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Topology.VectorBundle.Subbundle
+public import Mathlib.Topology.FiberBundle.Constructions
 
 /-!
 # Stabilizing a Fredholm family over a compact set of parameters

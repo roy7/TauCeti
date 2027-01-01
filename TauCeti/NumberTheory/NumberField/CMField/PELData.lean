@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.NumberTheory.NumberField.CMField
 public import TauCeti.Data.Finsupp.UpperSet
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.CMType.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 
 import Mathlib.RingTheory.Ideal.Nonunits
@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.SesquilinearForm.Isotropic.Basic
 import TauCeti.NumberTheory.NumberField.CMField.AddChar
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass.Card
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # PEL data and good primes

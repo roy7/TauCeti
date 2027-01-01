@@ -14,10 +14,13 @@ import TauCeti.Data.ZMod.BinaryQuadraticForm.PlaneCyclic
 import TauCeti.Data.ZMod.BinaryQuadraticForm.TernaryCyclic
 import TauCeti.Data.ZMod.Two
 import TauCeti.Data.ZMod.UnitSquare
-import TauCeti.Data.ZMod.MulCastHom
+public import TauCeti.Data.ZMod.MulCastHom
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relations between dyadic generators

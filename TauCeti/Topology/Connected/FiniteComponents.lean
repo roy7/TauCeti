@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finitely many connected components from a compact or finite frontier

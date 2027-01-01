@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
 public import Mathlib.Probability.Process.Adapted
-public import TauCeti.Probability.Process.Filtration.RightCont
+import TauCeti.Probability.Process.Filtration.RightCont
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.Order.Monotone.Basic
 import TauCeti.Probability.Independence.CondExp

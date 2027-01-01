@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.Periodization
-public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.Cylinder.Periodization
+import TauCeti.Analysis.Sobolev.JetOperator
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Estimate
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.MeasureTheory.Integral.Lebesgue.ReProdIm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Analysis.Sobolev.Cylinder
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # `Lᵠ` annihilators of first-order operators on the cylinder are square integrable

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
 
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Data.Nat.Prime.Int
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Polynomial.Monic.Separation
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Restriction between integral cyclotomic completions

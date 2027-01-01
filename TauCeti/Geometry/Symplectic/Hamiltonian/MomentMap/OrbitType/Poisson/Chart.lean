@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Poisson
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Chart
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Poisson
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Chart
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.TwoForm.Pullback
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PartialDiffeomorph
 import TauCeti.Logic.Equiv.PartialEquiv
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Poisson algebra of a singular reduced space near an orbit

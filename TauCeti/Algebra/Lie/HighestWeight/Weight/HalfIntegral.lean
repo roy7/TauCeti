@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.HighestWeight.Module
 import TauCeti.Algebra.Lie.Submodule.Atom
 public import Mathlib.Basic.Real.Basic
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The highest-weight test for half-integral weights

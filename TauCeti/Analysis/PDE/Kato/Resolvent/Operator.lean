@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Kato.Operator
-public import TauCeti.Analysis.PDE.Kato.Resolvent.Basic
+import TauCeti.Analysis.PDE.Kato.Resolvent.Basic
+public import TauCeti.Analysis.PDE.Kato.OffDiagonal
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The resolvent of `-div A∇` and the operators `θ_t` of the Kato square root problem

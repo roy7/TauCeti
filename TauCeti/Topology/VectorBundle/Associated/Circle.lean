@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Star
-public import TauCeti.Analysis.Complex.Circle.Conj
+import TauCeti.Analysis.Complex.Circle.Conj
 public import TauCeti.Topology.FiberBundle.Principal.Tensor
-public import TauCeti.Topology.VectorBundle.Associated.Extension
+import TauCeti.Topology.VectorBundle.Associated.Extension
 public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+public import TauCeti.Topology.VectorBundle.Associated.Basic
+import TauCeti.Topology.VectorBundle.Hom
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The Hermitian lines of the inverse and the tensor product of circle bundles

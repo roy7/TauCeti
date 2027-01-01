@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.TensorPower.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.TensorPower.Basic
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
 import TauCeti.RepresentationTheory.Invariants
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.FactorPerm
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The algebraic Tate diagonal

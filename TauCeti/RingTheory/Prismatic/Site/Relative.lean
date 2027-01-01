@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
-public import TauCeti.CategoryTheory.Sites.InducedTopology
+import TauCeti.CategoryTheory.Sites.InducedTopology
 public import TauCeti.RingTheory.Prismatic.Site.Basic
 import TauCeti.CategoryTheory.Comma.Over.Post
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+public import Mathlib.CategoryTheory.Sites.Over
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The affine relative prismatic site

@@ -7,13 +7,15 @@ module
 
 -- Public: the central-division-algebra form of Artin--Wedderburn is refined below, and its
 -- hypotheses occur in the exported matrix-presentation theorem.
-public import TauCeti.Algebra.CentralSimple.Wedderburn
+import TauCeti.Algebra.CentralSimple.Wedderburn
 -- `IsSepClosed` occurs throughout the exported signatures; the elementwise result rules out
 -- the separable element supplied by Jacobson--Noether.
-public import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.FieldTheory.IsSepClosed
 -- Non-public: Jacobson--Noether supplies a separable element outside the centre of any
 -- noncommutative algebraic central division algebra.
 import Mathlib.FieldTheory.JacobsonNoether
+public import Mathlib.FieldTheory.IsSepClosed
+public import Mathlib.Algebra.Central.Defs
 
 /-!
 # Central simple algebras over separably closed fields

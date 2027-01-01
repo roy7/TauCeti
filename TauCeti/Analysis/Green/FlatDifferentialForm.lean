@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 public import TauCeti.Analysis.Green.Basic
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Analysis.InnerProductSpace.Orientation
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Exterior derivative of planar circulation forms

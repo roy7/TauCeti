@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Finsupp
+import TauCeti.Analysis.Normed.Group.Finsupp
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.GluedTensor
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
 public import TauCeti.RepresentationTheory.Coinduced.KernelLift.Chain
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Chain data

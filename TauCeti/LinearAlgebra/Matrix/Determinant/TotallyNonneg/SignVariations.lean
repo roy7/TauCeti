@@ -13,6 +13,7 @@ import TauCeti.Data.List.SignVariations.Alternating
 import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Density
 import TauCeti.Topology.Order.SignVariations
+import TauCeti.Data.List.SignVariations.Basic
 
 /-!
 # Totally positive and totally nonnegative matrices diminish sign variations

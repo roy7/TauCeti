@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.Algebraic.Degree
 public import TauCeti.RingTheory.PowerSeries.DFinite.Basic
-public import TauCeti.RingTheory.PowerSeries.Rational
+import TauCeti.RingTheory.PowerSeries.Rational
 import Mathlib.RingTheory.Algebraic.Integral
 import TauCeti.Algebra.Module.Submodule.Saturation
 import TauCeti.Algebra.Module.Torsion.Basic

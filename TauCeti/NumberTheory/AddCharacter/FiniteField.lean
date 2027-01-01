@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import Mathlib.NumberTheory.AddCharacter.Trace
 public import Mathlib.RingTheory.RootsOfUnity.Complex
-public import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 public import TauCeti.NumberTheory.AddCharacter.LiftTrace
+import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
 
 /-!
 # The canonical additive character of a finite field

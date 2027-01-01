@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import Mathlib.GroupTheory.GroupAction.Blocks
+public import Mathlib.Algebra.Group.Subgroup.Actions
+public import Mathlib.GroupTheory.GroupAction.Defs
 
 /-!
 # Subgroup orbits under the normalizer

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Integral.DistRpow
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Weighted Plancherel and `L¹` bounds for inverse Fourier transforms

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.PiLp.QiuIterate.Basic
-public import TauCeti.Analysis.Normed.Lp.Reflexive
+import TauCeti.Analysis.Normed.Lp.Reflexive
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Reflexivity of sums of iterated mixed norms

@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.FreeAlgebra.Grading
-public import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
-public import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
+import TauCeti.Algebra.FreeAlgebra.Grading
+import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
+import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
 public import TauCeti.QuantumGroups.HalfAlgebra.Braiding
-public import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
+import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
 public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
-public import TauCeti.QuantumGroups.HalfAlgebra.WordPairing
+import TauCeti.QuantumGroups.HalfAlgebra.WordPairing
 public import TauCeti.RepresentationTheory.KLR.CrossingDegree
-public import TauCeti.RingTheory.HahnSeries.Geometric
+import TauCeti.RingTheory.HahnSeries.Geometric
 public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 
 import TauCeti.Algebra.FreeAlgebra
+public import TauCeti.Algebra.FreeAlgebra.BraidedCoproduct
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Lusztig's form by counting quiver Hecke diagrams

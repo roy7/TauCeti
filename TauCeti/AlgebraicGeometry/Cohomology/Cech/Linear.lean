@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Linear
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 public import TauCeti.AlgebraicGeometry.Modules.Sections
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Čech cohomology of quasi-coherent sheaves as modules over the base ring

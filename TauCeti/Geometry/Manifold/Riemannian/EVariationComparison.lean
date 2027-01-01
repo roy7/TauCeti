@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors, Archon Horizon (claude+codex), Axel Delaval,
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 
 import Mathlib.Analysis.Normed.Module.DoubleDual
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
@@ -16,6 +16,10 @@ import Mathlib.Topology.EMetricSpace.VariationOnFromTo
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import TauCeti.Geometry.Manifold.Riemannian.PiecewisePath
+public import TauCeti.Geometry.Manifold.PiecewisePath
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # The total variation of a curve is its Riemannian path length

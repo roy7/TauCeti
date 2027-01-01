@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Orientation
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.SymplecticOrientation
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.TimeForm
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.SymplecticOrientation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.TimeForm
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The circle and time forms of a symplectic suspension in the kernel of `δ_ω`

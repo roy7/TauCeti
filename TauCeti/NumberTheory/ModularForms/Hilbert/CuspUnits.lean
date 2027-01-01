@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
-public import TauCeti.NumberTheory.NumberField.TotallyPositive
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
+import TauCeti.NumberTheory.NumberField.TotallyPositive
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
 
 /-!
 # The unit group of a Hilbert cusp

@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Algebra.Quotient
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Injective holomorphic maps of complex tori are dilations followed by translations

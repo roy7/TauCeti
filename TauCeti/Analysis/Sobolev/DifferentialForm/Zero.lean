@@ -9,7 +9,7 @@ public import TauCeti.Analysis.Distribution.TestFunction.Covector
 public import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import TauCeti.Analysis.Sobolev.DifferentialForm.Wp
 public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
-public import TauCeti.Topology.Algebra.Module.ClosedSubmodule
+import TauCeti.Topology.Algebra.Module.ClosedSubmodule
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Operator.LinearIsometry

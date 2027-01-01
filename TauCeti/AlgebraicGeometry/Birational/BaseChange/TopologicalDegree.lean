@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.AlgebraicGeometry.Pullback.FunctionField
 import TauCeti.RingTheory.TensorProduct.BaseChange.Algebra
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import TauCeti.AlgebraicGeometry.Birational.FunctionField.BaseAlgebra
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The topological degree after extension of the base field

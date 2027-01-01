@@ -10,6 +10,8 @@ public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Topology.Order.LeftRight
+import TauCeti.Probability.Distributions.SetBernoulli
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Independent edge clocks for binomial random graphs

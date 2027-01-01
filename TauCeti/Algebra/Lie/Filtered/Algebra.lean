@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Lie.Filtered.Action
 public import TauCeti.Algebra.Lie.Derivation.Action
 public import TauCeti.RingTheory.FilteredAlgebra.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Filtration-raising actions on coefficient algebra quotients

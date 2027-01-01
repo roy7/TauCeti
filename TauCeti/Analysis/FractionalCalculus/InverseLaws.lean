@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FractionalCalculus.RiemannLiouvilleDeriv
-public import TauCeti.Analysis.FractionalCalculus.Semigroup
+import TauCeti.Analysis.FractionalCalculus.Semigroup
 public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 import TauCeti.Analysis.FractionalCalculus.Continuity
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.AbsolutelyContinuousCurve
+import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inverse laws of the Riemann–Liouville derivative

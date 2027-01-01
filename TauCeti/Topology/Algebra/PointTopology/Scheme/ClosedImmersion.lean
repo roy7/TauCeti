@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
 
 /-!
 # Closed immersions on scheme-valued points

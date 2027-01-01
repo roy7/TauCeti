@@ -8,6 +8,10 @@ module
 public import TauCeti.Topology.ComplexProjectiveSpace.Grassmannian
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
 public import TauCeti.Topology.Grassmannian.Tautological
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Hopf line is the tautological line `O(-1)`

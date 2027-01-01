@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.ElementaryAbelian
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ElementaryAbelian
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Separation.TypeTags
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The rank and the coordinate characters of `ℤ_p^X`

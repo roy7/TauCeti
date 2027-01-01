@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.Finite
-public import TauCeti.GroupTheory.Amenable.WeakStar
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.GroupTheory.Amenable.Finite
+import TauCeti.GroupTheory.Amenable.WeakStar
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import Mathlib.GroupTheory.Finiteness
+public import TauCeti.GroupTheory.Amenable.Basic
 
 /-!
 # Directed unions of amenable subgroups

@@ -9,6 +9,8 @@ public import Mathlib.Algebra.DirectSum.Module
 public import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.KnotTheory.Grid.Unblocked
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of `GC⁻` by the degrees of its monomials

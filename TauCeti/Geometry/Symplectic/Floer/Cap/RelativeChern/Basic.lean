@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Chern
+import TauCeti.Geometry.Symplectic.Floer.Cap.Chern
 public import TauCeti.Topology.VectorBundle.Complex.CylinderClutching
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.LoopFrame
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+import TauCeti.Topology.VectorBundle.Contractible
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of a capped cylinder

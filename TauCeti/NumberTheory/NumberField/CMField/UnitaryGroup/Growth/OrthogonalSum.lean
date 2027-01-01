@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 
 /-!
 # Rapid decay on the summands of an orthogonal sum

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Spectra.Free
-public import TauCeti.AlgebraicTopology.Spectra.SphereMonoid
-public import TauCeti.CategoryTheory.Monoidal.Action.Colimits
-public import TauCeti.CategoryTheory.Monoidal.Mod.Colimits
+import TauCeti.AlgebraicTopology.Spectra.SphereMonoid
+import TauCeti.CategoryTheory.Monoidal.Action.Colimits
+import TauCeti.CategoryTheory.Monoidal.Mod.Colimits
 public import Mathlib.CategoryTheory.Presentable.Finite
 
 import Mathlib.CategoryTheory.Filtered.Connected

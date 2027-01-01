@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.HigherNorm
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Difference
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Difference
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Analysis.Normed.Group.Pi
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The discrete norm of order `r` of a restriction of a smooth function

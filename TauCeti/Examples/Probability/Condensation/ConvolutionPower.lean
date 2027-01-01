@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Condensation.ConvolutionPower
+import TauCeti.Probability.Condensation.ConvolutionPower
 
 /-!
 # Convolution powers of subexponential mass functions: power laws and the case `ε = 0`

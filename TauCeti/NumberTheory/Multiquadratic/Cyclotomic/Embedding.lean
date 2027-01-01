@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.GaussSum
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.GaussSum
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.NumberTheory.Multiquadratic.Galois.Kummer

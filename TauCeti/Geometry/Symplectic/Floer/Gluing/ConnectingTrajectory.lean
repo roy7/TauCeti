@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Geometry.Symplectic.Floer.Gluing.Family
 import TauCeti.Geometry.Symplectic.Floer.Gluing.OneParameter
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Sobolev
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Connecting trajectories glued from a broken one

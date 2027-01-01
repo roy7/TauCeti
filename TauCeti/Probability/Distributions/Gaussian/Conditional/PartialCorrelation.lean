@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Conditional.Precision
+import TauCeti.Probability.Distributions.Gaussian.Conditional.Precision
 import TauCeti.Analysis.Matrix.PosDef.Correlation
 import TauCeti.Data.Finset.Basic
+public import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Partial correlations of a Gaussian vector

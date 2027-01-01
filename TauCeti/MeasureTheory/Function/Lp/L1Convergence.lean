@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Restriction
+import TauCeti.MeasureTheory.Function.Lp.Restriction
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # `Lᵖ` convergence implies `L¹` convergence on a finite measure space

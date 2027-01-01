@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Seminorm
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Seminorm
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Quantitative Sobolev assembly from directional derivatives

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
 
 /-!
 # Recognizing an associated local system by its sheet coordinates

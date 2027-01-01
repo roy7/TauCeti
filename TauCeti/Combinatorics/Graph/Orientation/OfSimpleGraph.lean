@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Combinatorics.Graph.Simple
 public import Mathlib.Combinatorics.Quiver.ConnectedComponent
-public import TauCeti.Combinatorics.Graph.Orientation.Indegree
+import TauCeti.Combinatorics.Graph.Orientation.Indegree
 public import TauCeti.Combinatorics.Graph.Orientation.Isomorphism
 public import TauCeti.Combinatorics.Graph.Simple
 public import TauCeti.Combinatorics.Network.Walk
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Orientations of simple graphs as multigraph orientations

@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Mixture.Quantile
-public import TauCeti.Probability.Distributions.Categorical.Support
+import TauCeti.Probability.Distributions.Gaussian.Mixture.Quantile
+import TauCeti.Probability.Distributions.Categorical.Support
 import TauCeti.Probability.Quantile.Finite
+public import TauCeti.Probability.Distributions.Gaussian.Mixture.Basic
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # Support and quantile endpoints of scalar Gaussian mixtures

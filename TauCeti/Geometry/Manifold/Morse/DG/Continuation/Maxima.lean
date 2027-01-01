@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Degree.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
-public import TauCeti.Geometry.Manifold.Morse.DG.Continuation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Maxima
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Maxima
 import TauCeti.Geometry.Manifold.RegularValue.Fibre
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ContinuationChainSystem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signed continuation chain systems at the maxima

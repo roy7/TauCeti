@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import Mathlib.Data.Fin.VecNotation
 
 import Mathlib.Tactic.FinCases
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Low-degree continuous cochains as functions of tuples

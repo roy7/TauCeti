@@ -14,6 +14,7 @@ public import Mathlib.Topology.Connected.PathConnected
 public import Mathlib.Topology.Path
 public import TauCeti.Topology.Category.TopCat.Fiber
 import TauCeti.Topology.Constructions.Basic
+public import TauCeti.Data.Set.Prod
 
 /-!
 # Pullbacks in `TopCat`

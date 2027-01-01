@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Map
-public import TauCeti.AlgebraicGeometry.Grassmannian.Comap
+import TauCeti.AlgebraicGeometry.Grassmannian.Map
+import TauCeti.AlgebraicGeometry.Grassmannian.Comap
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.CoefficientWindow
 
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.RingTheory.Grassmannian.Comap
+public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Basic
 
 /-!
 # Closed transitions between stable coefficient windows

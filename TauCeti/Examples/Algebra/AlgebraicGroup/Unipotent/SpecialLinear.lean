@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Derived
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Derived
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Check: the special linear group is not unipotent

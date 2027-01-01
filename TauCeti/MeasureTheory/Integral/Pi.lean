@@ -8,13 +8,14 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.MeasureTheory.Integral.Pi
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Marginal
 import TauCeti.Algebra.BigOperators.Perm
 import TauCeti.Data.List.Rotate
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+public import TauCeti.MeasureTheory.MeasurableSpace.Pi.SplitAt
 
 /-!
 # Integrals over finite product measures

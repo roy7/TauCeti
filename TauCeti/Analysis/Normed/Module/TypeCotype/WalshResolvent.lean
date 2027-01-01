@@ -17,6 +17,7 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
 import TauCeti.Analysis.Normed.Module.TypeCotype.CommutingProjections
 import TauCeti.Analysis.Semigroups.Resolvent.SectorBound
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Walsh resolvent on spaces of nontrivial type

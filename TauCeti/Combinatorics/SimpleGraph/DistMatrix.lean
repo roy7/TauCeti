@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.Combinatorics.SimpleGraph.LapMatrix
-public import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.Matrix.PosDef
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
@@ -15,6 +15,7 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.Analysis.Matrix.Eigenvalues.Inertia
 import TauCeti.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # The distance matrix of a tree

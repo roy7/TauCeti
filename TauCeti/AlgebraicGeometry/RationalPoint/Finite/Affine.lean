@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.AlgebraicGeometry.RationalPoint.Affine
+import TauCeti.AlgebraicGeometry.RationalPoint.Affine
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 

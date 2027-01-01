@@ -14,6 +14,7 @@ import TauCeti.Order.Compare
 import TauCeti.Topology.Algebra.Group.Subgroup.LocallyCompact
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UnipotentRadical
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Continuity of the projection of a parabolic subgroup of `GL m R` onto its Levi subgroup

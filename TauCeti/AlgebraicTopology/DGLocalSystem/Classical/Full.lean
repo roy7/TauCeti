@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Classical local systems embed fully faithfully into DG local systems

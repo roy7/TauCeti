@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Tangent
+import TauCeti.Geometry.Manifold.Diffeomorph.Tangent
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Path
-public import TauCeti.Geometry.Symplectic.Floer.Untwisting.Basic
+import TauCeti.Geometry.Symplectic.Floer.Untwisting.Basic
 public import TauCeti.Topology.Homotopy.CylinderLoops
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Asymptotics under untwisting by the Hamiltonian flow

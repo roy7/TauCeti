@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.DirectLimit
+import TauCeti.Algebra.Colimit.DirectLimit
 public import Mathlib.RingTheory.TensorProduct.Maps
+public import Mathlib.Algebra.Colimit.DirectLimit
 
 /-!
 # Base change commutes with directed colimits of algebras

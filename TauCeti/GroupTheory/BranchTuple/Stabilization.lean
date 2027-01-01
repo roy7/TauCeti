@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.GroupTheory.BranchTuple.Extraction
+import TauCeti.GroupTheory.BranchTuple.Extraction
 public import TauCeti.GroupTheory.Nonsplitting
 import Mathlib.Combinatorics.Pigeonhole
 import Mathlib.Order.OrderIsoNat
 import TauCeti.Algebra.Group.Conj
+public import TauCeti.GroupTheory.BranchTuple.BraidOrbitMonoid
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Stabilization of braid orbits with a fixed generated subgroup

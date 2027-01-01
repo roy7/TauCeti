@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import TauCeti.LinearAlgebra.RootSystem.Classification
 
 /-!
 # Coxeter graphs of Cartan matrices

@@ -8,11 +8,12 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Diffeomorphism.Topology
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Geometry.Sphere.LinearIsometry
 public import TauCeti.Analysis.Matrix.EuclideanLin
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Normed.Affine.MazurUlam
 import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 
 /-!
 # The orthogonal group acts on the sphere by diffeomorphisms

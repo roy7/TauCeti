@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Green.WindingWeight.Basic
 import TauCeti.Analysis.Green.Winding
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
 import Mathlib.Analysis.Calculus.FDeriv.ContinuousAlternatingMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Planar circulation as a manifold differential form

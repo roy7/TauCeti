@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Order.PFilter.Map
+import TauCeti.Order.Cofinal
 
 /-!
 # Projections of forcing preorders and quotient forcing

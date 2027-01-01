@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.DiagonalCartan
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.SimpleRoots
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.DiagonalCartan
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.SimpleRoots
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The simple-coroot basis of the split type-D Cartan

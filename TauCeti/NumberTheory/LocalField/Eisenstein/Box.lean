@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+public import Mathlib.Algebra.Order.Floor.Div
+public import Mathlib.NumberTheory.LocalField.Basic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Valuation balls in Eisenstein power-basis coordinates

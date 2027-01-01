@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.WittVector.Action
 import TauCeti.Algebra.Ring.Action.Invariant
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius
 import TauCeti.RingTheory.Invariant.AdicCompletion
+import TauCeti.RingTheory.Invariant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Group actions on tilts and on Fontaine's map

@@ -7,13 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.IndecomposableModule
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.IndecomposableModule
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.RepresentationTheory.AsModule.Indecomposable
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Reciprocity
 import TauCeti.RingTheory.CompositionSeries.Annihilator
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Block diagonal form of the decomposition matrix

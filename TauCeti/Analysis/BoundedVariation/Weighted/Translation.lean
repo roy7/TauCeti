@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.GaussGreen
-public import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+import TauCeti.Analysis.BoundedVariation.Weighted.GaussGreen
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
 public import TauCeti.Analysis.PDE.HeatKernel.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The Gaussian measure of a translated set

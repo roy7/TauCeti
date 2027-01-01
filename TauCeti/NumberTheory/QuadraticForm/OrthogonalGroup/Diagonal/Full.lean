@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Finite
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.FullAdelic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Rational diagonal points in the full adelic orthogonal groups

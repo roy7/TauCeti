@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 public import TauCeti.Analysis.Normed.Ring.StableSequence
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 

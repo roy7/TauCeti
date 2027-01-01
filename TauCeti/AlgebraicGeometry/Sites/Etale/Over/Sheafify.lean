@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+import TauCeti.CategoryTheory.Sites.Equivalence
 
 /-!
 # Sheafification and Grothendieck abelian categories on a localized small étale site

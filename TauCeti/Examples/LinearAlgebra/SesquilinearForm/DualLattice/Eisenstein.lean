@@ -8,10 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.RingTheory.Length
 public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
-public import TauCeti.LinearAlgebra.Projection
-public import TauCeti.NumberTheory.NumberField.Quadratic.Prime.Decomposition
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.NumberTheory.NumberField.Quadratic.Prime.Decomposition
 import TauCeti.Algebra.Squarefree
 import TauCeti.RingTheory.Length
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Duals of a projected lattice over `ℚ(√-3)`

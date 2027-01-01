@@ -11,9 +11,10 @@ public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Transvection.Basic
-public import TauCeti.LinearAlgebra.Prod
-public import TauCeti.LinearAlgebra.Basis.Fin
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Basis.Fin
+import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Equivalence of unimodular vectors and the unimodular extension property

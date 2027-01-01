@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import Mathlib.MeasureTheory.Measure.Tight
 public import Mathlib.Topology.Algebra.Order.Field
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # Spectral tails controlled by trace powers

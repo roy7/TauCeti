@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Polynomial.GroupRingAction
 public import Mathlib.RingTheory.Polynomial.Basic
 public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
-public import TauCeti.RingTheory.Invariant.Etale
+import TauCeti.RingTheory.Invariant.Etale
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.Algebra.Ring.Action.End
+public import Mathlib.Algebra.Algebra.Subalgebra.Operations
 
 /-!
 # Tests: the stabilizer criterion for étaleness

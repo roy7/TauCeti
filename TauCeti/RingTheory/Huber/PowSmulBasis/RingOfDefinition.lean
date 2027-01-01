@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.PowSmulBasis.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.SubmodulesBasis
+import TauCeti.Topology.Algebra.Nonarchimedean.SubmodulesBasis
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Independence of the ring of definition in a finite-module topology

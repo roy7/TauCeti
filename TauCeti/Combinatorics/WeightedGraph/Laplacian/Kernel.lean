@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import TauCeti.Combinatorics.WeightedGraph.Laplacian.Basic
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The quadratic form and the kernels of the weighted Laplacians

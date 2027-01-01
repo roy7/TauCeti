@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
 public import TauCeti.Geometry.Shimura.ShimuraData.Pure
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pure Shimura data for tori

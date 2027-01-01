@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Stable.Retraction
+import TauCeti.Dynamics.Flow.Stable.Retraction
 public import TauCeti.Geometry.Manifold.Flow.Complete
-public import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
+import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
 import Mathlib.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Stable sets of a Łojasiewicz critical set

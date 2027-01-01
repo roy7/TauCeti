@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.Seed.Gauge
 public import TauCeti.Algebra.Cluster.Seed.Opposite
+import TauCeti.Algebra.Cluster.Seed.Laurent.Basic
 
 /-!
 # Algebras for pairs of exchange directions

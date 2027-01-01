@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.RamificationGroup
+import TauCeti.NumberTheory.LocalField.UnitFiltration.RamificationGroup
 import TauCeti.RingTheory.Valuation.ValuativeRel.Action
+public import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
+import TauCeti.RingTheory.DiscreteValuationRing.Uniformizer
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Ring.Action.Invariant
 
 /-!
 # Conjugation on ramification quotients

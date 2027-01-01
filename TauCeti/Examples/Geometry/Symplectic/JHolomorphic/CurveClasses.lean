@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
 public import TauCeti.LinearAlgebra.BilinearForm.Characteristic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.CanonicalCycle
+public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
+public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Examples: curve classes and counts on `ℂP²` and on the blown-up K3 surface

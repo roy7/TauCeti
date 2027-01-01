@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Unramified
-public import TauCeti.NumberTheory.LocalField.Unramified.Criterion
+import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Unramified
+import TauCeti.NumberTheory.LocalField.Unramified.Criterion
 import Mathlib.Algebra.Polynomial.SpecificDegree
+public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+import TauCeti.NumberTheory.LocalField.Padic
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The unramified quadratic extension `ℚ₂(ζ₃)`

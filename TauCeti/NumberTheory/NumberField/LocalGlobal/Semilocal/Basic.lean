@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Algebra.Equiv
-public import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
-public import TauCeti.RingTheory.Ideal.PrimesOver
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.Ideal.PrimesOver
 
 /-!
 # Topological and number-field aspects of the semi-local decomposition

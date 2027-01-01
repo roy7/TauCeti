@@ -13,6 +13,8 @@ import TauCeti.Topology.Instances.NNReal
 import TauCeti.Topology.Order.Cadlag
 import TauCeti.Topology.UnitInterval.NNReal
 import TauCeti.Topology.UnitInterval.OrderIso
+import TauCeti.Probability.Process.SkorokhodSpace.Convergence
+public import TauCeti.Probability.Process.SkorokhodSpace.TimeChange
 
 /-!
 # Restricting half-line càdlàg paths to the unit interval

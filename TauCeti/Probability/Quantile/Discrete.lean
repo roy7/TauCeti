@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Quantile
+public import TauCeti.Probability.Cdf
 
 /-!
 # Quantiles of discrete laws

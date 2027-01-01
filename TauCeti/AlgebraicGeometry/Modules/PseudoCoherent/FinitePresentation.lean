@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Basic
-public import TauCeti.Algebra.Homology.Single.Cokernel
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Presentation
+import TauCeti.Algebra.Homology.Single.Cokernel
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Presentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
 
 /-!
 # Pseudo-coherent sheaves are finitely presented

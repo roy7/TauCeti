@@ -7,6 +7,10 @@ module
 
 public import TauCeti.GroupTheory.BruhatTits.Facet
 import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Iwasawa decomposition of a valued root datum

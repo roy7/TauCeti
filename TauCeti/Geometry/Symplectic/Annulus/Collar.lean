@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.DomRestrict
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Topology.MetricSpace.Thickening
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Collars of diffeomorphisms of the closed strip

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.AsymptoticSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Parametrices of pseudodifferential operators between vector bundles

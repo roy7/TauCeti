@@ -17,7 +17,7 @@ import TauCeti.FieldTheory.IntermediateField.PrimeDegree
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
-import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
 
 /-!
 # A non-Galois quartic CM type and its reflex

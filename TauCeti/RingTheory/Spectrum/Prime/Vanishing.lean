@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
+import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.Smooth.Quotient
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Vanishing modulo a set of primes with zero intersection

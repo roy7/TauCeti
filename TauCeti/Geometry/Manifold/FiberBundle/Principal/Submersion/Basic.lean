@@ -9,20 +9,24 @@ public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.Geometry.Manifold.FiberBundle.MapFiber
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.MapFiber
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import TauCeti.Topology.FiberBundle.Principal.Projection
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.Geometry.Lie.Interior
-import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Diffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.RegularValue.Section
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Submersion
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth principal bundles from free orbit-exact submersions

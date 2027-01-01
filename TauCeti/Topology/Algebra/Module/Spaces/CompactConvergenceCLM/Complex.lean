@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.RCLike.Extend
 public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.PrecompSMul
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 
 /-!
 # Complex functionals under compact convergence

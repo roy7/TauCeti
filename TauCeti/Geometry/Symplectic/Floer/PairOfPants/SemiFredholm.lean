@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.InteriorEstimate
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.InteriorEstimate
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Topology.Compactness.Normed
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimate of the linearized Floer operator on the pair of pants

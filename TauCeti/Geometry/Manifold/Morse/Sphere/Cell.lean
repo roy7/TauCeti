@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Contractible
-public import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Topology.Category.TopCat.Sphere
+import TauCeti.Analysis.Normed.Module.Ball
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cells of the height function on the sphere

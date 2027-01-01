@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Comparison of cocycle Selmer modules with continuous `H¹`

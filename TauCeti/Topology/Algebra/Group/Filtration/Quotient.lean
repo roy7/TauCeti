@@ -9,6 +9,10 @@ public import TauCeti.Topology.Algebra.Group.DerivedSeries.Quotient
 public import TauCeti.Topology.Algebra.Group.Filtration.Outer
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 public import TauCeti.Topology.Algebra.Group.Quotient.Compact
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quotient filtrations

@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Semiring
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
 public import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The Witt-Grothendieck ring and the Witt ring of a field

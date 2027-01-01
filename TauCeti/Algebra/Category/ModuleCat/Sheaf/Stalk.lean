@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Homology.ShortComplex.Exact
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.GeneratingSections
 import Mathlib.Algebra.Category.Grp.EpiMono
 import Mathlib.Topology.Sheaves.Abelian

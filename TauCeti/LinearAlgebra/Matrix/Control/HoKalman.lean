@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.BlockHankel
-public import TauCeti.LinearAlgebra.Matrix.Rank.Factorization
+import TauCeti.LinearAlgebra.Matrix.Control.BlockHankel
+import TauCeti.LinearAlgebra.Matrix.Rank.Factorization
 import TauCeti.LinearAlgebra.Matrix.Intertwining
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+public import TauCeti.LinearAlgebra.Matrix.Hankel.Block
+public import TauCeti.LinearAlgebra.Matrix.Control.Observability
 
 /-!
 # Ho–Kalman realization from a rank factorization

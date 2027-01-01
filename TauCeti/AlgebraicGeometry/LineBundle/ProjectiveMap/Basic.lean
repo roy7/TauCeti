@@ -6,15 +6,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
 import Mathlib.AlgebraicGeometry.Gluing
 import TauCeti.AlgebraicGeometry.Cover.Open
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.CategoryTheory.Thin
-import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
+public import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Morphisms to projective space defined by sections of a line bundle

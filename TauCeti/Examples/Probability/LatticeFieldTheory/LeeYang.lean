@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LatticeFieldTheory.Ising.LeeYang
+import TauCeti.Probability.LatticeFieldTheory.Ising.LeeYang
 
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Examples.Probability.LatticeFieldTheory.IsingBlock
 import TauCeti.Probability.Distributions.Rademacher.Basic
+public import TauCeti.Probability.LatticeFieldTheory.ComplexPartitionFunction
+public import TauCeti.Probability.LatticeFieldTheory.Ising.Block
 
 /-!
 # The Lee–Yang theorem on one and two sites

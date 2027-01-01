@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
 import Mathlib.Algebra.Group.AddChar
-public import TauCeti.Algebra.CharP.Frobenius.Basic
+import TauCeti.Algebra.CharP.Frobenius.Basic
 public import TauCeti.Algebra.Lie.D4.Tripled.PointsFunctor
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Frobenius
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Frobenius
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The Frobenius of the tripled type-D4 carrier

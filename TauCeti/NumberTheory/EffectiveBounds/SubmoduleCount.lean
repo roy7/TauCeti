@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.EffectiveBounds.IdealCount.NormFiber
-public import TauCeti.RingTheory.DedekindDomain.SubmoduleCount
+import TauCeti.NumberTheory.EffectiveBounds.IdealCount.NormFiber
+import TauCeti.RingTheory.DedekindDomain.SubmoduleCount
 import Mathlib.LinearAlgebra.Dimension.Torsion.Finite
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Sublattices of given index over number fields

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Disk.RadialPush
+import TauCeti.AlgebraicTopology.Disk.RadialPush
+import TauCeti.AlgebraicTopology.Disk
+public import Mathlib.Topology.Category.TopCat.Sphere
 
 /-!
 # Gluing a homotopy of the disk from an inner disk and a collar

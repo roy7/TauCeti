@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.Connected
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Trace.MayerVietoris
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Trace.MayerVietoris
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Boundary
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+public import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ground-field residue trace of a Mayer–Vietoris class

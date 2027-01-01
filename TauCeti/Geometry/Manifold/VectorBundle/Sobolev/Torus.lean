@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ContinuousLinearMapEquivFinTwo
+import TauCeti.Analysis.Complex.ContinuousLinearMapEquivFinTwo
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LocalDiffeomorph
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sobolev one-forms on tori and precomposition with local diffeomorphisms

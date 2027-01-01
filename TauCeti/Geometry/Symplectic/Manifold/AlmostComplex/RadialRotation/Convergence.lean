@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.RadialRotation.Basic
-public import TauCeti.Topology.UniformSpace.HeineCantor
+import TauCeti.Topology.UniformSpace.HeineCantor
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Convergence of rescaled radial rotations

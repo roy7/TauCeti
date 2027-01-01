@@ -17,6 +17,7 @@ import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Induction
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Induction
 import TauCeti.RepresentationTheory.Induction.VirtualCharacter
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
 
 /-!
 # The virtual-character subring of the Hall algebra of `GL_n(k)`

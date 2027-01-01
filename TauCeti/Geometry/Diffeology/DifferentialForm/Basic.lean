@@ -9,8 +9,8 @@ public import Mathlib.Geometry.Diffeology.Basic
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 public import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 public import TauCeti.Analysis.Calculus.DifferentialForm.Wedge
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
-public import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 import TauCeti.Analysis.InnerProductSpace.Calculus
 
 /-!

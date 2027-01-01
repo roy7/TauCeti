@@ -12,6 +12,8 @@ import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import Mathlib.Topology.Instances.Int
 import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.RingTheory.Robba.OpenDisc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Amice ring

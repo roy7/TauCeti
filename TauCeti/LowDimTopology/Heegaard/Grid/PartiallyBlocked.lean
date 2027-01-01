@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Link
-public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Homology
-public import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Differential
+import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Link
+import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Homology
+import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Differential
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Differential
+public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
+public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Partially blocked grid homology of a link is a Heegaard Floer domain count

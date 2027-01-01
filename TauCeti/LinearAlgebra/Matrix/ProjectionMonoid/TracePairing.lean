@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Prod
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Prod
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
+public import TauCeti.Algebra.Star.StarRingHom
+import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # Trace pairings on projection `K₀`-groups

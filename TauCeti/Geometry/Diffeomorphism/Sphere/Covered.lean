@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
 public import TauCeti.Geometry.Diffeomorphism.Covered
-public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Sphere.Connected
-public import TauCeti.Topology.Grassmannian.SphereBundle.Exact
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Geometry.Diffeomorphism.Sphere
+import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Topology.Grassmannian.SphereBundle.Exact
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.HomotopyGroup
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Spheres covered by rotations

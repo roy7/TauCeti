@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Degree
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Degree
+import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.BaseChange
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Constant
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Etale
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Exact
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Etale
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Exact
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.FinitePresentation
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Torsion
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Torsion
+import TauCeti.RingTheory.FittingIdeal.Conormal
+public import TauCeti.RingTheory.FittingIdeal.Degree
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Fargues's degree of a finite locally free group scheme

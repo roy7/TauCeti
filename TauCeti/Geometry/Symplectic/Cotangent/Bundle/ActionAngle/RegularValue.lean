@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
 
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regular values of functions of the actions on `T*Tⁿ`

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
-public import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 public import Mathlib.LinearAlgebra.Basis.Prod
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import TauCeti.MeasureTheory.Integral.Bochner.Alternating
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Absolute alternating-form Lebesgue integrals over products

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.AlgEquiv
+import TauCeti.Algebra.Quaternion.AlgEquiv
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
 
 /-!
 # Regular quadratic forms of rank at most three

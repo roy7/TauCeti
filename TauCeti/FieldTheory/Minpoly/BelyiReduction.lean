@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
-public import TauCeti.RingTheory.AdjoinRoot.Minpoly
+import TauCeti.RingTheory.AdjoinRoot.Minpoly
 
 /-!
 # Belyi's degree reduction

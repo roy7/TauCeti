@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.StableDepth
 import Mathlib.MeasureTheory.Measure.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The depth of a frame vector is positive, finite and measurable

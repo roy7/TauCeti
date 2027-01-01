@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
 import Mathlib.NumberTheory.Cyclotomic.Basic
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.Chebotarev.CyclotomicRamification
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Image
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # Inertia of `G_ℚ` above `2` moves `√-1`

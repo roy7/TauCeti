@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.CharacterTable.Values
 public import TauCeti.RepresentationTheory.Symmetric.Partitions
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
 import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The integer character of a Specht module, and the character table of `Sₙ`

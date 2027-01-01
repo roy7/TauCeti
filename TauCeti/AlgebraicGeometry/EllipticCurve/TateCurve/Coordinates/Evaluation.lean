@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.AnnulusEvaluation
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.AnnulusEvaluation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Coordinates.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
@@ -15,6 +15,8 @@ import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Analysis.Normed.Field.DivMul
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.NumberTheory.TsumDivisorsAntidiagonal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalPoint
+import TauCeti.Algebra.Field.Basic
 
 /-!
 # Comparing formal and analytic Tate coordinates

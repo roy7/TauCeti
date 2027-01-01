@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.TensorPoints
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Corepresentable
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.TensorPoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Corepresentable
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.VectorExtension
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.FactorSet
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.Algebra.AlgebraicGroup.Product
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Projective
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # The vector extension of a regular two-cocycle

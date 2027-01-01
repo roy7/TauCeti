@@ -5,8 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
 import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quasi-coherent descent of trivializations

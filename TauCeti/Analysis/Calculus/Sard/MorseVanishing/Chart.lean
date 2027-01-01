@@ -13,6 +13,9 @@ import TauCeti.Analysis.Calculus.ContDiff.Pi
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
 import TauCeti.LinearAlgebra.Pi.Coordinates
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Update
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Graph charts used by the Morse vanishing lemma

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.Poisson.Basic
-public import TauCeti.Probability.Process.Poisson.Regularization
+import TauCeti.Probability.LevyProcesses.Poisson.Basic
+import TauCeti.Probability.Process.Poisson.Regularization
+public import TauCeti.Probability.Process.SimpleCountingPath
+public import TauCeti.Probability.Process.Poisson.Filtered
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # The regularized Poisson process is a Lévy process

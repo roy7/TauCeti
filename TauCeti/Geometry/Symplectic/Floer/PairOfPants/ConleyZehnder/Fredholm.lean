@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.AsymptoticLoop
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.AsymptoticLoop
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.PropagatorIndex
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fredholm property of a Cauchy–Riemann operator along a pair of pants in a manifold

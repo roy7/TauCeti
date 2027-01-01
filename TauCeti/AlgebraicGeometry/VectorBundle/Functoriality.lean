@@ -8,10 +8,11 @@ module
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
-import TauCeti.AlgebraicGeometry.Modules.Pullback.Coherence
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Coherence
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Free
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Functorial pullback of finite locally free sheaves

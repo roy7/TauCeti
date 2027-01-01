@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.RepresentationTheory.Character.Basic
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Polynomial expressions for finite-order character values

@@ -10,6 +10,11 @@ public import Mathlib.Topology.Algebra.MvPolynomial
 import Mathlib.Topology.Instances.Sign
 import Mathlib.Order.Preorder.Finite
 public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Order.Basic
 
 /-!
 # Polynomial relations on semialgebraic sets and relative interior

@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Analysis.PDE.EllipticSystem.EnergyForm
 public import TauCeti.Analysis.PDE.EllipticSystem.Legendre
-public import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.PDE.EnergyForm.Antisymmetric
 import TauCeti.Analysis.Sobolev.W1p.Convex
 import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Basic
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Null Lagrangians for elliptic systems

@@ -7,8 +7,11 @@ module
 
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.RingTheory.Prismatic.Crystalline
-public import TauCeti.RingTheory.Prismatic.Orientation
+import TauCeti.RingTheory.Prismatic.Crystalline
+import TauCeti.RingTheory.Prismatic.Orientation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for the crystalline prisms `(ℤ_p, (p))` and `(W(k), (p))`

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Contactomorphism
-public import TauCeti.Geometry.Contact.Symplectization.Annihilator
+import TauCeti.Geometry.Contact.Symplectization.Annihilator
 public import TauCeti.Geometry.Contact.Symplectization.Trivialization
 public import TauCeti.Geometry.Manifold.Diffeomorph.Annihilator
 import TauCeti.Geometry.Contact.Symplectization.Components
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lifting contactomorphisms to the symplectization

@@ -7,9 +7,13 @@ module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RepresentationTheory.Langlands.LGroup.Unipotent
+import TauCeti.RepresentationTheory.Langlands.LGroup.Unipotent
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
 import TauCeti.NumberTheory.Padics.UnitsDecomposition.Arithmetic
+public import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
 
 /-!
 # A `p`-adic crossed cocycle with a value that is not semisimple

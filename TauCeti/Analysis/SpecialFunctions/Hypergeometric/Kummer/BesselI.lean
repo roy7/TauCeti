@@ -6,7 +6,7 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.SecondTransformation
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.SecondTransformation
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 
 /-!

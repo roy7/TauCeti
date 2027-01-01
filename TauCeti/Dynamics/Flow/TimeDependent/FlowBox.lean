@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ODE.Basic
-public import TauCeti.Analysis.Calculus.VectorField
-public import TauCeti.Dynamics.Flow.Variational
-public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
-public import TauCeti.Geometry.Manifold.Flow.Diffeomorph
+import TauCeti.Analysis.Calculus.VectorField
+import TauCeti.Dynamics.Flow.Variational
+import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+import TauCeti.Geometry.Manifold.Flow.Diffeomorph
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
+public import TauCeti.Dynamics.Flow.TimeDependent
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Analysis.Calculus.VectorField
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # The flow box of a time-dependent vector field

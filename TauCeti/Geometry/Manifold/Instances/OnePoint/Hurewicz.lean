@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The standard sphere generates the second homology of the Riemann sphere

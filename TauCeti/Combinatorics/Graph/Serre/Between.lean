@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Graph.Serre.Convex.Basic
 public import TauCeti.Combinatorics.Graph.Serre.Dist
 public import Mathlib.Data.List.NodupEquivFin
 public import Mathlib.SetTheory.Cardinal.Finite
+import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # Betweenness in Serre graphs

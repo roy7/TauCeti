@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Annulus.TwistBand
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Faces of the twist band and the directions of the momenta

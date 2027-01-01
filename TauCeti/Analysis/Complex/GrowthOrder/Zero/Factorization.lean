@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.GrowthOrder
-public import TauCeti.Analysis.Complex.GrowthOrder.Exponential
-public import TauCeti.Analysis.Analytic.ExtractZeros
+import TauCeti.Analysis.Complex.GrowthOrder.Exponential
+import TauCeti.Analysis.Analytic.ExtractZeros
 
 import Mathlib.Analysis.Polynomial.Basic
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Removing a zero without increasing the order of growth

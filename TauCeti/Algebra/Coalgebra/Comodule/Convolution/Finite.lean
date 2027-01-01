@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Reconstructing comodules from actions of a finite coalgebra's dual

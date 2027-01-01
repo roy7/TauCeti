@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Continuity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Averages
 import TauCeti.Geometry.Diffeomorphism.Action
 import TauCeti.Geometry.Manifold.VectorBundle.FiberMap
 import TauCeti.Topology.VectorBundle.Dual
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugates of a pseudodifferential operator by a compact group depend continuously on the group

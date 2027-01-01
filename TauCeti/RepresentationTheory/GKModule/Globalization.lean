@@ -9,7 +9,9 @@ public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 public import TauCeti.RepresentationTheory.Continuous.KFinite
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector
 public import TauCeti.RepresentationTheory.GKModule.Hom
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Realizing a (𝔤, K)-module in a normed representation

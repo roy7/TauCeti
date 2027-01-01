@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 public import Mathlib.Order.Hom.Set
 
 import TauCeti.Order.Hom.Set
@@ -13,6 +13,7 @@ import TauCeti.Order.Partition.Coarsen
 import TauCeti.Order.Partition.Equiv
 import TauCeti.Order.Partition.Interval
 import TauCeti.Order.Pi
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Intervals of partition lattices in terms of the lattices of partitions of `Fin n`

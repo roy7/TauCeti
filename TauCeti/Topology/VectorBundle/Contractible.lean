@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Topology.VectorBundle.HomotopyInvariance
-public import TauCeti.Topology.VectorBundle.OrthonormalTrivialization
+import TauCeti.Topology.VectorBundle.HomotopyInvariance
+import TauCeti.Topology.VectorBundle.OrthonormalTrivialization
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.VectorBundle.FiberCast
@@ -16,6 +16,8 @@ import TauCeti.Topology.VectorBundle.OrthonormalFrame.Pullback
 import TauCeti.Topology.VectorBundle.PointwiseContinuity
 import TauCeti.Topology.VectorBundle.Pullback.Hom
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Vector bundles over contractible bases are trivial

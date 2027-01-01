@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 import Mathlib.RingTheory.Finiteness.Basic
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Presentation
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Monoidal
+public import TauCeti.CategoryTheory.Sites.CoversTop
 
 /-!
 # Finite type is local

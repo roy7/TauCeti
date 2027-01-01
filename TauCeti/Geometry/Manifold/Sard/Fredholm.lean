@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Fredholm.SardSmale
 import TauCeti.Geometry.Manifold.Meagre
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Sard--Smale theorem for Fredholm maps between Banach manifolds

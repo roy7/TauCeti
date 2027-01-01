@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
-public import TauCeti.Algebra.Module.AuslanderReiten.Functor
-public import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Basic
-public import TauCeti.Algebra.Module.AuslanderReiten.ProjectiveSummand
-public import TauCeti.Algebra.Category.ModuleCat.ProjectiveStable.Isomorphism
+import TauCeti.Algebra.Module.AuslanderReiten.Functor
+import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Basic
+import TauCeti.Algebra.Module.AuslanderReiten.ProjectiveSummand
+import TauCeti.Algebra.Category.ModuleCat.ProjectiveStable.Isomorphism
 public import TauCeti.Algebra.Module.AuslanderReiten.Translate
+import TauCeti.RingTheory.Length
 
 /-!
 # Recovery by minimal transposition

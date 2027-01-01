@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.ParacompactHomotopyCat
 public import TauCeti.Topology.VectorBundle.FiniteRank.HomotopyInvariance
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Rank-`k` vector bundles as a functor on the homotopy category

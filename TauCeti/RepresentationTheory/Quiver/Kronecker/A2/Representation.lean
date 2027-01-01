@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.A2.Sequence
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional.Vertex
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # The short exact sequence of finite-dimensional representations of `1 → 2`

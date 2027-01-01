@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Flow.TimeDependent
 public import TauCeti.Geometry.Manifold.Morse.MinCriticalCount
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The degenerate Arnold comparison and its autonomous case

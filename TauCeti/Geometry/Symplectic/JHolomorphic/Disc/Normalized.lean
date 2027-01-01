@@ -8,13 +8,17 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Complex.Pompeiu.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Basic
 public import TauCeti.Analysis.Holder.Normed
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Complex.Pompeiu.Holder.Operator
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The normalized disc of a Hölder source

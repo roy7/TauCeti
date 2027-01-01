@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Degree
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
 import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Length
+import TauCeti.AlgebraicGeometry.VectorBundle.FreeSubsheaf
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree of the determinant of a vector bundle on a curve

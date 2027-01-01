@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.MeasureTheory.Measure.WithDensity.Subtype
+import TauCeti.MeasureTheory.Measure.WithDensity.Subtype
 
 import TauCeti.Analysis.Bochner.Gaussian.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.MeasureTheory.Integral.Lebesgue.Add
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Smooth probability densities concentrated on prescribed sets

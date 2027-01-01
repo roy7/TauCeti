@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.Group.Defs
 public import Mathlib.Algebra.Order.Group.Unbundled.Basic
 public import Mathlib.Algebra.Order.Interval.Set.Monoid
 public import Mathlib.Data.Set.Function
-public import TauCeti.Algebra.Group.Surjective
+import TauCeti.Algebra.Group.Surjective
 
 /-!
 # Support and agreement of group-indexed coefficients under translation

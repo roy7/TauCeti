@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Idempotents.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
 import TauCeti.CategoryTheory.Triangulated.Karoubi.Coproducts
+public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
 
 /-!
 # Idempotents split in derived categories

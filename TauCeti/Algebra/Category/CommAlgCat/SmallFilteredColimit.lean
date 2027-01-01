@@ -10,8 +10,8 @@ public import Mathlib.CategoryTheory.EssentiallySmall
 public import Mathlib.CategoryTheory.Filtered.Basic
 public import Mathlib.CategoryTheory.Limits.EssentiallySmall
 public import Mathlib.CategoryTheory.Limits.Final
-public import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
-public import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
+import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.Algebra.Category.CommAlgCat.HasColimits

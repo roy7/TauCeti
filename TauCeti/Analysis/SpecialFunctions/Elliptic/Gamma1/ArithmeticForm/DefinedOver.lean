@@ -8,8 +8,12 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.Diamond
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.CharZero
 public import TauCeti.NumberTheory.ModularForms.Integral.Rational
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Diamond
+import TauCeti.NumberTheory.ModularForms.Parity
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Arithmetic modular forms and modular forms with `q`-expansion in a subfield of `ℂ`

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.RescaledNorm
-public import TauCeti.Analysis.PDE.Vortex.Dilation.Basic
+import TauCeti.Analysis.PDE.Vortex.Dilation.Basic
 public import TauCeti.Analysis.PDE.Vortex.Graft
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The initial vortex graft at the scale of the large parameter

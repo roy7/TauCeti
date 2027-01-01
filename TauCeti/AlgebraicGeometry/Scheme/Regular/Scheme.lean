@@ -7,10 +7,14 @@ module
 
 public import Mathlib.AlgebraicGeometry.Artinian
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.RegularLocalRing.Normal
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
-public import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.RingTheory.RegularLocalRing.Normal
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Regular schemes

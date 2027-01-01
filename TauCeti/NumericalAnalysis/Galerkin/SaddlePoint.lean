@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Operator.Bilinear
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Submodule
 import TauCeti.NumericalAnalysis.Galerkin.WellPosedness
+import TauCeti.Analysis.Normed.Module.Dual.Adjoint
 
 /-!
 # Saddle-point problems

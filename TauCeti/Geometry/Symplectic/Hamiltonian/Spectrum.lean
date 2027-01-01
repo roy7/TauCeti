@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
-public import TauCeti.Geometry.Symplectic.Spectrum
+import TauCeti.Geometry.Symplectic.Spectrum
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # The characteristic polynomial of a quadratic Hamiltonian

@@ -16,6 +16,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.RemovablePoint
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Isolated logarithmic singularities in the plane and the distributional Laplacian

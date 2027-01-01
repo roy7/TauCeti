@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.ZFC.Ordinal
-public import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Von Neumann ordinals and `ω`

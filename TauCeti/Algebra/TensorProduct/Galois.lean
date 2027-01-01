@@ -14,7 +14,7 @@ import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Algebra.GroupAction.Equiv
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.TensorProduct.Ideal
 import TauCeti.LinearAlgebra.FiniteDimensional.Semilinear

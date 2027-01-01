@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.Basic
 public import Mathlib.RingTheory.Ideal.Cotangent
-public import TauCeti.RingTheory.KoszulComplex.Basis
+import TauCeti.RingTheory.KoszulComplex.Basis
 import Mathlib.RingTheory.Ideal.Colon
 import TauCeti.RingTheory.Ideal.Cotangent.LinearIndependent
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # Maps out of a Koszul complex that are injective modulo an ideal

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ChartQuantization
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol of a full symbol between bundles

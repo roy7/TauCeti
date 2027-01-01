@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The transformation of `η(δ τ)`

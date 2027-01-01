@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Group.Convolution.Power
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 
 /-!
 # Subadditive observables under convolution powers

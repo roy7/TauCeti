@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PontryaginThom.DivisorLine
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The divisor line of a family of framed tubes

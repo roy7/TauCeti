@@ -12,6 +12,8 @@ import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
 import TauCeti.Analysis.Sobolev.W1p.LevelSet
 import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
 import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Topology.Sets.Opens
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Locality of weak Fréchet derivatives on equality sets

@@ -13,6 +13,9 @@ import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Measure.Lebesgue.AffineLine
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Haar shifts on dyadic grids of the line

@@ -15,6 +15,14 @@ import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Topology.Algebra.PointTopology.HopfIdeal
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Parabolic subgroups of the L-group

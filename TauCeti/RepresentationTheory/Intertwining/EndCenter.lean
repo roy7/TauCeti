@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Intertwining.Center
 import TauCeti.RepresentationTheory.BaseChange.AbsoluteSimplicity
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A representation over the centre of its endomorphism algebra

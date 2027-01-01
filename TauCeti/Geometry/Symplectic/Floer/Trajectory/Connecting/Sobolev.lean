@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Analysis.Sobolev.Strip.Jet
+import TauCeti.Analysis.Sobolev.Strip.Jet
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Connecting.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connecting trajectories from Sobolev perturbations

@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Disc
+import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Disc
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Integral
-public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+import TauCeti.Geometry.Symplectic.Lagrangian.Exact
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Duality
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # The energy of a disc with a forcing term

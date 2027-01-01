@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Ordered
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Ordered
 public import TauCeti.Data.List.MonomialWord
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
-public import TauCeti.LinearAlgebra.Multilinear.Span
+import TauCeti.LinearAlgebra.Multilinear.Span
 import TauCeti.RingTheory.Adjoin.Polynomial.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
 
 /-!
 # Finite images of enveloping algebras from monic relations

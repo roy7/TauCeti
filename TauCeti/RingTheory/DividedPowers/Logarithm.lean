@@ -6,11 +6,14 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.DividedPowers.DPMorphism
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Factorial
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Factorial
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.DividedPowers.Basic
 import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import TauCeti.RingTheory.Ideal.Operations
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 
 /-!
 # The divided-power logarithm in a complete adic ring

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
-public import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Basic
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # Fibre orientations induced by a lift of the orthonormal frame bundle

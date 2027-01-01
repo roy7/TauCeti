@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.Data.Multiset.Fintype
@@ -16,6 +16,11 @@ import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Principal parts of holomorphic deformations of a plane vortex

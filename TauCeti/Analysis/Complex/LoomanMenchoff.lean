@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.LineDeriv.Increment
-public import TauCeti.Analysis.Complex.HasPrimitives.Basic
+import TauCeti.Analysis.Calculus.LineDeriv.Increment
+import TauCeti.Analysis.Complex.HasPrimitives.Basic
 import TauCeti.Analysis.Complex.Conformal.Morera
 import Mathlib.Topology.Baire.LocallyCompactRegular
+public import Mathlib.Analysis.Complex.HasPrimitives
+public import Mathlib.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # Localization for the Looman–Menchoff theorem

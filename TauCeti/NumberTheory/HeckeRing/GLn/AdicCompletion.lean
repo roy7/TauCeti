@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Commensurated
+import TauCeti.NumberTheory.HeckeRing.Commensurated
 public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
 public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.NumberTheory.HeckeRing.GLn.Topology

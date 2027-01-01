@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.Character
-public import TauCeti.RepresentationTheory.PeriodRing.Simple
+import TauCeti.RepresentationTheory.PeriodRing.Simple
 import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.RepresentationTheory.PeriodRing.Regular
 
 /-!
 # Laurent period rings

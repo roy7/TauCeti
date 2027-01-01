@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.Calculus.ContDiff.UniformOn
 public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-public import TauCeti.Analysis.ODE.LyapunovPerron.Perturbation
+import TauCeti.Analysis.ODE.LyapunovPerron.Perturbation
 import TauCeti.Analysis.ODE.LyapunovPerron.Smooth
 import Mathlib.Analysis.ODE.Transform
+public import TauCeti.Analysis.ODE.LyapunovPerron.Graph
 
 /-!
 # Local stable and unstable sets at a hyperbolic equilibrium

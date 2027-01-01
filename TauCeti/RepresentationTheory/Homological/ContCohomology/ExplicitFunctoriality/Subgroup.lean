@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Explicit continuous cohomology of a subgroup inside a larger subgroup

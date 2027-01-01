@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Pi
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of finite-index induction

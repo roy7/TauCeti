@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Moment.Transfer
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
 import TauCeti.MeasureTheory.Integral.Exp.CosSin
 import TauCeti.Probability.Malliavin.Exponential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Skorokhod integral in `L¹` form

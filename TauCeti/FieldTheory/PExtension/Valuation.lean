@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.LocalSubring
-public import TauCeti.FieldTheory.PExtension.Polynomial
+import TauCeti.FieldTheory.PExtension.Polynomial
 import Mathlib.Algebra.Polynomial.Eval.Irreducible
 import Mathlib.RingTheory.Polynomial.GaussLemma
+public import TauCeti.FieldTheory.PExtension.Closed
 
 /-!
 # Valuations on a `P`-closed field

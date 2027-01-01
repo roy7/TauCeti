@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Along
 public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extension of scalars of a representation along a ring homomorphism

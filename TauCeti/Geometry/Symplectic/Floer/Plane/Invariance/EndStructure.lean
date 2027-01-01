@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Geometry.Symplectic.ExistsCompatible
-import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Orbit
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
 import TauCeti.Topology.UniformSpace.HeineCantor
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 
 /-!
 # The index of a PSS plane does not depend on the almost complex structures on its end

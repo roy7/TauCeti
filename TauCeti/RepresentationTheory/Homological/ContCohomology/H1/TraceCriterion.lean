@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Approximation
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ControlledLimit
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TraceHomotopy
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Approximation
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ControlledLimit
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TraceHomotopy
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Ring.Action.Invariant
 import TauCeti.Analysis.Normed.Group.Ultra
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import Mathlib.Analysis.Normed.Group.Ultra
+public import TauCeti.Topology.Algebra.GroupAction.ForcedDiscrete
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Analysis.Normed.Ring.Basic
 
 /-!
 # Controlled trace-one criterion for continuous first cohomology

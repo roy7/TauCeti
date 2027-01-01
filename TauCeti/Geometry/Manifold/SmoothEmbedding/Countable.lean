@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SecondCountable
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
 import TauCeti.Topology.Sequences.Countable
 import TauCeti.Topology.Sets.Opens
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Countability of isolated compact submanifolds

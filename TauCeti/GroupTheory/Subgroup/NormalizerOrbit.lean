@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
-public import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.GroupTheory.GroupAction.ConjAct
 
 /-!
 # Normalizer orbits and conjugacy classes

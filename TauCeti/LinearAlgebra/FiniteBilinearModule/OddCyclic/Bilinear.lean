@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Decomposition
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.PiClassification
+import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Decomposition
+import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.PiClassification
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Refinement
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symmetric pairings on finite abelian `p`-groups at odd `p`

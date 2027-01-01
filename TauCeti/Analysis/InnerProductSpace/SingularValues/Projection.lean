@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The part of a linear map captured by a subspace

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.WithLp
 public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 public import TauCeti.Probability.Distributions.LogisticNormal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The logistic chart as a smooth equivalence onto the open simplex

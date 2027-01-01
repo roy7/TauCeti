@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Logic.Modal.CanonicalModel
-public import TauCeti.Logic.Modal.Convergent
+import TauCeti.Logic.Modal.Convergent
 public import TauCeti.Logic.Modal.System
 
 /-!

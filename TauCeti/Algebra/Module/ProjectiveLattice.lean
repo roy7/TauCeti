@@ -15,7 +15,7 @@ public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.Localization.Module
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.Pi

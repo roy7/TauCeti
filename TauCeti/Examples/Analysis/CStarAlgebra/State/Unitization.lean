@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.State.Unitization
+import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 
 /-!
 # Checks for the unitization extension of a positive functional

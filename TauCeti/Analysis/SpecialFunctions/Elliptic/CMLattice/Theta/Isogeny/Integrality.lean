@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.IsogenyFormalGroup
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.IntegralCoefficients
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Pullback
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.IsogenyFormalGroup
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.IntegralCoefficients
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Pullback
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.TorsionNorm
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Value
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Translation
+public import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Isogenies and torsion translates act integrally on CM theta series

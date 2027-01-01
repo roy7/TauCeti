@@ -6,13 +6,15 @@ Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang, The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalProperties.IntegrallyClosed
-public import TauCeti.RingTheory.Etale.Field
-public import TauCeti.RingTheory.Flat.IntegrallyClosed
-public import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
-public import TauCeti.RingTheory.Localization.LocalizationLocalization
-public import TauCeti.RingTheory.Localization.Normal
-public import TauCeti.RingTheory.Smooth.IntegralClosure
-public import TauCeti.RingTheory.Unramified.Field
+import TauCeti.RingTheory.Etale.Field
+import TauCeti.RingTheory.Flat.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
+import TauCeti.RingTheory.Localization.LocalizationLocalization
+import TauCeti.RingTheory.Localization.Normal
+import TauCeti.RingTheory.Smooth.IntegralClosure
+import TauCeti.RingTheory.Unramified.Field
+public import Mathlib.RingTheory.Etale.Locus
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Normality along étale homomorphisms

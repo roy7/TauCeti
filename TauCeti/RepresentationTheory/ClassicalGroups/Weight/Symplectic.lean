@@ -9,11 +9,15 @@ module
 -- representation by their weights.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Diagonal.WeylGroup
 -- The rationality of the entries of the Levi embedding.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.SymplecticLevi
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.SymplecticLevi
 -- The weight-space decomposition of a rational representation of `GL m ℂ`.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
 -- The permutation symmetry of the weight spaces of `GL m`.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
 
 /-!
 # Weights of the symplectic group

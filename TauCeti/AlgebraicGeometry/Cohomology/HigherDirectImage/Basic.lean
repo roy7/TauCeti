@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Abelian.RightDerived
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.AlgebraicGeometry.Modules.Sections
+public import Mathlib.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Higher direct images of scheme modules

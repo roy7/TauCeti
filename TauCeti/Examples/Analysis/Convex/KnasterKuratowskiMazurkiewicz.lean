@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.KnasterKuratowskiMazurkiewicz
+import TauCeti.Analysis.Convex.KnasterKuratowskiMazurkiewicz
 import TauCeti.Analysis.Convex.Between
 import Mathlib.Analysis.Convex.Mul
 import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.Analysis.Convex.Quasiconvex
+public import Mathlib.Topology.Semicontinuity.Defs
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Analysis.Convex.Hull
 
 /-!
 # Examples for the KKM lemma and Ky Fan's minimax inequality

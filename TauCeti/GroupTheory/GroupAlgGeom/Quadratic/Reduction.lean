@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Automorphism
+import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Automorphism
 import TauCeti.Algebra.Group.Action.List
 import TauCeti.Data.Finset.Card
 import TauCeti.GroupTheory.GroupAlgGeom.ChangeOfCoordinates
@@ -13,6 +13,7 @@ import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.AtomicForm
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.CoeffConjugate
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Spelling
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Form
+public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Basic
 
 /-!
 # Reduction of strictly quadratic words to standard form

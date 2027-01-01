@@ -11,6 +11,8 @@ import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
 import TauCeti.Data.Nat.Factorial.Field
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Buchholz's expansion of Kummer's function in Bessel functions

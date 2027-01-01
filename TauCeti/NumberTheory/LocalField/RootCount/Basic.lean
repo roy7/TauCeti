@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.RingTheory.DiscreteValuationRing.Hensel
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.RingTheory.DiscreteValuationRing.Hensel
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
 import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Local constancy of root counts over a nonarchimedean local field

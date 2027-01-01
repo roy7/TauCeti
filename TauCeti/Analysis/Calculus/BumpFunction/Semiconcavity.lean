@@ -5,11 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.Convolution
-public import TauCeti.Analysis.Convex.Strong
+import TauCeti.Analysis.Calculus.BumpFunction.Convolution
+import TauCeti.Analysis.Convex.Strong
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Convex.Strong.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # Smooth approximation preserving uniform concavity

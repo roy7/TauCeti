@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.RelativeBaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The generated E₇ subgroup under arbitrary base change

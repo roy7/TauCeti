@@ -11,6 +11,7 @@ import TauCeti.Topology.Algebra.Module.ConvergenceLocus
 import Mathlib.Topology.Algebra.Group.ContinuousDiv
 import Mathlib.Topology.Separation.Basic
 import TauCeti.LinearAlgebra.Dual.Interpolation
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-!
 # Diagonal limits for rows in a finite dimensional space

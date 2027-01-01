@@ -8,7 +8,11 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 -- `PadicInt.finite_residueField` and `PadicInt.card_residueField`: the residue field of `ℤ_[p]`
 -- has `p` elements.
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Iwahori subgroups of `GL_m(ℤ_p)`

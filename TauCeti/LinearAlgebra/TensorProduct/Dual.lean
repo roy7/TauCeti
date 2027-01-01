@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 import Mathlib.LinearAlgebra.LeftExact
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.LinearAlgebra.Contraction
 
 /-!
 # Naturality of tensor duality

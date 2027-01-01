@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Conformal
+import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Conformal
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Group
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Existence
+public import Mathlib.Analysis.Calculus.Conformal.NormedSpace
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Conformal equivalence of simply connected domains

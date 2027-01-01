@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.AddCircle
+import TauCeti.Geometry.Manifold.DeRham.AddCircle
 public import TauCeti.Geometry.Manifold.Morse.Examples.Circle.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Intersection
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Intersection
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
+import TauCeti.Topology.VectorBundle.ZeroSection
 
 /-!
 # Examples: graphs of one-forms meeting the zero section

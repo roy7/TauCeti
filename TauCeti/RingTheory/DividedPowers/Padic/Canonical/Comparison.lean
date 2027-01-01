@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.RingTheory.DividedPowers.Padic.Basic
 public import TauCeti.RingTheory.DividedPowers.Padic.Canonical.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical divided powers on `p ℤ_[p]` and `p ZMod (p ^ e)`

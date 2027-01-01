@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.MvPolynomial.Division
 public import Mathlib.Algebra.Order.Antidiag.FinsuppEquiv
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.WeightedHomogeneous
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 import TauCeti.Algebra.MvPolynomial.Division
 import TauCeti.Data.Finsupp.MapDomain
 import TauCeti.Data.Nat.Choose.Bounds
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # Multihomogeneous polynomials

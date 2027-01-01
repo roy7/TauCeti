@@ -11,6 +11,12 @@ import TauCeti.Analysis.Normed.Module.Normalize
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.MetricSpace.Annulus
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Lipschitz
+import TauCeti.Geometry.Manifold.Riemannian.SubsetLipschitz
+import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Annular competitors from `C¹` loops in the same free homotopy class

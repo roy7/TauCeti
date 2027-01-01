@@ -10,7 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.Dual
 public import Mathlib.MeasureTheory.Function.Holder
 public import TauCeti.Analysis.Sobolev.BesselPotential.ComplexOrder
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier

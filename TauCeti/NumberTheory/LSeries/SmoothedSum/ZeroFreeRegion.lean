@@ -12,6 +12,8 @@ import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.Calculus.BumpFunction.Multiplicative
 import TauCeti.NumberTheory.LSeries.LogBoundedCoeff
 import TauCeti.NumberTheory.LSeries.SmoothedSum.ContourEstimate
+import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ingham's transfer theorem

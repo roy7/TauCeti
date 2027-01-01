@@ -7,7 +7,12 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 public import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.GroupTheory.Coxeter.NilCoxeter
+import TauCeti.GroupTheory.Coxeter.NilCoxeter
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Permutation-indexed polynomial divided differences

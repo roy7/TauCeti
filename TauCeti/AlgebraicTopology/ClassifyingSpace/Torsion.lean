@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Schreier
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
 public import TauCeti.AlgebraicTopology.SerreClass.Torsion
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.LocallyFinite
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LocallyFinite
+public import TauCeti.GroupTheory.LocallyFinite
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+import TauCeti.GroupTheory.OrderOfElement.Cauchy
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The homology of the classifying space of a locally finite group is torsion

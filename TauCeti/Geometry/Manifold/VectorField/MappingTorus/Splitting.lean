@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
+import TauCeti.Geometry.Manifold.Distribution.VectorBundle
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Submersion
 import TauCeti.Geometry.Manifold.VectorBundle.Complementary.Subbundle
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
 
 /-!
 # The splitting of the tangent bundle of a mapping torus

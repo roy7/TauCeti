@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 /-!
 # Covariant differentiation of vector-bundle sections along a map
 

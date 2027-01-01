@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Basic
+import TauCeti.Algebra.TensorProduct.Module
 
 /-!
 # Left and right modules of quadratic relations

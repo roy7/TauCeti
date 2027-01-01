@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.Translation
-public import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
+import TauCeti.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.MeasureTheory.Measure.Complex
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convolution by finite complex measures on Bochner Lᵖ

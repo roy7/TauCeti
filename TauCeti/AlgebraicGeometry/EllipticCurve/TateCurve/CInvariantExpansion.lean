@@ -12,6 +12,8 @@ import TauCeti.RingTheory.MonomialCurve.TwoGenerator
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Tate expansions of polynomials in `c₄` and `c₆`

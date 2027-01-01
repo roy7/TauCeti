@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Matrix.Basic
 public import Mathlib.RingTheory.IsTensorProduct
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.FiniteType
 import Mathlib.RingTheory.Localization.Finiteness
 import Mathlib.RingTheory.Localization.Free
 import Mathlib.LinearAlgebra.Matrix.Invertible
@@ -24,6 +24,14 @@ import TauCeti.RingTheory.MvPolynomial.Basic
 import TauCeti.RingTheory.MvPolynomial.GenericShear
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.Algebra.MvPolynomial.Nilpotent
+public import Mathlib.RingTheory.AlgebraicIndependent.Defs
+import Mathlib.RingTheory.Flat.Stability
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
+public import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Linear Noether normalization

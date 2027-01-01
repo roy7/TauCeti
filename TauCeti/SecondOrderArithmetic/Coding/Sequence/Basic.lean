@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SecondOrderArithmetic.Coding.FiniteSet
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Finite sequences in models of `RCA₀`: definitions and elementary properties

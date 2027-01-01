@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.LocalField.Uniformizer
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Eisenstein.Basic
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quadratic norms of a uniformizer

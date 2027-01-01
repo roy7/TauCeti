@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.Taylor
 public import Mathlib.RingTheory.PowerSeries.Evaluation
-public import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
+import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.RingTheory.AdicCompletion.Topology
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Evaluation of power series and division by `X - C c`

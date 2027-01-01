@@ -5,15 +5,22 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
-public import TauCeti.Algebra.AlgebraicGroup.Representation.TriangularEmbedding
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
+import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
+import TauCeti.Algebra.AlgebraicGroup.Representation.TriangularEmbedding
+import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
 public import Mathlib.Algebra.Lie.Solvable
 import Mathlib.Algebra.Lie.LieTheorem
 import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Solvable.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Triangular
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 
 /-!
 # Solvable groups from solvable Lie algebras

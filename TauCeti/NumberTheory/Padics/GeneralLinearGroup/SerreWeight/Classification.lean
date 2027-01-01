@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Iwahori.Classification
 import TauCeti.NumberTheory.Padics.GeneralLinearGroup.SerreWeight.PrincipalSeries
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RepresentationTheory.Irreducible.Extension
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The irreducible smooth representations of `GL₂(ℤ_ℓ)` in characteristic `ℓ`

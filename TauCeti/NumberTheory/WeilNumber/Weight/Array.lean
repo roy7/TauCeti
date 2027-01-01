@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.WeilNumber.GradedPure
 
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.Data.Finsupp.RowSymmetric
+import TauCeti.Data.Finsupp.Prod
 
 /-!
 # The weight array of a filtered endomorphism

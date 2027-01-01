@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Subobject.JordanHolder
+import TauCeti.CategoryTheory.Abelian.Subobject.JordanHolder
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.SliceAbelian
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.Stable
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.SupportProperty
@@ -13,6 +13,8 @@ import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Subobject
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 import TauCeti.CategoryTheory.ObjectProperty.StrictSubobject
+public import TauCeti.CategoryTheory.Subobject.Length
+public import TauCeti.CategoryTheory.Abelian.Subobject.Modular
 
 /-!
 # Jordan–Hölder filtrations in the slices of a stability condition

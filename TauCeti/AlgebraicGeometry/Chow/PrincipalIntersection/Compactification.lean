@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FunctionField
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.GenericFiber
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.AlgebraicGeometry.ResidueDegree
 
 /-!
 # Two functions with the same divisor at infinity

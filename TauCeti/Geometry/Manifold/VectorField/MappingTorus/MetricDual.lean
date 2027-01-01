@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Riemannian
 public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Flow
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Flow
 import TauCeti.Geometry.Manifold.Riemannian.OneForm.PrescribedDual
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
+public import TauCeti.Geometry.Manifold.Flow.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The suspension field as the metric dual of the time form

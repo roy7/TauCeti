@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Average
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation
+import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 /-!
 # Block averages as conditional expectations

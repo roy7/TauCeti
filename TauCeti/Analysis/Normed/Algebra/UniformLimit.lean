@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import Mathlib.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Ring.IsBounded
 import TauCeti.Topology.Separation.Hausdorff
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Uniform limits of Banach algebras

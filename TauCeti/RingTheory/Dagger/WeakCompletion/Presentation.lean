@@ -10,6 +10,12 @@ import Mathlib.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.Dagger.WeakCompletion.Jacobson
 import TauCeti.RingTheory.Ideal.KrullIntersection
 import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.Dagger.WeakCompletion.Surjective
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quotient presentations of Monsky–Washnitzer weak completions

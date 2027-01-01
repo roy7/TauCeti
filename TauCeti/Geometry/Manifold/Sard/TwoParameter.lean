@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve
-public import TauCeti.Geometry.Manifold.Sard.Basic
-public import TauCeti.Geometry.Manifold.Sard.EqualDimension
+import TauCeti.Geometry.Manifold.Sard.Basic
+import TauCeti.Geometry.Manifold.Sard.EqualDimension
+public import TauCeti.Geometry.Manifold.Measure
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Null images of two-parameter maps

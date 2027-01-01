@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Squarefree
-public import TauCeti.NumberTheory.Multiquadratic.Degree
+import TauCeti.Algebra.Squarefree
+import TauCeti.NumberTheory.Multiquadratic.Degree
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Data.Rat.Lemmas
 public import Mathlib.Algebra.Squarefree.Basic
 public import Mathlib.RingTheory.Int.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # Multiquadratic fields with pairwise-coprime squarefree integer radicands

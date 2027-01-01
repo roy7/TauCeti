@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Complement.CrossedProjection
 public import TauCeti.GroupTheory.Transfer.Crossed
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Gaschütz's splitting theorem

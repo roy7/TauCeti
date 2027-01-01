@@ -8,11 +8,12 @@ module
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 public import Mathlib.RingTheory.Polynomial.UniversalFactorizationRing
 public import Mathlib.RingTheory.Polynomial.Vieta
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Vieta
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 
 import TauCeti.LinearAlgebra.Matrix.LeibnizPart
+public import Mathlib.LinearAlgebra.Vandermonde
 
 /-!
 # The discriminant of the generic monic polynomial

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Plumbing.Cube.Weight.Recursion
+import TauCeti.LowDimTopology.Plumbing.Cube.Weight.Recursion
+public import TauCeti.LowDimTopology.Plumbing.Cube.Face.Basic
 
 /-!
 # Plumbing-lattice cube generators and their faces

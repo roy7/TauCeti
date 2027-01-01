@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Classifying
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Classifying
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.FirstChernClass
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # First Chern classes of circle bundles are pulled back from complex projective space

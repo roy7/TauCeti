@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
-public import TauCeti.Analysis.Normed.Algebra.MatrixExponential
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+public import Mathlib.Algebra.Lie.Classical
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Matrix exponential lines in the special linear group

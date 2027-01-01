@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PolygonalComplex.Boundary
+import TauCeti.Combinatorics.PolygonalComplex.Boundary
 public import TauCeti.Combinatorics.PolygonalComplex.FacePresentation.Independence
 
 /-!

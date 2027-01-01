@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ModuleResolution
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ModuleResolution
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveDimension
 public import TauCeti.RingTheory.GlobalDimension
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Resolution
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Ungraded global dimension bounds graded Ext

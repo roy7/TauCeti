@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.Rational
 public import TauCeti.Topology.Algebra.GroupAction.Quotient
 public import TauCeti.Topology.FiberBundle.Principal.OrbitExtension
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # First Chern classes of characters on orbit spaces of actions that need not be free

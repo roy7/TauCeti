@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
-public import TauCeti.RepresentationTheory.Quiver.Representation.Subrepresentation
+import TauCeti.RepresentationTheory.Quiver.Representation.Subrepresentation
 public import Mathlib.Algebra.Category.ModuleCat.Simple
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 import Mathlib.CategoryTheory.Preadditive.Schur

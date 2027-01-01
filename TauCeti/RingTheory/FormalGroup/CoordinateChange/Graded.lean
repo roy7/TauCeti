@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Rescale.Basic
+import TauCeti.RingTheory.FormalGroup.Rescale.Basic
 public import TauCeti.RingTheory.PowerSeries.Coordinate.Graded
+public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Basic
+import TauCeti.RingTheory.FormalGroup.BaseChange
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Graded changes of formal group coordinates

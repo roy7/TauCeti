@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification
+import TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification
 import TauCeti.Analysis.Optimization.NonlinearProgramming.MangasarianFromovitz
+public import TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Fritz John theorem

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
 import TauCeti.Algebra.Order.Ring.MulGrowth
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Ample line bundles on towers of schemes

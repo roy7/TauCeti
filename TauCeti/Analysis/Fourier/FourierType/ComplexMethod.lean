@@ -16,6 +16,7 @@ import TauCeti.Analysis.MellinTransform.LineShift
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # Fourier type and the complex method: Peetre's embedding into the real method

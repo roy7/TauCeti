@@ -5,8 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.GenericHyperplane
-public import TauCeti.Geometry.Manifold.Projectivization.HypersurfaceSection
+import TauCeti.Geometry.Manifold.Projectivization.GenericHyperplane
+import TauCeti.Geometry.Manifold.Projectivization.HypersurfaceSection
+import TauCeti.Geometry.Manifold.Projectivization.TransverseSection
+public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import Mathlib.Topology.Algebra.Projectivization
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lefschetz hyperplane theorems for a transverse hyperplane

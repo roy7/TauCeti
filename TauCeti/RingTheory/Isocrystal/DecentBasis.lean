@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.Valuation.Discrete.Basic
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 public import TauCeti.Algebra.Module.LinearMap.Iterate
 public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 public import TauCeti.RingTheory.Isocrystal.NewtonVector

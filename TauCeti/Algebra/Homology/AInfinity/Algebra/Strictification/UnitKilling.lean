@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Homology.AInfinity.Algebra.Strictification.Stashef
 public import TauCeti.Algebra.Module.GradedModule.Dual.Basic
 -- Private: `MultilinearMap.curryMid` is used only to assemble the private unit-killing cochain.
 import Mathlib.LinearAlgebra.Multilinear.Curry
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Gauge
+import TauCeti.Algebra.BigOperators.Finset.Range
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Arity-by-arity unit elimination on minimal `A∞` algebras

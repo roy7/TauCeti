@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.ODE.Yorke
@@ -13,6 +13,7 @@ import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Floer.Trajectory
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+public import TauCeti.Geometry.Symplectic.Floer.Energy
 
 /-!
 # Floer cylinders of small multiples of an autonomous Hamiltonian

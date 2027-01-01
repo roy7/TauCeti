@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Coorientation
+import TauCeti.Geometry.Convex.PolyhedralCochain.Coorientation
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Sweep.Basic
 public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.PureBirth
 

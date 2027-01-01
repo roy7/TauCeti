@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
 
 /-!
 # Gluing Floer cylinders broken at an orbit

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.Monoid.Defs
 public import TauCeti.RingTheory.Invariant.Free
-public import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.Topology.LocallyConstant.Algebra
 
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # The Galois map with locally constant values

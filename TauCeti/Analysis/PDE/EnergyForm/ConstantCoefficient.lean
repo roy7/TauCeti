@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Sobolev.W1p.Symmetry
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Constant-coefficient energy forms against `H¹₀`

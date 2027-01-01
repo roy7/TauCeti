@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
-public import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
 import Mathlib.MeasureTheory.Function.Holder
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Convergence of integrals of bounded 1-forms

@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 public import TauCeti.Algebra.Homology.Functor.AsFunctor
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Cochains with values in a local system as maps out of path-class chains

@@ -12,6 +12,8 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.MinimumPrinciple
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Sphere means of superharmonic functions

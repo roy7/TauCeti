@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.AlgebraicExponent
-public import TauCeti.NumberTheory.DiophantineApproximation.Mahler.Exponent
+import TauCeti.NumberTheory.DiophantineApproximation.Mahler.Exponent
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Polynomial.SupNorm.Location
 import TauCeti.Analysis.Polynomial.SupNorm.Northcott
 import TauCeti.Analysis.Real.Sqrt.Algebraic
 import TauCeti.NumberTheory.GeometryOfNumbers.Vandermonde
+import TauCeti.Analysis.Polynomial.SupNorm.Basic
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
 
 /-!
 # Wirsing's third inequality for approximation by algebraic numbers

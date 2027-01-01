@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Multinomial.Poisson
+import TauCeti.Probability.Distributions.Multinomial.Poisson
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import TauCeti.Probability.Distributions.Multinomial.Sampling
+public import TauCeti.Probability.Distributions.Multinomial.Basic
+import Mathlib.Probability.Independence.InfinitePi
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Stochastic comparison of multinomial laws

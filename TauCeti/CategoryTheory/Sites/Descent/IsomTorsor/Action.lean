@@ -7,6 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Action.Concrete
 public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Basic
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Isomorphisms of a banded pseudofunctor as `A(U)`-sets

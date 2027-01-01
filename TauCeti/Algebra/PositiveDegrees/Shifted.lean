@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors, Codex
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
-public import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Component
 public import TauCeti.Algebra.DirectSum.Supported.Shifted
 public import TauCeti.Algebra.PositiveDegrees.Completion
-public import TauCeti.Algebra.PositiveDegrees.Grading
+import TauCeti.Algebra.PositiveDegrees.Grading
 
 import Mathlib.LinearAlgebra.Isomorphisms
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Modules supported on a translate of a positive monoid

@@ -12,6 +12,13 @@ public import TauCeti.QuantumGroups.QuantumInteger.Lucas.EvenOrder
 import Mathlib.Tactic
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
+import TauCeti.QuantumGroups.QuantumInteger.Laurent.Lucas
+import TauCeti.QuantumGroups.QuantumInteger.Lucas.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.Algebra.Polynomial.Laurent.Detection
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Quantum integers and binomials at roots of unity: checks

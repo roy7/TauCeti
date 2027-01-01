@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
+import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # Surjectivity of the Spin action

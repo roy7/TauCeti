@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Const
-public import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.SchurComplement
 

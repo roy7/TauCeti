@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.Nonvanishing
+import TauCeti.Analysis.Complex.AppellHumbert.Nonvanishing
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Analytic.ExtractZeros
 import TauCeti.Analysis.Complex.NoZeroDivisors
+public import TauCeti.Analysis.Complex.AppellHumbert.Basic
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Quotients of theta functions

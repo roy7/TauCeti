@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.Mass.Extension
 public import TauCeti.Analysis.Distribution.Rectifiable.Integer.Basic
-public import TauCeti.Analysis.Distribution.Rectifiable.Mass
+import TauCeti.Analysis.Distribution.Rectifiable.Mass
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Subtype
 

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Analytic.Order
 import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Local equations of an affine hyperplane along an analytic curve

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing.Index
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Linearization
 import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
 
 /-!
 # The index and the kernel along a sphere with moving input ends pre-glued at its output end

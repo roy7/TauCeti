@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.Alternating.Uncurry.Fin
 import TauCeti.LinearAlgebra.Multilinear.TensorProduct
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Tensor products with exterior powers

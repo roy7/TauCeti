@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Analysis.Convex.Function
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Convex.Strong
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The first variation at a minimizer

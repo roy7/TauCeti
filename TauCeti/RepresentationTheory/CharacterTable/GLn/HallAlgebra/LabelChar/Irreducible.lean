@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.VirtualCharacter
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.VirtualCharacter
 
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Degree.Bounds
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Orthogonality
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.Table
 
 /-!
 # Irreducibility of Green's label characters `Ξ_c`

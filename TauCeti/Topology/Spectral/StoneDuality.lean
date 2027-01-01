@@ -10,6 +10,8 @@ public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.Topology.Sober
 public import TauCeti.Topology.Category.SpectralSpaceCat
 public import TauCeti.Topology.Spectral.LatticeSpectrum
+public import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Stone duality for spectral spaces

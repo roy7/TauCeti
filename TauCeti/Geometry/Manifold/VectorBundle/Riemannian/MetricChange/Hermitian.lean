@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.MetricChange
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.MetricChange
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Complex
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Naturality
+public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Composition
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Smooth families of isometries between Hermitian metrics

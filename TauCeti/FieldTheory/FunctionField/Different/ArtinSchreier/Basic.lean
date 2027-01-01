@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Hilbert
+import TauCeti.FieldTheory.FunctionField.Different.Hilbert
 public import TauCeti.FieldTheory.FunctionField.Different.Tame
-public import TauCeti.FieldTheory.FunctionField.Place.ArtinSchreier
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Displacement
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
+import TauCeti.FieldTheory.FunctionField.Place.ArtinSchreier
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Displacement
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
 
 import TauCeti.FieldTheory.ArtinSchreier.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Basic
+import TauCeti.FieldTheory.FunctionField.Different.Derivative
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.Algebra.CharP.ArtinSchreier
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ramification from a reduced Artin--Schreier representative

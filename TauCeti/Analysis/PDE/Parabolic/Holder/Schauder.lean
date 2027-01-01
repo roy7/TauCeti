@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.CauchyProblem
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Cutoff
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Freezing
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Localization
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Patching
+import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.CauchyProblem
+import TauCeti.Analysis.PDE.Parabolic.Holder.Cutoff
+import TauCeti.Analysis.PDE.Parabolic.Holder.Freezing
+import TauCeti.Analysis.PDE.Parabolic.Holder.Localization
+import TauCeti.Analysis.PDE.Parabolic.Holder.Patching
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The global Schauder estimate for parabolic operators with Hölder coefficients

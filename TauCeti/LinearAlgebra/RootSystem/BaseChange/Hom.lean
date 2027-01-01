@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
 public import TauCeti.LinearAlgebra.RootSystem.Flip
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Extension of scalars of morphisms, equivalences and automorphisms of root pairings

@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Category.Orbibundle
 public import TauCeti.Geometry.Manifold.Etale.Effective
 public import TauCeti.Geometry.Manifold.Groupoid.Examples
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.TrivialGerbe
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth trivial gerbes and their effective reduction

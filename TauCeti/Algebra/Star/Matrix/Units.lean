@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Star.StarAlgHom
 public import Mathlib.Algebra.Star.StarProjection
 public import TauCeti.Data.Matrix.Lift
 import Mathlib.Algebra.Module.BigOperators
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Star-closed families of matrix units

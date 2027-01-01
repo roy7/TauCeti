@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.Data.Finset.Option
+import TauCeti.NumberTheory.Multiquadratic.Degree
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # Multiquadratic CM fields

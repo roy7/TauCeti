@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Comp
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Comp
 import TauCeti.Geometry.Manifold.Diffeomorph.MaximalAtlas
 import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
 import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.SourceDiffeomorph
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weak pseudoholomorphic maps under biholomorphisms of the domain

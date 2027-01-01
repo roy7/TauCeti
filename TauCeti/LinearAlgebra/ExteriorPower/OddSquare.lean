@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # Odd squares in exterior algebras

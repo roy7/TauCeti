@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Endomorphism
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Endomorphism
 public import TauCeti.NumberTheory.NumberField.Global.Orders.IdealClassMonoid
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
-public import TauCeti.NumberTheory.NumberField.ComplexEmbedding.IsReal
+import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
+import TauCeti.NumberTheory.NumberField.ComplexEmbedding.IsReal
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 
 /-!
 # Fractional ideals of imaginary quadratic orders as period lattices

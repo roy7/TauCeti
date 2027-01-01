@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.PartialSums.Basic
+import TauCeti.Analysis.SpecialFunctions.Exp.PartialSums.Basic
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import TauCeti.Analysis.SpecialFunctions.Exp.PartialSums.Coeff
 
 /-!
 # Uniform asymptotics of the regularized incomplete gamma function below the transition

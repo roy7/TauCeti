@@ -7,7 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.Probability.Process.Filtration
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Collapse
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Collapse
+public import TauCeti.MeasureTheory.MeasurableSpace.Collapse
 
 /-!
 # The half-line atom filtration

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Homology.Factorizations.Basic
 public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
-public import TauCeti.CategoryTheory.Abelian.EpiWithInjectiveKernel
+import TauCeti.CategoryTheory.Abelian.EpiWithInjectiveKernel
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import Mathlib.Algebra.Homology.ModelCategory.Lifting
 import TauCeti.Algebra.Homology.Disk
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.HomotopyCofiber
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Kernel
+import Mathlib.CategoryTheory.Abelian.Exact
 
 /-!
 # Lifting against monomorphic quasi-isomorphisms of unbounded complexes

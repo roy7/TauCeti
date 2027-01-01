@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PL.Orthant.Basic
-public import TauCeti.Topology.PL.Product
+import TauCeti.Topology.PL.Product
 
 /-!
 # Flattening a solid orthant to a half-space

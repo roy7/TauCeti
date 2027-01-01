@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.BirthDeath
-public import TauCeti.Geometry.Manifold.Morse.CriticalPointContinuation
+import TauCeti.Analysis.Calculus.Morse.BirthDeath
+import TauCeti.Geometry.Manifold.Morse.CriticalPointContinuation
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Analysis.Calculus.Morse.OneDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cubic family `x³ - t x`: a pair of critical points born at a degenerate one

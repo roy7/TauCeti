@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.OrderOfVanishing.DVR
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
+import TauCeti.AlgebraicGeometry.OrderOfVanishing.DVR
+import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
 public import TauCeti.FieldTheory.FunctionField.TameKernel.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.FieldTheory.FunctionField.TameKernel.DiscreteValuationRing
+import TauCeti.FieldTheory.FunctionField.TameKernel.DiscreteValuationRing
 public import TauCeti.GroupTheory.Torsion.DivisionHull
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Center
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
@@ -17,6 +17,15 @@ import TauCeti.AlgebraicGeometry.ValuativeCriterion
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
 import TauCeti.RingTheory.OrderOfVanishing.Basic
 import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.Reciprocity
+public import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.MilnorK
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+public import Mathlib.AlgebraicGeometry.ValuativeCriterion
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Codimension-one tame symbols on an integral scheme

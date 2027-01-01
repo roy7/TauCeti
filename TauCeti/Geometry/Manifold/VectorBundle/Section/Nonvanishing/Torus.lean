@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Quotient.Cube
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing
-public import TauCeti.Topology.VectorBundle.Complex.LineFrame
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing
+import TauCeti.Topology.VectorBundle.Complex.LineFrame
+public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Smooth frames of complex lines over a torus

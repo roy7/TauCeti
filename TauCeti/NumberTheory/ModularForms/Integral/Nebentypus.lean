@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Pairing
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Pairing
 public import TauCeti.NumberTheory.ModularForms.Integral.CharDefinedOver
 import TauCeti.Algebra.Algebra.Operations
 import TauCeti.Algebra.Module.Submodule.Saturation
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.ModularForms.QExpansion.Scalar
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.RingTheory.Idempotents.Module
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # The `q`-integral lattice of cusp forms with a character

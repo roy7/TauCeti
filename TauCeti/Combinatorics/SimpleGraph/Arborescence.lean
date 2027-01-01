@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Digraph.Arborescence
-public import TauCeti.Combinatorics.Quiver.UnderlyingGraph
+import TauCeti.Combinatorics.Quiver.UnderlyingGraph
 public import TauCeti.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.SimpleGraph.RootedForest
 public import Mathlib.Combinatorics.SimpleGraph.Metric

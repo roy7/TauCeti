@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.ODE.DysonSeries
+public import TauCeti.Analysis.Complex.RealChart
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Uniform neck and end bounds near a broken PSS plane

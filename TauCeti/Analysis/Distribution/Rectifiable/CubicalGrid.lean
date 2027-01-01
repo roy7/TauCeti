@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Constancy.CubicalGrid
-public import TauCeti.Analysis.Distribution.Rectifiable.CoordPlane
+import TauCeti.Analysis.Distribution.Constancy.CubicalGrid
+import TauCeti.Analysis.Distribution.Rectifiable.CoordPlane
 public import TauCeti.Analysis.Distribution.TestFunction.CubicalGrid
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Analysis.Distribution.Rectifiable.Integral.Basic
 
 /-!
 # Coordinate boxes and cubical grid chains are integral currents

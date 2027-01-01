@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.CircleIntegral
-public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cpow.Basic
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cpow.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cpow.IntegralRepresentation
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.ContourIntegral
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 
 /-!
 # Seeley's contour integral for the complex powers between `0` and `1`

@@ -8,9 +8,9 @@ module
 public import Mathlib.FieldTheory.Finite.Trace
 public import Mathlib.NumberTheory.AddCharacter.Trace
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.Algebra.Group.AddChar.Basic
+import TauCeti.Algebra.Group.AddChar.Basic
 public import TauCeti.NumberTheory.LegendreSymbol.AddCharacter.Nondegenerate
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Further properties of nondegenerate additive characters of `ZMod p`

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Complex.RealStructure
+import TauCeti.Topology.VectorBundle.Complex.RealStructure
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Clutching numbers of complex vector bundles with a conjugation

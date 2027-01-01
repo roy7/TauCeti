@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteLocal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteLocal
 public import TauCeti.NumberTheory.GaloisRepresentation.FromU1
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.GeometricArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Characters that come from `U(1)` at a finite place

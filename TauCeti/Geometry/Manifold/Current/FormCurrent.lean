@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Current.Boundary
-public import TauCeti.Geometry.Manifold.Density.TopForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import TauCeti.Geometry.Manifold.Density.TopForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
+public import TauCeti.LinearAlgebra.Density.Orientation
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The current of a form on an oriented manifold

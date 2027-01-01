@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
 import TauCeti.Algebra.DirectSum.FiniteSupport
 

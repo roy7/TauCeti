@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Analysis.Sobolev.Local.Locality
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locality of the weak Cauchy–Riemann equation

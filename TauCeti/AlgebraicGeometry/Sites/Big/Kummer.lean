@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Kummer
+import TauCeti.AlgebraicGeometry.FiniteEtale.Kummer
 public import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.CategoryTheory.Sites.Over.Pullback
-public import TauCeti.CategoryTheory.Sites.ShortExact
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.CategoryTheory.Sites.Over.Pullback
+import TauCeti.CategoryTheory.Sites.ShortExact
 
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Scheme.AdjoinRoot
+public import Mathlib.AlgebraicGeometry.Sites.Etale
 
 /-!
 # The Kummer sequence on the big étale and fppf sites

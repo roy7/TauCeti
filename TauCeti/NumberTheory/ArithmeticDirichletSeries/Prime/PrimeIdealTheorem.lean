@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.PrimeIdealBoundary
+import TauCeti.NumberTheory.LFunctions.PrimeIdealBoundary
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Psi
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The prime ideal theorem

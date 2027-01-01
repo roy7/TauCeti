@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Fibration
-public import TauCeti.CategoryTheory.Adhesive.PullbackHom
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Fibration
+import TauCeti.CategoryTheory.Adhesive.PullbackHom
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.PullbackHom
+public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Closed
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.PullbackObjObj
+public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 
 /-!
 # Trivial fibrations of based mapping simplicial sets

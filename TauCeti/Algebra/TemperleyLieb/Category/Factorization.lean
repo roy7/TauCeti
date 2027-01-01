@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category
-public import TauCeti.Combinatorics.PlanarMatching.Factorization
+import TauCeti.Combinatorics.PlanarMatching.Factorization
+public import TauCeti.Combinatorics.PlanarMatching.HalfDiagram.Glue
 
 /-!
 # Glued diagrams in the linear Temperley–Lieb category

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Divisor
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Place
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Place
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Negation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Sum
@@ -14,6 +14,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
 import TauCeti.FieldTheory.FunctionField.Divisor.Normalization
 import TauCeti.RingTheory.Valuation.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The normalized function for an elliptic cyclic cover

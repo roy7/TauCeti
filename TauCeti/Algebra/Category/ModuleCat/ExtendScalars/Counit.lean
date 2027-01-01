@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
 
 /-!
 # The counit of extension of scalars and the coherence isomorphisms

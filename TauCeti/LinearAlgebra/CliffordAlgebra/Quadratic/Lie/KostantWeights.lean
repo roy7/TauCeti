@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Separation
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.RootWeights
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.Algebra.Lie.HighestWeight.Separation
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.RootWeights
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Lattice
 import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Square
 import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Involution
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.LeftRegular
+public import TauCeti.Algebra.Lie.HighestWeight.Casimir
 
 /-!
 # The weights of Kostant's module

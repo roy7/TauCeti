@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
-public import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyIntegral
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-!
 # Plurigenera and Hodge numbers of type `(p, 0)`

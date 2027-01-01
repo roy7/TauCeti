@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RConditions
 public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.GroupTheory.Coxeter.Length
 
 /-!
 # Degree and monicity of R-polynomials

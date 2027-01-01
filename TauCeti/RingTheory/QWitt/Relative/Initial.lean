@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.QWitt.Relative.Basic
 public import TauCeti.RingTheory.QWitt.Relative.System
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative q-Witt vectors form the initial relative q-FV-system

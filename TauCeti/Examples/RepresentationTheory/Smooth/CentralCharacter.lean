@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
-public import TauCeti.Analysis.Complex.Cardinality
-public import TauCeti.RepresentationTheory.Smooth.CentralCharacter
+import TauCeti.Analysis.Complex.Cardinality
+import TauCeti.RepresentationTheory.Smooth.CentralCharacter
+public import TauCeti.RepresentationTheory.CentralCharacter
 
 /-!
 # Examples of central characters

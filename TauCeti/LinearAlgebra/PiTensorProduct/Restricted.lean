@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Colimit.Module
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.Order.Filter.Cofinite
 public import TauCeti.Data.Finset.Update
-public import TauCeti.LinearAlgebra.PiTensorProduct.Contraction
+import TauCeti.LinearAlgebra.PiTensorProduct.Contraction
 import TauCeti.LinearAlgebra.PiTensorProduct.Dual
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
 
 /-!
 # Restricted tensor products of modules with reference vectors

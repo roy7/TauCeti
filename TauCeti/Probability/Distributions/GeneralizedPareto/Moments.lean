@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.GeneralizedPareto.Basic
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Moments of the generalized Pareto distribution

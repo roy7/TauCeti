@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.NumberTheory.Modular.SpecialLinearPresentation
+import TauCeti.NumberTheory.Modular.SpecialLinearPresentation
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+public import TauCeti.NumberTheory.Modular.Generators
 
 /-!
 # Homomorphisms out of `SL(2, ℤ)` in the coordinates `S`, `T`

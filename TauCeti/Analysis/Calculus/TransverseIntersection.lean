@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
-public import TauCeti.Analysis.Calculus.TangentCone.Chart
-public import TauCeti.Analysis.Calculus.TangentCone.LevelSet
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Chart
+import TauCeti.Analysis.Calculus.TangentCone.LevelSet
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Topology.Algebra.Module.Complement
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Topology.Algebra.Module.Complement
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Transverse intersections of flattened sets

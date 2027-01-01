@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Dual
-public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
-public import TauCeti.Algebra.Lie.HighestWeight.Irreducible
-public import TauCeti.Algebra.Lie.HighestWeight.LowestWeight
+import TauCeti.Algebra.Lie.Dual
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import TauCeti.Algebra.Lie.HighestWeight.Irreducible
+import TauCeti.Algebra.Lie.HighestWeight.LowestWeight
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 public import TauCeti.Algebra.Lie.Multiplicity
-public import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
 -- Non-public: these supply the inputs of the proofs, never the vocabulary of a statement.
 import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
 import TauCeti.Algebra.Lie.HighestWeight.Decomposition
 import TauCeti.Algebra.Lie.HighestWeight.Existence
 import TauCeti.Algebra.Lie.Multiplicity.Dual
+public import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Reflection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Duals of highest weight modules and self-duality

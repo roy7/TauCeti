@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Stabilizer
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Stabilizer
 import TauCeti.Analysis.Normed.Lp.PiLp.Topology
 import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubspaceOrbit
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Basic
 
 /-!
 # Coordinates on sub-balls

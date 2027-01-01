@@ -11,6 +11,8 @@ public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import Mathlib.Topology.Order.ProjIcc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Isotopies through homeomorphisms on topological manifolds

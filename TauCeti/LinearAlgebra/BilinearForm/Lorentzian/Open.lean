@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 /-!
 # Lorentzian forms are open among symmetric forms

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.PowerSum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.PowerSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Elementary
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import TauCeti.RingTheory.PowerSeries.Rescale
+public import Mathlib.RingTheory.PowerSeries.Derivative
+import Mathlib.Algebra.MvPolynomial.CommRing
 
 /-!
 # Ram's deformed power sums

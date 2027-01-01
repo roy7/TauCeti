@@ -8,8 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Quotient.AssociatedBundle
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Picard
 public import TauCeti.GroupTheory.OrderOfElement.Basic
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Quotient
 public import Mathlib.GroupTheory.OrderOfElement
+import TauCeti.CategoryTheory.Monoidal.TensorPow.Skeleton
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 
 /-!
 # The character homomorphism into the `C^n` and holomorphic Picard group

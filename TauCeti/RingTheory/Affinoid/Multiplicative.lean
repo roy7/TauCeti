@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Affinoid.PowerBounded
 
 import TauCeti.RingTheory.Affinoid.ValueGroup
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+public import TauCeti.RingTheory.Huber.PowerBounded
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # When the supremum seminorm is a multiplicative norm

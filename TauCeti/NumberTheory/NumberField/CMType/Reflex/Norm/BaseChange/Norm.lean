@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange.Norm
+import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange.Norm
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
+public import TauCeti.RingTheory.TensorProduct.BaseChange.Algebra
 
 /-!
 # The reflex norm on `R`-points through the norm to the reflex field

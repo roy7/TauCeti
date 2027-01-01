@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LegendreSymbol.ZModChar
+import TauCeti.NumberTheory.LegendreSymbol.ZModChar
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Primary
 public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
 import Mathlib.Algebra.CharP.Lemmas
@@ -16,6 +16,12 @@ import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.RationalResidue
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.SupplementaryLaws
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # The quartic supplementary laws for `1 + i`, `1 - i`, and `2`

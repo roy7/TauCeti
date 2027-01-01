@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Equiv
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
+public import TauCeti.NumberTheory.NumberField.IntegralClosure
+public import TauCeti.RingTheory.Valuation.LocalizationAtCenter
 
 /-!
 # Transport of valuation subrings and tame generators along automorphisms

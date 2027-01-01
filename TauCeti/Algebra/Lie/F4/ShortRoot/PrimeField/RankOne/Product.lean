@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.ChevalleyRelations
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.ChevalleyRelations
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RankOne.Long
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RankOne.Short
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Commuting rank-one subgroups in the characteristic-two F₄ carrier

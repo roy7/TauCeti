@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 public import Mathlib.LinearAlgebra.Multilinear.Basis
 public import TauCeti.RingTheory.NovikovModule.Grading
 public import TauCeti.RingTheory.NovikovModule.Lattice
-public import TauCeti.Topology.Algebra.Module.Multilinear.ModuleTopology
+import TauCeti.Topology.Algebra.Module.Multilinear.ModuleTopology
 
 /-!
 # Localization of multilinear maps on Novikov lattices

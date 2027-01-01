@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Orientation.Rotation
+import TauCeti.Geometry.Manifold.Riemannian.Orientation.Rotation
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # The almost complex structure of an oriented Riemannian surface

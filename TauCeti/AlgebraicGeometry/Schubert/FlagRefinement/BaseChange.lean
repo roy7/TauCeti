@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Intrinsic
 public import TauCeti.RingTheory.Grassmannian.Interval.BaseChange
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Refinements under change of affine chart

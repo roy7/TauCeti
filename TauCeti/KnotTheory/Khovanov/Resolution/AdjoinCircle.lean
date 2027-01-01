@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 public import TauCeti.KnotTheory.Khovanov.DisjointUnion
 public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.AdjoinCircle
+import TauCeti.RingTheory.PiTensorProduct.Equiv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Khovanov complex of a diagram with an adjoined circle

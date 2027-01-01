@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Deri
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.DifferentiatedSymmetries
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Curvature.Symmetry
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # The contracted Bianchi identity for nondegenerate metrics

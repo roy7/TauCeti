@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Action
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.RightMul
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.RationalPoints
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.RationalPoints
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Equivariant morphisms between homogeneous quotients

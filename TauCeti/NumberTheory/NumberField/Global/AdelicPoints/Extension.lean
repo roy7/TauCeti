@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Extension of finite adelic points

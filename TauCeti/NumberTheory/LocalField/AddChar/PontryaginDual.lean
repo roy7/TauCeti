@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
-public import TauCeti.Topology.Algebra.PontryaginDual.Pairing
-public import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
+import TauCeti.Topology.Algebra.PontryaginDual.Pairing
+import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.AddChar
+import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
+public import Mathlib.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Pontryagin self-duality of a nonarchimedean local field

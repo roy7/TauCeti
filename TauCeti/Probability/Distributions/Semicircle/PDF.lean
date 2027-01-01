@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Semicircle.Basic
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Probability.Distributions.Affine
 
 /-!
 # Density of the semicircle law

@@ -6,18 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
-public import TauCeti.Analysis.Calculus.Morse.Prod
-public import TauCeti.Geometry.Manifold.IsManifold.Prod
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Analysis.Calculus.Morse.Prod
+import TauCeti.Geometry.Manifold.IsManifold.Prod
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Prod
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 public import TauCeti.Geometry.Manifold.Morse.Hessian
-public import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Manifold.Morse.Index
 public import TauCeti.Geometry.Manifold.Morse.Lemma
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Submersion
 import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse functions on a product manifold

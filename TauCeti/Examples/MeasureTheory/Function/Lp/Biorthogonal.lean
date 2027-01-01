@@ -5,9 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Basic.Real.Sign
+import TauCeti.Basic.Real.Sign
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
-public import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.Moments
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.MeasureTheory.Function.Holder
@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.Lp.Duality.Attainment
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+import TauCeti.Probability.Independence.Biorthogonal
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Basic.Real.Sign
 
 /-!
 # Attainment and nonattainment for one coefficient

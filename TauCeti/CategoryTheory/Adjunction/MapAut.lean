@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 public import Mathlib.CategoryTheory.Adjunction.Whiskering
-public import TauCeti.CategoryTheory.Aut.Basic
+import TauCeti.CategoryTheory.Aut.Basic
+public import Mathlib.CategoryTheory.Conj
 
 /-!
 # Automorphisms of a functor precomposed with a right adjoint

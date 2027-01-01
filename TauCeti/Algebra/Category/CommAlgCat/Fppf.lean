@@ -18,6 +18,7 @@ public import Mathlib.RingTheory.RingHom.FinitePresentation
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Sites.Canonical
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The affine fppf site

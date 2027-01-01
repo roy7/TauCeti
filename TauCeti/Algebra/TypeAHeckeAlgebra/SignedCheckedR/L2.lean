@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import TauCeti.Algebra.TypeAHeckeAlgebra.SignedCheckedR
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 public import TauCeti.Analysis.Normed.Lp.Finsupp
 import Mathlib.Tactic.Module
 import TauCeti.Logic.Equiv.Pi

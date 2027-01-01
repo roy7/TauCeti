@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Order.StateSpace.Basic
 public import TauCeti.Analysis.Normed.Module.Dual.Quotient
 import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
+import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # The scalar quotient of an order-unit space

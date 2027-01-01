@@ -5,8 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Dimension
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Borel.Dimension
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Borel.ProjectiveOrbit
 import TauCeti.Algebra.AlgebraicGroup.Borel.Reduction
 import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Transitivity
@@ -15,6 +15,20 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Functoriali
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ProperDescent
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
+import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugation
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Solvability
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.SolvableSubgroup
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Completeness of the quotient by a Borel subgroup

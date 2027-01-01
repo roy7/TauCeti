@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Connectedness of the generated type-Bₙ₊₁ spin subgroup

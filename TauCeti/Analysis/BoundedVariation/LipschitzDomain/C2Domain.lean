@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
+import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
 public import TauCeti.Analysis.Sobolev.Fractional.Boundary
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.C2Domain.Basic
 import TauCeti.Analysis.BoundedVariation.LipschitzDomain.ContDiff
 import TauCeti.Analysis.Normed.Lp.ProdLp
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
 
 /-!
 # The divergence theorem on a bounded `C²` domain

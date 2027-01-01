@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.FrickePartner
-public import TauCeti.Algebra.Module.ZLattice.Milgram
+import TauCeti.Algebra.Module.ZLattice.FrickePartner
+import TauCeti.Algebra.Module.ZLattice.Milgram
 public import TauCeti.LinearAlgebra.IntegralLattice.RationalInvariants
 public import TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol
-public import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.NumberTheory.Real.Irrational
+public import TauCeti.Algebra.Module.ZLattice.Level
+import TauCeti.Algebra.Module.ZLattice.Scaling
+import TauCeti.Data.Nat.Choose.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The signed discriminant of a lattice and its Kronecker character

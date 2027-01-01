@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.LinearAlgebra.Charpoly.Quotient
 import Mathlib.Algebra.Star.Pi
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Matrices keeping an isotropic subspace

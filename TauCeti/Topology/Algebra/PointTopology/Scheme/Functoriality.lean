@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Functoriality of the topology on scheme-valued points

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
-public import TauCeti.RingTheory.IsTensorProduct.EqLocus
-public import TauCeti.RingTheory.IsTensorProduct.Pushout
+import TauCeti.RingTheory.IsTensorProduct.EqLocus
+import TauCeti.RingTheory.IsTensorProduct.Pushout
 
 /-!
 # Base change of affine equivalence relations and their invariants

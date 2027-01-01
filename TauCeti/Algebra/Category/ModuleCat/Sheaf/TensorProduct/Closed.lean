@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Colimits
 public import Mathlib.CategoryTheory.Monoidal.Braided.Reflection
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.MonoidalClosed
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Closed.Basic
-public import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
 
 /-!
 # The closed monoidal category of sheaves of modules

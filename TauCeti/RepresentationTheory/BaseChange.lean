@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import TauCeti.LinearAlgebra.TensorProduct.Hom
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
@@ -45,6 +45,7 @@ import TauCeti.RepresentationTheory.FDRep.Basic
 -- Non-public: `LinearMap.IsProj.baseChangeEquiv` is used only in the proof of
 -- `Representation.invariantsBaseChangeMap_bijective_of_isProj`.
 import TauCeti.LinearAlgebra.Projection.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of representations

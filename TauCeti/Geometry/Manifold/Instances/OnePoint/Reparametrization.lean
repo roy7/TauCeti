@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.UniformApproximation
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
-public import TauCeti.Topology.Compactification.OnePoint.Stabilizer
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Topology.Compactification.OnePoint.Stabilizer
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # Reparametrizing maps of the Riemann sphere by Möbius transformations

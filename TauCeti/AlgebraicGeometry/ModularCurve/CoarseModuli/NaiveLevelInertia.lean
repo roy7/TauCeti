@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.NaiveLevel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GeometricJ
 import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 import TauCeti.CategoryTheory.Aut.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.JInvariant
+import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # Inertia of the action on naive level structures away from `j = 0` and `j = 1728`

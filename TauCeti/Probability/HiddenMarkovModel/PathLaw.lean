@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.HiddenMarkovModel.Basic
-public import TauCeti.Probability.Kernel.Composition.KernelLemmas
+import TauCeti.Probability.Kernel.Composition.KernelLemmas
 public import TauCeti.Probability.Kernel.PMF
-public import TauCeti.Probability.MarkovChain.StateAction
+import TauCeti.Probability.MarkovChain.StateAction
 public import Mathlib.Probability.Kernel.CondDistrib
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
+public import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # The path law of a hidden Markov model

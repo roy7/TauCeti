@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Devissage
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Devissage
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finiteness of the cohomology of a pro-`p` group with finite coefficients

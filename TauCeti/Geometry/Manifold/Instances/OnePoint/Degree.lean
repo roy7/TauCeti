@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Analysis.Complex.Euclidean.Finrank
+import TauCeti.Analysis.Complex.Euclidean.Finrank
 public import TauCeti.Geometry.Manifold.Complex.Orientation
 public import TauCeti.Geometry.Manifold.Degree.Basic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 import TauCeti.AlgebraicTopology.Sphere.DegreeZero
 import TauCeti.Geometry.Manifold.Degree.Homological
+import Mathlib.Topology.Compactification.OnePoint.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Self-maps of the Riemann sphere of degree zero

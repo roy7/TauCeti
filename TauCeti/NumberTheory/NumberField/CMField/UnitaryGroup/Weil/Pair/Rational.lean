@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Weil representation of a pair at rational points

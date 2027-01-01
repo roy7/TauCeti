@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Basic
-public import TauCeti.RepresentationTheory.InvariantForm.Squares
+import TauCeti.RepresentationTheory.InvariantForm.Squares
 import TauCeti.LinearAlgebra.Trace.Basic
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Frobenius-Schur trichotomy

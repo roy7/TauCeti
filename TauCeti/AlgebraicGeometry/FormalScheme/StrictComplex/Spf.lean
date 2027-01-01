@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.StrictComplex.Basic
 import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Functor
 import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Sections
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Strict complexes on a formal spectrum

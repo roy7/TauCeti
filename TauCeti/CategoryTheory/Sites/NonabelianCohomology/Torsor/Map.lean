@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Automorphisms
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Automorphisms
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Equivalence
 
 /-!

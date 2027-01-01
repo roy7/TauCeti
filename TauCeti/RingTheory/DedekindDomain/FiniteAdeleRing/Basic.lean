@@ -9,11 +9,12 @@ public import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
 public import Mathlib.RingTheory.DedekindDomain.SInteger
 public import Mathlib.Topology.Algebra.Algebra
 public import TauCeti.RingTheory.Valuation.Pair
-public import TauCeti.Topology.Algebra.Algebra.Subalgebra
-public import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 import TauCeti.Topology.Algebra.RestrictedProduct.Reduced
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Approximation
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The finite adele ring: separation, integral elements, and strong approximation

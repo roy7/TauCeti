@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.GroupTheory.DoubleCoset.Pi
-public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.GroupTheory.DoubleCoset.Pi
+import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 
 /-!
 # Class integrals of jointly invariant sums at free product levels

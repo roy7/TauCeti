@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Analysis.Normed.Group.Pi
 import Mathlib.Data.Nat.Prime.Infinite
 import TauCeti.Analysis.Analytic.IsolatedZeros
 import TauCeti.Data.ZMod.Periodic

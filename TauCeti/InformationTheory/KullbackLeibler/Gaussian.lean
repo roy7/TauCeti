@@ -18,9 +18,10 @@ import TauCeti.InformationTheory.KullbackLeibler.ChangeOfReference
 import TauCeti.InformationTheory.KullbackLeibler.InfinitePi
 import TauCeti.InformationTheory.KullbackLeibler.Pi
 import TauCeti.Probability.Distributions.Gaussian.Affine
-import TauCeti.Probability.Distributions.Gaussian.Density
+public import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.PDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Relative entropy between Gaussian laws

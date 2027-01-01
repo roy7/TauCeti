@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.Multiplier
 import TauCeti.MeasureTheory.Measure.Regular
+import Mathlib.Analysis.Normed.Group.AddTorsor
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Local operators on `Lᵖ` are multiplication operators

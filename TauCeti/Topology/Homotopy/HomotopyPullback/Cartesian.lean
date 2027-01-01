@@ -5,16 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.RestrictPreimage
+import TauCeti.Topology.ContinuousMap.RestrictPreimage
 public import TauCeti.Topology.Homotopy.HomotopyPullback.Basic
-public import TauCeti.Topology.Homotopy.HurewiczFibration.WeakHomotopyEquivalence
-public import TauCeti.Topology.Homotopy.MappingPath.Homotopy
+import TauCeti.Topology.Homotopy.HurewiczFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.MappingPath.Homotopy
 public import TauCeti.Topology.Homotopy.MappingPath.Transport
-public import TauCeti.Topology.Homotopy.SerreFibration.MappingPath
+import TauCeti.Topology.Homotopy.SerreFibration.MappingPath
 
 public import TauCeti.Topology.Category.TopCat.Pullback
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.Category.TopCat.Interval
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.PathSpace.Prepend
+import TauCeti.Topology.Category.TopCat.WeakEquivalence
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 
 /-!
 # Homotopy-cartesian squares and fibration pullbacks

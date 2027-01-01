@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Resolvents of a nonzero scalar multiple of a partial linear map

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.RealReductive.Quotient
-public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.LieGroup.HomogeneousSpace
 import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The distance on `G ⧸ K` for a Cartan involution

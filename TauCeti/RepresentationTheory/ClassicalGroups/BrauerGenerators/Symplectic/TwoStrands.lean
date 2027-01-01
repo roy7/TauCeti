@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Equivariance
+import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Equivariance
 import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Data.Sum.Basic
 import TauCeti.LinearAlgebra.SymplecticGroup
+public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Action
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Brauer duality for the symplectic group on two strands

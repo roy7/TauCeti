@@ -11,6 +11,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Range
 import TauCeti.Geometry.Manifold.ConstantRank.Basic
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Images of maps of bounded rank

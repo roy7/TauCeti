@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.Distribution.TestFunction.FourierAtom
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set under differentiation and differential operators

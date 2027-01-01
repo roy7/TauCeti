@@ -15,6 +15,8 @@ import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
 import TauCeti.Analysis.Convex.KreinMilman
 import TauCeti.Analysis.CStarAlgebra.State.Extension
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Spectral and norm-attaining states and positive functionals

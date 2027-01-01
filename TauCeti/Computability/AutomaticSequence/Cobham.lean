@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.AutomaticSequence.ReadingDirection
+import TauCeti.Computability.AutomaticSequence.ReadingDirection
 import TauCeti.Combinatorics.Pigeonhole.RepeatedRepresentatives
 import TauCeti.Computability.AutomaticSequence.LocalPeriod
 import TauCeti.Data.Nat.Digits
 import TauCeti.Data.Nat.Periodic.RadixWindows
 import TauCeti.NumberTheory.ExponentialEquation.ClosePowers
+public import TauCeti.Computability.AutomaticSequence
 
 /-!
 # Cobham's theorem

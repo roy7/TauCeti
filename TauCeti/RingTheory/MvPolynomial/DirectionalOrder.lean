@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
 public import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
-public import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 public import Mathlib.Algebra.MvPolynomial.Funext
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Detecting ambient order along affine lines

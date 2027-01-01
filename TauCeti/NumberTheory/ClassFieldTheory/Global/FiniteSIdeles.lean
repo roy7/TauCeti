@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteSIdeles
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Pi
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Pi
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Tate cohomology of the finite `S`-ideles

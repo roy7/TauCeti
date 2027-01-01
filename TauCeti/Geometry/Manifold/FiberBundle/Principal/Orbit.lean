@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
 public import TauCeti.Geometry.Manifold.FiberBundle.Fiber
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Principal orbit maps onto regular fibres

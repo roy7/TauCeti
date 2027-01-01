@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.CategoryTheory.GradedObject.Monoidal
+public import Mathlib.CategoryTheory.GradedObject.Monoidal
 
 /-!
 # Pulling back the grading of a tensor product of graded objects

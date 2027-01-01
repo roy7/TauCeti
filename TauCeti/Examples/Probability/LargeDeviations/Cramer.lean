@@ -14,6 +14,7 @@ import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 import TauCeti.Probability.Distributions.Gaussian.Transforms
 import TauCeti.Probability.LargeDeviations.Cramer.FiniteDimensional
 import TauCeti.Probability.LargeDeviations.Cramer.Real
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples: Cramér's theorem

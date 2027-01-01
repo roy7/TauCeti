@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.BaseChange
-public import TauCeti.RepresentationTheory.PeriodRing.EndomorphismComparison
+import TauCeti.RepresentationTheory.PeriodRing.BaseChange
+import TauCeti.RepresentationTheory.PeriodRing.EndomorphismComparison
+public import TauCeti.RepresentationTheory.PeriodRing.Admissible
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lattice spanning and dimension criteria for period admissibility

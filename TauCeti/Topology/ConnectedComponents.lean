@@ -12,7 +12,7 @@ public import Mathlib.Topology.Connected.Clopen
 public import Mathlib.Topology.Connected.LocallyConnected
 public import Mathlib.Topology.Irreducible
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.PathComponent
 public import Mathlib.Topology.LocallyFinite
 public import Mathlib.Topology.Order.OrderClosed
 public import Mathlib.Topology.Sets.Closeds
@@ -26,6 +26,8 @@ import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Topology.Clopen
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Connected.Basic
+public import Mathlib.Topology.Connected.LocallyPathConnected
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Connected components
@@ -171,6 +173,8 @@ Adapted from [PoincareConjecture](https://github.com/frenzymath/PoincareConjectu
 (revision `381ba51aca2ed7fbee89c3849cf635e6177b2298`):
 `finite_connectedComponents_of_isPreconnected_of_iUnion_eq`.
 -/
+
+set_option linter.style.longFile 1700
 
 public section
 

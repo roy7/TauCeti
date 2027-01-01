@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 public import Mathlib.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousAlternatingMap
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 public import Mathlib.Analysis.Calculus.DifferentialForm.VectorField
 import Mathlib.Analysis.Calculus.FDeriv.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Exterior differentiation evaluated on vector fields

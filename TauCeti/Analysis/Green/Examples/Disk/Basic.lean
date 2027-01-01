@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
 public import TauCeti.Analysis.Green.Examples.Disk.Boundary
-public import TauCeti.Analysis.Green.Comparison.Loop
-public import TauCeti.Geometry.Manifold.Orientation.ClosedBall
+import TauCeti.Analysis.Green.Comparison.Loop
+import TauCeti.Geometry.Manifold.Orientation.ClosedBall
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's theorem on the actual closed-disk manifold

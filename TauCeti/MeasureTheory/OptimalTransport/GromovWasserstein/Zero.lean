@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Attainment
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Attainment
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.WeakIsomorphism
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
 
 /-!
 # Zero Gromov–Wasserstein distance and presentation invariance

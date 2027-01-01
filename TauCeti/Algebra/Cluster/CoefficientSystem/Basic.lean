@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Algebra.Field.Defs
 public import Mathlib.Algebra.Group.Subgroup.Lattice
-public import TauCeti.Algebra.Cluster.CoefficientSystem.ExchangePolynomial
+import TauCeti.Algebra.Cluster.CoefficientSystem.ExchangePolynomial
 
 import Mathlib.Algebra.Field.Rat
 import Mathlib.Algebra.Order.Ring.NNRat
+public import TauCeti.Algebra.Cluster.ExchangePolynomial.Basic
 
 /-!
 # Coefficient systems

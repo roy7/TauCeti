@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.GroupTheory.FiniteAbelian.Hall.Algebra
 import TauCeti.Combinatorics.Young.Partitions.Dominance
 import TauCeti.LinearAlgebra.Basis.OfTriangular
+import TauCeti.LinearAlgebra.DirectSum.Basis
 
 /-!
 # The Hall algebra of finite abelian `p`-groups as a graded commutative ring

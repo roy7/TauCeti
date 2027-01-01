@@ -19,6 +19,7 @@ import TauCeti.RingTheory.MvPolynomial.Initial.Weight
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
 import TauCeti.RingTheory.PowerSeries.InvOneSubPow
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Bézout's theorem for `n` equations in `n` unknowns

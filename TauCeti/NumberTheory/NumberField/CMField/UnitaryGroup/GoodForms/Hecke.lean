@@ -9,7 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel
 public import TauCeti.RepresentationTheory.HeckeAlgebra.AwayFromLevel
 
 import TauCeti.Algebra.Group.Semiconj
-import TauCeti.LinearAlgebra.End.Restrict
+public import TauCeti.LinearAlgebra.End.Restrict
 import TauCeti.RepresentationTheory.AsAlgebraHom
 
 /-!

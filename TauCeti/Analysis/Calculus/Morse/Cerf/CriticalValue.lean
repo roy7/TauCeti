@@ -15,6 +15,9 @@ import TauCeti.Analysis.Calculus.ContDiff.Even
 import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
 import TauCeti.Analysis.Calculus.Hadamard.Basic
 import TauCeti.Analysis.Calculus.Morse.Cerf.Trajectory
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The critical values at a birth

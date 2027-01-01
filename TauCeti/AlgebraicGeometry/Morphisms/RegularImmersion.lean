@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Regular
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regular immersions

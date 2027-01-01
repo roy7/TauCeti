@@ -8,6 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.LapMatrix
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Map
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Relabel
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Unit divergence on a simple graph

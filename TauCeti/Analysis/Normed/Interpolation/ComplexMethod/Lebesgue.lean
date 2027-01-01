@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Function.Lp.LiftSimpleFunc
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
 import TauCeti.MeasureTheory.Function.SimpleFunc.Lp
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 
 /-!
 # Complex interpolation of Lebesgue spaces: `Lᵖ ⊆ [L^{p₀}, L^{p₁}]_θ`

@@ -14,6 +14,7 @@ import TauCeti.Analysis.SierpinskiGasket.Decimation
 import TauCeti.MeasureTheory.Measure.NatCast
 import TauCeti.Probability.GaltonWatson.Process
 import TauCeti.Probability.WithTop
+import TauCeti.Probability.Moments.Basic
 
 /-!
 # The crossing times of the level graphs of the Sierpiński gasket

@@ -5,11 +5,12 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Real
+import TauCeti.Analysis.SpecialFunctions.Gamma.Real
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.SpecialFunctions.Gamma.Taylor.Bounds
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic.Bounds
 import TauCeti.NumberTheory.Harmonic.Remainder
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The reciprocal Gamma function at `x` and `1/x`

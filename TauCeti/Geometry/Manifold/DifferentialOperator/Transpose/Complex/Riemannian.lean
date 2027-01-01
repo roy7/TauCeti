@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Complex.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Complex.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
 public import TauCeti.Geometry.Manifold.VectorField.ComplexDerivation
 import Mathlib.Analysis.Calculus.Deriv.Star
 import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
-import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 import TauCeti.Geometry.Manifold.VectorField.Constant
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Formal adjoints of complex first-order operators for the Riemannian volume

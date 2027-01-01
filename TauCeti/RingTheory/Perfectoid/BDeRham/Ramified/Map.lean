@@ -9,6 +9,11 @@ public import TauCeti.RingTheory.Perfectoid.BDeRham.Ramified.Basic
 
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.Uniqueness
+import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.IntegralPerfectoid
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functoriality of the completed local period ring

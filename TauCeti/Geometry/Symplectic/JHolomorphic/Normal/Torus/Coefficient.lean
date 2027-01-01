@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicOneForm.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The coefficients of a real Cauchy–Riemann operator on the trivial line over a torus

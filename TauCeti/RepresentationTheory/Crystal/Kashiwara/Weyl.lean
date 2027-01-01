@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Seminormal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Weyl group and the weights of a seminormal crystal

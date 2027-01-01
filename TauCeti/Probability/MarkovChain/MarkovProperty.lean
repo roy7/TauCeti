@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 public import TauCeti.Probability.Process.Markov.Chain
 public import TauCeti.Probability.Process.PathLaw.ProcessShift
-public import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.PathLaw.Filtration
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # The Markov property of a homogeneous chain at a fixed time

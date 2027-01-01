@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SchemeProperties
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SchemeProperties
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
 
 /-!
 # Models of constant groups do not have connected fibers

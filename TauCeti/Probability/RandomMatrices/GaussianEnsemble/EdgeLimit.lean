@@ -13,6 +13,8 @@ import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.WignerCoupling
 import TauCeti.Probability.RandomMatrix.Wigner.Edge.Limit
+import TauCeti.Probability.IdentDistrib.Basic
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # Edge limits of the Gaussian orthogonal and unitary ensembles

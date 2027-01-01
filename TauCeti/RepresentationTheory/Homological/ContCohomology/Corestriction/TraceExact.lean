@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Trace.ShortExact
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The image of corestriction

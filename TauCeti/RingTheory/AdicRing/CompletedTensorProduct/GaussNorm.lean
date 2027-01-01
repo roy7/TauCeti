@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.AdicRing.CompletedTensorProduct.Restricted
 public import TauCeti.RingTheory.Huber.Restricted.Comparison.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Completed-tensor base change on Gauss-normed restricted power series

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.AxisRotation
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.CircleLift
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.CircleLift
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # Continuity of the `Spinᶜ` lift of the rotations about an axis

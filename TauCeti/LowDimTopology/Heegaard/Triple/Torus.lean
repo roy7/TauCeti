@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Triple.MaslovIndex
 import Mathlib.GroupTheory.Perm.Cycle.Basic
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The triple diagram of three lines on the torus

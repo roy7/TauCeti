@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.RegularLocus
+public import Mathlib.RingTheory.KrullDimension.PID
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local Smith exponents of rational bundle isomorphisms

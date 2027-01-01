@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Comparison
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Comparison
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+public import TauCeti.Topology.PathSpace.Moore
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Reversal of loops on the homology of a loop space

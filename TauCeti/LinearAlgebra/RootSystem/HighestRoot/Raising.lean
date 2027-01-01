@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.SimplyLaced
 public import TauCeti.LinearAlgebra.RootSystem.Raising
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 
 /-!
 # Raising a root to the highest root

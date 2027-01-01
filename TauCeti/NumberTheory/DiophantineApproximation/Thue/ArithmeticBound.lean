@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Thue.Nonvanishing
+import TauCeti.NumberTheory.DiophantineApproximation.Thue.Nonvanishing
 public import Mathlib.NumberTheory.Height.NumberField
 
 import TauCeti.Algebra.Polynomial.Eval.Rat

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Lie.EnvelopingExtension.Basic
-public import TauCeti.Algebra.Lie.NilpotentExtension
-public import TauCeti.Algebra.Lie.SemiDirect.AdNilpotent
+import TauCeti.Algebra.Lie.NilpotentExtension
+import TauCeti.Algebra.Lie.SemiDirect.AdNilpotent
+public import TauCeti.Algebra.Lie.Nilradical
 
 /-!
 # Nilpotence of representations on enveloping quotients

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Discriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Golay
+import TauCeti.InformationTheory.Coding.Discriminant
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Golay
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.CoordinatePower
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Binary codes in the `A₁` discriminant alphabet

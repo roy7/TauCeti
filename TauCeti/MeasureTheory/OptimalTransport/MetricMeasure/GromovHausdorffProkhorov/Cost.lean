@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
 import TauCeti.MeasureTheory.MeasurableSpace.Sum
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric.Dirac
+public import TauCeti.Topology.EMetricSpace.MetricCoupling
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # The Gromov–Hausdorff–Prokhorov cost of a metric coupling

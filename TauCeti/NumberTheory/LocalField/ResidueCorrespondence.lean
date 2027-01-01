@@ -8,6 +8,7 @@ module
 public import Mathlib.FieldTheory.Finite.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 public import TauCeti.NumberTheory.LocalField.RamificationGroup
+public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 
 /-!
 # Residue correspondence for unramified local extensions

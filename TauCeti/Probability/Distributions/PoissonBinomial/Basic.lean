@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
 import TauCeti.Algebra.BigOperators.Finset.Powerset
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.MeasureTheory.Measure.Measurability
+public import Mathlib.Probability.Distributions.Binomial
+public import TauCeti.Probability.GeneratingFunction
 
 /-!
 # The Poisson-binomial distribution

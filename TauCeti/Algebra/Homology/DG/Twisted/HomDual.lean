@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Complex
 public import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
 public import TauCeti.Algebra.Homology.DG.Twisted.Transpose
+public import TauCeti.Algebra.Homology.DG.Module.Opposite
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Cochains out of `K_m` are the transposed twisted complex

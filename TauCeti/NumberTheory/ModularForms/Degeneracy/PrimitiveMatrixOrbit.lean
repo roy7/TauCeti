@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Primitive
+import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Primitive
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 import Mathlib.LinearAlgebra.Matrix.Integer
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
 import TauCeti.Algebra.Lie.Coadjoint
 import TauCeti.Geometry.Lie.Subgroup.Quotient
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Transversal
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.Geometry.Lie.Basic
+public import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # An embedded coadjoint orbit meets a transverse affine slice only at its base point

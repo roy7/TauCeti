@@ -5,11 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Character
+import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Character
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Matrix coefficients detect Chevalley-line cosets

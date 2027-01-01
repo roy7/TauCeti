@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
-public import TauCeti.NumberTheory.LocalField.Squares
-public import TauCeti.NumberTheory.LocalField.UnitSquareClasses
+import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
+import TauCeti.NumberTheory.LocalField.Squares
+import TauCeti.NumberTheory.LocalField.UnitSquareClasses
 
 import TauCeti.NumberTheory.LocalField.SquareClass
 import TauCeti.RingTheory.Finite.ArtinSchreier
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ramification dictionary for the quadratic defect

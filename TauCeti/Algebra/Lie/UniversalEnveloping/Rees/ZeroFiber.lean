@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
-public import TauCeti.Algebra.WordFiltration.Rees
+import TauCeti.Algebra.WordFiltration.Rees
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 
 /-!
 # The symmetric-algebra fibre of the PBW Rees algebra

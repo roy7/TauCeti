@@ -12,7 +12,7 @@ public import Mathlib.Algebra.Ring.Action.ConjAct
 public import Mathlib.Algebra.Ring.Subring.Pointwise
 public import Mathlib.Tactic.LinearCombination
 public import Mathlib.Tactic.NoncommRing
-public import TauCeti.Algebra.Polynomial.DivX
+import TauCeti.Algebra.Polynomial.DivX
 
 /-!
 # Finite polynomial replacement

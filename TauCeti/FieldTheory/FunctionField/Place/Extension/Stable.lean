@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Equivariance
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equivariance
 public import TauCeti.FieldTheory.IntermediateField.Restrict
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction of places along a stable intermediate field

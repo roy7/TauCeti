@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Boost
+import TauCeti.Geometry.Hyperbolic.Hyperboloid.Boost
 public import Mathlib.GroupTheory.SemidirectProduct
 public import Mathlib.Algebra.Group.TransferInstance
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # The pseudo-Euclidean motion group `ISO(1,1)`

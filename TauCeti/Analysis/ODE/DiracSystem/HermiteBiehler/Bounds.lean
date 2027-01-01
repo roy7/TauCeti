@@ -4,8 +4,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.RealParameter
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relative bounds for finite Dirac Hermite–Biehler functions

@@ -10,7 +10,7 @@ public import TauCeti.RepresentationTheory.CharacterTable.GL2.EllipticInduction
 -- `TauCeti.GL2ScalarUnipotentInduction` is the minuend of the construction below.
 public import TauCeti.RepresentationTheory.CharacterTable.GL2.ScalarUnipotentInduction
 -- `TauCeti.ClassFunction.ext_gl2NormalForm` proves the two symmetries below.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.ClassFunction
+import TauCeti.RepresentationTheory.CharacterTable.GL2.ClassFunction
 -- `TauCeti.virtualCharacters` occurs in the statement that the difference is a virtual character.
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 -- Non-public: the `q`-power map on a finite field and on a quadratic extension of it is used only

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Rectangle.Poles
+import TauCeti.Combinatorics.Tiling.Rectangle.Poles
 public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connectivity of the Smith network

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Determinant.RowCompletion
+import TauCeti.LinearAlgebra.Matrix.Determinant.RowCompletion
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Complementary split frames

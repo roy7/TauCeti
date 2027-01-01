@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.TangentialComponent
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.TangentialComponent
 import TauCeti.Geometry.Manifold.Riemannian.Adjoint
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Projection
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Tangential and normal terms in the first variation of volume

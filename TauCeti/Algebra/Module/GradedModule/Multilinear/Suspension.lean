@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.GradedModule.Shift
-public import TauCeti.LinearAlgebra.Graded.Shift
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.LinearAlgebra.Graded.Shift
+import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Suspension of dependent homogeneous multilinear operations

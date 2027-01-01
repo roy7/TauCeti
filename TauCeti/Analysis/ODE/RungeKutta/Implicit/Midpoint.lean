@@ -8,11 +8,15 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.ODE.Basic
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Analysis.ODE.RungeKutta.Solvability
+import TauCeti.Analysis.ODE.RungeKutta.Solvability
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.ODE.RungeKutta.NonlinearStability
 import TauCeti.Analysis.Calculus.Taylor.LinearInterpolation
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import TauCeti.Analysis.ODE.RungeKutta.Basic
+import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # The implicit midpoint method

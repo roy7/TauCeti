@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Submodule.Flag.Basic
+import TauCeti.LinearAlgebra.Submodule.Flag.Basic
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Multinomial
 public import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite
@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Basis.Flag
 import TauCeti.LinearAlgebra.Submodule.Basic
 import TauCeti.LinearAlgebra.Submodule.CardFinrank
 import TauCeti.Order.Fin.Basic
+public import Mathlib.LinearAlgebra.Basis.Flag
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Counting flags and adapted bases over a finite field

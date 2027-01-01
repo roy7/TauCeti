@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.Stack.VectorBundle.GlobalHecke
 public import TauCeti.CategoryTheory.Inserter.Map
 import TauCeti.CategoryTheory.Equivalence.Trans
 import TauCeti.CategoryTheory.Sites.Descent.Core
+import TauCeti.CategoryTheory.Sites.Descent.Pi
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
 
 /-!
 # The moduli stack of global shtukas of the general linear group

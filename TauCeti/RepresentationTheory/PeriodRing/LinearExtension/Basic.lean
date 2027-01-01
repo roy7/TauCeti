@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.RepresentationTheory.PeriodRing.Admissible
+import TauCeti.RepresentationTheory.PeriodRing.Admissible
 public import TauCeti.RepresentationTheory.PeriodRing.Restrict
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.LinearAlgebra.TensorProduct.Tower

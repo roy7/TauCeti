@@ -13,6 +13,11 @@ import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
 import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Torsion
 import TauCeti.RingTheory.AdjoinRoot.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # `SLₙ → PGLₙ` is a central isogeny

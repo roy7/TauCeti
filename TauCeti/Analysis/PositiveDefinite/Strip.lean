@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.Cosh
+import TauCeti.Analysis.PositiveDefinite.Cosh
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Analysis.Fourier.BilateralLaplace
 import TauCeti.Analysis.Bochner.Fourier.Criterion
+public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Odlyzko's positivity criterion on the critical strip

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.EndLie.Conj
 public import TauCeti.Geometry.Lie.Tangent.Differential
-public import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 public import TauCeti.RepresentationTheory.Continuous.GFinite.Algebraic
 public import TauCeti.RepresentationTheory.GKModule.Basic
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # Compatible `(𝔤, K)`-modules

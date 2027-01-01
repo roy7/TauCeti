@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Bubble.Tree
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Levels
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.LimitOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Plane
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Bubble.Tree
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Plane
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.BrokenLimit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Solutions of the comparison family converge to a broken configuration at the long-neck end

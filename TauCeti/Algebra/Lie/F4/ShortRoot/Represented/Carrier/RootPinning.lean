@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.PointAction
-public import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.PointAction
+import TauCeti.LinearAlgebra.Basis.Basic
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Exponential
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root pinning of the represented F4 quotient comodule

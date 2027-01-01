@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Clifford
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Clifford
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Uniqueness of the `Spinᶜ` connection form

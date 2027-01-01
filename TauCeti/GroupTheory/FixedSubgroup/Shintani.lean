@@ -9,9 +9,11 @@ public import Mathlib.GroupTheory.GroupAction.ConjAct
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
-public import TauCeti.GroupTheory.FixedSubgroup.TwistedConj
+import TauCeti.GroupTheory.FixedSubgroup.TwistedConj
 import Mathlib.GroupTheory.Rank
 import TauCeti.GroupTheory.FixedSubgroup.Lang
+public import TauCeti.GroupTheory.TwistedConjClasses
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Shintani norm classes

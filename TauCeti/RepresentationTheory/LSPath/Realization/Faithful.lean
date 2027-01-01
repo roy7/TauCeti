@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Distinguished
+import TauCeti.RepresentationTheory.LSPath.Distinguished
 public import TauCeti.RepresentationTheory.LSPath.Realization.Basic
 
 import TauCeti.LinearAlgebra.Dual.BaseChange

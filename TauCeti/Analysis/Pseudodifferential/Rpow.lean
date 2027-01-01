@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Positive.FunctionalCalculus
 public import TauCeti.Analysis.Pseudodifferential.PolarDecomposition
-public import TauCeti.Analysis.Pseudodifferential.StrictlyPositive
+import TauCeti.Analysis.Pseudodifferential.StrictlyPositive
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Real powers of strictly positive homogeneous symbols

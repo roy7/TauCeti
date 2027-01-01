@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Weight
+import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Weight
+public import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Points
+public import TauCeti.Geometry.Shimura.ShimuraData.Weight
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Shimura data of Hodge type

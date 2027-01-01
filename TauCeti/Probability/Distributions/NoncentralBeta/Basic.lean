@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
 public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Probability.Distributions.Beta.Measurability
 import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Poisson.Measurability
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Noncentral Beta laws

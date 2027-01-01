@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Variational.PolynomialJet.FieldDegree
 import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
 
 /-!
 # Null Lagrangians of polynomial jets are total divergences

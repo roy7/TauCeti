@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.Optimization.Online.IntervalGame
+import TauCeti.Analysis.Optimization.Online.LowerBound
+import TauCeti.Analysis.Normed.Module.RademacherSum.SimpleRandomWalk
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
+import TauCeti.Algebra.Ring.Int.Units
 
 /-!
 # The minimax regret of the game on `[-1, 1]` for at most six rounds

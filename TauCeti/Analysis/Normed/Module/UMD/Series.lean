@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
 import TauCeti.Analysis.Normed.Group.InfiniteSum
 import TauCeti.Analysis.Normed.Module.BoundedCoefficients
 import TauCeti.Probability.Martingale.Convergence.Relative
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Unconditional martingale expansions in UMD spaces

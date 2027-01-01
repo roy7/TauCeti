@@ -10,6 +10,9 @@ public import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Correspondence
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Parametrization
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.TotallyBounded
+import TauCeti.Topology.EMetricSpace.MetricCoupling.Infimum
+public import TauCeti.MeasureTheory.OptimalTransport.Coupling
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Estimates for the rooted Gromov–Hausdorff–Prokhorov distance

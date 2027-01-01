@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk.Regular
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Regular immersions and ambient regularity for effective Cartier divisors

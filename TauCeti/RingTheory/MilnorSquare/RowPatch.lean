@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Opposite
+import TauCeti.Algebra.Ring.Opposite
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Opposite
 public import TauCeti.RingTheory.MilnorSquare.PatchedModule
-public import TauCeti.RingTheory.Pullback.Opposite
+import TauCeti.RingTheory.Pullback.Opposite
 
 /-!
 # Row patching and the opposite ring

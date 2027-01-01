@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Group.Convolution
 public import Mathlib.MeasureTheory.Group.Prod
 public import TauCeti.MeasureTheory.Group.Convolution.Power
-public import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Measure.Prod

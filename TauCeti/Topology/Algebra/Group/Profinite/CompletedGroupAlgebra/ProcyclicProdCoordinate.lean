@@ -7,14 +7,17 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.MvPowerSeries
 public import TauCeti.RingTheory.MvPowerSeries.BaseChange
-public import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.MvPowerSeries.Rename
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.BaseChange
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Prod.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RingTheory.MvPowerSeries.Compact
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+public import Mathlib.RingTheory.MvPowerSeries.PiTopology
 
 /-!
 # Two-variable coordinates for products of procyclic pro-`p` groups

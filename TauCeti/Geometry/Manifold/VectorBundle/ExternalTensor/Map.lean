@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.ModelWithCorners.ProdWithLp
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # External tensor products of bundle maps

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.ViaKoopman.BlockFactorization
+import TauCeti.Probability.DeFinetti.ViaKoopman.BlockFactorization
 public import TauCeti.Probability.Process.Cylinder
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Probability.Exchangeability.PathSpace.Invariant.BlockTransport
 import TauCeti.MeasureTheory.Integral.ENNRealProd
+import TauCeti.Probability.DeFinetti.ViaKoopman.Decoupling
+public import TauCeti.Probability.Process.PathLaw.InvariantConditionalLaw
+public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The block-cylinder mass, in the shape the common ending consumes

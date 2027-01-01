@@ -7,8 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.CoordinateRing
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
+public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 
 /-!
 # The projective Weierstrass model

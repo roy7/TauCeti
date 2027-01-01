@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Unipotent.PowerOrder
-public import TauCeti.LinearAlgebra.Eigenspace.Split
-public import TauCeti.RepresentationTheory.Irreducible.PairwiseCommute
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.Unipotent.PowerOrder
+import TauCeti.LinearAlgebra.Eigenspace.Split
+import TauCeti.RepresentationTheory.Irreducible.PairwiseCommute
+import TauCeti.RepresentationTheory.Simple.Basic
 public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.RepresentationTheory.FDRep
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Splitting fields for groups with a normal `p`-subgroup and abelian quotient

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LineHyperplane
 public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # The stabiliser of a line modulo the maximal ideal

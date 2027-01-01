@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.RingTheory.Finiteness.Descent
 import TauCeti.RingTheory.Flat.ProjectiveDimension
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # The contracted product of a torsor with a representation

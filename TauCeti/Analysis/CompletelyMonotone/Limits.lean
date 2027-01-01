@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
+import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
 public import Mathlib.Analysis.Convex.Continuous
+public import TauCeti.Analysis.CompletelyMonotone.Basic
 
 /-!
 # Pointwise limits of completely monotone functions

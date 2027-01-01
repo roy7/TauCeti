@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Dirac
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Dirac
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.CDF
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # The log-normal distribution

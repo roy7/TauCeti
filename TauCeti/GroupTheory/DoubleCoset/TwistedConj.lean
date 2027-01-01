@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Action.TwistedConj
-public import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Twisted conjugation and double cosets

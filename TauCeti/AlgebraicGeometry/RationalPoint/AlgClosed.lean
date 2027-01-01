@@ -14,6 +14,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Closed points over an algebraically closed field

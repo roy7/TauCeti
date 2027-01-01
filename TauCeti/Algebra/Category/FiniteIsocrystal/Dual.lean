@@ -9,6 +9,13 @@ public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 public import Mathlib.LinearAlgebra.Coevaluation
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Monoidal
+import Mathlib.FieldTheory.Finiteness
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The dual of a finite isocrystal

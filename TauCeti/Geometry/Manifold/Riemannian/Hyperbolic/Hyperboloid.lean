@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Tangent
+import TauCeti.Geometry.Hyperbolic.Hyperboloid.Tangent
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The hyperbolic metric on the graph of the hyperboloid

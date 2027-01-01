@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Map
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Functoriality of Pin groups

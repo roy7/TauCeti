@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Kernel
+import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries
+import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Kernel
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.Continuous
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.SquareIntegrable
 public import TauCeti.RepresentationTheory.Continuous.Irreducible

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.InnerProductSpace.Projection.MinAngle
 import TauCeti.Analysis.Asymptotics.LogRate
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Analysis.InnerProductSpace.NormDet.Sup
+public import TauCeti.LinearAlgebra.Dimension.Submodule
 
 /-!
 # Exponential growth of volumes and angles along a splitting

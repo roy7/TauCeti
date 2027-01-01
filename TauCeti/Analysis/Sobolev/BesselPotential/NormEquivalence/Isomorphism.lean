@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Banach
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Banach
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 public import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Analysis.Normed.Operator.Banach
+public import TauCeti.Analysis.Sobolev.GraphStep.Iterated
 
 /-!
 # The Banach-valued Sobolev–Bessel isomorphism

@@ -7,15 +7,17 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.Ultra
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
-public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
-public import TauCeti.RingTheory.PowerSeries.Map
-public import TauCeti.RingTheory.PowerSeries.MulDistinguished
-public import TauCeti.RingTheory.PowerSeries.Restricted.Taylor
-public import TauCeti.RingTheory.PowerSeries.RootBound
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+import TauCeti.RingTheory.PowerSeries.Map
+import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import TauCeti.RingTheory.PowerSeries.Restricted.Taylor
+import TauCeti.RingTheory.PowerSeries.RootBound
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscPreparation
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 import TauCeti.Algebra.Polynomial.Splits
+public import TauCeti.RingTheory.PowerSeries.Taylor
+import TauCeti.Algebra.Order.Ring.IsPowMul
 
 /-!
 # Multiplicities and numbers of zeros of restricted power series

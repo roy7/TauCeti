@@ -12,6 +12,7 @@ public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.DualNumber.Convolution
 public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.Algebra.DualNumber.Basic
 
 /-!
 # The tangent space at the identity point

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Bifurcation.Pitchfork
+import TauCeti.Analysis.Calculus.Bifurcation.Pitchfork
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Normed.Operator.Prod
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Fredholm.DeterminantLine.Endomorphism
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # The period doubling of a fixed point, from the derivatives of the family

@@ -7,11 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.Bilinear
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.DegreeScaling
 public import TauCeti.Algebra.DirectSum.Component
 public import TauCeti.LinearAlgebra.ExteriorPower.SesquilinearForm
-public import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!

@@ -13,6 +13,7 @@ import TauCeti.Algebra.FreeAlgebra.Operator
 import TauCeti.Algebra.Lie.OfAssociative
 import TauCeti.Algebra.Lie.ToEndPow
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The action of a Kac-Moody algebra on the algebra of the Serre relations

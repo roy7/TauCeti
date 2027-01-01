@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Closed
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Closed
 import TauCeti.Geometry.Symplectic.Floer.Compactness.MovingDomain
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Topology.MetricSpace.Pseudo.Prod
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of Floer cylinders in a closed manifold is a Floer cylinder of finite energy

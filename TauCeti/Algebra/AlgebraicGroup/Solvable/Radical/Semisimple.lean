@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The solvable radical and semisimplicity

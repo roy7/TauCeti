@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.Abelian
+import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.Abelian
+public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import Mathlib.FieldTheory.Galois.Abelian
 
 /-!
 # The Artin conductor exponent

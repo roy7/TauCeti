@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.HookLength
-public import TauCeti.Combinatorics.Enumerative.Partition.Small
+import TauCeti.RepresentationTheory.Symmetric.Specht.HookLength
+import TauCeti.Combinatorics.Enumerative.Partition.Small
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Specht ranks on four and five letters

@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ChangeOfVariables
-public import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.ContinuousCoefficient
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
-public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import TauCeti.Analysis.PDE.Regularity.Hessian.ChangeOfVariables
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.ContinuousCoefficient
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Sobolev.Wkp.Gluing
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Hessian
+public import TauCeti.Analysis.Calculus.GraphFlattening.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Calderón–Zygmund estimate up to a `C^{1,1}` boundary for continuous coefficients

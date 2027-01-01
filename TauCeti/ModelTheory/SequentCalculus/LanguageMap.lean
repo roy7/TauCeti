@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Derivations of `LK` along language maps

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Prufer
-public import TauCeti.Data.Nat.Choose.Multinomial
+import TauCeti.Combinatorics.SimpleGraph.Prufer
+import TauCeti.Data.Nat.Choose.Multinomial
 import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Counting labelled trees with prescribed vertex degrees

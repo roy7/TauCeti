@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.CartanFamily
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.CartanFamily
 import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiniteSemisimple
+public import TauCeti.CategoryTheory.Monoidal.CartanFamily
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recognising a reductive group from its irreducible representations

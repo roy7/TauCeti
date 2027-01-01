@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Calculus.BumpFunction.LatticePartition
+import TauCeti.Analysis.Calculus.BumpFunction.LatticePartition
 public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Inhomogeneous
 public import TauCeti.Analysis.Fourier.Torus.Multiplier
-public import TauCeti.Analysis.Fourier.Torus.SchwartzMultiplier
+import TauCeti.Analysis.Fourier.Torus.SchwartzMultiplier
 import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Enlarged
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Normed.Module.Ball
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # The periodic Littlewood–Paley decomposition of the torus

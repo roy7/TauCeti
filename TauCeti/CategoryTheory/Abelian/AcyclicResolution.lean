@@ -9,10 +9,13 @@ public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 public import Mathlib.CategoryTheory.Abelian.RightDerived
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
-public import TauCeti.Algebra.Homology.HomologicalComplex.Acyclic
-public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Acyclic
+import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+import TauCeti.Algebra.Homology.Single.Kernel
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Right derived functors from acyclic resolutions

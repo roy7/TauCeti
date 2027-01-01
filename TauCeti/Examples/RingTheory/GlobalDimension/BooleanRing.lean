@@ -7,6 +7,7 @@ module
 
 import TauCeti.Algebra.Ring.BooleanRing.Free
 import TauCeti.RingTheory.VonNeumannRegular.ProjectiveDimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tests: upper bounds for the global dimension of Boolean rings

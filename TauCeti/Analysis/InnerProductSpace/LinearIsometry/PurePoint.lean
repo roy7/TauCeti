@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.SpectralMeasure
 public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 
 /-!
 # The pure point and continuous parts of a linear isometry

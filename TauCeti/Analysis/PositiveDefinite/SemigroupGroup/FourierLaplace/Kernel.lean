@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
-public import TauCeti.Analysis.CompletelyMonotone.Laplace.Kernel
+import TauCeti.Analysis.CompletelyMonotone.Laplace.Kernel
 public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Slice
 public import TauCeti.Probability.Kernel.Composition.Swap
 -- Non-public: the time-regularity of the spatial Bochner measures is consumed inside proofs
 -- only.
 import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Measure
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Basic
 
 /-!
 # Berg--Christensen--Ressel representing measures as time kernels

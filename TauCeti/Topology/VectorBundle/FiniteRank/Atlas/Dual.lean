@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateHom
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateHom
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
 public import TauCeti.Topology.VectorBundle.FiniteRank.Dual
-public import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Topology.Constructions.SumProd
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Duality for variable-rank bundle atlases

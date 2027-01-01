@@ -11,6 +11,8 @@ import TauCeti.RingTheory.Extension.Presentation.Rescale
 import TauCeti.RingTheory.Extension.Presentation.Submersive
 import TauCeti.RingTheory.Huber.Pair.Finite.Basic
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.ModuleTopology
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Finite étale algebras have standard étale presentations

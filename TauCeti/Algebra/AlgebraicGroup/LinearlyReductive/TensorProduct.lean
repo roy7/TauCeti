@@ -16,6 +16,14 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Transport
 import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Tensor products of completely reducible representations in characteristic zero

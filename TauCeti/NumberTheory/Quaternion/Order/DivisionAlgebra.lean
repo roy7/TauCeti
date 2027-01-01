@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.Integral
-public import TauCeti.RingTheory.IntegralOrder.DivisionAlgebra
+import TauCeti.Algebra.Quaternion.Integral
+import TauCeti.RingTheory.IntegralOrder.DivisionAlgebra
+public import TauCeti.RingTheory.IntegralOrder.Maximal
+public import TauCeti.Algebra.Quaternion.NormForm
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The maximal order of a quaternion division algebra

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.Padics.ContinuousMapLattice
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Checks: continuous maps into `V` land in a lattice

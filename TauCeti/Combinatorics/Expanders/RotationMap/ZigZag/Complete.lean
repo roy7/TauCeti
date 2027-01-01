@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Expanders.RotationMap.Complete
 public import TauCeti.Combinatorics.Expanders.RotationMap.ZigZag.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Sharpness of the zig-zag theorem

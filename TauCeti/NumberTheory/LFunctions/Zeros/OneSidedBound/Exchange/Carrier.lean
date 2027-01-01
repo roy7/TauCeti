@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The carrier of the third exchange and its coefficients

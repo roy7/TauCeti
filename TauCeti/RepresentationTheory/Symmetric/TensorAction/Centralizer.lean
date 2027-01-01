@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Hom
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Invariants
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.Invariants
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 
 /-!
 # The commutant of the permutation action on a tensor power

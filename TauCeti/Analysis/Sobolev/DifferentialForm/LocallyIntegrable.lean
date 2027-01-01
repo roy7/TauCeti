@@ -7,8 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import TauCeti.Analysis.InnerProductSpace.Covector
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Locally integrable covector fields

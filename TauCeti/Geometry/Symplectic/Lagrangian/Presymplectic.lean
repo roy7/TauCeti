@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TwoForm.Kernel
+import TauCeti.Geometry.Manifold.TwoForm.Kernel
 public import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Isotropic
+public import TauCeti.Geometry.Manifold.Foliation.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The presymplectic form of a coisotropic submanifold

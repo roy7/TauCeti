@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import TauCeti.InformationTheory.Coding.Equivalence
-public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Weight distributions and weight enumerators

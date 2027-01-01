@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 import TauCeti.Analysis.Matrix.Determinant.Sqrt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parametric Jacobians for rescaled metrics

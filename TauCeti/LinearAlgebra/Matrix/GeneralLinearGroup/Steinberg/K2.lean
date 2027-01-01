@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
+import TauCeti.Algebra.Exact.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Basic
 
 /-!
 # Milnor's algebraic `K₂`

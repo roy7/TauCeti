@@ -5,8 +5,11 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
 public import TauCeti.CategoryTheory.Exact.Functor
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Basic
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Biproduct
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 /-!
 # The graded-split exact structure on curved right modules

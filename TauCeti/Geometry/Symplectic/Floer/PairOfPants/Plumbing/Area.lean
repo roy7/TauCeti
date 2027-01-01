@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Area
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.GluedDisc
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Area
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.GluedDisc
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Reparametrization
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Clamp
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Truncation
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The area of a plumbed four-punctured sphere through the cap classes of its ends

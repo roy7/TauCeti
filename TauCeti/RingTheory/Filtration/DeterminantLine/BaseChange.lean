@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PiTensorProduct.BaseChange
+import TauCeti.LinearAlgebra.PiTensorProduct.BaseChange
 public import TauCeti.RingTheory.Filtration.DeterminantLine
 
 /-!

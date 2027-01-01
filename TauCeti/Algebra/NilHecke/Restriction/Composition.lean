@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.NilHecke.Restriction.Basic
 public import Mathlib.RingTheory.Length
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composition factors of the last-strand restriction

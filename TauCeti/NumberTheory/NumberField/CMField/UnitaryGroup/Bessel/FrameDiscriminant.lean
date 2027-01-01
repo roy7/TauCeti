@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Discriminant
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Discriminant
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Positivity of the Bessel frame discriminant over a CM field

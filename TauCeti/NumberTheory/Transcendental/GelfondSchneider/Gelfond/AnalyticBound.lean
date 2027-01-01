@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Schwarz
-public import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.Auxiliary
+import TauCeti.Analysis.Complex.Schwarz
+import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.Auxiliary
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The analytic upper bound for the value of Gelfond's auxiliary function

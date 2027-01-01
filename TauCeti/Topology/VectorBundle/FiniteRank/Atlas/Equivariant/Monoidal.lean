@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Equivariant.Basic
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
 public import Mathlib.CategoryTheory.Monoidal.Transport
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The symmetric monoidal category of equivariant variable-rank vector bundles

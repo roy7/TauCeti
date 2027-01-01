@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Stabilization.Grading
-public import TauCeti.KnotTheory.Grid.Stabilization.Map.Basic
+import TauCeti.KnotTheory.Grid.Stabilization.Map.Basic
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
+public import TauCeti.KnotTheory.Grid.Stabilization.XHomotopy
+import TauCeti.KnotTheory.Grid.Stabilization.Components
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The chain map of an `X`-stabilization preserves the bigrading

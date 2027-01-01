@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.ProductChart
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.ProductChart
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Prod
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ChartQuantization
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.ConicLift
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Principal symbols of the product-chart approximations of `P ⊗ 1` and `1 ⊗ Q`

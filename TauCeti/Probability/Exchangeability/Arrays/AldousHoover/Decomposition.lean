@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.ConditionalLaw
-public import TauCeti.Probability.Process.Array.Tail.ConditionalLaw
+import TauCeti.Probability.Exchangeability.Arrays.ConditionalLaw
+import TauCeti.Probability.Process.Array.Tail.ConditionalLaw
+public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Uniform mixtures of jointly dissociated array laws

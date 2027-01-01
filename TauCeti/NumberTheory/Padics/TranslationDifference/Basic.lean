@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 public import Mathlib.Algebra.Exact.Basic
+public import Mathlib.NumberTheory.Padics.MahlerBasis
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 
 /-!
 # The forward-difference exact sequence on the p-adic integers

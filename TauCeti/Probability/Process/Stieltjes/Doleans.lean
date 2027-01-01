@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Kernel.Composition.Swap
+import TauCeti.Probability.Kernel.Composition.Swap
 public import TauCeti.Probability.Kernel.Stieltjes
 public import TauCeti.Probability.Process.Predictable.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Measure.Domination
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.Martingale.Basic
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # The Doléans measure of an increasing process

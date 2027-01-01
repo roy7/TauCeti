@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
 import TauCeti.Geometry.Symplectic.Complex.Line
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Normalization.Continuation
 import TauCeti.Topology.Separation.Basic
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing the Hamiltonians of the associativity family

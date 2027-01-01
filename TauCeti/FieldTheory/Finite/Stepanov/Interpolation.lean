@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Polynomial
+import TauCeti.FieldTheory.Finite.Polynomial
 
 import TauCeti.Algebra.Polynomial.LinearFactor.Basic
 import TauCeti.Algebra.Polynomial.OfFn
 import TauCeti.LinearAlgebra.FiniteDimensional.Kernel
+public import Mathlib.Algebra.Polynomial.HasseDeriv
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # The interpolation step of Stepanov's method

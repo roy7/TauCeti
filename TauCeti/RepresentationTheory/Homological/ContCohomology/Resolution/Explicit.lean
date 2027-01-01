@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Explicit low-degree classes of cocycles on contracted complexes

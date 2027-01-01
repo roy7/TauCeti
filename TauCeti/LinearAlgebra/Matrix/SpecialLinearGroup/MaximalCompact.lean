@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
+import TauCeti.Analysis.Matrix.Polar
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The maximal compact subgroups of the real and complex special linear groups

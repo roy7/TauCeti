@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.QuasiFinite.ZariskisMainTheorem
-public import TauCeti.RingTheory.KrullDimension.Parameter
+import TauCeti.RingTheory.QuasiFinite.ZariskisMainTheorem
+import TauCeti.RingTheory.KrullDimension.Parameter
+public import Mathlib.RingTheory.QuasiFinite.Basic
 
 /-!
 # Quasi-finite coordinates at closed points

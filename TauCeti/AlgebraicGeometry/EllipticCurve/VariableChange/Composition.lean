@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Groupoid
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Composition in the affine Weierstrass groupoid

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 public import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle
-public import TauCeti.Algebra.Homology.DerivedCategory.KProjective
-public import TauCeti.Algebra.Homology.Single.Projective
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
+import TauCeti.Algebra.Homology.Single.Projective
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
 
 /-!
 # Morphisms from a projective object placed in one degree

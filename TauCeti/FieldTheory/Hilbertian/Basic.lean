@@ -11,6 +11,10 @@ import Mathlib.FieldTheory.KummerPolynomial
 import Mathlib.FieldTheory.PrimitiveElement
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.XPowSubCX
 import TauCeti.FieldTheory.Minpoly.DegreeBound
+import TauCeti.FieldTheory.RatFunc.NumDenom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert sets and Hilbertian fields

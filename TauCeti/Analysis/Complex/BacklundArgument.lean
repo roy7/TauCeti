@@ -12,6 +12,7 @@ import Mathlib.Analysis.Complex.AbsMax
 import TauCeti.Analysis.Meromorphic.Conj
 import TauCeti.Analysis.Meromorphic.Counting.Jensen
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ContinuousAngle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Backlund's horizontal argument bound

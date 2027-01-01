@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.FrameSpace
 public import TauCeti.Topology.Homotopy.CylinderLoops
 import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic frames along a cylinder

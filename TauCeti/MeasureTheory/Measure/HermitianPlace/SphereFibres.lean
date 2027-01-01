@@ -15,6 +15,12 @@ import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Measure.Haar.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sphere-fibre disintegration at the complex hermitian place

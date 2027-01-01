@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # Internal Hom from a finite free sheaf

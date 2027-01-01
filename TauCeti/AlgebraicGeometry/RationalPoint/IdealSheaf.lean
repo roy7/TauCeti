@@ -5,16 +5,31 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RationalPoint.Degree
+import TauCeti.AlgebraicGeometry.RationalPoint.Degree
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ZeroLocus
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ZeroLocus
+import TauCeti.AlgebraicGeometry.Curves.Degree.Basic
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Characterization
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The ideal sheaf of a rational point

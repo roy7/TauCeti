@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Map
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Product
-public import TauCeti.RingTheory.NovikovModule.Comparison
+import TauCeti.Geometry.Symplectic.Floer.Cap.Map
+import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+import TauCeti.RingTheory.NovikovModule.Comparison
 import TauCeti.Geometry.Symplectic.Floer.Grading
+public import TauCeti.RingTheory.NovikovModule.Grading
+public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
+public import TauCeti.Algebra.Homology.SquareZero.Graded
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The multiplicative PSS comparison for class-indexed counts on capped generators

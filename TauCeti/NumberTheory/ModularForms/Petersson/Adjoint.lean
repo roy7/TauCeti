@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
-public import TauCeti.NumberTheory.ModularForms.SlashAdjugate
+import TauCeti.NumberTheory.ModularForms.SlashAdjugate
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.NumberTheory.ModularForms.WithCenter
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.Modular
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The Petersson product under a slash and as an integral over translated domains

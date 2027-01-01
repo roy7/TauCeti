@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Stable.PowerTail
-public import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.Probability.LocalLimit.Stable.PowerTail
+import TauCeti.Probability.Distributions.Pareto.Basic
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Probability.Distributions.Pareto.Support
 import TauCeti.Probability.Distributions.Stable.Levy
 import TauCeti.Probability.Moments.Tail.Basic
+public import TauCeti.Probability.Distributions.Stable.Tails
+public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 
 /-!
 # Local limit theorems for laws with a power-law tail

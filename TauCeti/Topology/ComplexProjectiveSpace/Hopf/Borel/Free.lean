@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
 public import TauCeti.Topology.FiberBundle.Associated.Lift
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The finite Borel constructions of a principal torus space

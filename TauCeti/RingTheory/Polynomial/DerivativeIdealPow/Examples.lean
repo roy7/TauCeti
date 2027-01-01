@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.DerivativeIdealPow
-public import TauCeti.RingTheory.MvPolynomial.DerivativeIdealPow
+import TauCeti.RingTheory.Polynomial.DerivativeIdealPow
+import TauCeti.RingTheory.MvPolynomial.DerivativeIdealPow
 import Mathlib.Algebra.Polynomial.Eval.SMul
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 
 /-!
 # Hurewicz classes of spheres detected by a fibre

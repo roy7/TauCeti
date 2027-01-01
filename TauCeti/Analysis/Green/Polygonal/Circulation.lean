@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Polygonal.Basic
-public import TauCeti.Analysis.Green.AbsolutelyContinuous
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
+import TauCeti.Analysis.Green.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import TauCeti.Order.Interval.Set.Subdivision
+public import TauCeti.Analysis.Green.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circulation of raw polygonal curves

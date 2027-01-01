@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Eval
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Integral
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Eval
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Integral
 public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Integrality
+import TauCeti.AlgebraicGeometry.EllipticCurve.Integrality
 
 /-!
 # Integrality descends along multiplication by `n`

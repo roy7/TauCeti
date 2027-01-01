@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.RadialAction
 import TauCeti.MeasureTheory.Function.Jacobian.OneDim
+import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Radial motion between simple turning points

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Matrix
-public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
-public import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Matrix
+import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
 public import Mathlib.RingTheory.PowerSeries.Inverse
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded Cartan matrix over polynomials and power series

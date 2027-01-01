@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Fredholm.Criteria
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ContinuousQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Fredholm
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.Pseudodifferential.Manifold.ContinuousQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.Fredholm
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
-import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
+public import TauCeti.Geometry.Manifold.Sobolev.Completion
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # The index of an elliptic operator on a compact manifold

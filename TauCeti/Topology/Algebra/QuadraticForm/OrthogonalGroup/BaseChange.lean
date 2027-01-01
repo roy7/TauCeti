@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
-public import TauCeti.Topology.Algebra.Module.BaseChange
+import TauCeti.Topology.Algebra.Module.BaseChange
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 
 /-!
 # Continuous scalar extension for orthogonal point groups

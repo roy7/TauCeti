@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Exponentials and logarithms of points of a closed subgroup of `GLₙ` in a value algebra

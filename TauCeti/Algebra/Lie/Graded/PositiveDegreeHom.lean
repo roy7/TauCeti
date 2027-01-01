@@ -6,6 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.Graded.Truncation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded Lie homomorphisms and their truncations

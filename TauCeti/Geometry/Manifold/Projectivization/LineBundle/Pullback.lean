@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle
-public import TauCeti.Geometry.Manifold.Projectivization.Veronese
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.Projectivization.Veronese
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 import TauCeti.Analysis.Calculus.ContDiffZPow
+public import TauCeti.LinearAlgebra.Projectivization.Veronese
+import TauCeti.Geometry.Manifold.Projectivization.Map
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pulling back `𝒪(k)` along a projective map of degree `d`

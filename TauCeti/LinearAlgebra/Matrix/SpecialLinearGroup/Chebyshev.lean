@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Chebyshev
-public import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
+public import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-!
 # Powers in `SL(2, R)` through Chebyshev polynomials

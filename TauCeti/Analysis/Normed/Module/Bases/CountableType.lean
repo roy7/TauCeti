@@ -8,15 +8,17 @@ module
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
 public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.Analysis.Normed.Group.Quotient
 public import TauCeti.Analysis.Normed.Module.Bases.TOrthogonal
-public import TauCeti.Analysis.Normed.Group.RieszLemma
+import TauCeti.Analysis.Normed.Group.RieszLemma
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.Analysis.Normed.Module.FiniteDimension.Closedness
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.Span.NatIndexed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `t`-orthogonal bases and subspaces of normed spaces of countable type

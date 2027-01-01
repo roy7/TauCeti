@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Rows
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.DegreeRecovery
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.IntegerChecker
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The assembled rational Dixon--Schneider solver

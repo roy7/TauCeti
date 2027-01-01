@@ -5,12 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Riemannian metrics on open coordinate domains

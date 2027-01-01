@@ -20,6 +20,9 @@ import TauCeti.LinearAlgebra.Matrix.Submatrix.Inverse
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 
 /-!
 # Conditioning a Gaussian vector through its precision matrix

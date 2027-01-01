@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Evaluation
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Evaluation
 public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Analysis.Matrix.Determinant.FixedColumns
 

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.FreeYoneda
+import TauCeti.CategoryTheory.Sites.FreeYoneda
+public import Mathlib.CategoryTheory.Sites.Sheafification
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Morphisms out of sheafified representables

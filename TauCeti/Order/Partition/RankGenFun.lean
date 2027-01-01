@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Stirling
 public import TauCeti.Order.Grade.RankGenFun
-public import TauCeti.Order.Partition.Grade
+import TauCeti.Order.Partition.Grade
 
 import TauCeti.Combinatorics.Enumerative.Stirling.Setoid
 import TauCeti.Data.Setoid.Finite
 import TauCeti.Order.Grade.Height
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # The rank-generating function of the partition lattice

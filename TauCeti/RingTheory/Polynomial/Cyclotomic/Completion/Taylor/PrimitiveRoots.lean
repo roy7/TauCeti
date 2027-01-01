@@ -19,6 +19,7 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Singleton
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Derivative
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Taylor expansions at all primitive roots of unity

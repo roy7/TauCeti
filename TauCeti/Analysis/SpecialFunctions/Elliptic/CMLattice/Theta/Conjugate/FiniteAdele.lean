@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Ideal.Square
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Translate
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Ideal.Square
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Translate
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Lattice
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.TranslateCongruence
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+public import TauCeti.Algebra.Order.Ring.Square
+public import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex multiplication for translates of theta functions via finite adeles

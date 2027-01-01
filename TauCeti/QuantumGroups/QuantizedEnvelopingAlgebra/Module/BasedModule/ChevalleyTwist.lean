@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BasedModule.Basic
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.ChevalleyTwist
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.ChevalleyTwist
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.Basis
+public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Dual
 
 /-!
 # The Chevalley twist of a based module

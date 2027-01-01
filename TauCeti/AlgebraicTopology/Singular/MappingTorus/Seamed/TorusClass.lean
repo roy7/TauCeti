@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ParameterTorus
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.SweptTorus
 public import TauCeti.Topology.MappingTorus.Symm
 import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Torus classes of loops of seamed paths

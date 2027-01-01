@@ -7,9 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.CategoryTheory.Pi.Basic
-public import TauCeti.CategoryTheory.GradedObject.FiniteSupport.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.FiniteSupport
+import TauCeti.CategoryTheory.GradedObject.FiniteSupport.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.FiniteSupport
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Biproducts
+public import Mathlib.CategoryTheory.Preadditive.Basic
 
 /-!
 # Orthogonal decompositions of preadditive categories

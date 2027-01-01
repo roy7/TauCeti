@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 public import TauCeti.Probability.RandomMatrix.CircularLaw.SelfConsistency
 public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Matrix.Resolvent.Integrable
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Probability.RandomMatrices.Ginibre.Resolvent
 import TauCeti.Probability.RandomMatrix.Concentration.Resolvent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Limits of shifted complex Ginibre resolvent traces

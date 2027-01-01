@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
 import TauCeti.Geometry.Manifold.ChartedSpace.OpenEmbedding
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Meromorphy under an open embedding

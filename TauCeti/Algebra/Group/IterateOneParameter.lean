@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Basic
-public import TauCeti.Logic.Function.Iterate
+import TauCeti.Logic.Function.Iterate
 
 /-!
 # Iterates of a self-map on one-parameter maps

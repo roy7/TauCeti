@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.SymmetricPower
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GradedPullback
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GradedPullback
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
-public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.TwistingSheaf.Iso
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pullback
+import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.TwistingSheaf.Iso
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pullback
 import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Functoriality
+public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.TwistingSheaf
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of projective bundles

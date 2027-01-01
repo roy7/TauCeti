@@ -7,12 +7,14 @@ module
 
 -- Public: the character field, Brauer groups, the index and the descent of `End_K(V)` occur in the
 -- exported statements.
-public import TauCeti.Algebra.BrauerGroup.Splitting
+import TauCeti.Algebra.BrauerGroup.Splitting
 public import TauCeti.Algebra.CentralSimple.Index
-public import TauCeti.LinearAlgebra.Trace.Descent
+import TauCeti.LinearAlgebra.Trace.Descent
 public import TauCeti.RepresentationTheory.CharacterTable.FieldOfValues
 -- Non-public: the spanning criteria used by the checks at the end of the file.
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.Algebra.BrauerGroup.Group
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The image algebra of an absolutely irreducible representation

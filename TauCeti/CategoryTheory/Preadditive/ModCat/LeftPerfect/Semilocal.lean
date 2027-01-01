@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
+import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
 public import TauCeti.CategoryTheory.Preadditive.Semilocal
 
 import Mathlib.CategoryTheory.Preadditive.Schur
 import TauCeti.CategoryTheory.Preadditive.Opposite
 import TauCeti.RingTheory.Idempotents.Semisimple
+import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Category
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Semilocality from simple subobjects of right modules

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Vandermonde
 public import Mathlib.RingTheory.Polynomial.Pochhammer
-public import TauCeti.Algebra.MvPolynomial.Coeff
+import TauCeti.Algebra.MvPolynomial.Coeff
 import TauCeti.Data.Fin.Basic
 
 /-!

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Generic.Locus
-public import TauCeti.RepresentationTheory.Quiver.GradedPair.Restriction
+import TauCeti.RepresentationTheory.Quiver.GradedPair.Restriction
 import Mathlib.Algebra.CharZero.Infinite
 
 /-!

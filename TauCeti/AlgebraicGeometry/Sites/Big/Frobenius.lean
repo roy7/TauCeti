@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf
-public import TauCeti.AlgebraicGeometry.Frobenius.Basic
+import TauCeti.AlgebraicGeometry.Frobenius.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Big.StructureSheaf
 
 /-!

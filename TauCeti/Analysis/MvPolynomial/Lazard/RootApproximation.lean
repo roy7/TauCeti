@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
+import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Approximation
 import Mathlib.Algebra.Polynomial.Bivariate
 import Mathlib.Topology.Algebra.Polynomial
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Approximating Lazard roots by roots of monomial deformations

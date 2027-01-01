@@ -10,7 +10,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 public import Mathlib.RingTheory.Finiteness.Descent
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Descent
-public import TauCeti.AlgebraicGeometry.Descent.Affine
+import TauCeti.AlgebraicGeometry.Descent.Affine
 public import TauCeti.AlgebraicGeometry.Descent.AffineMorphism
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
@@ -18,6 +18,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.LocalIso
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum.KernelPair
+import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Affine morphisms satisfy fpqc descent

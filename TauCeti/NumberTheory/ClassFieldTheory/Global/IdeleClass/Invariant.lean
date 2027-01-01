@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The invariant map of the idele classes of a finite Galois extension

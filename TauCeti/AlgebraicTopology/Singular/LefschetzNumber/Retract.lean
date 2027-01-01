@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.FixedPoint
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.EuclideanNeighborhoodRetract
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.FixedPoint
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.EuclideanNeighborhoodRetract
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.Topology.EuclideanNeighborhoodRetract
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 
 /-!
 # The Lefschetz fixed point theorem for compact Euclidean neighbourhood retracts

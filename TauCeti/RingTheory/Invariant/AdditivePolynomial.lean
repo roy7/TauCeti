@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.Invariant.Defs
 public import TauCeti.Algebra.Polynomial.AdditivePolynomial
 import TauCeti.RingTheory.Invariant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Descent of additive polynomials to the ring of invariants

@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Map
 public import Mathlib.Algebra.Module.ZMod
 public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
-public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
 
 /-!
 # The subfield lattice of a multiquadratic field

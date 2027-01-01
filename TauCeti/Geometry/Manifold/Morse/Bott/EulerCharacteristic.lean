@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.TwistedInequalities
+import TauCeti.Geometry.Manifold.Morse.Bott.TwistedInequalities
 import TauCeti.Algebra.BigOperators.AlternatingSum
 import TauCeti.Geometry.Manifold.Morse.BettiNumber
 import TauCeti.Geometry.Manifold.Morse.Bott.Family.NormalSubbundle
+public import TauCeti.Geometry.Manifold.Morse.Bott.TwistedBettiNumber
+import TauCeti.Topology.VectorBundle.Orientation.BettiNumber
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.EulerCharacteristic
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The Euler characteristic from a Morse–Bott function

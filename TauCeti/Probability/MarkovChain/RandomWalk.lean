@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Simulation
+import TauCeti.Probability.MarkovChain.Simulation
 public import TauCeti.MeasureTheory.Group.Convolution.Power
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.MeasureTheory.Group.Arithmetic
@@ -17,6 +17,9 @@ import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Probability.MarkovChain.Cylinder
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Randomization
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Random walks on monoids as Markov chains

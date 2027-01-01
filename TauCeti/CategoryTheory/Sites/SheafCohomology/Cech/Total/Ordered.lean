@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
-public import TauCeti.Algebra.Homology.TotalComplex.Homotopy
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Ordered.HomotopyEquiv
+import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
+import TauCeti.Algebra.Homology.TotalComplex.Homotopy
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Ordered.HomotopyEquiv
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Augmentation
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Data.Int.Interval
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Ordered.Extend
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Ordered.Basic
 
 /-!
 # Total Čech complexes of finite families in thin categories

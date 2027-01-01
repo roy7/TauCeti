@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Complex
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the folded operator of an elliptic complex

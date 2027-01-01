@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
+import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Modular
 import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Weak lower semicontinuity of the reduced vortex potential

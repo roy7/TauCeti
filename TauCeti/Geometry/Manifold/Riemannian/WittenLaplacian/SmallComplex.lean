@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Count
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Count
 public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Hodge
 import TauCeti.LinearAlgebra.Dimension.RankNullity
+public import TauCeti.Geometry.Manifold.Morse.IsometricChart
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Witten's small complex and the strong Morse inequalities

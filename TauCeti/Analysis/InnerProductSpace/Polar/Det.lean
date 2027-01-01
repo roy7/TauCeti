@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.NormDet
 public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.Spectrum
 
 /-!
 # The determinant of the polar factor

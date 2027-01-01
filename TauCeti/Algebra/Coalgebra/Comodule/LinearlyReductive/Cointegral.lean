@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Reynolds
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Reynolds
 import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Integral
+public import TauCeti.Algebra.HopfAlgebra.Cointegral.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear reductivity and normalized cointegrals

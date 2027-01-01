@@ -9,14 +9,15 @@ public import Mathlib.Analysis.CStarAlgebra.Hom
 public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import Mathlib.Topology.ContinuousMap.ZeroAtInftyUnitization
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Equiv
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Curry
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
+import TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Equiv
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Curry
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Star
 import TauCeti.Topology.ContinuousMap.CompactlySupported
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.CompactlySupported
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.OnePoint
 import TauCeti.Topology.PartitionOfUnity.Approximation
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 /-!
 # `C₀(X) ⊗min B ≅ C₀(X, B)`

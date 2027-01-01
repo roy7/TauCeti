@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
-public import TauCeti.CategoryTheory.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+import TauCeti.CategoryTheory.Yoneda
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Hopf algebra of a corepresentable group functor

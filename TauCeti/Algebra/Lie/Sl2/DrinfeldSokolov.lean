@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
+import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
 public import TauCeti.Algebra.Lie.Filtration.Eigenvalue
-public import TauCeti.Algebra.Lie.Sl2.Principal
+import TauCeti.Algebra.Lie.Sl2.Principal
 import TauCeti.Algebra.Lie.BaseChange.Basic
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.Basic
@@ -15,6 +15,16 @@ import TauCeti.Algebra.Lie.Derivation.BaseChange
 import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
 import TauCeti.LinearAlgebra.Eigenspace.Smul
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Submodule
+public import TauCeti.Algebra.Lie.Derivation.Gauge.Basic
+import TauCeti.Algebra.Lie.Filtration.Operations
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.Weights.Borel
+import Mathlib.Algebra.Order.Star.Int
+import TauCeti.Algebra.Lie.Sl2.RangeKer
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Drinfeld–Sokolov normal form for the exponential gauge action

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.DifferenceConnection.LocalLattice
+import TauCeti.AlgebraicGeometry.DifferenceConnection.LocalLattice
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Completion
+public import TauCeti.AlgebraicGeometry.DifferenceConnection.Basic
 
 /-!
 # Extension of horizontal maps from completed local data

@@ -7,13 +7,17 @@ module
 
 -- Public: the compactified boundary path and the filled hull occur in the exported statements.
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
-public import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Normed.Module.FilledHull
 -- Non-public: analyticity of the primitive and the inverse function theorem are used only to
 -- prove that the primitive is an open map.
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 -- Non-public: the fibre-sum bound is used only to spread integrability off the prevertices.
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+public import TauCeti.Topology.FilledHull
+import Mathlib.Analysis.Complex.CauchyIntegral
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The image of the Schwarz--Christoffel primitive and its boundary

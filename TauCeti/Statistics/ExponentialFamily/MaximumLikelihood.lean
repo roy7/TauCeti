@@ -7,13 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Support
 public import Mathlib.Order.Filter.Extr
-public import TauCeti.Statistics.ExponentialFamily.LogPartition
+import TauCeti.Statistics.ExponentialFamily.LogPartition
 
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Analysis.Convex.Separation
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.MeasureTheory.Integral.Lebesgue.Semicontinuity
+public import TauCeti.Statistics.ExponentialFamily.Basic
 
 /-!
 # Maximum likelihood in natural exponential families

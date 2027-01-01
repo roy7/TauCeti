@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Fredholm.CompactPerturbation
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
 import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
 import TauCeti.LinearAlgebra.Ray
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Canonical orientations of compact perturbations of complex-linear Fredholm operators

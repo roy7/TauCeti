@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.CompletelyFlat.Basic
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.Homology.ModuleCat.KFlat.Tor
+public import TauCeti.RingTheory.Flat.CompletelyFlat
 
 /-!
 # Complete flatness of modules and of objects of the derived category

@@ -10,6 +10,8 @@ public import Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
 public import Mathlib.Basic.Real.ENatENNReal
 public import Mathlib.Data.Set.Card
 import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The occupation measure of a process before a random time

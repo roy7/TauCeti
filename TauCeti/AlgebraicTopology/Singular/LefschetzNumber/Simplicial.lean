@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homology
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homology
 import TauCeti.Algebra.Homology.ModuleCat.HopfTrace
 import TauCeti.LinearAlgebra.Trace.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Iterated.Ordered
+import TauCeti.Algebra.Category.ModuleCat.End
 
 /-!
 # The Lefschetz number of a map of a finite complex as a chain-level trace

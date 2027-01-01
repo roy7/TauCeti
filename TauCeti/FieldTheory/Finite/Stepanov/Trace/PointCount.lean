@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Stepanov.Trace.Interpolation
+import TauCeti.FieldTheory.Finite.Stepanov.Trace.Interpolation
 import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.FieldTheory.Finite.Stepanov.Trace.Derivative
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.RingTheory.Trace.Defs
+public import Mathlib.Algebra.Polynomial.HasseDeriv
 
 /-!
 # A Stepanov bound for trace fibers

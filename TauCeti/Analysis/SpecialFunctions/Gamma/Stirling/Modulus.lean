@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Positivity
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Positivity
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Sector
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Explicit two-sided bounds for the modulus of Gamma

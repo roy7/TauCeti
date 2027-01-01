@@ -9,6 +9,7 @@ import Mathlib.Algebra.Order.Ring.Rat
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.NormNum
 import TauCeti.Data.Nat.Choose.Binomial.Mode
+import Mathlib.Tactic.SetLike
 
 /-!
 # Regression examples: the mode of the binomial law

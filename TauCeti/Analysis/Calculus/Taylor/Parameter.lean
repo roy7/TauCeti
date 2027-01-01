@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.Basic
+import TauCeti.Analysis.Calculus.Taylor.Basic
+public import Mathlib.Analysis.Calculus.Taylor
 
 /-!
 # Parameter-uniform spatial Taylor remainders

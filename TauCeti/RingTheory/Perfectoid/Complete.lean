@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Principal
 public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The power-bounded ring of a perfectoid Tate ring is `p`-adically complete

@@ -11,6 +11,7 @@ public import TauCeti.Statistics.HighDimensional.Toolkit.SparseVectors
 import TauCeti.Statistics.HighDimensional.Minimax.SoftThreshold
 import TauCeti.Statistics.HighDimensional.Minimax.SparseRegression.Lower
 import TauCeti.Statistics.Minimax.Risk
+import TauCeti.Statistics.Minimax.GaussianLocation
 
 /-!
 # The minimax rate over sparse vectors in the Gaussian sequence model

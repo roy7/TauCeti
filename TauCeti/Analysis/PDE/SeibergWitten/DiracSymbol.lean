@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.HalfSpinor
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.HalfSpin
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
 
 /-!
 # Comparing the chiral Dirac symbol conventions

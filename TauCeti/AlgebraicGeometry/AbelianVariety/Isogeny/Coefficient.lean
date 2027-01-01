@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Criteria
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Image
+import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # Inverting isogenies of abelian varieties with coefficients

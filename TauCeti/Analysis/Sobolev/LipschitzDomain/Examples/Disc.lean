@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Euclidean.Plane
+import TauCeti.Analysis.Complex.Euclidean.Plane
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
-public import TauCeti.Analysis.Sobolev.W1p.InfiniteDimensional
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
+import TauCeti.Analysis.Sobolev.W1p.InfiniteDimensional
 import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Complex.Euclidean.Prod
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev analysis on the closed unit disc

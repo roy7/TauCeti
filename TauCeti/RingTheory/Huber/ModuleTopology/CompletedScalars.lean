@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.Completion
+import TauCeti.RingTheory.Huber.ModuleTopology.Completion
 import Mathlib.Algebra.Module.TransferInstance
+public import TauCeti.Topology.Algebra.Module.Completion
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Completed scalars on the completion of a finite module

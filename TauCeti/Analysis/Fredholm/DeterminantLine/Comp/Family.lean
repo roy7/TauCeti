@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Comp.Chart
+import TauCeti.Analysis.Fredholm.DeterminantLine.Comp.Chart
 public import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.LinearAlgebra.Ray
+public import TauCeti.LinearAlgebra.Determinant.Comp.Basic
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The composition law of Fredholm determinant lines along families

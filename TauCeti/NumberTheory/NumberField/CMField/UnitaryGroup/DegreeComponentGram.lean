@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Gram
+import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Gram
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.NumberTheory.NumberField.CMField.ResidueField
+public import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Basic
+public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
 
 /-!
 # Unimodular hermitian matrices over `Ô` carried to their part between opposite degrees

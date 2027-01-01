@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.RingTheory.DedekindDomain.HallIdentity
+import TauCeti.RingTheory.DedekindDomain.HallIdentity
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.FieldTheory.GaloisGroups.FactorDegrees
 import TauCeti.RingTheory.Polynomial.HallIdentity
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
+public import Mathlib.Algebra.Polynomial.Basic
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Hall's identity for small modules

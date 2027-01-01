@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
 
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.Finite
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Grid
+import Mathlib.NumberTheory.Height.Projectivization
+import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The parametric Subspace Theorem

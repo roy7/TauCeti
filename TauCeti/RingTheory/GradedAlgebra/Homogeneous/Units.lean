@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Algebra.Module.Equiv.Basic
 public import Mathlib.GroupTheory.QuotientGroup.Defs
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.Module.LinearMap.End
-public import TauCeti.Data.ZMod.Quotient.Group
-public import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Module.LinearMap.End
+import TauCeti.Data.ZMod.Quotient.Group
+import TauCeti.RingTheory.GradedAlgebra.Basic
 
 import TauCeti.Algebra.Group.Units.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+public import Mathlib.Algebra.GradedMulAction
+public import Mathlib.Data.ZMod.Defs
 
 /-!
 # Homogeneous units of a graded ring and shift classes

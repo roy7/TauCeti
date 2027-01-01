@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Combinatorics.TraceWord.Counting
 public import TauCeti.Data.Fin.Sum
 public import Mathlib.Data.Fin.Tuple.Basic
 public import Mathlib.Data.Fintype.Sum
+import TauCeti.Data.Finset.Card
+public import Mathlib.Data.Sym.Sym2
 
 /-!
 # Vertex and edge counts of bipartite trace words

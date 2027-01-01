@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Evaluation
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Evaluation
 public import TauCeti.RepresentationTheory.OfGL
 import Mathlib.Algebra.CharP.Invertible
 import Mathlib.Algebra.Field.ZMod
@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.MapGL
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Detection
 import TauCeti.RepresentationTheory.OfGL.SpecialLinear
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Unipotent subgroups detect the trace-zero adjoint `H¹` of an image `SL(2, 𝔽_p)`

@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 /-!
 # Lifting vector bundles and their morphisms along nilpotent thickenings

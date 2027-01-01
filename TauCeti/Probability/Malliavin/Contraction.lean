@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Contractions of kernels of multiple Wiener–Itô integrals

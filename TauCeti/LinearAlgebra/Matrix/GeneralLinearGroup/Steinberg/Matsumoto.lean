@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorK.SteinbergPairing
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Diagonal
+import TauCeti.RingTheory.MilnorK.SteinbergPairing
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Monomial.Symbol
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.StarProduct
 
 /-!
 # The symbol homomorphism from the degree-two symbol group to `K₂`

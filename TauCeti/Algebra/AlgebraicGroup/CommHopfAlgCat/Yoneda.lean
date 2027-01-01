@@ -11,6 +11,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Basic
 import TauCeti.Algebra.Category.Grp.Ulift
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Yoneda theory for the functor of points

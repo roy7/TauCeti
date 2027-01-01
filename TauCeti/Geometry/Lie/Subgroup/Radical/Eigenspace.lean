@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Radical.Powers
-public import TauCeti.Algebra.Algebra.Unipotent
+import TauCeti.Geometry.Lie.Subgroup.Radical.Powers
+import TauCeti.Algebra.Algebra.Unipotent
 import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Radical.Centralizer
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Adjoint eigenspaces and the radical

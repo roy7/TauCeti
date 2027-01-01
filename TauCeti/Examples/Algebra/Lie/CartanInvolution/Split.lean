@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
-public import TauCeti.Algebra.Lie.Orthogonal.Split
-public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Basic
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
+import TauCeti.Algebra.Lie.Orthogonal.Split
+import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Complex.Basic
 
 import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Killing
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Checks: `𝔰𝔩_n(ℝ)` and `𝔰𝔬(2, 3)` are split; standard `𝔞` in `𝔰𝔩_n(ℂ)`, `𝔰𝔬(2, 4)` are not Cartan

@@ -9,10 +9,11 @@ public import TauCeti.Analysis.Holder.Normed
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Basic
 public import TauCeti.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.ExtChartAt.CompactSpace
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Hölder functions for the Riemannian distance are the `C^{0,α}` maps of a compact chart atlas

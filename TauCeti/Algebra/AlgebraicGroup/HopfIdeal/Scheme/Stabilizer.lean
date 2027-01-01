@@ -11,6 +11,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # The Hopf ideal of a scheme-theoretic stabilizer

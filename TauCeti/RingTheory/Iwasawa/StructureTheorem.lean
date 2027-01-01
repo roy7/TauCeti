@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import TauCeti.RingTheory.Iwasawa.PseudoIsomorphism
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
 
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.Algebra.Module.PID
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Iwasawa.TorsionSplitting
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.RingTheory.Support.Basic
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The structure theorem up to pseudo-isomorphism

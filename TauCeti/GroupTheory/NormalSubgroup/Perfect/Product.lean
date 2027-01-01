@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 
-public import TauCeti.GroupTheory.IsPerfect
+import TauCeti.GroupTheory.IsPerfect
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Pairwise surjectivity for products of perfect groups

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.SharedRoots
+import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.SharedRoots
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
-public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Count
+import TauCeti.Geometry.RealAlgebraic.Stack.Root.Count
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Semianalyticity of analytic-coefficient delineations

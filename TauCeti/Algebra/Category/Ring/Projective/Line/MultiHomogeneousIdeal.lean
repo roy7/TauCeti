@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.Ring.Projective.Line
 public import TauCeti.RingTheory.MvPolynomial.MultiHomogeneous.Ideal
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Multihomogeneous ideals on products of the projective line

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Monoidal
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!

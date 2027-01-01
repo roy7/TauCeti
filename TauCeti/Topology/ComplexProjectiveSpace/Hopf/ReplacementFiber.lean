@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Basic
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Basic
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
 
 /-!
 # The fibre of the Moore-path replacement of the Hopf fibration

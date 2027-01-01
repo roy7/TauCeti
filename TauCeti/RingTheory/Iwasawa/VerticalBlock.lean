@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Polynomial.Distinguished
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The vertical blocks of an elementary Iwasawa module

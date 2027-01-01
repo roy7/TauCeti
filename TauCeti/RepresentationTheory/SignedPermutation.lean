@@ -9,7 +9,7 @@ public import Mathlib.Algebra.GroupWithZero.Action.Regular
 public import Mathlib.LinearAlgebra.Finsupp.Pi
 public import Mathlib.LinearAlgebra.Finsupp.Supported
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import Mathlib.Tactic.Group
 
 /-!

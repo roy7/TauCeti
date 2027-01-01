@@ -10,6 +10,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iw
 
 import TauCeti.GroupTheory.Coset.Card
 import TauCeti.GroupTheory.DoubleCoset.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Iwahori double-coset cells

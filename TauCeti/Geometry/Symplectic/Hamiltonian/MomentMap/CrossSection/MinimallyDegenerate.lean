@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.MinimallyDegenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Transverse
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Transverse
 import TauCeti.Geometry.Manifold.Morse.Submersion
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Submanifold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Minimal degeneracy is read on a symplectic cross-section

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Polynomial.IntegralNormalization
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
-public import TauCeti.RingTheory.Polynomial.ScaleRoots
+import TauCeti.RingTheory.Polynomial.ScaleRoots
 
 /-!
 # Integral normalization in coefficient coordinates

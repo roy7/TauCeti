@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Basic
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 
 /-!
 # The frame intertwiners of the normal model

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.Basic
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import TauCeti.CategoryTheory.DoubleCategory.Transpose
 
 /-!

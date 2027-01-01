@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Exponential.Classification
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Local constancy through exponential lines

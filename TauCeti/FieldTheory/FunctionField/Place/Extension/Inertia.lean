@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Decomposition
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Field
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The inertia group and inertia field of a place, and the residue action

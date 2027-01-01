@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Mate
-public import TauCeti.CategoryTheory.Bicategory.Opposite
+import TauCeti.CategoryTheory.Bicategory.Opposite
+public import Mathlib.CategoryTheory.Bicategory.Opposites
 
 /-!
 # Adjunctions and square pasting in the 1-cell opposite bicategory

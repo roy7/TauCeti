@@ -16,6 +16,10 @@ import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Kronecker
 import TauCeti.NumberTheory.ModularForms.Degeneracy
 import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Even powers of the eta function on principal congruence subgroups

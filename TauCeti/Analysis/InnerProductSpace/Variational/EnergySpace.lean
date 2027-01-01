@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 import TauCeti.Analysis.Normed.Operator.Bilinear
+public import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # The energy space of a coercive Hermitian form

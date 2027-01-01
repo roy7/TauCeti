@@ -8,6 +8,12 @@ module
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.Two
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
 import Mathlib.LinearAlgebra.Isomorphisms
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The degree-two component of the right quadratic dual

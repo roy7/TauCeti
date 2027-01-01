@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Dilation.GaugeAdjoint
-public import TauCeti.Analysis.PDE.Vortex.SpectralGap
+import TauCeti.Analysis.PDE.Vortex.SpectralGap
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spectral gap of the coupled adjoint at a dilated vortex

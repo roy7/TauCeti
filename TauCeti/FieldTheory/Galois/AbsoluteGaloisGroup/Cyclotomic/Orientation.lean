@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
-public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
-import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic orientation of the maximal pro-`p` Galois group

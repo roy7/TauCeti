@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.Special
-public import TauCeti.LinearAlgebra.Determinant.TensorProduct
+import TauCeti.LinearAlgebra.Determinant.TensorProduct
 public import TauCeti.RepresentationTheory.Charpoly
 import TauCeti.LinearAlgebra.Determinant.Lmul
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Determinants of raw Weil–Deligne parameters

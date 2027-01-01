@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RingTheory.HahnSeries.Primitive
 public import TauCeti.RingTheory.LaurentSeries.Primitive
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.ContinuousDerivation
+import TauCeti.RingTheory.LaurentSeries.Puiseux.ContinuousDerivation
 
 import TauCeti.RingTheory.LaurentSeries.LogDeriv
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Derivative
+import TauCeti.Data.Rat.NumDenDvd
 
 /-!
 # Residues and primitives of Puiseux series

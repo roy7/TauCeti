@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.NumberTheory.LocalField.Lattice
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Stable lattices for compact groups

@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Fourier.BandLimited
 public import TauCeti.Analysis.Fourier.PaleyWiener.Space
 import TauCeti.MeasureTheory.Function.Lp.Dilation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Band-limited signals as Paley–Wiener functions

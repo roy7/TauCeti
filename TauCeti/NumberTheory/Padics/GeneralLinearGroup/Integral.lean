@@ -31,6 +31,7 @@ import TauCeti.NumberTheory.Padics.RingHoms
 -- Non-public: the surjectivity of `SLₙ(ℤ) → SLₙ(ℤ/p^N)`, used only in the proof of
 -- `PadicInt.exists_mapGL_inv_mul_mem_ker_toZModPow`.
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The integral subgroup `GLₙ(ℤ_p)` of `GLₙ(ℚ_p)`

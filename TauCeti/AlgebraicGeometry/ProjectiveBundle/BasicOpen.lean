@@ -7,9 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+public import TauCeti.AlgebraicGeometry.RelativeProj.BasicOpen
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Standard opens of a projective bundle

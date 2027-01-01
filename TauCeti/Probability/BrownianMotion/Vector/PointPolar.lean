@@ -14,6 +14,7 @@ import TauCeti.Probability.BrownianMotion.Vector.Law
 import TauCeti.Probability.Distributions.Gaussian.NullSets
 import TauCeti.Topology.Semicontinuity.CompactInfimum
 import TauCeti.Topology.Separation.Hausdorff
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Points are polar for Brownian motion in dimension at least two

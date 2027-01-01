@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Polynomial.Ritt.Move
 import TauCeti.FieldTheory.RatFunc.Polynomial.Engstrom
+import TauCeti.FieldTheory.RatFunc.Polynomial.Luroth
+import TauCeti.Algebra.Polynomial.Degree.Comp
 
 /-!
 # Ritt's first theorem

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Complement.Gaschutz
-public import TauCeti.GroupTheory.Complement.Containment
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.Complement.Gaschutz
+import TauCeti.GroupTheory.Complement.Containment
+import TauCeti.GroupTheory.SemidirectProduct
 public import Mathlib.GroupTheory.Sylow
+public import TauCeti.GroupTheory.Complement.Local
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Invariant complements under prime-power actions

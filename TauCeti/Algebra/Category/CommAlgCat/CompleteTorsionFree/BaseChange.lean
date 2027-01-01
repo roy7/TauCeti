@@ -14,6 +14,8 @@ public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
 
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Completed base change of `p`-complete `p`-torsion-free algebras

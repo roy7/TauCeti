@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Algebra.Field.Basic
 public import TauCeti.RingTheory.Jacobson.Basic
-public import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.NoncommRing
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # The residue division ring of a local ring

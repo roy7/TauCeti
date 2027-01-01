@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ClosedImmersion
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ClosedImmersion
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.RootGenerator
 
 /-!
 # Integral matrices of type-D spin generators

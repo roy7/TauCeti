@@ -8,12 +8,16 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 public import Mathlib.CategoryTheory.Monoidal.Rigid.OfEquivalence
-public import TauCeti.Algebra.Bialgebra.Equiv
+import TauCeti.Algebra.Bialgebra.Equiv
 public import TauCeti.Algebra.Category.FGModuleCat.Rigid
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
 public import TauCeti.Algebra.HopfAlgebra.OfRigidFiniteComodules
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Bialgebra
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.CategoryTheory.Abelian.Subcategory
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Hopf algebra of a rigid neutral Tannakian category

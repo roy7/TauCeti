@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.Analysis.Normed.Ring.Ultra
 public import Mathlib.Analysis.Normed.Group.Constructions
-public import TauCeti.Topology.MetricSpace.Ultra.Prod
+import TauCeti.Topology.MetricSpace.Ultra.Prod
 
 import TauCeti.Algebra.TrivSqZeroExt.Basic
 

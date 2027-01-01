@@ -8,7 +8,12 @@ module
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Barycenter
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Subdivision.Basic
 
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Convex.Cone.Face.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # Star subdivisions of regular cones and regular fans

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Geometry.Manifold.Translation.Area
-public import TauCeti.Geometry.Manifold.Translation.Covolume
+import TauCeti.Geometry.Manifold.Translation.Covolume
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Covolume
 
 /-!
 # Checks for translation surfaces

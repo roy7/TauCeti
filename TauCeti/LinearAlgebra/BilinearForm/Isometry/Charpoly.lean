@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Symplectic
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Symplectic
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.Dimension.Basis
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The characteristic polynomial of an isometry of a symplectic form

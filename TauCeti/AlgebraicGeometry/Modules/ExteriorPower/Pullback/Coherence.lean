@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Basic
-public import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.CategoryTheory.Adjunction.Mates
 
 /-!
 # Coherence of exterior powers under pullback

@@ -14,6 +14,10 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Stabilizer
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Flat.FaithfullyFlat.LiftBaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Coordinates as evaluations of invariants

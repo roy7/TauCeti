@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 
 /-!
 # Comparing the realization of a poset nerve with its order complex

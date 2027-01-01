@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
-public import TauCeti.RepresentationTheory.CharacterTable.Automorphism
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Automorphism
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Dihedral
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Quaternion
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.RepresentationTheory.CharacterTable.Automorphism
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Automorphism
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Dihedral
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Quaternion
+public import Mathlib.GroupTheory.SpecificGroups.Quaternion
 
 /-!
 # Checks for Brauer's permutation lemma

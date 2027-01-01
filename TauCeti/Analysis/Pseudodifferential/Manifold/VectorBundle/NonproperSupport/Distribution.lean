@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.NonproperSupport.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.WaveFrontSet.BundleDistribution
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.TestTranspose.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.WaveFrontSet.BundleDistribution
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.TestTranspose.Composition
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.TestTranspose
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators without proper support on distributional sections

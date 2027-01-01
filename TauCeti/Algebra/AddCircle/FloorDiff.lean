@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.Algebra.AddCircle.Fract
-public import TauCeti.Data.ZMod.FinEquiv
+import TauCeti.Algebra.AddCircle.Fract
+import TauCeti.Data.ZMod.FinEquiv
 public import Mathlib.Algebra.Order.Floor.BigOperators
 
 /-!

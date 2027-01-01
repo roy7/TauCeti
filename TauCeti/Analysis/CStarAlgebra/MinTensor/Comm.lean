@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Product.Map
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The flip of the minimal C*-tensor product

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Realization
-public import TauCeti.Analysis.PDE.Strichartz.HomogeneousBesov
+import TauCeti.Analysis.PDE.Strichartz.HomogeneousBesov
 public import TauCeti.Analysis.PDE.Wave.Propagator
 import TauCeti.Analysis.Fourier.Bernstein
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Schwartz

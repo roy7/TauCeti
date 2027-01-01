@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.TensorProduct.BaseChange
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Complete reducibility descends along scalar extension

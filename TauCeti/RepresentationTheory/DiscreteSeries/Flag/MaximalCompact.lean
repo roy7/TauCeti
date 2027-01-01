@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Density
+import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Density
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
 import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Integral
 import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.Blocks
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Block
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.Algebra.Lie.GeneralLinear.TwoRho
+import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.Prod
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # Integrals of densities over the maximal compact subgroup `K_ε`

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Basic
+public import TauCeti.Topology.Homotopy.CylinderLoops
+public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cap classes along translated and cut cylinders

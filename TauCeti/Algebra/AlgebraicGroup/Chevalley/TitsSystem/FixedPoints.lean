@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.FixedPoints
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.TitsSystem.Split
-public import TauCeti.GroupTheory.TitsSystem.FixedPoints.Split
+import TauCeti.GroupTheory.TitsSystem.FixedPoints.Split
 import TauCeti.LinearAlgebra.RootSystem.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The split Tits system on the fixed points of a field endomorphism on a Chevalley datum

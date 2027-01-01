@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.ChartedSpace
 public import TauCeti.Geometry.Manifold.ExtChartAt
 public import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Regular levels and sublevels in dimension zero

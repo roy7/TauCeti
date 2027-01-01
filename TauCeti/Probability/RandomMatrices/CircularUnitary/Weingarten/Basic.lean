@@ -20,6 +20,7 @@ import TauCeti.GroupTheory.Perm.OrbitCount.Option
 import TauCeti.GroupTheory.Perm.SwapFactors
 import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 import TauCeti.RingTheory.Semisimple.Regular
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weingarten function of the unitary group

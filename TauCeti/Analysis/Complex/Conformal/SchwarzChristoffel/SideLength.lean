@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Data.Fin.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Edge
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
 
 /-!
 # Side lengths in the Schwarz--Christoffel formula

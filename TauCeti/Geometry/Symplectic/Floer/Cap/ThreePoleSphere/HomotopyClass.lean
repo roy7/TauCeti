@@ -7,13 +7,19 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere
 public import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup.Sphere
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.CapClass
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.FundamentalClass
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.CapClass
+import TauCeti.Geometry.Manifold.Instances.OnePoint.FundamentalClass
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
 import TauCeti.Geometry.Manifold.Instances.OnePoint.RealChart
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Hurewicz
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a map of the three-pole sphere is the class of the sphere

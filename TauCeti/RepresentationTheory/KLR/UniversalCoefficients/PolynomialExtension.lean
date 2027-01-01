@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Homogeneous
-public import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Filtered coefficients as a polynomial extension of homogeneous coefficients

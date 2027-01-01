@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Refinement
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
 
 /-!

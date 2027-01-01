@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Homology
+import TauCeti.Algebra.Homology.HomologicalComplex.Homology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Short exact sequences of continuous cochains with their topologies

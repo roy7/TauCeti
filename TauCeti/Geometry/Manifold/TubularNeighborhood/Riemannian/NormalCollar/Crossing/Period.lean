@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Period
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.BandComplement
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Crossing.Form
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.BandComplement
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Crossing.Form
 import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition

@@ -14,6 +14,9 @@ import TauCeti.Topology.Algebra.Module.ModuleTopology
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 
 /-!
 # Base change of adeles

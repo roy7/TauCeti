@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Quotient
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.GroupTheory.GroupAction.Effective
-public import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Lie.Subgroup.Differential
 public import TauCeti.Geometry.Lie.Subgroup.Quotient
 import TauCeti.Algebra.Lie.Quotient
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
@@ -18,6 +18,7 @@ import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Lie.Functor
 
 /-!
 # Quotients of Lie groups by closed normal subgroups

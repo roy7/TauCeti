@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.FlatBoundary
-public import TauCeti.Analysis.PDE.Regularity.HalfSpace.Basic
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.FlatBoundary
+import TauCeti.Analysis.PDE.Regularity.HalfSpace.Basic
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
@@ -23,6 +23,15 @@ import TauCeti.Analysis.Sobolev.W1p.Symmetry
 import TauCeti.Analysis.Sobolev.WeakDeriv.NormalTangential
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.MeasureTheory.Function.PreciseRepresentative.HalfSpace
+import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Normed.Operator.Holder
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Hölder continuity of the second derivatives up to the boundary of a half-space

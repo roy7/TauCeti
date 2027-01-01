@@ -9,9 +9,9 @@ public import Mathlib.CategoryTheory.Action.Limits
 import TauCeti.CategoryTheory.Action.Rigid
 import TauCeti.CategoryTheory.Monoidal.Rigid.TripleContraction
 public import TauCeti.CategoryTheory.Action.External
-public import TauCeti.CategoryTheory.Action.Monoidal
+import TauCeti.CategoryTheory.Action.Monoidal
 public import Mathlib.CategoryTheory.Monoidal.End
-public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Matrix coefficients of an action on an object of a category

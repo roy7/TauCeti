@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.Limits.Basic
-public import TauCeti.Topology.Category.TopCat.Normal
-public import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
-public import TauCeti.Topology.Separation.Sigma
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+import TauCeti.Topology.Category.TopCat.Normal
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.Separation.Sigma
+public import Mathlib.Topology.CWComplex.Abstract.Basic
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 
 /-!
 # Relative CW complexes on normal spaces are normal

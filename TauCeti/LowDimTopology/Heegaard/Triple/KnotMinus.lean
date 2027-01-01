@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.GradedModule.Monomial.Finsupp
-public import TauCeti.Algebra.Polynomial.Coeff.Basic
+import TauCeti.Algebra.Polynomial.Coeff.Basic
 public import TauCeti.LowDimTopology.Heegaard.Triple.TriangleMap
+import TauCeti.Algebra.Polynomial.Coeff.Finsum
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # The minus knot triangle maps and the Alexander filtration of the minus triangle maps

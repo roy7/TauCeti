@@ -8,6 +8,12 @@ module
 public import TauCeti.CategoryTheory.Action.Smooth.Site
 public import TauCeti.Topology.Homeomorph.Prod
 public import Mathlib.Topology.Algebra.MulAction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Continuous descent on a point

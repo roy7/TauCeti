@@ -8,10 +8,11 @@ module
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
 
 import TauCeti.Algebra.Quaternion.SplittingCriterion
 import TauCeti.Algebra.Ring.Invertible
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 
 /-!
 # Split quaternion unitary groups

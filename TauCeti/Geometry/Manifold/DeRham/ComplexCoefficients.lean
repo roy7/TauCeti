@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Complexification
+import TauCeti.Geometry.Manifold.DifferentialForm.Complexification
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # De Rham cohomology with complex coefficients

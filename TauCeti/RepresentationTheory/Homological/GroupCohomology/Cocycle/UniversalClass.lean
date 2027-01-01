@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.R
 
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet cocycles are compositions with a universal cocycle

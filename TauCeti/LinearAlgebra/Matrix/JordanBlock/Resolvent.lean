@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.LinearAlgebra.Matrix.JordanBlock.Polynomial
+import TauCeti.LinearAlgebra.Matrix.JordanBlock.Polynomial
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.LinearAlgebra.Matrix.SuperdiagonalShift
+public import TauCeti.LinearAlgebra.Matrix.JordanBlock.Basic
 
 /-!
 # Resolvents of Jordan blocks

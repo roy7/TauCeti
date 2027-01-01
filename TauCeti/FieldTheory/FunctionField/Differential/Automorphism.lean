@@ -8,6 +8,10 @@ module
 public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
 public import TauCeti.FieldTheory.FunctionField.Differential.LocalComponent
 public import TauCeti.FieldTheory.FunctionField.Repartition.Automorphism
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group acting on Weil differentials

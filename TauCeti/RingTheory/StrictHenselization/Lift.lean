@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Local
+import TauCeti.RingTheory.StrictHenselization.Local
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.RingTheory.Henselian
 import TauCeti.RingTheory.Henselian.Etale
+public import TauCeti.RingTheory.StrictHenselization.Algebra
 
 /-!
 # Lifting property of the pointed étale colimit

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Prod.Basic
 public import TauCeti.Algebra.Homology.DG.Algebra.TensorProduct
-public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Derivation
+import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Derivation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Differentials on the signed symmetric algebra of a product

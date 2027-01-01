@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.Prod
 public import Mathlib.Order.Filter.Extr
 public import TauCeti.Statistics.MissingData.MissingAtRandom
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The observed-data likelihood and ignorability

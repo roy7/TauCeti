@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Broken
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.LinearAlgebra.TensorProduct.Dual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral Morse diagonal of a product manifold

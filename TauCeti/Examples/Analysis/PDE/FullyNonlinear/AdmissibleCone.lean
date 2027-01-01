@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
-public import TauCeti.Data.Fin.Basic
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Examples and non-examples of admissible cones in `ℝ²`

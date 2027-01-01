@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.List.Cycle
-public import TauCeti.Algebra.Algebra.CyclicQuotient
+import TauCeti.Algebra.Algebra.CyclicQuotient
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
 
 /-!

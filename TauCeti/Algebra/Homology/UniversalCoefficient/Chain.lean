@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Commutative
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Coefficients.Cross
+import TauCeti.Algebra.Homology.Monoidal.Homology.Coefficients.Cross
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Left
 import TauCeti.Algebra.Homology.Single.MapBifunctor
+public import TauCeti.Algebra.Homology.Monoidal.Tensor.Single
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Coefficients.Basic
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The universal coefficient sequence of a chain complex

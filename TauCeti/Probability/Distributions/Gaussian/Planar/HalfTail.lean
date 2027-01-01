@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.TruncatedMean
-public import TauCeti.Probability.Distributions.Gaussian.TailComparison
+import TauCeti.Probability.Distributions.Gaussian.TruncatedMean
+import TauCeti.Probability.Distributions.Gaussian.TailComparison
 import Mathlib.Analysis.Complex.ExponentialBounds
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.CDF
 
 /-!
 # Gaussian half-tail comparison

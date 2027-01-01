@@ -12,6 +12,8 @@ import TauCeti.Analysis.CompletelyMonotone.Bernstein.HausdorffBernsteinWidder
 import TauCeti.Analysis.CompletelyMonotone.Bernstein.Power
 import TauCeti.Analysis.CompletelyMonotone.Laplace.NegativeMoment
 import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Analysis.CompletelyMonotone.Composition
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complete monotonicity of the Mittag-Leffler functions

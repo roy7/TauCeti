@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Frobenius
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Datum
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Datum
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Closure
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The ambient group of the Ree family of type `G₂`

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Existence
-public import TauCeti.NumberTheory.NumberField.Ideal.Inert.Completion
+import TauCeti.NumberTheory.NumberField.Ideal.Inert.Completion
 public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert
-public import TauCeti.NumberTheory.Padics.AdicCompletion
+import TauCeti.NumberTheory.Padics.AdicCompletion
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Completions at a special inert prime

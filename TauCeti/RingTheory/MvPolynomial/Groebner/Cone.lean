@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Buchberger
-public import TauCeti.Data.Finsupp.MonomialOrder.Weight
+import TauCeti.RingTheory.MvPolynomial.Groebner.Buchberger
+import TauCeti.Data.Finsupp.MonomialOrder.Weight
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Basic
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Finite comparison certificates for Gröbner bases

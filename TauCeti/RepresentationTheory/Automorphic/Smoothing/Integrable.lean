@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Operations
+import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Operations
 public import TauCeti.MeasureTheory.Group.Height
 import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Seminorm
 import TauCeti.RepresentationTheory.Automorphic.SchwartzFunction
+public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Basic
 
 /-!
 # Integrability of adelic Schwartz functions against functions of moderate growth

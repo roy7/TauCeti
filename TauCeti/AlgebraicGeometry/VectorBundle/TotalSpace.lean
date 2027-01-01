@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
+public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
 
 /-!
 # The geometric total space of a vector bundle

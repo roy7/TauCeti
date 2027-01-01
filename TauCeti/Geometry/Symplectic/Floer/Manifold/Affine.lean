@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.RealChart
 public import TauCeti.Geometry.Symplectic.Floer.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # Floer solutions read through affine maps of the domain, for a manifold target

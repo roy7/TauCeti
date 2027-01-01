@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.One
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Right-linear functionals as degree-one Yoneda classes

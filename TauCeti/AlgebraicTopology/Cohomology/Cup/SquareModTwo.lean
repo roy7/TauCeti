@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.Data.ZMod.Four
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cup square of a degree-one class mod two

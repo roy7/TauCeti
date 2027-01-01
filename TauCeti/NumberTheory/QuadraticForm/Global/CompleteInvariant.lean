@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
 import TauCeti.NumberTheory.QuadraticForm.Global.Isometry
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.NumberTheory.QuadraticForm.Global.Realization.Basic
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
 
 /-!
 # The system of local invariants is a complete invariant

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 
 import TauCeti.Algebra.Lie.Coadjoint
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.CartanChart
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Topology.Algebra.GroupAction.PrincipalPoints
+import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
+public import Mathlib.RepresentationTheory.Stabilizer
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The isotropy algebra at a principal point of a Hamiltonian space

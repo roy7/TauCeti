@@ -14,6 +14,7 @@ import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Colim
 import Mathlib.CategoryTheory.Abelian.Refinements
 import Mathlib.CategoryTheory.Filtered.Connected
 import Mathlib.CategoryTheory.Limits.Connected
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Graded pieces detect isomorphisms of complete filtrations

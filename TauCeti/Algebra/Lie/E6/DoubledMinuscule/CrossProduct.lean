@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
 public import TauCeti.Algebra.Lie.E6.Minuscule.CubicForm
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantMultiplication
-public import TauCeti.LinearAlgebra.Matrix.PartialMap
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantMultiplication
+import TauCeti.LinearAlgebra.Matrix.PartialMap
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
+public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
 
 /-!
 # The cross product on the doubled type-E6 minuscule module

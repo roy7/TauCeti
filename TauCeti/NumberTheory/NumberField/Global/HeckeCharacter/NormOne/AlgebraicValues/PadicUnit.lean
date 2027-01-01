@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AlgebraicValues
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AlgebraicValues
 import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PadicNorm
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Basic
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # `p`-adic units among the values of base changes from the norm-one torus

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Convex.SupportFunction.Epigraph
 import Mathlib.Analysis.Convex.Mul
+import TauCeti.Analysis.Convex.FenchelMoreau
 
 /-!
 # Checks: the closed perspective of the squared norm

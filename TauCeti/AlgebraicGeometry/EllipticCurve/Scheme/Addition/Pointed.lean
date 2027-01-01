@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Morphism
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic

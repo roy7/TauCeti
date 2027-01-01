@@ -6,12 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Weight.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Weight.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Character
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Points
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Cotangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Etale
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Points
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Etale
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weight spaces of the adjoint representation

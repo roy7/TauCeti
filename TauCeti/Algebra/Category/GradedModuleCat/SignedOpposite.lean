@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Homology.DG.Module.Right.Composition
 public import TauCeti.Algebra.Module.GradedModule.LeftToRight
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 
 /-!
 # Homogeneous maps through the signed opposite

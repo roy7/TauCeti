@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
 
 /-!
 # The augmentation of a pairing of cubical chains

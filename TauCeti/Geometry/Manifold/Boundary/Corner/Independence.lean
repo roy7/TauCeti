@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Corner.Atlas
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Uniqueness
-public import TauCeti.Geometry.Manifold.Boundary.Collar.GlobalDepth
+import TauCeti.Geometry.Manifold.Boundary.Collar.Uniqueness
+import TauCeti.Geometry.Manifold.Boundary.Collar.GlobalDepth
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Prod
 import TauCeti.Order.Filter.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Independence of the rounded product from the collars

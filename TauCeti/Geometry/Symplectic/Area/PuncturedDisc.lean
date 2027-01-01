@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Area.Basic
-public import TauCeti.MeasureTheory.Integral.Circle.LIntegral
+import TauCeti.MeasureTheory.Integral.Circle.LIntegral
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
@@ -14,6 +14,7 @@ import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import TauCeti.Geometry.Symplectic.Duality
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Symplectic Stokes on a finite-energy punctured disc

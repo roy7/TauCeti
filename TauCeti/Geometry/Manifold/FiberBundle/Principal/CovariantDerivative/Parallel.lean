@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Parallel sections of the adjoint bundle are determined by one value

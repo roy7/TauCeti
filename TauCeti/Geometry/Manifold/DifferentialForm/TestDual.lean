@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Density
-public import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
+import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.VectorBundle.ContinuousAlternatingMap
+public import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.Diffeomorph
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Differential forms as density-valued double duals

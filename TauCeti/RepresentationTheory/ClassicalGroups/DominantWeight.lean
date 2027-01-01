@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
 public import Mathlib.Data.Fin.Tuple.Sort
 public import TauCeti.Algebra.Order.BigOperators.Dominance
-public import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.Combinatorics.Young.OfRowLens
+public import Mathlib.Combinatorics.Young.YoungDiagram
 
 /-!
 # Dominant weights for the general linear group

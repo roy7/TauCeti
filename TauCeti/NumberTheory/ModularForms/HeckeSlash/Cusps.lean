@@ -5,8 +5,11 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
+import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+public import Mathlib.NumberTheory.ModularForms.BoundedAtCusp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Hecke slash sum vanishes, and is bounded, at the cusps

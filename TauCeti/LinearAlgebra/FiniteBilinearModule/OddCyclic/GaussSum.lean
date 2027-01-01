@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Basic
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.GaussSum
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.GaussSum
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Data.ZMod.Torsion
@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.LegendreSymbol.Complex
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.GaussSum
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.GaussSum
 import Mathlib.Data.ZMod.Units
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
 
 /-!
 # Gauss sums of the odd cyclic generators

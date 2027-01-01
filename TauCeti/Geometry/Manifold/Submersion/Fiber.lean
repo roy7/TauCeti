@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import Mathlib.Geometry.Manifold.Submersion
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Local parametrizations of submersion fibers

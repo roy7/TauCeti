@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Lie.Abelian
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
-public import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.Symplectic.Basic
+public import Mathlib.Algebra.Lie.Classical
+public import Mathlib.LinearAlgebra.Matrix.Hermitian
 
 /-!
 # The quaternionic unitary Lie algebra `𝔰𝔭(p, q)`

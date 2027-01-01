@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.ClosedOrbit
+import TauCeti.AlgebraicGeometry.GroupAction.ClosedOrbit
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Dimension
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.Points
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+import TauCeti.AlgebraicGeometry.GroupAction.Stabilizer
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Extremal points and the one-entry extension

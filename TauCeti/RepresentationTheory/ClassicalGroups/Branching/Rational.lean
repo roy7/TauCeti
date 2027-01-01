@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Character
 public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Branching of rational Weyl-module characters

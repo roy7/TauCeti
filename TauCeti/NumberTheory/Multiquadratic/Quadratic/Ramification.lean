@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
-public import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
 import Mathlib.Algebra.BigOperators.Associated
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Field
 import TauCeti.NumberTheory.NumberField.IntegralSqrt
-import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.Algebra.Squarefree
 
 /-!
 # Ramification of primes in a quadratic field

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Corners.Submersion
+import TauCeti.Geometry.Manifold.Corners.Submersion
 public import TauCeti.Geometry.Manifold.Lorentzian.Null.DoubleFoliation
+public import TauCeti.Geometry.Manifold.Corners.Stratum
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Null foliations at the corners of a manifold

@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.Tensor
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ExtensionByZero
-public import TauCeti.CategoryTheory.Sites.Point.TorAmplitude
+import TauCeti.CategoryTheory.Sites.Point.TorAmplitude
 import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.Stalk
 import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
+public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
 
 /-!
 # Tor amplitude of complexes of étale sheaves

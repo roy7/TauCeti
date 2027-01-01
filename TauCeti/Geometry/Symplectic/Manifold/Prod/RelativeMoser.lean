@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.ProdUnion
-public import TauCeti.Geometry.Symplectic.Manifold.Moser.Path
+import TauCeti.Geometry.Manifold.DeRham.ProdUnion
+import TauCeti.Geometry.Symplectic.Manifold.Moser.Path
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
 import TauCeti.Geometry.Symplectic.MixedWedge
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative Moser deformation to a product form on a product of surfaces

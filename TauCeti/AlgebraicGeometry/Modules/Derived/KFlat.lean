@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.ProjectionFormula
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.ProjectionFormula
+import TauCeti.Algebra.Homology.Monoidal.Tensor.ProjectionFormula
 import TauCeti.Algebra.Homology.Monoidal.KFlat.ProjectionFormula
 import TauCeti.CategoryTheory.Monoidal.Closed.Equivalence
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Closed
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import TauCeti.Algebra.Homology.Bifunctor.Single
 
 /-!
 # K-flat complexes and restriction along open immersions

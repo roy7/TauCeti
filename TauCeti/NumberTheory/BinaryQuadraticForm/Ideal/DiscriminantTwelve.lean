@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Class
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.NarrowPic
 
 /-!
 # The orientation witness at discriminant twelve

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ContMDiffMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Sections in the weak Whitney topology of maps into the total space

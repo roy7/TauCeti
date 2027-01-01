@@ -11,6 +11,10 @@ public import Mathlib.CategoryTheory.IsoCat
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
 public import Mathlib.CategoryTheory.Monad.Algebra
 public import TauCeti.CategoryTheory.FiberedCategory.Isofibration
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Standard examples of isofibrations

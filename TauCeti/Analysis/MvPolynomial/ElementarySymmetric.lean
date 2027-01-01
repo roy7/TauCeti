@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.MvPolynomial.Jacobian
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Derivatives of the elementary symmetric functions

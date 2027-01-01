@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule
 public import TauCeti.Combinatorics.Young.RowStandardTableau.Corner
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Corner embeddings of integral Young permutation modules

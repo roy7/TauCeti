@@ -8,15 +8,18 @@ module
 public import Mathlib.Topology.Connected.LocallyPathConnected
 public import Mathlib.Topology.Connected.PathConnected
 public import TauCeti.Topology.Circle.Loop
-public import TauCeti.Topology.CompactOpen
-public import TauCeti.Topology.ContinuousMap.Precomp
-public import TauCeti.Topology.MappingSpace.Evaluation
-public import TauCeti.Topology.MappingSpace.Group
+import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.ContinuousMap.Precomp
+import TauCeti.Topology.MappingSpace.Evaluation
+import TauCeti.Topology.MappingSpace.Group
 public import Mathlib.Topology.Homotopy.Basic
 public import Mathlib.Topology.Homotopy.HomotopyGroup
 import TauCeti.Topology.Homotopy.Homotopic.With
 import TauCeti.Topology.PathComponent
 import TauCeti.Topology.ContinuousMap.CodRestrict
+public import TauCeti.Topology.MappingSpace.Based
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Topology.ContinuousMap.Algebra
 
 /-!
 # Paths of free loops, closed unit-interval paths, and contractible free loops

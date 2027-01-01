@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.MvPolynomial
+import TauCeti.Algebra.DualNumber.MvPolynomial
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Infinitesimal.Tangent.Space
 
 /-!

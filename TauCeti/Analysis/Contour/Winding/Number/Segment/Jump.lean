@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
-public import TauCeti.Analysis.Contour.Winding.Number.Segment.Formula
+import TauCeti.Analysis.Contour.Winding.Number.Segment.Formula
 import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Concat
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Continuity
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.LocallyConstant
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The winding number differs by one across a straight segment

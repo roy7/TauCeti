@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+public import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # Rings of `S`-integers transport along an isomorphism of Dedekind domains

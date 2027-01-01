@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Character
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+import TauCeti.NumberTheory.Padics.TwistedUnits
+public import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Orientation images of rank-two dyadic presentations

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Dual
+import TauCeti.Algebra.Module.Injective.Dual
 import TauCeti.Algebra.Module.Injective.DivisionRing
 import TauCeti.Algebra.Module.Injective.SelfInjective
 import TauCeti.Algebra.Module.Opposite
 import TauCeti.Logic.Small.Opposite
-public import TauCeti.LinearAlgebra.Dual.RightAction
-import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+import TauCeti.LinearAlgebra.Dual.RightAction
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.RingTheory.Finiteness.Small
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Linear duality exchanges projective and injective modules

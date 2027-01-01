@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.Two
-public import TauCeti.GroupTheory.Complement.Prod
-public import TauCeti.GroupTheory.Complement.Sylow
-public import TauCeti.GroupTheory.GroupExtension.Quotient.Restriction
+import TauCeti.Data.ZMod.Two
+import TauCeti.GroupTheory.Complement.Prod
+import TauCeti.GroupTheory.Complement.Sylow
+import TauCeti.GroupTheory.GroupExtension.Quotient.Restriction
 public import TauCeti.GroupTheory.GroupExtension.ZModFour
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Subgroups
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Subgroups
+import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
+public import TauCeti.GroupTheory.Complement.Local
+public import TauCeti.GroupTheory.GroupExtension.Cohomology
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import TauCeti.GroupTheory.GroupExtension.Quotient.Action
+import TauCeti.GroupTheory.GroupExtension.Splitting
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.GroupTheory.Sylow
 
 /-!
 # Cyclic non-splitting and sharpness of complement-existence criteria

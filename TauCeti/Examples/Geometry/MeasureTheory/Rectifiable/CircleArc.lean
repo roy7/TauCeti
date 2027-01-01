@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Density
-public import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The arcs of a circle near one of its points

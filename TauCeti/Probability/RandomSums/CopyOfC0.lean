@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.WeaklyUnconditionallyCauchy
+import TauCeti.Analysis.Normed.Module.WeaklyUnconditionallyCauchy
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 public import TauCeti.Probability.IndependentSeries.PartialSum
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
@@ -18,6 +18,7 @@ import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.IndependentSeries.BoundedPartialSums
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Random sign series and copies of `c₀`

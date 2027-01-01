@@ -6,10 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterKernel
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Character
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Character
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.ClosedSubgroup
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The character kernel of a connected solvable group is unipotent

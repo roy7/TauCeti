@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.BundleDistribution
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
 import TauCeti.Analysis.LocallyConvex.Barrelled
 
 /-!

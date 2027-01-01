@@ -7,14 +7,24 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.Algebra.AlgebraicGroup.Smooth.Injective
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FormallySmooth
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Differentials of dominant homomorphisms of affine groups

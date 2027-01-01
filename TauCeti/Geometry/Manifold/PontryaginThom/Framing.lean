@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OnePointSphereHomeomorph
-public import TauCeti.Geometry.Manifold.PontryaginThom.Degree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OnePointSphereHomeomorph
+import TauCeti.Geometry.Manifold.PontryaginThom.Degree
+public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 
 /-!
 # Changing the framing of a Pontryagin–Thom collapse

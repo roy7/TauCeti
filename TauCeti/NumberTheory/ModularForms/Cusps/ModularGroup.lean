@@ -7,8 +7,9 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.Cusps
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.Modular.ConjugateTranslation
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Modular-group action on cusps

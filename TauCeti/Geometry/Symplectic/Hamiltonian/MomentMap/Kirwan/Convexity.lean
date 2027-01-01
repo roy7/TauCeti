@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.ClosedChamber
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.ClosedChamber
 
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal.Connected
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Principal
 import TauCeti.Topology.Connected.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kirwan's convexity theorem

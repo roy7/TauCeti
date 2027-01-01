@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BarBasis.Subquotient
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BarBasis.Subquotient
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BasedModule.Basic
+public import TauCeti.LinearAlgebra.Submodule.ScalarTower
+public import TauCeti.LinearAlgebra.LinearMap.ScalarTower
+public import TauCeti.LinearAlgebra.Basis.AdaptedSubmodule
 
 /-!
 # Submodules and quotients of based modules

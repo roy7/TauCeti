@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.DividedPowers.Associative
 public import Mathlib.RingTheory.Nilpotent.Exp
 import Mathlib.Algebra.Ring.Action.ConjAct
 import TauCeti.RingTheory.Nilpotent.Pi
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Nilpotent exponentials and their integral forms

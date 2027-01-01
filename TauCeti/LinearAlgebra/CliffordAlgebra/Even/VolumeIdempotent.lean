@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Center
 public import TauCeti.RingTheory.Idempotents.SquareRootOne
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Volume idempotents in even Clifford algebras

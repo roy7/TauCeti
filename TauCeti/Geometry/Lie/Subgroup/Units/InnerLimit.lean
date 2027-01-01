@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Units
 public import TauCeti.Topology.Algebra.Group.Subgroup.InnerLimit
 public import TauCeti.Topology.Algebra.Module.InnerLimitOfSelections
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lie algebras of inner limits of subgroups

@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.TwoForm.Closed
 import TauCeti.Geometry.Manifold.TwoForm.Pullback
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.OpenPartialHomeomorph.SubsetPreimage
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Symplectic submanifolds of a normed space with a constant form

@@ -12,6 +12,15 @@ public import Mathlib.RingTheory.LaurentSeries
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.RingTheory.PowerSeries.DFinite.Descent
 import Mathlib.RingTheory.PowerSeries.Exp
+import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.Analysis.Analytic.ExtractZeros
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.Algebra.Polynomial.BigOperators
 
 /-!
 # Holonomic power series with integral pullback

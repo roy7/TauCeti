@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Matrix.Order
 public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.InnerProductSpace.Polar.Isometry
 import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The canonical polar factor of a rectangular matrix

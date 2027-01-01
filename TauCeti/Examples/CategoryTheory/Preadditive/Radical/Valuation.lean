@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Preadditive.Radical.Valuation
 public import Mathlib.RingTheory.DualNumber
 public import Mathlib.RingTheory.ZMod.LocalRing
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
 -- Non-public: the scaling of morphisms, the `k`-linear structure over a field, the local
 -- endomorphism ring of `R` over itself, the irreducibility of the maps of an almost-split sequence,
 -- the Noetherian criterion, the maximal ideal of `ℤ/p²ℤ` and the nonvanishing of `p` in `ℤ/p²ℤ`
@@ -20,6 +20,7 @@ import TauCeti.CategoryTheory.AlmostSplit.Components
 import TauCeti.Data.ZMod.LocalRing
 import TauCeti.Data.ZMod.Nilpotent
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
 
 /-!
 # The valuations of the arrows between `ℤ/pℤ` and `ℤ/p²ℤ`

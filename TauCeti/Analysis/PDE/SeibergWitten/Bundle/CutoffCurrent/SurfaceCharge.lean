@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.SurfaceIntegral
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.SurfaceIntegral
 import TauCeti.Geometry.Manifold.DeRham.Integration.Exact
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 
 /-!
 # The charge of the cutoff current on a closed surface

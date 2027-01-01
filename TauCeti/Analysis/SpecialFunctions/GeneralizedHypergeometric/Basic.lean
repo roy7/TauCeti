@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Shift
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Shift
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Complex.SlitPlane
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 
 /-!
 # The principal branch of the generalized hypergeometric function

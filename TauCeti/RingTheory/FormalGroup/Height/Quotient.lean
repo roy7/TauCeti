@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Height.Basic
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 import TauCeti.RingTheory.CanonicalSubmonoid.PowerSeries
 import TauCeti.RingTheory.FormalGroup.BaseChange
 import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange

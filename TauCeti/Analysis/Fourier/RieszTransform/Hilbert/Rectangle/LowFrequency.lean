@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.LowFrequency
+import TauCeti.Analysis.Fourier.Multiplier.LowFrequency
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
 
 /-!

@@ -13,6 +13,9 @@ import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Block
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.CycleWord
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The cycle-block words form a basis of the cocenter of a Hecke stage

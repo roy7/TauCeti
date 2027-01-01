@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
 import TauCeti.Algebra.Module.Torsion.Cokernel
 import TauCeti.GroupTheory.Finiteness
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Gabber's bound for the torsion in the homology of a based complex

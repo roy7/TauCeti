@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.Basic
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.Integral.Basic
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.PuncturedDisc.Gauss
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The integral Robba ring inside the Robba ring

@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.Basic
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Algebra.Module.GradedModule.Trivial
 public import Mathlib.LinearAlgebra.Multilinear.Basic
 import Mathlib.LinearAlgebra.DirectSum.Basis
 import TauCeti.Algebra.DirectSum.Component
-import TauCeti.Algebra.DirectSum.Internal
+public import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.Multilinear.Span
 
 /-!

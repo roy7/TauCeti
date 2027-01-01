@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Comoment
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Comoment
 public import TauCeti.LinearAlgebra.Projectivization.HermitianProjector
-public import TauCeti.LinearAlgebra.Projectivization.OnePoint
+import TauCeti.LinearAlgebra.Projectivization.OnePoint
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Deriv
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The moment map of the diagonal torus on the Riemann sphere

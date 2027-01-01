@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
 public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Functoriality
 -- Proof-only: identify the full-subcategory lifts with their underlying module functors.
 import all TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
 import all TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Basic
 
 /-!
 # Pullback of exterior powers of vector bundles

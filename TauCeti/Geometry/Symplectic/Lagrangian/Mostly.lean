@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.MostlySubmanifold.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Mostly Lagrangian subsets

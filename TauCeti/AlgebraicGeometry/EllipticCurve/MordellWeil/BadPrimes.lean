@@ -11,10 +11,11 @@ public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 public import Mathlib.RingTheory.Localization.Integral
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.XSubT
 public import TauCeti.RingTheory.AdjoinRoot.Factors
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 import TauCeti.RingTheory.Valuation.Root.Monic
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 
 /-!
 # The bad primes of a Weierstrass curve, and the arithmetic away from them

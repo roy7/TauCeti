@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice.MomentMap
-public import TauCeti.Geometry.Symplectic.Manifold.EquivariantDarboux
+import TauCeti.Geometry.Symplectic.Manifold.EquivariantDarboux
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The quadratic model of a Hamiltonian action at a fixed point

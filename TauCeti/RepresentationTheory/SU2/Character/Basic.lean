@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.Character
-public import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
+import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
+import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+public import TauCeti.RepresentationTheory.SU2.Basic
 
 /-!
 # Characters of `SU(2)` are even on the maximal torus

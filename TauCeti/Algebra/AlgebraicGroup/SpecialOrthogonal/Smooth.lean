@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Lift
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of the special orthogonal group

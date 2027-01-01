@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.GraphOfGroups.Presentation
 public import TauCeti.Combinatorics.Graph.Serre.SpanningTree
-public import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Omitting the tree relations of a graph of groups

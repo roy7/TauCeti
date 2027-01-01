@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.IndefiniteUnitary.Split
 public import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.IndefiniteUnitary
 import TauCeti.Data.Matrix.Basis
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
 
 /-!
 # A maximal abelian subspace of `𝔭` for `𝔰𝔭(p, q)`

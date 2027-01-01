@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Weyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Weyl
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Separating Weyl words from the positive torus subgroup

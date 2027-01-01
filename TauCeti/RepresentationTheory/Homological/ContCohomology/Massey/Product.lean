@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.Dwyer
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.Dwyer
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.DefiningSystem
 
 /-!
 # Continuous Massey products with trivial coefficients

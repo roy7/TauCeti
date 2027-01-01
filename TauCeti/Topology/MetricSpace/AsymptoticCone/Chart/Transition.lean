@@ -5,10 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
-public import TauCeti.Analysis.Normed.Affine.Isometry.StrictConvex
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
+import TauCeti.Analysis.Normed.Affine.Isometry.StrictConvex
 public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 import TauCeti.Topology.OpenPartialHomeomorph.EMetric
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Basic
+public import Mathlib.Analysis.Convex.StrictConvexSpace
+public import Mathlib.Analysis.Normed.Operator.LinearIsometry
 
 /-!
 # Centered transitions of Euclidean cone charts

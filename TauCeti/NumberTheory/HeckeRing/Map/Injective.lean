@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.HeckeRing.Degree
 
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+public import TauCeti.NumberTheory.HeckeRing.Associativity
 
 /-!
 # Transporting Hecke rings along an injective group homomorphism

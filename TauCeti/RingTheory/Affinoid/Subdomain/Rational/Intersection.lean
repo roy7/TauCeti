@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basis
-public import TauCeti.RingTheory.Affinoid.QuotientNorm
+import TauCeti.RingTheory.Affinoid.QuotientNorm
 
 import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Iterated rational fractions and intersection coordinates

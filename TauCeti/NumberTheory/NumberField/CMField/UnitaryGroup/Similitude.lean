@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Congruence
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 
 import TauCeti.Data.Rat.EqOneOrNegOnePair
 import TauCeti.GroupTheory.Commensurable
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Unitary similitudes with rational multipliers over the finite adeles of a CM field

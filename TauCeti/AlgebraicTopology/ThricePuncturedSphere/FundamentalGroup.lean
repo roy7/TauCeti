@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
-public import TauCeti.AlgebraicTopology.FundamentalGroup.CoverGeneration
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedHalfPlanes
+import TauCeti.AlgebraicTopology.FundamentalGroup.CoverGeneration
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedHalfPlanes
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
 
 /-!
 # The fundamental group of the thrice-punctured sphere

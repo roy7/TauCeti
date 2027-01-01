@@ -14,6 +14,8 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.Kelvin
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import TauCeti.Geometry.Euclidean.Inversion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The exterior Dirichlet problem for the unit sphere

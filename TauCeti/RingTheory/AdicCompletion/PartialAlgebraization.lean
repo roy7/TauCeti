@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.MvPowerSeries.Equiv
 public import Mathlib.RingTheory.MvPowerSeries.Inverse
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Ideal
 public import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct

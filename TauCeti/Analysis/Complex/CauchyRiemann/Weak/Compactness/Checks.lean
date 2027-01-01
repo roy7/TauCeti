@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Comparison
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The hypotheses of compactness for the weak Cauchy–Riemann equation

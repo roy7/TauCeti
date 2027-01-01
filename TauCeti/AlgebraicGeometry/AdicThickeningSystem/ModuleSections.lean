@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Generators
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.FormalCompletion
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 public import TauCeti.AlgebraicGeometry.Sites.Big.Module
 public import TauCeti.RingTheory.TowerLimit
 import TauCeti.AlgebraicGeometry.Modules.Pullback.ClosedImmersion

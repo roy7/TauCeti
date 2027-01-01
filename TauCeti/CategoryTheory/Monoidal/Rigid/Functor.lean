@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
-public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 public import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Exact pairings under strong monoidal functors

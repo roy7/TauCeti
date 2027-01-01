@@ -8,14 +8,18 @@ module
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import TauCeti.Geometry.Contact.StableHamiltonian.Distribution
 public import TauCeti.Geometry.Contact.StableHamiltonian.Flat
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow
-public import TauCeti.Geometry.Manifold.TwoForm.Characteristic
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow
+import TauCeti.Geometry.Manifold.TwoForm.Characteristic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Manifold.Flow.Monodromy
+import TauCeti.Geometry.Manifold.Flow.Monodromy
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path.IntegralCurve
 import TauCeti.Geometry.Manifold.Flow.Integral
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The characteristic flow of a stable Hamiltonian structure

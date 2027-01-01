@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
+import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 public import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
+public import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced center of an affine group

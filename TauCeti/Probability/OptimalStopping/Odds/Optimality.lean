@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Process.Adapted
-public import TauCeti.Probability.OptimalStopping.Odds.LastSuccess
+import TauCeti.Probability.OptimalStopping.Odds.LastSuccess
 public import TauCeti.Probability.OptimalStopping.Odds.Threshold
 import TauCeti.Probability.Independence.Filtration
 import TauCeti.Probability.Process.StoppedValue.Basic
+public import TauCeti.Probability.OptimalStopping.LastSuccessReward
+public import Mathlib.Dynamics.HittingTime
 
 /-!
 # Bruss's odds theorem

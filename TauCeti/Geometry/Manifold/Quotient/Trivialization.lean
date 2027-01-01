@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Quotient
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 public import TauCeti.Topology.FiberBundle.OrbitRelQuotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
 
 /-!
 # Smooth trivializations descend to quotient manifolds

@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # `Pic⁰_{X/S}` at field-valued points, and its torsion

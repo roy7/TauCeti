@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Parseval
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Parseval
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Pi.Basis
 import TauCeti.MeasureTheory.Integral.Dilation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Parseval and expansions for the multi-index Hermite-function basis

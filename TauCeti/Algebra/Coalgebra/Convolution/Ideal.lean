@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.RingTheory.Nilpotent.UnipotentRoot
+public import Mathlib.RingTheory.Bialgebra.Basic
+public import Mathlib.RingTheory.Coalgebra.Convolution
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Convolution algebras with coefficients in an ideal

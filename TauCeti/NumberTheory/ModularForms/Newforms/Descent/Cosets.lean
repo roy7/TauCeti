@@ -6,8 +6,9 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.Data.Nat.ExactDivisor
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # The descent matrices at a prime

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.QCalculus.FormalProduct
-public import TauCeti.RingTheory.QCalculus.Jacobi.TripleProduct
+import TauCeti.RingTheory.QCalculus.Jacobi.TripleProduct
+import TauCeti.RingTheory.PowerSeries.PiTopology
 
 /-!
 # Jacobi's triple product in q-Pochhammer form

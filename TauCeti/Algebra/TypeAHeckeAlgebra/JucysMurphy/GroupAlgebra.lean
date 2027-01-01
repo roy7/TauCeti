@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.PBW
+import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.PBW
 public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
+public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The additive Jucys–Murphy elements at the group-algebra fibers

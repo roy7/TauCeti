@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
-public import TauCeti.CategoryTheory.Functor.Derived.RightDerived.Basic
+import TauCeti.CategoryTheory.Functor.Derived.RightDerived.Basic
+public import Mathlib.CategoryTheory.Functor.Derived.RightDerived
 
 /-!
 # Unbounded right derived functors

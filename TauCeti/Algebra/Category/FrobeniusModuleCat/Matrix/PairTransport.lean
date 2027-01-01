@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.CategoryTheory.Codiscrete
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Reversal.Basic
 import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Bitorsor
 import TauCeti.Data.Matrix.Basic
+public import Mathlib.CategoryTheory.CodiscreteCategory
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 
 /-!
 # Pair-groupoid transport from a trivialized family of difference systems

@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.GaloisSet.Relabelling
-public import TauCeti.FieldTheory.Galois.GaloisSet.Sum
+import TauCeti.FieldTheory.Galois.GaloisSet.Sum
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Mass
-public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
 import TauCeti.Algebra.BigOperators.Group.Finset.Defs
-import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Data.ENNReal.Factorial
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.IntermediateField
 
 /-!
 # Splitting symbols of Galois sets and the transitive mass

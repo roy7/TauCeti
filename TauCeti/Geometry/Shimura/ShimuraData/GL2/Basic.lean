@@ -7,15 +7,16 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Comodule
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.StandardHom
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Basic
 public import TauCeti.Geometry.Shimura.ShimuraData.Pure
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.PointSeparation
 import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.CartanInvolution
-import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Quotient
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Quotient
 import TauCeti.Geometry.Shimura.ShimuraData.GeneralLinearHodge
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The pure Shimura datum of `GL₂`

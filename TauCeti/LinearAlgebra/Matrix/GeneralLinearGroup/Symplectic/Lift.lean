@@ -7,8 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
-public import TauCeti.LinearAlgebra.Matrix.IdealEntries
-public import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # Lifting symplectic matrices

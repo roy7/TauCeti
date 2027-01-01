@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
-public import TauCeti.RepresentationTheory.Level.LocalOperators
+import TauCeti.RepresentationTheory.Level.LocalOperators
 import TauCeti.RepresentationTheory.Coinduced.Higman
 
 /-!

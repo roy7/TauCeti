@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.OneStep.Basic
+import TauCeti.Analysis.ODE.OneStep.Basic
 public import TauCeti.Analysis.ODE.RungeKutta.ANStability
 public import TauCeti.Analysis.ODE.RungeKutta.Embedded
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
 public import TauCeti.Analysis.ODE.RungeKutta.Order.Conditions
-public import TauCeti.Analysis.ODE.RungeKutta.TreeConditions
+import TauCeti.Analysis.ODE.RungeKutta.TreeConditions
 import Mathlib.LinearAlgebra.Complex.Module
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.LinearAlgebra.Matrix.Triangular

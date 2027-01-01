@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
 public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The relative Alexander–Whitney diagonal

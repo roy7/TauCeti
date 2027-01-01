@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Finite
-public import TauCeti.RingTheory.Ideal.Quotient.Integral
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Finite
+import TauCeti.RingTheory.Ideal.Quotient.Integral
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # Powers of cofinite enveloping-algebra ideals

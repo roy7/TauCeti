@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.TwistSign
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.TwistSign
 import TauCeti.Algebra.Module.SignTwisted
 import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Classification
 import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Parity
@@ -25,6 +25,12 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
+public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The twisted signs of an orbit torus are read off its return map

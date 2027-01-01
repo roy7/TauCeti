@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Change of values for points of a homomorphism from the additive group

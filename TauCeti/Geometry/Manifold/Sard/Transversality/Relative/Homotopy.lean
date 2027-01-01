@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sard.Transversality.Relative.Basic
+import TauCeti.Geometry.Manifold.Sard.Transversality.Relative.Basic
 public import Mathlib.Topology.Homotopy.Basic
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
@@ -13,6 +13,14 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.Euclidean
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Retraction
 import TauCeti.Topology.UniformSpace.Compact
+import TauCeti.Geometry.Manifold.FiberProduct.Submersion
+public import TauCeti.Geometry.Manifold.Corners.Stratum
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+public import TauCeti.Geometry.Manifold.Boundary.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Relative transversality up to homotopy

@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 import TauCeti.Analysis.Holder.Integral
 import TauCeti.Analysis.Matrix.QuadraticBounds
 import TauCeti.Analysis.Matrix.Holder

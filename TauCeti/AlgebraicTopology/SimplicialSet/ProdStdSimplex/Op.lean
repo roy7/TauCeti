@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
+public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
+import Mathlib.CategoryTheory.Limits.Preserves.Creates.Finite
 
 /-!
 # Opposites of products of standard simplices

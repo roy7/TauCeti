@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
-public import TauCeti.NumberTheory.NumberField.Units.Signature.Surjective
+import TauCeti.NumberTheory.NumberField.Units.Signature.Surjective
+public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
 
 /-!
 # The narrow class group and the signatures of units

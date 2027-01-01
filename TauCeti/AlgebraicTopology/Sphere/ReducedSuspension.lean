@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
-public import TauCeti.AlgebraicTopology.Sphere.Zero
-public import TauCeti.Topology.Category.TopPair
-public import TauCeti.Topology.Category.TopPair.Quotient
+import TauCeti.AlgebraicTopology.Sphere.Zero
+import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair.Quotient
 public import TauCeti.Topology.Constructions.ReducedSuspension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The reduced suspension of a sphere is a sphere

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Frobenius
+import TauCeti.Analysis.InnerProductSpace.NormDet.Frobenius
 import TauCeti.Algebra.Module.LinearMap.Defs
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.Real.Sqrt
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hilbert–Schmidt distortion of a linear map

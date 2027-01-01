@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Related vector fields in charts

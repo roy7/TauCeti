@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.MaximalInequality.Basic
+import TauCeti.Probability.Martingale.MaximalInequality.Basic
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.UniformCauchy
+public import Mathlib.Probability.Martingale.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Uniform approximation of martingales

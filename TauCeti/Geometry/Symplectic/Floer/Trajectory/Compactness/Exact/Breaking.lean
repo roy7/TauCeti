@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Exact
-public import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Exact
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import Mathlib.Topology.Metrizable.ContinuousMap
 import Mathlib.Topology.UniformSpace.CompactConvergence
 import TauCeti.Dynamics.Flow.BrokenOrbit
@@ -22,6 +22,12 @@ import TauCeti.Geometry.Symplectic.Floer.Stationary
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
 import TauCeti.Topology.CompactOpen
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Breaking of Floer cylinders in a compact subset of an exact symplectic manifold

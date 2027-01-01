@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Algebra.Tower
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Algebra.Module.LinearMap.Basic
 public import Mathlib.LinearAlgebra.BilinearMap
-public import TauCeti.Algebra.Group.AddChar.Basic
+import TauCeti.Algebra.Group.AddChar.Basic
+public import Mathlib.Algebra.Group.AddChar
 
 /-!
 # The annihilator of an additive subgroup or submodule under a character pairing

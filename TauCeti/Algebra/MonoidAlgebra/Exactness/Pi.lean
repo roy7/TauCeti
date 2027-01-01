@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Exactness
+import TauCeti.Algebra.MonoidAlgebra.Exactness
 public import Mathlib.LinearAlgebra.Pi
+public import Mathlib.RingTheory.Ideal.Maps
+public import Mathlib.Algebra.MonoidAlgebra.MapDomain
 
 /-!
 # Forgetting free `ℤ` coordinates of a group algebra

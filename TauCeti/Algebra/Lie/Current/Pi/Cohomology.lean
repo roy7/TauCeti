@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Lie.Cohomology.Continuous.Pi
 public import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.Killing.Basic
+public import TauCeti.Algebra.Lie.Killing.InvariantForm
 
 /-!
 # Independent residue classes for currents in a finite product

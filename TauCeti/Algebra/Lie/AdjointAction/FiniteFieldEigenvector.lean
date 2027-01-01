@@ -8,6 +8,7 @@ module
 public import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.Algebra.Lie.AdjointAction.Frobenius
 import TauCeti.FieldTheory.Finite.ProdXSubC
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Eigenvectors of an inner derivation with eigenvalues in a finite field

@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.AB
 public import TauCeti.Algebra.Category.ModuleCat.Tower.DerivedLimit
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
+import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
 
 /-!
 # The tower of mapping cones of a map to a constant tower

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorField.Pullback
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Naturality of the second covariant derivative under local isometries

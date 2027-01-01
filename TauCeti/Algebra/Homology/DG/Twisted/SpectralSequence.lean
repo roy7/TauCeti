@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Filtration
+import TauCeti.Algebra.Homology.DG.Twisted.Filtration
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
 public import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
 public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology

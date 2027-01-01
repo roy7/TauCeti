@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Equiv.Int
+import TauCeti.Algebra.Group.Equiv.Int
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
 public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
 
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+public import Mathlib.Topology.Algebra.Projectivization
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # The higher homotopy groups of real projective space

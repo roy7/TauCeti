@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Fourier
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Discrete
 import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
+import Mathlib.Analysis.CStarAlgebra.Hom
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Coefficients inside discrete regular crossed products

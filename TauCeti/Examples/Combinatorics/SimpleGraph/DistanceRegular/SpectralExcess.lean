@@ -9,6 +9,24 @@ import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Hamming
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.SpectralExcess
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.StronglyRegular
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Analysis.OrthogonalPolynomials.KernelPolynomial
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
+import TauCeti.Analysis.OrthogonalPolynomials.Recurrence
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.LinearAlgebra.Complex.Realification.Index
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.LinearAlgebra.Dimension.Submodule
 
 /-!
 # Predistance polynomials and the spectral excess of small graphs

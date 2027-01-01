@@ -8,7 +8,7 @@ module
 public import TauCeti.Dynamics.Ergodic.ReturnTime.Depth
 public import TauCeti.Dynamics.Ergodic.RestrictedReturns
 public import TauCeti.Topology.Algebra.GroupAction.LocalBox.Basic
-public import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.MeasureTheory.Group.ThickPart
 

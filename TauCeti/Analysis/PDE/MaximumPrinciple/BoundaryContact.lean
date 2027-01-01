@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma
-public import TauCeti.Analysis.Normed.Affine.AddTorsor.TangentBall
+import TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma
+import TauCeti.Analysis.Normed.Affine.AddTorsor.TangentBall
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Boundary contact for elliptic subsolutions

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Section
+import TauCeti.GroupTheory.GroupExtension.Lift
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Section independence of Clifford reconstruction

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Weighted.Basic
 public import TauCeti.Algebra.Lie.OfAssociative
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Birkhoff's faithful nilpotent representation

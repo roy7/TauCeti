@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+import TauCeti.Algebra.Bialgebra.Module.TensorProduct
 public import Mathlib.Algebra.Module.BigOperators
-public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+import TauCeti.Algebra.HopfAlgebra.InverseAntipode
 public import TauCeti.Algebra.HopfAlgebra.Module.LeftDual
 public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.RingTheory.Finiteness.Basic

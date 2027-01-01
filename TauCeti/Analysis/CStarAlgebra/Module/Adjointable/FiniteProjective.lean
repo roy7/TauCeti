@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Projective
-public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.DenseRange
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.DenseRange
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Frame
-public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Range
+import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Range
 import TauCeti.Analysis.CStarAlgebra.Idempotent
 
 /-!

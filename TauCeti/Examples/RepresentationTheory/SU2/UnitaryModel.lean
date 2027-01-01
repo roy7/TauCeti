@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.UnitaryModel
+import TauCeti.RepresentationTheory.SU2.UnitaryModel
 
 /-!
 # Checks for the unitary model of `Symᵈ(ℂ²)`

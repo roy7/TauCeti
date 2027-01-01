@@ -14,10 +14,15 @@ public import Mathlib.RingTheory.KrullDimension.Polynomial
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
 public import Mathlib.RingTheory.Smooth.Locus
-public import TauCeti.RingTheory.Derivation.Localization
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.Localization.AtPrime.Quotient
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Jacobian criterion for hypersurfaces

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
+import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Symplectic.Manifold.Opens
 
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.Slice.Chart
 import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The level form on the slices of a locally free level

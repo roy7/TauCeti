@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Lie.SkewAdjoint
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.LinearAlgebra.BilinearForm.Squares
+import TauCeti.LinearAlgebra.BilinearForm.Squares
 import TauCeti.Algebra.Lie.SkewAdjoint
+public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 
 /-!
 # Exterior squares and skew-adjoint endomorphisms

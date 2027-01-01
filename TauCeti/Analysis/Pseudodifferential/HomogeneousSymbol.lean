@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Calculus.ContDiff.Homogeneous
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Homogeneous symbols

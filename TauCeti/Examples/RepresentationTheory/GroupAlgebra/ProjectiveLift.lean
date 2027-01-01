@@ -10,11 +10,14 @@ public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.Permutation
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import TauCeti.Algebra.MonoidAlgebra.LocalRing
 import TauCeti.Algebra.Module.Projective.Top
 import TauCeti.NumberTheory.Padics.GroupAlgebra.Reduction
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The regular `ℤ₂`-lattice of `C₂`

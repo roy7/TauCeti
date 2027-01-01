@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.Continuous
 -- Proof-only: Gaussian regularizations at Lebesgue values,
 -- `MeasureTheory.Integrable.tendsto_integral_gaussian_smul_of_tendsto_average_norm_sub`.
 import TauCeti.Analysis.SpecialFunctions.Gaussian.ApproximateIdentity
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Fourier inversion on `L¹` without continuity

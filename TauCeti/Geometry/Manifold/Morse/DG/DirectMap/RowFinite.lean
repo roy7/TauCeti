@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap
 public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map of DG Morse complexes as a direct map of row-finite cocycles

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.Chebotarev
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.Chebotarev
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
 import TauCeti.Algebra.Group.ConjFinite
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Transfer
+public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.VonMangoldt
 
 /-!
 # Prime counting and natural density for Frobenius classes

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Process.HasIndepIncrements
+import TauCeti.Probability.Independence.Process.HasIndepIncrements
 public import Mathlib.Probability.Distributions.Poisson.Basic
 public import Mathlib.Probability.HasLaw
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Deterministic shifts of Poisson counts

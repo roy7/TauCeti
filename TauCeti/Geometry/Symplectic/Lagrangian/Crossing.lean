@@ -9,8 +9,9 @@ public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import TauCeti.Geometry.Symplectic.Prod.Basic
 
 /-!
 # The crossing form of a path of Lagrangian subspaces

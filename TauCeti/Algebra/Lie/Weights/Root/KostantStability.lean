@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
-public import TauCeti.Algebra.Lie.Weights.Chevalley.System
+import TauCeti.Algebra.Lie.Weights.Chevalley.System
+import TauCeti.Algebra.Lie.Weights.Root.String
 
 /-!
 # The Chevalley lattice is stable under divided powers of the adjoint action

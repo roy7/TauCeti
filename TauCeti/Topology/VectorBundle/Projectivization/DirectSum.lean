@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Prod
+import TauCeti.Topology.FiberBundle.Prod
 public import TauCeti.Topology.VectorBundle.Projectivization.Map
 public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.Topology.VectorBundle.Smul
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The projectivizations of the summands of a direct sum

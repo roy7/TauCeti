@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Split
-public import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Split
+import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
 public import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fubini for restricted products of Haar measures

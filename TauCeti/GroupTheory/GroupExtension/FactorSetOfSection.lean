@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.GroupExtension.Basic
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.GroupTheory.GroupExtension.Basic
+import TauCeti.GroupTheory.GroupExtension.Basic
 public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
 public import TauCeti.GroupTheory.GroupExtension.Pullback
 import TauCeti.Algebra.GroupAction.Trivial

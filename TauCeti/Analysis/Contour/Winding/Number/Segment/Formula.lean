@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.Affine
+import TauCeti.Analysis.Contour.Winding.Number.Affine
 import TauCeti.Analysis.Contour.LogDerivFTC
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # The winding number of a straight segment

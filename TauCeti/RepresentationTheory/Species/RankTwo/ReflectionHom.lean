@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Reflection.Hom
-public import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Comma.Reflection.Hom
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
 public import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
 
 /-!

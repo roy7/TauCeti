@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.SmoothAction
 import TauCeti.Analysis.Normed.Module.FiniteDimension.EquivalentNorms
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge.Stabilizer
 import TauCeti.Topology.Algebra.GroupAction.InvariantBasis
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The stabilizer of a connection acting on the connections of class `H^s`

@@ -12,7 +12,7 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import TauCeti.Algebra.Exact.LongSequence
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import Mathlib.Algebra.FiveLemma
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure

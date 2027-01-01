@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.Analysis.Normed.Module.Ball.Action
-public import TauCeti.Analysis.Normed.Module.Normalize
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
 public import TauCeti.Topology.ComplexProjectiveSpace.Charts
-public import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 import all TauCeti.Topology.ComplexProjectiveSpace.Basic
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 
 /-!
 # The Hopf fibration `S¹ → S²ⁿ⁺¹ → CPⁿ`

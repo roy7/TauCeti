@@ -11,6 +11,9 @@ import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.LocallyConstant
 import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 import TauCeti.Topology.LocallyConstant.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local constancy of the relative Picard degree

@@ -11,7 +11,11 @@ public import Mathlib.Algebra.Category.Grp.Adjunctions
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.CategoryTheory.Comma.Over.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Augmentation
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Augmentation
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import Mathlib.AlgebraicTopology.SimplicialSet.Basic
+public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
+public import Mathlib.CategoryTheory.MorphismProperty.LiftingProperty
 
 /-!
 # Evaluating a simplicial polynomial resolution on a polynomial algebra

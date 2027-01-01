@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypergeometric.GeneratingFunction
-public import TauCeti.Probability.Distributions.Hypergeometric.Moments
+import TauCeti.Probability.Distributions.Hypergeometric.GeneratingFunction
+import TauCeti.Probability.Distributions.Hypergeometric.Moments
 
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.Hypergeometric.Basic
+public import TauCeti.Probability.GeneratingFunction
 
 /-!
 # Observable formulas for the hypergeometric distribution

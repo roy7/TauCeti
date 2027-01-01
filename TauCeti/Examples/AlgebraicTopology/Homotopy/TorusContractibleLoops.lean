@@ -7,6 +7,48 @@ module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Torus.LoopSpace
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.Topology.Homotopy.GenLoop.Contractible
+import TauCeti.Topology.Path.Segment
+import TauCeti.Topology.Covering.LoopSpace
+import TauCeti.Topology.Homotopy.LoopSpaceFibration
+import TauCeti.Topology.PathSpace.Moore.Homotopy
+import TauCeti.Topology.PathSpace.Moore.Covering
+import TauCeti.Topology.MappingSpace.Evaluation
+import TauCeti.Topology.MappingSpace.Group
+import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
+import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.Topology.Homotopy.OpenBoxLifting
+import TauCeti.Topology.ContinuousMap.Glue.Halves
+import TauCeti.Topology.Category.TopCat.Pullback
+import TauCeti.Topology.Homotopy.Lifting.OpenBox
+import TauCeti.Topology.Homotopy.Lifting.Relative
+import TauCeti.Topology.Covering.Pi
+import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Topology.Homotopy.GenLoop.Covering
+import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Comp
+import TauCeti.Topology.Maps.FiniteSheets
+import TauCeti.Topology.Covering.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.Cube.OpenBox
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
+import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.ContinuousMap.ApplyProdMk
+import TauCeti.Topology.ContinuousMap.Precomp
+import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.SeparatedMap
+import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Homeomorph.SetCongr
 
 /-!
 # Checks of the cotangent criterion on tori

@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Calculus.ParametricIntegral
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Rectangle
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Rectangle
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 
 /-!

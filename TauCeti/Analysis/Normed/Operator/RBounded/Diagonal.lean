@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
 public import TauCeti.Analysis.Normed.Module.TypeCotype.ProductRandomization
 import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+import TauCeti.Probability.RandomSums.Norm.Endpoints
+import TauCeti.Probability.RandomSums.Norm.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds for arrays with product randomization

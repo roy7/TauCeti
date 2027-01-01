@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.StepPath
+import TauCeti.Probability.Process.SkorokhodSpace.StepPath
 public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 import TauCeti.Topology.Order.Cadlag.Jumps

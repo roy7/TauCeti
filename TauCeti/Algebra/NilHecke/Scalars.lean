@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Polynomial.Basic
-public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Perm.Coxeter
 
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Symmetric scalars in the presented nilHecke algebra

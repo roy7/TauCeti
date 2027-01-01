@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
-import TauCeti.Algebra.Bialgebra.BaseChange
+import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+public import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Characters over an extension of a splitting ring

@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+import TauCeti.Algebra.Lie.CartanInvolution.Basic
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RootPairing
 public import TauCeti.Geometry.Lie.Adjoint.Derivation
-public import TauCeti.Geometry.Lie.Adjoint.LieMap
-public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.Adjoint.LieMap
+import TauCeti.Geometry.Lie.Exponential.Basic
 import TauCeti.Algebra.Lie.CartanInvolution.Conjugacy
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Normalizer
 import TauCeti.Geometry.Lie.Adjoint.AdjointGroup
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeylGroup
+public import TauCeti.Geometry.Lie.ContinuousFunctor
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cartan involutions and the adjoint action of a Lie group

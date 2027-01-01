@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
-public import TauCeti.MeasureTheory.Group.Convolution.Tail
+import TauCeti.MeasureTheory.Group.Convolution.Tail
+import TauCeti.MeasureTheory.Measure.Interval
 
 /-!
 # Power-law tails of compound Poisson laws

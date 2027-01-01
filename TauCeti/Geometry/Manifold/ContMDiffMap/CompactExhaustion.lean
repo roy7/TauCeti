@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 public import Mathlib.Geometry.Manifold.ContMDiffMap
 public import Mathlib.Topology.Compactness.SigmaCompact
-public import TauCeti.Algebra.Order.BigOperators.Sum.SubSumBound
+import TauCeti.Algebra.Order.BigOperators.Sum.SubSumBound
 
 /-!
 # Smooth limits of sequences stabilizing along a compact exhaustion

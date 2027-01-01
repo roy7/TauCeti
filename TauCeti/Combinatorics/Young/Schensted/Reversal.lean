@@ -9,6 +9,10 @@ public import TauCeti.Combinatorics.Young.DualRSK
 public import TauCeti.Combinatorics.Young.RSK
 public import TauCeti.Combinatorics.Young.Schensted.WordShape
 import TauCeti.Combinatorics.Young.Schensted.ColumnInsertion
+import TauCeti.Combinatorics.Young.Schensted.Transpose
+import TauCeti.Data.List.Transpose
+import TauCeti.GroupTheory.Perm.List
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The insertion tableau of a reversed word

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
+import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
 
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
+public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Geometry.Lie.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orbit-type pieces of proper symplectic actions are symplectic submanifolds

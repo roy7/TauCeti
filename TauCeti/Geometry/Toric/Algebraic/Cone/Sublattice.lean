@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.PID
-public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
+import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
 import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # The sublattice spanned by a cone

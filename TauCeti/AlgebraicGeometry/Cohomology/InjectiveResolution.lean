@@ -8,9 +8,14 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+public import TauCeti.Algebra.Homology.Single.Kernel
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Module-injective resolutions and cohomology presheaves

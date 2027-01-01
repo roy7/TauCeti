@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Near
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Section.Point
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Weyl.Basic
-public import TauCeti.Topology.Algebra.Group.Units
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
-public import TauCeti.Topology.Instances.Matrix
-public import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Weyl.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.MetricSpace.Polish.Matrix
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.SubringCongruence
+public import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bessel subgroups of the unitary group of the split form are closed and locally compact

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.CentralCharacter
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Degree
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Weight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.CentralCharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Degree
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Weight
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Map
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
+public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.Homogeneous
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Classification
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Coalgebra.Comodule.Descent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The simple polynomial representations of `GLₙ`

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.AmbientGroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Negative simple roots in the represented Lie-type groups

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.TaylorExp
+import TauCeti.RingTheory.Derivation.TaylorExp
 public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 public import Mathlib.RingTheory.PowerSeries.Derivative
 import TauCeti.Algebra.Algebra.Hom

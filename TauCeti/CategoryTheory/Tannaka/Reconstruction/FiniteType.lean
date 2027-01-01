@@ -7,9 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Tensor.Generator
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Tensor.Generator
 public import TauCeti.CategoryTheory.Monoidal.CartanFamily
-public import TauCeti.CategoryTheory.Tannaka.Reconstruction.HopfAlgebra
+import TauCeti.CategoryTheory.Tannaka.Reconstruction.HopfAlgebra
+public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Bialgebra
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import Mathlib.Algebra.Category.FGModuleCat.Abelian
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite type of the Hopf algebra of a rigid neutral Tannakian category

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Conditional
-public import TauCeti.MeasureTheory.MeasurableSpace.Sum
+import TauCeti.InformationTheory.PartitionEntropy.Conditional
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 import Mathlib.MeasureTheory.Measure.Real
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # The disagreement label of two labels

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
-public import TauCeti.Probability.RandomClosedSet.BooleanModel.Invariance
+import TauCeti.Probability.RandomClosedSet.BooleanModel.Invariance
+public import TauCeti.Probability.RandomClosedSet.Invariance
 
 /-!
 # Worked examples: stationary and isotropic random closed sets

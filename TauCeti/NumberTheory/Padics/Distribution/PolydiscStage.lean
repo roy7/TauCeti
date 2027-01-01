@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Summation
+import TauCeti.Analysis.Normed.Module.InfiniteSum
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic functions on finitely many polydiscs

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Basic
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Shear
-public import TauCeti.Algebra.Coalgebra.Comodule.Cat
+import TauCeti.Algebra.Coalgebra.Comodule.Cat
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.HopfAlgebra.Basic
 public import Mathlib.RingTheory.HopfAlgebra.Convolution

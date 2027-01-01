@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
 public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.A2.Basic
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.UpperTriangular.Representation
 import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Equivalence
 import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.A2.Translation
 import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Realization
+public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Quiver
+public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Valued
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
+public import TauCeti.RingTheory.MatlisDuality.Semilocal
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # The valued Auslander–Reiten quiver of upper-triangular `2 × 2` matrices

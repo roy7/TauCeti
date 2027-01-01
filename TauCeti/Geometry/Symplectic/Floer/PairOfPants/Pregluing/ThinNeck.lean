@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.ThinNeck
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Thin necks of pairs of pants converging to a broken pair of pants

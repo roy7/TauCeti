@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Error
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Capped surfaces converging to a broken configuration at the input end are glued solutions

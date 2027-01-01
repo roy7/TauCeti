@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Classified
+import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Classified
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Incidence
 import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Product
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
 
 /-!
 # Inserting a quotient into a flag

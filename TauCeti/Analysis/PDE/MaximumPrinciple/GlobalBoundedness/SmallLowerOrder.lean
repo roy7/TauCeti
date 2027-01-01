@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
+import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
 import TauCeti.Analysis.PDE.MaximumPrinciple.Drift
 import TauCeti.Analysis.Sobolev.W1p.LevelSet
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Global boundedness of weak subsolutions with small lower-order coefficients in `L^q`

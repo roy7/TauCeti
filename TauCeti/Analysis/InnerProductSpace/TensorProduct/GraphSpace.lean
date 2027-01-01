@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphSpace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphSpace
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
 
 /-!
 # Graph spaces of amplified operators on completed tensor products

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Identity
+import TauCeti.CategoryTheory.Functor.Currying
 
 /-!
 # The canonical derived tensor comparison for the identity functor

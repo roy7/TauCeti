@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
-public import TauCeti.NumberTheory.Padics.Exp.Disc
-public import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.FieldTheory.Kummer.Monomial
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Yu's refinement of the support classes

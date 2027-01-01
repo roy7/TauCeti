@@ -19,6 +19,8 @@ import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
 import TauCeti.Data.Set.PowersetCard
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Topology.Connected.ClosedCover
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyFinite
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Face adjacency of combinatorial manifolds

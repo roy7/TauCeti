@@ -12,12 +12,14 @@ public import Mathlib.Topology.DiscreteSubset
 public import Mathlib.Topology.IsLocalHomeomorph
 public import Mathlib.Topology.Maps.Proper.Basic
 public import Mathlib.Topology.Separation.CompletelyRegular
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
-public import TauCeti.Topology.CategoryTheory.QuiverTotal
-public import TauCeti.Topology.ContinuousOn.Invariant
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
+import TauCeti.Topology.CategoryTheory.QuiverTotal
+import TauCeti.Topology.ContinuousOn.Invariant
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
+import TauCeti.Topology.SeparatedMap
 
 /-!
 # Finite local arrow charts for proper étale presentations

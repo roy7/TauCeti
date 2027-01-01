@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.Slicing.Shift
-public import TauCeti.CategoryTheory.Triangulated.Slicing.Uniqueness
+import TauCeti.CategoryTheory.Triangulated.Slicing.Uniqueness
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
+public import Mathlib.CategoryTheory.Triangulated.Subcategory
 
 /-!
 # Interval subcategories of a slicing

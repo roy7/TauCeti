@@ -11,7 +11,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseChange
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ValuationSubring
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseChange.Integral

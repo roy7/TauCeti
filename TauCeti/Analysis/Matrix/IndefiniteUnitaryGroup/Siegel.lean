@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.SiegelDomain
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Biholomorphism
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Biholomorphism
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Ball
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Biholomorphisms of the Siegel domain as elements of `U(1, q)`

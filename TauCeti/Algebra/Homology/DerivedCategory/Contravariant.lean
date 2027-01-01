@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
+import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
 public import TauCeti.Algebra.Homology.DerivedCategory.Opposite
 public import Mathlib.CategoryTheory.Limits.Preserves.Opposites
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
+public import TauCeti.Algebra.Homology.Adjunction
 
 /-!
 # Exact contravariant functors on derived categories

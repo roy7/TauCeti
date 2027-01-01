@@ -24,6 +24,15 @@ import TauCeti.FieldTheory.Frobenius.FixedPoints
 import TauCeti.RingTheory.PartialFrobenius.Fixed
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Descent of sheaves of modules along the partial Frobenius

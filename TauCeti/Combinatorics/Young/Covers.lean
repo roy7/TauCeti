@@ -10,6 +10,7 @@ public import Mathlib.Order.Grade
 public import TauCeti.Combinatorics.Young.Addable
 
 import Mathlib.Data.Finset.Grade
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Covers in Young's lattice

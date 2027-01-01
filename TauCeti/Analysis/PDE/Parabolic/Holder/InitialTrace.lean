@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
 import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.InitialTrace
 import TauCeti.Topology.MetricSpace.Equicontinuity
+import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import TauCeti.Analysis.Holder.Coefficient
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The rate of attainment of the initial trace

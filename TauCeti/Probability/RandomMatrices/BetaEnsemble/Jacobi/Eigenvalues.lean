@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Probability.HasLaw
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Beta
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Jacobi.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 import TauCeti.Analysis.Matrix.PosDef.Measurable
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Probability.Distributions.MatrixBeta.Basic
 import TauCeti.Probability.RandomMatrices.BetaEnsemble.Eigenvalues
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Jacobi ensemble as the eigenvalue law of a matrix Beta law

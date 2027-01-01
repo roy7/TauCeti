@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 import Mathlib.RingTheory.Filtration
 import TauCeti.RingTheory.Ideal.Operations
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Extending linear maps into primary components via Artin–Rees

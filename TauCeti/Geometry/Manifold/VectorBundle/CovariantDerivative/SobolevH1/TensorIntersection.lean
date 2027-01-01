@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.TensorProduct
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Spectrum
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
+import TauCeti.Analysis.InnerProductSpace.Variational.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Spectrum
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.ExternalTensor
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor.Density
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # `H¹(V ⊠ W)` is the intersection of `H¹(V) ⊗̂ L²(W)` and `L²(V) ⊗̂ H¹(W)`

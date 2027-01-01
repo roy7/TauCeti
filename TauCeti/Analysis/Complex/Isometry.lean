@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.Analysis.InnerProductSpace.Isometry
 import Mathlib.Analysis.InnerProductSpace.TwoDim
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Distance-preserving maps of a disc about the origin

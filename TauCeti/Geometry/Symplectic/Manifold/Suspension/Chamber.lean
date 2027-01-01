@@ -15,6 +15,8 @@ import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.HyperbolicPair
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Line labels and chambers of a symplectic suspension with `b₁ = 1`

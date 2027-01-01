@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Length
 public import TauCeti.Analysis.SpecialFunctions.Ramp
 public import TauCeti.MeasureTheory.Group.DecayMajorant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Piecewise-linear cutoff in the coset length and `L²` tail bound

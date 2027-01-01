@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
+import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.TimeCone
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Minkowski form

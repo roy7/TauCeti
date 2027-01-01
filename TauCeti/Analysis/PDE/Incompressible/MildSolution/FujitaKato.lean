@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Complexification
+import TauCeti.Analysis.InnerProductSpace.Complexification
 public import TauCeti.Analysis.PDE.Incompressible.MildSolution.Basic
 public import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Sobolev
 public import TauCeti.Analysis.PDE.Incompressible.Sobolev
-public import TauCeti.Analysis.Sobolev.GraphStep.Bilinear
+import TauCeti.Analysis.Sobolev.GraphStep.Bilinear
 public import TauCeti.Analysis.Sobolev.GraphStep.SobolevEmbedding
-public import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
+import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.Analysis.ODE.WeaklySingular.Lp
 import TauCeti.Analysis.PDE.HeatKernel.GradientEnergy
 import TauCeti.Analysis.PDE.HeatKernel.HomogeneousSobolev
@@ -24,6 +24,7 @@ import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.IntervalIndicator
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Fujita–Kato theorem

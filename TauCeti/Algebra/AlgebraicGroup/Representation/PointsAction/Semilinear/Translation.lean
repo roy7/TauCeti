@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
 public import TauCeti.Algebra.Bialgebra.Tensor.Product
 import TauCeti.Algebra.Bialgebra.Hom.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 
 /-!
 # The semilinear action of a point on functions

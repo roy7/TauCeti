@@ -9,6 +9,7 @@ public import TauCeti.FieldTheory.GaloisCohomology.Cyclic
 public import TauCeti.FieldTheory.KrullTopology
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Brauer classes split by a cyclic extension are carry classes

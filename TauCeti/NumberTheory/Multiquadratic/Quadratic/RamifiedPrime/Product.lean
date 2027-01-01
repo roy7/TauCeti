@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
-public import TauCeti.NumberTheory.NumberField.Quadratic.RamifiedPrimesClassGroup
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+import TauCeti.NumberTheory.NumberField.Quadratic.RamifiedPrimesClassGroup
 import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
 import TauCeti.FieldTheory.Minpoly
 import Mathlib.Data.Nat.Squarefree
 import Mathlib.Algebra.GroupWithZero.Torsion
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+import TauCeti.Algebra.BigOperators.Finset.SymmDiff
 
 /-!
 # The relation between the ramified primes of a quadratic field

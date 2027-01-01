@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.Ring.Colimits
 public import Mathlib.Geometry.RingedSpace.Stalks
 public import Mathlib.Topology.Sheaves.Functors
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Skyscraper
 import TauCeti.Topology.Sheaves.ClosedEmbedding
 

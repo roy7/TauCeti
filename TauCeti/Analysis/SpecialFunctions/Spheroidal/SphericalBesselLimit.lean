@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.Deriv.ZPow
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Normed.Group.NearbyNorm
 import TauCeti.Analysis.SpecialFunctions.Spheroidal.EquationForms
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 /-!
 # The spherical Bessel limit of the spheroidal equation

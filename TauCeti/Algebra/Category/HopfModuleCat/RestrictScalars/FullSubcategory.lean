@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.HopfModuleCat.RestrictScalars.Monoidal
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Pretorsion.Coinduction
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Restriction of scalars between classes of modules over bialgebras

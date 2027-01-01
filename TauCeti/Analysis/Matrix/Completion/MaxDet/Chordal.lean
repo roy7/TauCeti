@@ -15,6 +15,8 @@ import TauCeti.Analysis.Matrix.Completion.Chordal
 import TauCeti.Analysis.Matrix.Completion.MaxDet.Basic
 import TauCeti.LinearAlgebra.Matrix.Fill
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
+import Mathlib.Tactic.Measurability.Init
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # The maximum-determinant completion on a chordal pattern

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.BaseChange
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
 
 /-!
 # Base change of the functions on the nonvanishing locus of a section of a line bundle

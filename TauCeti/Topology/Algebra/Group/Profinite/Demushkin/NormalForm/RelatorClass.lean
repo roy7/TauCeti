@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The relator classes of the Demushkin normal forms in Labute's module

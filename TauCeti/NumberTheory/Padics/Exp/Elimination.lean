@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.Padics.Exp.Disc
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Field.RootsOfUnity
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # Eliminating a logarithm in Yu's auxiliary function

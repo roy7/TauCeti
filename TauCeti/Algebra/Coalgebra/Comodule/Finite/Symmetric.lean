@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
-import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Functor
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Functor
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The symmetric monoidal category of finite comodules

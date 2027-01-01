@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.Basic
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Primitive
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.Analysis.Meromorphic.Divisor
 
 /-!
 # Zeros of primitive Dirichlet entire completions

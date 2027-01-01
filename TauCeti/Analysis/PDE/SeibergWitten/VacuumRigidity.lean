@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.AreaBound
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Parallel
+import TauCeti.Analysis.PDE.SeibergWitten.AreaBound
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Parallel
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Measure
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rigidity of the vacuum at large parameter: labels of nonpositive area

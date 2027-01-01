@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors, Riccardo Brasca
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Jacobian
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.TwoDim
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.TwoDim
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # The scalar Jacobi equation for the polar Jacobian

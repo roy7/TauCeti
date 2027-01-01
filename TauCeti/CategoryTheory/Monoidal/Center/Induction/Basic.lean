@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Center.OfHom
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Center.OfHom
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
 public import TauCeti.CategoryTheory.Semisimple.DualBasis
+public import Mathlib.CategoryTheory.Monoidal.Center
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Linear
 
 /-!
 # The induction functor into the Drinfeld centre

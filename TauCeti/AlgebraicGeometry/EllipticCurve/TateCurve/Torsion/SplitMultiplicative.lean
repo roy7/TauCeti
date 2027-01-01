@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Reduction
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Reduction
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Inertia
 import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.NumberTheory.LocalField.Tame.KummerValuation
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # Torsion at split multiplicative reduction

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.FormalExponential
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.FormalExponential
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedCoordinates
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+public import TauCeti.Analysis.Analytic.TaylorSeries
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Translation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Taylor series of a normalised pointed lattice and the formal exponential

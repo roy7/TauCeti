@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
+import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Bruhat
 import TauCeti.GroupTheory.Coxeter.Bruhat.Parabolic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Standard parabolic subgroups of the extended affine Weyl group

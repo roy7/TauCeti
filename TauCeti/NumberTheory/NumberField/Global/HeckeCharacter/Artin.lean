@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteOrder
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteOrder
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Basic
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 public import Mathlib.Analysis.Complex.Circle
 import TauCeti.Analysis.Complex.Circle.Torsion
 import TauCeti.Analysis.Complex.Circle.RestrictTorsion
 import TauCeti.Topology.Algebra.Group.LocallyConstant
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
+import TauCeti.NumberTheory.NumberField.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hecke characters from global reciprocity

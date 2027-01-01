@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
-public import TauCeti.Geometry.Manifold.Boundary.RegularDomain
+import TauCeti.Geometry.Manifold.Boundary.RegularDomain
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extending functions and sections from regular sublevels

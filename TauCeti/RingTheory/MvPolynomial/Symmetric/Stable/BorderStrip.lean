@@ -9,6 +9,10 @@ public import TauCeti.Combinatorics.Young.BorderStripTableau
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
 
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.BorderStrip
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Skew characters in the ring of symmetric functions

@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Map
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.ChernNumber
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.ChernNumber
 import TauCeti.Geometry.Manifold.SmoothSingular.AddCircleProd.CupPairing
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curvature integrals that detect pulled-back Chern classes on `(ℝ / pℤ) × Y`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PolynomialIdentity.GrassmannMatrix
-public import TauCeti.RingTheory.PolynomialIdentity.StandardPolynomial
+import TauCeti.RingTheory.PolynomialIdentity.StandardPolynomial
 import TauCeti.Data.Matrix.ListProd
 import TauCeti.RingTheory.PolynomialIdentity.AmitsurLevitzki
 import TauCeti.RingTheory.PolynomialIdentity.Multilinearization

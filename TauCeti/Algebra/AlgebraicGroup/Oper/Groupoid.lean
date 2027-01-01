@@ -10,6 +10,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Oper.Isomonodromy
 public import TauCeti.Algebra.AlgebraicGroup.Oper.NormalForm
 import TauCeti.CategoryTheory.EqToHom
 import TauCeti.CategoryTheory.Functor.LiftFaithful
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The groupoid of opers on the trivial torsor

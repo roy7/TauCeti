@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Map
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
+import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Map
 import TauCeti.Algebra.Lie.AdjointAction.Regular
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Adjoint orbits under affine isogenies

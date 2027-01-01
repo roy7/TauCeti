@@ -7,6 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.Action.Smooth.Site
 public import Mathlib.CategoryTheory.Sites.SheafOfTypes
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Descent along maps of smooth orbits

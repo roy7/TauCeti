@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
-public import TauCeti.FieldTheory.GaloisCohomology.Units.CoeffMap
+import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
+import TauCeti.FieldTheory.GaloisCohomology.Units.CoeffMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Restriction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
 

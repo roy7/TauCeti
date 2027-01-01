@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.EulerProduct.SymPower
-public import TauCeti.NumberTheory.SatoTate.WeylCriterion
+import TauCeti.NumberTheory.SatoTate.WeylCriterion
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes.Counting
 import TauCeti.NumberTheory.EulerProduct.PrimeSum
 import TauCeti.RepresentationTheory.SU2.Completeness
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FrobeniusAngle
+public import Mathlib.RingTheory.Polynomial.Chebyshev
 
 /-!
 # The Sato–Tate theorem from the symmetric-power `L`-functions

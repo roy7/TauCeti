@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reducedness of glued finite group quotients

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.ApproximatePointSpectrum
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Parts
+import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Parts
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Residual spectrum and the adjoint

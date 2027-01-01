@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.RingTheory.Derivation.Basic
 public import Mathlib.Algebra.Lie.SemiDirect
 public import Mathlib.Algebra.LieRinehartAlgebra.Defs
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The isomonodromy algebroid of a connection

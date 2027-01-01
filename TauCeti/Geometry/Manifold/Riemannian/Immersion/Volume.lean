@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Immersion
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Orientation
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Volume of a Riemannian immersion

@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
-public import TauCeti.Analysis.Sobolev.Cylinder.Slice.LoopMultiplication
+import TauCeti.Analysis.Sobolev.Cylinder.Slice.LoopMultiplication
 public import TauCeti.Analysis.Sobolev.Cylinder.Slice.Sobolev
-public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.JetOperator
 import TauCeti.Topology.Instances.AddCircle.Coe
 
 /-!

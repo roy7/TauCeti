@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
 public import Mathlib.Algebra.MvPolynomial.Degrees
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 
 /-!
 # Integrals of wedge powers of affine families of cohomology classes

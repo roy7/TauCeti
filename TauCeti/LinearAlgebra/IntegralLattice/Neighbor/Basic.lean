@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Index
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Index
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Kneser neighbors

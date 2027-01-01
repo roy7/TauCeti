@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Fiber
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 public import TauCeti.AlgebraicGeometry.Fibers.SubsetOpen
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 import Mathlib.AlgebraicGeometry.AffineScheme
 import TauCeti.AlgebraicGeometry.Fibers.Basic
 import TauCeti.Topology.Sets.OpenCover

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.InterValued
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.InterValued
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Upper.Basic
 public import TauCeti.Analysis.Normed.Interpolation.Regular
 import Mathlib.Analysis.Normed.Operator.Extend
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # The upper space of the dual couple embeds in the dual of the complex method

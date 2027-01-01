@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 public import TauCeti.Analysis.Normed.Affine.Simplex
-public import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
+import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 import TauCeti.Analysis.Convex.Combination

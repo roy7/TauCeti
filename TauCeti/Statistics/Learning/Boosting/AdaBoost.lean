@@ -10,6 +10,7 @@ public import Mathlib.Order.Filter.Extr
 public import TauCeti.Analysis.SpecialFunctions.Softmax.Basic
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Analysis.SpecialFunctions.Exp.CenteredBound
+import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
 
 /-!
 # AdaBoost on a finite sample

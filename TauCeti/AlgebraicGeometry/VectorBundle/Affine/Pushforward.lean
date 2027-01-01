@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 
 /-!
 # Global sections of a finite locally free direct image

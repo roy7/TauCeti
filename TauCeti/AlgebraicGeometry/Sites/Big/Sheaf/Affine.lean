@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Limits.Affine.SpecIndexedTensorProduct
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.AlgebraicGeometry.Sites.Big.FaithfullyFlat
+import TauCeti.AlgebraicGeometry.Sites.Big.FaithfullyFlat
 
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.AlgebraicGeometry.Sites.Big.Module
 
 /-!
 # Sections of the big sheaf of a quasi-coherent module over affine spectra

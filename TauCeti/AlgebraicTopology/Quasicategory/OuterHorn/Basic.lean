@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
-public import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Joyal's theorem on special outer horns and the Kan complex property of the core

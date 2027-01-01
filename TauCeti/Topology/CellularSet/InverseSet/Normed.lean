@@ -9,6 +9,7 @@ public import TauCeti.Topology.CellularSet.Basic
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Analysis.Normed.Module.Ball.Radial.OrderIso
 import TauCeti.Topology.Separation.InvFunOn
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The only inverse set of a map of a cell between spaces of the same dimension is cellular

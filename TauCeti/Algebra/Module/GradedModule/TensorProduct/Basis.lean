@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Basis
+import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import Mathlib.RingTheory.TensorProduct.Finite
+public import Mathlib.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Homogeneous bases of tensor products of graded modules

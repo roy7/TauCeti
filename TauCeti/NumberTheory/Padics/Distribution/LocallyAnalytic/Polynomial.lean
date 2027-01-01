@@ -9,6 +9,9 @@ public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Derivative
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.NumberTheory.Padics.QuotientTower
+public import TauCeti.NumberTheory.Padics.Distribution.Polynomial
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally polynomial functions of bounded degree

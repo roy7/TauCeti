@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.RootSubgroup
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.WeightParabolic.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.RootSubgroup
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.WeightParabolic.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Positive symplectic root vectors in the isotropic flag Lie algebra

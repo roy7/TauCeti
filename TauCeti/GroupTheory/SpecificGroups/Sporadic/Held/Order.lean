@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Transversal
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Transversal
 import TauCeti.Data.Nat.Bit.Pack
 import TauCeti.Data.Nat.Bitwise
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
 import TauCeti.Logic.Function.Rigidity
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Basic
 
 /-!
 # The order of the Held permutation model

@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Homology
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Thom.Homology
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.Homology
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Thom.Homology
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The shifted homology of the critical submanifold across a Morse–Bott level

@@ -10,6 +10,7 @@ import Mathlib.Combinatorics.SimpleGraph.Hasse
 import Mathlib.Combinatorics.SimpleGraph.Regularity.Energy
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.NormNum
+import TauCeti.Combinatorics.SimpleGraph.Density
 
 /-!
 # Regression examples: the size-weighted energy of a graph partition

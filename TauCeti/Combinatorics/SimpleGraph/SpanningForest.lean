@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Spanning forests and the exchange property

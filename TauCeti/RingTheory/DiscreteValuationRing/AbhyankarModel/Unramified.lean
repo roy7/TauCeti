@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Data.Nat.Cast.IsUnit
 public import TauCeti.RingTheory.DiscreteValuationRing.AbhyankarModel.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.Eisenstein
+import TauCeti.RingTheory.DiscreteValuationRing.Eisenstein
 public import Mathlib.RingTheory.RingHom.Unramified
 import Mathlib.RingTheory.Unramified.LocalRing
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The Kummer base of the Abhyankar model

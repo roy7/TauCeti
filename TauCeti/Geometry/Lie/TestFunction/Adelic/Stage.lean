@@ -10,6 +10,7 @@ public import TauCeti.Topology.Algebra.Group.LocallyConstant.BiInvariantSupport
 import TauCeti.Geometry.Lie.Basic
 import TauCeti.Geometry.Lie.TestFunction.Continuity
 import TauCeti.Topology.LocallyConstant.CompactSupport.MapCoeff
+import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
 
 /-!
 # Adelic test functions of bounded support and level

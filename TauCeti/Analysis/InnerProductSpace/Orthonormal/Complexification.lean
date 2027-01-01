@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.InnerProductSpace.Complexification
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Orthonormal bases of a Hilbert-space complexification

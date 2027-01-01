@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Comultiplication
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Comultiplication
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
 public import TauCeti.NumberTheory.Padics.Distribution.Convolution
-public import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Moments
 import TauCeti.Data.Finset.NatAntidiagonal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.PowerSeries.Binomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Amice transform as a `K`-algebra homomorphism and equivalence

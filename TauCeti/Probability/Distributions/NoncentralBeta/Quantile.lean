@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralBeta.Cdf
+import TauCeti.Probability.Distributions.NoncentralBeta.Cdf
 public import TauCeti.Probability.Quantile
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.NoncentralBeta.Basic
 
 /-!
 # Quantiles of noncentral Beta laws

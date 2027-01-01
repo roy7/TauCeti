@@ -8,10 +8,10 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Analysis.HeisenbergModel.WeilOperators
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.NoncompactPart
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Analysis.Matrix.DeterminantBound.L2OpNorm
 import TauCeti.Data.Matrix.Block
 import TauCeti.Analysis.Complex.Circle.Basic
@@ -26,6 +26,14 @@ import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.MeasureTheory.Function.Lp.SMulMeasure
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Topology.Instances.Matrix
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # The Fock model of `U(ε)`: datum, vacuum and multiplier

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Expansion
+import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Expansion
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.PhysicalSection
 public import TauCeti.Analysis.PDE.SeibergWitten.RescaledNorm
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.Analysis.Sobolev.Semiclassical.TameProduct
 import TauCeti.Topology.Algebra.Support.Bilinear
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The quadratic estimate of the flat Seiberg–Witten nonlinearity in the rescaled norms

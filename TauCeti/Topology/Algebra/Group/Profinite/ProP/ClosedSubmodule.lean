@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Module
+import TauCeti.NumberTheory.Padics.Module
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Closed subgroups and quotient modules of abelian pro-p groups

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.CompletelyPositive
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.Matrix
 import TauCeti.Analysis.CStarAlgebra.MinTensor.CompletelyPositive
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
 
 /-!
 # The minimal and maximal tensor norms agree for a nuclear C*-algebra

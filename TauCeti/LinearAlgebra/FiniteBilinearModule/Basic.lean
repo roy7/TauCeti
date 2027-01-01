@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
-public import TauCeti.Algebra.Module.CharacterModule
+import TauCeti.Algebra.Module.CharacterModule
+public import Mathlib.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite bilinear modules

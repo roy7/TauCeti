@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.Data.ZMod.UnitSquare
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # The dyadic part of a quadratic conductor

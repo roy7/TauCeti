@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Suspension
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Models
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Models
 public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The sweep of a family of Moore paths

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Gibbs.Potential.APriori
 public import TauCeti.Probability.Gibbs.Potential.NearestNeighbour
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Single-site laws

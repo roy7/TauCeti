@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Contact.Symplectization.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.Skeleton
 import TauCeti.Geometry.Manifold.Flow.Prod
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Escape on a symplectization

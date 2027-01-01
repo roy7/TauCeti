@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Parseval
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Schwartz.Basic
 import TauCeti.MeasureTheory.Function.Lp.Modulation
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Addition theorem and orthogonality of the Hermite matrix elements

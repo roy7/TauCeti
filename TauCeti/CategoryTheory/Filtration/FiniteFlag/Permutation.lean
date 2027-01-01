@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Labeling
+public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
+import Mathlib.Data.Sym.Sym2.Init
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Uniqueness up to permutation

@@ -10,6 +10,11 @@ public import Mathlib.Topology.GDelta.Basic
 public import TauCeti.Topology.Algebra.ZeroSequenceOfUnits
 import TauCeti.Topology.Algebra.OpenMapping.Converse
 import TauCeti.Topology.Algebra.OpenMapping.Henkel
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Banach's theorem for maps with non-meagre range

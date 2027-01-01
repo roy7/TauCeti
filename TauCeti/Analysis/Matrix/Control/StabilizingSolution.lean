@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Stability
+import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Stability
 import TauCeti.Analysis.Matrix.Control.SteadyState
+public import TauCeti.Analysis.Matrix.Control.Stabilizability
+public import TauCeti.LinearAlgebra.Matrix.Control.Riccati
 
 /-!
 # The stabilizing solution of the discrete algebraic Riccati equation

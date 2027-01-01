@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Diffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.RadialContraction
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Embedded balls around gradient trajectories

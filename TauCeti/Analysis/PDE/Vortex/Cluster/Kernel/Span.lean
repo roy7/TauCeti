@@ -11,9 +11,11 @@ import TauCeti.Analysis.InnerProductSpace.Projection.Perturbed
 import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
 import TauCeti.Analysis.PDE.Vortex.Kernel.Decay
 import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
-import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+public import TauCeti.Analysis.PDE.Vortex.ScalarEquation
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The kernel of a split plane vortex is spanned by the kernels of its clusters

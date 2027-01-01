@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.SymmetricInterpolation
+import TauCeti.Geometry.Symplectic.Complex.SymmetricInterpolation
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.FieldSimp
+public import TauCeti.Geometry.Symplectic.AlmostComplex
 
 /-!
 # Linear algebra for localized Floer transversality

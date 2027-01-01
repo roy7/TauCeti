@@ -9,6 +9,8 @@ public import Mathlib.Analysis.LocallyConvex.AbsConvex
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
 import TauCeti.Analysis.LocallyConvex.Bipolar
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+import TauCeti.Probability.RandomSums.UnitRandomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hulls of operator families

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.BarResolution.Normalized
 import TauCeti.LinearAlgebra.Multilinear.Family
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Relation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Functoriality of the bar resolutions of `A∞` right modules

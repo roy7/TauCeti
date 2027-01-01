@@ -20,6 +20,9 @@ import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Metric
 import TauCeti.Geometry.Manifold.TangentCone.Diffeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of Morse–Smale pseudo-gradients and metrics

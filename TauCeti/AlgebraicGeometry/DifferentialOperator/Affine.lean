@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.DifferentialOperator.Basic
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-public import TauCeti.AlgebraicGeometry.AffineScheme.Cover
-public import TauCeti.AlgebraicGeometry.AffineScheme.Opens
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Sections.Sheaf
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.RingTheory.Derivation.DifferentialOperator.Localization
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Cover
+import TauCeti.AlgebraicGeometry.AffineScheme.Opens
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Sections.Sheaf
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.RingTheory.Derivation.DifferentialOperator.Localization
 import TauCeti.CategoryTheory.Thin
+public import Mathlib.AlgebraicGeometry.Group.Affine
+public import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # Differential operators on quasi-affine opens

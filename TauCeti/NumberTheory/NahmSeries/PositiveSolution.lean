@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.Limits
 import TauCeti.LinearAlgebra.Matrix.PosDef.CoordinateBound
 import TauCeti.NumberTheory.NahmSeries.Potential
 import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 
 /-!
 # The positive solution of the Nahm equations

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Distribution.Rectifiable.Integer.Basic
 import TauCeti.Analysis.Distribution.Rectifiable.Mass
-public import TauCeti.Analysis.Distribution.TestFunction.Pullback
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.TestFunction.Pullback
+import TauCeti.Analysis.Distribution.Support
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Extension by zero of integer-rectifiable currents

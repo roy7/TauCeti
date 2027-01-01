@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
 public import TauCeti.Topology.Algebra.Group.Profinite.Rank
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.Dimension.Free
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basis
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Generator rank and the Frattini quotient

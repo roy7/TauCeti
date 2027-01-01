@@ -8,7 +8,7 @@ module
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
-public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
+import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
 

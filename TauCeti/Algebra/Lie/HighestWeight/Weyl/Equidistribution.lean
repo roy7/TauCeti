@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.WeylVectorMultiple
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.WeylVectorMultiple
 public import TauCeti.Algebra.Lie.Weights.Pushforward
-public import TauCeti.Analysis.Fourier.FiniteAbelian.UniformDistance
+import TauCeti.Analysis.Fourier.FiniteAbelian.UniformDistance
 import Mathlib.Analysis.Complex.Basic
 import TauCeti.Algebra.Order.BigOperators.Sum.UniformDistance
 import TauCeti.LinearAlgebra.FreeModule.ModN
 import TauCeti.Analysis.Normed.Field.GeomSum
 import TauCeti.Data.Int.Interval
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Quantitative equidistribution of weights modulo the root lattice

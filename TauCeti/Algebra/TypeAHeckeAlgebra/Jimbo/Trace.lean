@@ -13,6 +13,9 @@ public import TauCeti.KnotTheory.Jimbo.Trace
 import Mathlib.Tactic.LinearCombination
 import TauCeti.KnotTheory.Jimbo.Stabilization
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import TauCeti.KnotTheory.Jimbo.StrandInclusion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Turaev–Jimbo weighted trace on the type-A Hecke algebra

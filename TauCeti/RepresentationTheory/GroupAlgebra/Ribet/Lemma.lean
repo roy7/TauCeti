@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.BlockRows
-public import TauCeti.RepresentationTheory.GroupAlgebra.Character.Rows
-public import TauCeti.RepresentationTheory.GroupAlgebra.Ribet.Element
+import TauCeti.RepresentationTheory.GroupAlgebra.BlockRows
+import TauCeti.RepresentationTheory.GroupAlgebra.Character.Rows
+import TauCeti.RepresentationTheory.GroupAlgebra.Ribet.Element
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.Algebra.Hom.Interpolation
 import TauCeti.RepresentationTheory.GroupAlgebra.MatrixCoordinates
 import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 import TauCeti.RingTheory.Noetherian.LinearMap
 import TauCeti.RingTheory.Valuation.AddValuation
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Character
+public import TauCeti.RepresentationTheory.GroupAlgebra.TraceIdeal
+public import TauCeti.RingTheory.FittingIdeal.TriangleCost
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet's lemma to first order over a discrete valuation ring

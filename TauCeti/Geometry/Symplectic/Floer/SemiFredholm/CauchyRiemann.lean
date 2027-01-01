@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.VaryingStructure
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.VaryingStructure
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Estimate
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Topology.Instances.Real.TSupport
+public import TauCeti.Analysis.ODE.DysonSeries
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 
 /-!
 # The semi-Fredholm estimate of real Cauchy–Riemann operators on the cylinder

@@ -11,6 +11,10 @@ public import TauCeti.Algebra.Lie.HighestWeight.Verma.Bruhat
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Complex
 import Mathlib.Data.Int.Order.Units
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+import TauCeti.Algebra.Lie.HighestWeight.Verma.PositiveRoot
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Uniqueness
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
+import TauCeti.GroupTheory.Coxeter.Length
 
 /-!
 # The Bernstein–Gelfand–Gelfand complex

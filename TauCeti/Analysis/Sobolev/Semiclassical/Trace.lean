@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
-public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Basic
+import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
+import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Basic
 public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Mixed
-public import TauCeti.Analysis.Sobolev.Trace.IteratedFDeriv
+import TauCeti.Analysis.Sobolev.Trace.IteratedFDeriv
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Calculus.BumpFunction.Translates
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Traces of semiclassical Sobolev norms on hyperplanes

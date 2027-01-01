@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.BasicOpen
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.Integral
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
+import TauCeti.AlgebraicGeometry.Cohomology.Support.Integral
+import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
 public import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.Algebra.Homology.LocalCohomology
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Example: local cohomology of a discrete valuation ring

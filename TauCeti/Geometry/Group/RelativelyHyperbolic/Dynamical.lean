@@ -10,6 +10,11 @@ public import TauCeti.Topology.Algebra.GroupAction.Convergence.GeometricallyFini
 import Mathlib.Algebra.Group.Shrink
 import Mathlib.Topology.Instances.Shrink
 import TauCeti.Topology.Bases
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The dynamical form of relative hyperbolicity

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.WeylSquare
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.WeylSquare
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Squares of the pinned rank-one words in the characteristic-three G₂ carrier

@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import Mathlib.Condensed.Epi
 public import Mathlib.Condensed.Module
-public import TauCeti.Condensed.Functors
+import TauCeti.Condensed.Functors
 
 import TauCeti.CategoryTheory.Sites.Projective
+public import Mathlib.Condensed.Functors
 
 /-!
 # Extremally disconnected spaces give projective condensed sets

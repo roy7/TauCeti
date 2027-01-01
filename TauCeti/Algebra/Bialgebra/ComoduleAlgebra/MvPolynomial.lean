@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
-public import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.Basic
 
 /-!
 # Diagonal actions of diagonalizable groups on affine space

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.RationalHomotopy.SullivanAlgebra
-public import TauCeti.Algebra.Algebra.Subalgebra.Filtration
+import TauCeti.Algebra.Algebra.Subalgebra.Filtration
 
 /-!
 # Natural-number filtrations of Sullivan generators

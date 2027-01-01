@@ -9,6 +9,8 @@ public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 public import TauCeti.Probability.Moments.SubGaussian.Vector
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
 import TauCeti.Probability.Moments.SubGaussian.Gaussian.Real
+import TauCeti.Probability.Moments.SubGaussian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Proper complex Gaussian variables are sub-Gaussian

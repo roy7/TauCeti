@@ -9,6 +9,8 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Order
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The addition theorem for `℘` and the group law on `ℂ / Λ`

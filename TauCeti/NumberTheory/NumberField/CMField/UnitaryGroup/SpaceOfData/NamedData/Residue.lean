@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SchrodingerModel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The datum named by a function of residues

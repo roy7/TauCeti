@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.WeaklyHolomorphicForm
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Descent
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extension of scalars for weakly holomorphic forms of multiplicative level `N`

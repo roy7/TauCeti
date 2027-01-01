@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.LargestProbability
-public import TauCeti.Probability.RandomWalk.Simple
+import TauCeti.Probability.LocalLimit.LargestProbability
+import TauCeti.Probability.RandomWalk.Simple
 import TauCeti.MeasureTheory.Measure.Map.Basic
 
 /-!

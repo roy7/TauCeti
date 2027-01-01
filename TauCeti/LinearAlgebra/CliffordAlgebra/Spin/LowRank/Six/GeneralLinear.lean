@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
 public import TauCeti.RepresentationTheory.Spin.Structure
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Center
+import Mathlib.Algebra.Central.Matrix
+public import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The even unitary group of a split six-dimensional quadratic space

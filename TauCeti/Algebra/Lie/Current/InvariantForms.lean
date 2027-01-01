@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.ContinuousCohomology
+public import TauCeti.Algebra.Lie.InvariantForm.Basic
 
 /-!
 # Invariant forms classify the continuous second cohomology of formal currents

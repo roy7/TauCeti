@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 public import TauCeti.RepresentationTheory.Quiver.EulerForm
+import TauCeti.RepresentationTheory.Quiver.FirstArrow
 
 /-!
 # A positive definite Tits form forces acyclicity

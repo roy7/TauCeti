@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.Divergence
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Gauss–Green formula for fields without compact support

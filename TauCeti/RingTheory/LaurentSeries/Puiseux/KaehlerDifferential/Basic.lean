@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.Topology
+import TauCeti.RingTheory.Derivation.Topology
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Basic
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.ContinuousDerivation
+import TauCeti.RingTheory.LaurentSeries.Puiseux.ContinuousDerivation
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Derivative
+import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Continuous Kähler differentials of Puiseux series

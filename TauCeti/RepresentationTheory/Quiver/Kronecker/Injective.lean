@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Injective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The vertex injectives of the one-arrow quiver

@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import TauCeti.CategoryTheory.Exact.AdmissibleBaseChange
 public import TauCeti.CategoryTheory.Exact.QConstruction
+public import TauCeti.CategoryTheory.Exact.Bicartesian
 
 /-!
 # Functors out of Quillen's Q-construction

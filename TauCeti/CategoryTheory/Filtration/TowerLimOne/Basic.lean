@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 public import Mathlib.Data.Nat.Cast.Order.Basic
 public import TauCeti.CategoryTheory.Filtration.Basic
-public import TauCeti.CategoryTheory.Limits.Final
+import TauCeti.CategoryTheory.Limits.Final
 public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
 
 /-!

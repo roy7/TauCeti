@@ -22,6 +22,13 @@ import TauCeti.CategoryTheory.EffectiveEpi.Descent.DescentDatum
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum.KernelPair
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.ReflectsIsomorphisms
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.AlgebraicGeometry.Descent.Affine
+import Mathlib.CategoryTheory.ExtremalEpi
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective descent of elliptic curves

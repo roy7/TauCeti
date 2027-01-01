@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Rect.DyckWord
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MajorIndex
+import TauCeti.Combinatorics.Young.Rect.DyckWord
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MajorIndex
 import TauCeti.Combinatorics.Young.StandardTableau.Skew.Descent
+public import TauCeti.Combinatorics.Young.StandardTableau.Descent
+public import TauCeti.Combinatorics.Enumerative.Catalan.Narayana
+public import TauCeti.Combinatorics.Young.Rect.Basic
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Descents of standard Young tableaux with two rows of equal length

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Sheaf
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
-public import TauCeti.AlgebraicGeometry.LineBundle.RationalTrivialization
+import TauCeti.AlgebraicGeometry.LineBundle.RationalTrivialization
 public import TauCeti.AlgebraicGeometry.Modules.RationalEmbedding
 
 /-!

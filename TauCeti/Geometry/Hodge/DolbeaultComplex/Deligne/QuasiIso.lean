@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
-public import TauCeti.Geometry.Hodge.DolbeaultComplex.Complexification
-public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.MappingCocone
+import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
+import TauCeti.Geometry.Hodge.DolbeaultComplex.Complexification
+import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.MappingCocone
+public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Cone
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Quasi-isomorphisms of Deligne complexes

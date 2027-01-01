@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.K2
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Quotient
+import TauCeti.Algebra.Exact.Basic
 
 /-!
 # The boundary map `K₂(R ⧸ I) → K₁(R, I)`

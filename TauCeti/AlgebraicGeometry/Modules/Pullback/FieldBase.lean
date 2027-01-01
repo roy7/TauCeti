@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 
 /-!
 # Global sections of modules pulled back from a field

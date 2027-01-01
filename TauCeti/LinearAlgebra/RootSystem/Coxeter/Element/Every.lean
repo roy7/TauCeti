@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Cyclotomic
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Charpoly
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Cyclotomic
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Charpoly
 public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Classical
 import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Exceptional
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Reorder
+public import TauCeti.Data.List.OneDegenerateOrder
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Every Coxeter element of an exceptional type has order the Coxeter number

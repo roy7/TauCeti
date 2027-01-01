@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.SimplyConnectedModule.Lattice
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The full-weight Chevalley datum and the simply connected Chevalley group scheme

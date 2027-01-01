@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGNerve.CompositionModel
-public import TauCeti.CategoryTheory.DG.CochainComplex.Composition
+import TauCeti.AlgebraicTopology.DGNerve.CompositionModel
+import TauCeti.CategoryTheory.DG.CochainComplex.Composition
+public import TauCeti.AlgebraicTopology.DGNerve.LeftMappingSpace.Precomposition
+public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
 
 /-!
 # Composition on the dg-nerve mapping spaces of complexes

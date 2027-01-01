@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hive.Fibre
-public import TauCeti.Geometry.Convex.Cone.Farkas
+import TauCeti.Combinatorics.Hive.Fibre
+import TauCeti.Geometry.Convex.Cone.Farkas
 import TauCeti.Analysis.Convex.Polyhedron.Image
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.LinearAlgebra.Matrix.Integer
+public import TauCeti.Combinatorics.Hive.Boundary
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
 
 /-!
 # Farkas certificates for hives with prescribed boundary

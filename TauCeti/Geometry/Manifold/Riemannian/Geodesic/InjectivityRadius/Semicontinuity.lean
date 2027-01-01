@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
 public import Mathlib.Topology.Semicontinuity.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Lower semicontinuity of the injectivity radius

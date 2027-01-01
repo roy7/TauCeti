@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FiniteAbelian.Hall.Number
-public import TauCeti.GroupTheory.FiniteAbelian.PGroupClass.Quotient
+import TauCeti.GroupTheory.FiniteAbelian.PGroupClass.Quotient
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 
 import Mathlib.Algebra.Field.ZMod
@@ -16,6 +16,8 @@ import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.Submodule.Flag.InfCard
+public import TauCeti.Combinatorics.Young.VerticalStrip
+import TauCeti.Combinatorics.Young.Partitions
 
 /-!
 # Hall coefficients for elementary abelian subgroups

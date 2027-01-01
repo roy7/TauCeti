@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Injectivity of the differential in charts

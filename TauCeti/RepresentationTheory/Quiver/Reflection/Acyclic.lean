@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
+import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Basic
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 
 /-!
 # Acyclic reflected quivers

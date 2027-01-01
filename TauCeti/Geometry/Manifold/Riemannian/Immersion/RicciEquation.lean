@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Ricci equation of an immersion

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Pairing
-public import TauCeti.RingTheory.Node.DualPresentation
+import TauCeti.RingTheory.Node.DualPresentation
+import TauCeti.RingTheory.Node.MatrixFactorization
+public import TauCeti.RingTheory.Node.PointedSection
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Biduality with arbitrary coefficients at a pointed node

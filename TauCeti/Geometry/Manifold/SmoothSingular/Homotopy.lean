@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
 public import Mathlib.Topology.Homotopy.TopCat.ToSSet
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.AlgebraicTopology.TopologicalSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.TopologicalSimplex
 public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
 public import TauCeti.Topology.Homotopy.RealProd
 
 import Mathlib.CategoryTheory.MorphismProperty.Retract
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Homotopy invariance of smooth singular homology

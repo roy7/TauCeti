@@ -9,7 +9,8 @@ public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Frobenius
 public import TauCeti.GroupTheory.FixedPointCandidate
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Index
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The spin carrier and the candidate group of the untwisted family `Bₙ(q)`

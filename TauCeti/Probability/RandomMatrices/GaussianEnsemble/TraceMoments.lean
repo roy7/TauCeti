@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Weighted
-public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
+import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.GroupTheory.Perm.Cycle.Colouring
 import TauCeti.LinearAlgebra.Matrix.Trace.Pow
 import TauCeti.Probability.Distributions.Gaussian.Wick
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Covariance
+import TauCeti.Probability.Distributions.Gaussian.MomentRecursion
+import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+import TauCeti.Probability.Distributions.Gaussian.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wick expansion of GUE trace moments

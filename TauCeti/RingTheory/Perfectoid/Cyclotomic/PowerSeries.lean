@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Compare
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.AdicCompletion.Perfection
-public import TauCeti.RingTheory.AdicCompletion.Principal
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
-public import TauCeti.RingTheory.WittVector.Complete
-public import TauCeti.RingTheory.WittVector.PowerSeriesFlat
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.PowerSeriesFlat
+import TauCeti.RingTheory.Perfectoid.Untilt
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic maps `ℤ_p⟦T⟧ → A_inf` are faithfully flat

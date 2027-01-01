@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Ideal.Cotangent
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
 import Mathlib.Algebra.Module.SpanRankOperations
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
@@ -19,6 +19,9 @@ import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Algebra.Module.SpanRank
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Ideal.Height
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Regular systems of parameters adapted to a regular quotient

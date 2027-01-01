@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 
 import TauCeti.RepresentationTheory.Continuous.InvariantNeighborhood
+public import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Geometry.Lie.Basic
 
 /-!
 # Invariant convex neighbourhoods in the Lie algebra of a compact Lie group

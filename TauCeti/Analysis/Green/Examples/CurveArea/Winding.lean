@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.SignedArea
-public import TauCeti.Analysis.Green.Winding
+import TauCeti.Analysis.Green.Winding
 
 import TauCeti.Analysis.Contour.Winding.Number.Reverse
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed area and winding number

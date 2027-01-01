@@ -7,7 +7,7 @@ module
 
 public import Mathlib.ModelTheory.DirectLimit
 public import Mathlib.ModelTheory.ElementaryMaps
-import TauCeti.ModelTheory.ModelExistence.ElementaryEmbedding
+public import TauCeti.ModelTheory.ModelExistence.ElementaryEmbedding
 
 /-!
 # Stages of a direct limit of structures

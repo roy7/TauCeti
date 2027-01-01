@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Average
-public import TauCeti.Analysis.Normed.Module.SteinhausSum.Lp
+import TauCeti.Analysis.Fourier.Multiplier.Average
+import TauCeti.Analysis.Normed.Module.SteinhausSum.Lp
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Operator coefficients for randomized indicator projections

@@ -11,15 +11,16 @@ public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import TauCeti.Algebra.Homology.Embedding.MapExtend
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Resolution.BaseChange
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Resolution.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.Resolution.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Resolution.Spec
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Restrict
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Basic
-import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.CategoryTheory.Abelian.RightDerived.Acyclic
 import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.AlgebraicGeometry.Modules.Biprod
 
 /-!
 # Higher direct images from Čech resolutions

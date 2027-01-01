@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 public import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
@@ -21,6 +21,10 @@ import Mathlib.FieldTheory.FinTrdeg
 import TauCeti.Topology.NoetherianSpace.ClosedPoints
 import TauCeti.Topology.Maps.IsInducing
 import TauCeti.RingTheory.KrullDimension.Quotient
+public import TauCeti.Topology.KrullDimension.Local
+public import TauCeti.Topology.PureDimension
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Order.KrullDimension
 
 /-!
 # Point closures and local dimension of schemes over a field

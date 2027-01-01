@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coordinate
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The torus of a Chevalley datum on coordinate algebras

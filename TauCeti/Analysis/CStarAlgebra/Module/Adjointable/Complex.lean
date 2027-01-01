@@ -9,6 +9,7 @@ public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Analysis.CStarAlgebra.Module.Constructions
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 
 /-!
 # Adjointable operators on complex Hilbert spaces

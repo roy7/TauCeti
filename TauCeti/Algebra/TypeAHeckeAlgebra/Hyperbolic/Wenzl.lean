@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Hyperbolic.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Analytic
+import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Analytic
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Wenzl's balanced-projection convention in hyperbolic parameters

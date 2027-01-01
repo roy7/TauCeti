@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Algebra.Module.ZLattice.Rank
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
 import TauCeti.GroupTheory.Index.DomRestrict
 import TauCeti.LinearAlgebra.FreeModule.Int
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The realizations of the normal operator of a torus on its double covers

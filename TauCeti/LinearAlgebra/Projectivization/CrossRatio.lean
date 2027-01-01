@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Topology.Compactification.OnePoint.CrossRatio.Scalar
 public import TauCeti.LinearAlgebra.Projectivization.BaseChange
-public import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
+import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
 import TauCeti.LinearAlgebra.Projectivization.Basic
+public import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The cross-ratio of four points of the projective line in column coordinates

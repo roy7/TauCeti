@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Slicing.Basic
+import TauCeti.Analysis.BoundedVariation.Slicing.Basic
 import TauCeti.Analysis.BoundedVariation.Real
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 
 /-!
 # Perimeter excess from noninterval line sections

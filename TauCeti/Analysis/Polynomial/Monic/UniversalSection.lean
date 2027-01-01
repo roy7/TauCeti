@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Monic.OfCoeff
+import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 public import TauCeti.RingTheory.Polynomial.SymmetricPower
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # The canonical section of the universal divisor of the plane

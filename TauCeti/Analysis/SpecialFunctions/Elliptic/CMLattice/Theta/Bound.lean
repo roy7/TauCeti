@@ -9,6 +9,8 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Finite
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Ideal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Uniform bounds for translated theta functions of CM lattices

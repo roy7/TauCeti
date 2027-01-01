@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
 import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Topology.OpenPartialHomeomorph.Support
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compactly supported Hamiltonian diffeomorphisms read in a symplectic chart

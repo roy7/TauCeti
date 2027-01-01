@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Chamber
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.TypeA
 import TauCeti.Data.Fin.Rev
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
 import TauCeti.LinearAlgebra.RootSystem.Folding.Reversal
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
+public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.SimplyLaced
+public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Realization
 
 /-!
 # Folding the even type-A chain by reversal

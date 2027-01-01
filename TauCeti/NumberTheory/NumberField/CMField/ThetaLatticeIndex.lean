@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AbsNorm
-public import TauCeti.NumberTheory.NumberField.FractionalIdeal.PiIndex
+import TauCeti.NumberTheory.NumberField.CMField.AbsNorm
+import TauCeti.NumberTheory.NumberField.FractionalIdeal.PiIndex
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Indices of the scaled lattices in theta Fourier inversion

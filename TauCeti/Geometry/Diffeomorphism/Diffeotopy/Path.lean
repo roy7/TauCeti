@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Geometry.Diffeomorphism.Inversion
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
-public import TauCeti.Geometry.Diffeomorphism.Group
-public import TauCeti.Geometry.Diffeomorphism.Topology
+import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Geometry.Diffeomorphism.Topology
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.InductiveLimit
 public import Mathlib.Topology.Algebra.Group.Basic
 public import Mathlib.Topology.Homotopy.Path
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 import TauCeti.Topology.Homotopy.Path
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The path traced by a diffeotopy

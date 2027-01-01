@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
-public import TauCeti.Geometry.Symplectic.Manifold.SliceChart
-public import TauCeti.Topology.Algebra.ProperAction.Cocompact
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+import TauCeti.Topology.Algebra.ProperAction.Cocompact
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Map
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
@@ -21,6 +21,11 @@ import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.Preconnected
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Presentations of symplectic toric orbifolds

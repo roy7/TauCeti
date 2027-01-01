@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Basic
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Basic
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.RJ
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
 
 /-!

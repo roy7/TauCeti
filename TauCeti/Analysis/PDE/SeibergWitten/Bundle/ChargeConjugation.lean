@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Projection
-public import TauCeti.Analysis.PDE.SeibergWitten.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.ChargeConjugation
 public import TauCeti.Topology.VectorBundle.SpinStructure.ChargeConjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Charge conjugation of the quadratic two-form on the half-spinors of a `Spinᶜ` structure

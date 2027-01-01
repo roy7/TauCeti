@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Completion.Uniform
+import TauCeti.RingTheory.Huber.Completion.Uniform
 public import TauCeti.RingTheory.Huber.TateGauge.Spectral.Topology
-public import TauCeti.Topology.UniformSpace.Completion.Basic
+import TauCeti.Topology.UniformSpace.Completion.Basic
+public import TauCeti.RingTheory.Huber.Completion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The uniformization of a Tate Huber pair

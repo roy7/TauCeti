@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangePolynomial.Basic
-public import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.Polynomial.Reverse
 public import Mathlib.Algebra.Polynomial.OfFn
 public import Mathlib.Algebra.Polynomial.Reverse
 public import Mathlib.Algebra.Polynomial.Eval.Degree

@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Injective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Injectivity of Matlis duals

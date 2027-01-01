@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.TameKernel.ConstantSymbols
+import TauCeti.FieldTheory.FunctionField.TameKernel.ConstantSymbols
 public import TauCeti.FieldTheory.FunctionField.TameKernel.Extension
-public import TauCeti.RepresentationTheory.NormInvariants
-public import TauCeti.RingTheory.MilnorK.Transfer.Galois
+import TauCeti.RepresentationTheory.NormInvariants
+import TauCeti.RingTheory.MilnorK.Transfer.Galois
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
 import TauCeti.FieldTheory.MilnorK.RestrictionKernel
 import TauCeti.GroupTheory.Coset.Fiber
+public import TauCeti.RingTheory.MilnorK.Transfer.Tower
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois descent for the tame kernel

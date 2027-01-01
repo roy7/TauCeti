@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.IntegralInner
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.IntegralInner
 import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import TauCeti.Geometry.Manifold.Measure.SmoothDensity.CutoffPairing
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ParsevalFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.IntegralInner
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density of the `L²` pairings with smooth sections in `H^{s,p}`

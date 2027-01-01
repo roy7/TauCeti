@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 import TauCeti.LinearAlgebra.Vandermonde
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
 
 /-!
 # The Gelfand-Tsetlin dimension formula

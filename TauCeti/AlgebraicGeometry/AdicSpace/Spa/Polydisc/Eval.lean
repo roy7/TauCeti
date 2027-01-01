@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
-public import TauCeti.RingTheory.Huber.Restricted.Comparison.Eval
+import TauCeti.RingTheory.Huber.Restricted.Comparison.Eval
+public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Normed evaluation on the closed polydisc

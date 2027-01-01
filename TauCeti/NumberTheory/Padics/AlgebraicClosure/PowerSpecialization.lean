@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.PolynomialApproximation
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.PolynomialApproximation
 import Mathlib.Algebra.MvPolynomial.Monad
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Analysis.Polynomial.RootLocation
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.RingTheory.Valuation.NormNormalization
+public import Mathlib.NumberTheory.Padics.Complex
 
 /-!
 # Simultaneous p-adic polynomial specialization at the powers of roots of unity

@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.AbsolutelyContinuousCurve
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chebyshev series when a derivative has bounded variation

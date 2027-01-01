@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Idempotents.Karoubi
 public import Mathlib.CategoryTheory.Preadditive.SingleObj
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # The Karoubi envelope of a commutative ring as a one-object category

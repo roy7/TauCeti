@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.BaseChange
+import TauCeti.CategoryTheory.Exact.BaseChange
 public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
 public import Mathlib.CategoryTheory.Triangulated.Triangulated
-public import TauCeti.CategoryTheory.Localization.Triangulated
+import TauCeti.CategoryTheory.Localization.Triangulated
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
+public import Mathlib.CategoryTheory.Triangulated.Functor
 
 /-!
 # The stable category of a Frobenius exact category is triangulated

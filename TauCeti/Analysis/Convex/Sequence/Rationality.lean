@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Vertex
-public import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.Analysis.Convex.Sequence.Vertex
+import TauCeti.Data.Rat.NumDenDvd
+public import TauCeti.Analysis.Convex.Sequence.Face
 
 /-!
 # Rational slopes of bounded faces

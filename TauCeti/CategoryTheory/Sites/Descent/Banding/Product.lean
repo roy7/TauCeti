@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Grp.Preadditive
+import TauCeti.Algebra.Category.Grp.Preadditive
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
-public import TauCeti.CategoryTheory.Pi.Basic
+import TauCeti.CategoryTheory.Pi.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.HomGroupoid
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Products of bandings

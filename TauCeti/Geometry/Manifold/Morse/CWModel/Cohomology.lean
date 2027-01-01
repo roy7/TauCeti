@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # The lacunary principle for the integral cohomology of a Morse function

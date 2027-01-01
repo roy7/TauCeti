@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.DevelopingMap
-public import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
+import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.GlobalActionAngle
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.ActionAngle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # A torus bundle with exact period forms but no global action coordinates

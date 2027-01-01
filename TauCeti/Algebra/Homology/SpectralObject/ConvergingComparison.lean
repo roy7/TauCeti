@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.ConvergingSpectralSequence
-public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Comparison
+import TauCeti.Algebra.Homology.SpectralObject.ConvergingSpectralSequence
+import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Comparison
+public import TauCeti.Algebra.Homology.SpectralObject.FilteredAbutment
 
 /-!
 # The comparison theorem for spectral objects, through converging spectral sequences

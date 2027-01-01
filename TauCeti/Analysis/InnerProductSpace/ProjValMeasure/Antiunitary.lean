@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
 import TauCeti.Analysis.InnerProductSpace.ConjOperator
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # Transport of a projection-valued measure by an antiunitary operator

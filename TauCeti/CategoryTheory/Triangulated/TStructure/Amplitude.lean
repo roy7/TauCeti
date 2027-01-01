@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 public import Mathlib.CategoryTheory.Triangulated.TStructure.Heart
+public import Mathlib.CategoryTheory.Triangulated.Functor
 
 /-!
 # Upper bounds for triangulated functors on bounded objects

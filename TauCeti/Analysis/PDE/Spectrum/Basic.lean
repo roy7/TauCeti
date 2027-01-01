@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.Rayleigh
+import TauCeti.Analysis.InnerProductSpace.Variational.Rayleigh
 public import TauCeti.Analysis.PDE.FredholmAlternative
 import TauCeti.Analysis.PDE.EnergyForm.Poincare
 import TauCeti.Analysis.PDE.EnergyForm.Garding
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
+import TauCeti.Analysis.Sobolev.RellichKondrachov
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet spectrum of a divergence-form elliptic operator

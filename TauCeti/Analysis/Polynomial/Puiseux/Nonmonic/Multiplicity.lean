@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.Analysis.Analytic.ConstantOrder.Laurent
-public import TauCeti.Topology.ContinuousOn.Dense
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Nonmonic
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Analysis.Analytic.ConstantOrder.Laurent
+import TauCeti.Topology.ContinuousOn.Dense
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Nonmonic
+import TauCeti.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Collisions and multiplicities of finite nonmonic branches

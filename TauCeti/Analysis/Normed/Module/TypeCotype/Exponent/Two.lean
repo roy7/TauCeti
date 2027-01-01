@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
-public import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Type and cotype at exponent two: Hilbert spaces and repetition

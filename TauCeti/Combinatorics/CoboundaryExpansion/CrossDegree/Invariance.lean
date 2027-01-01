@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Basic
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Basic
 import Mathlib.Basic.Real.Pointwise
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
 import Mathlib.Tactic.Linarith
+import TauCeti.GroupTheory.Perm.DistErr.Invariance
+public import TauCeti.GroupTheory.Perm.DistErr.Basic
 
 /-!
 # Attainment, coboundary characterization, and invariance for cross-degree pair costs

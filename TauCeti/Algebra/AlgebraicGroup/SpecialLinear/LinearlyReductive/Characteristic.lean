@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.AdditiveSubgroup
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.AdditiveSubgroup
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Linear reductivity of special linear groups detects characteristic zero

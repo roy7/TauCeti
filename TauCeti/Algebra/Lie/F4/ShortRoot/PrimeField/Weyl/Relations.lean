@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Basic
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.Relations
+import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.Relations
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.GroupTheory.Coxeter.Basic
 
 /-!
 # Braid relations in the F₄ carrier generated over 𝔽₂

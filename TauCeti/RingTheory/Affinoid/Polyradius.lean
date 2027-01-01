@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Integral.Basic
-public import TauCeti.RingTheory.Affinoid.SpectralRadius
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Expand
+import TauCeti.RingTheory.Affinoid.Integral.Basic
+import TauCeti.RingTheory.Affinoid.SpectralRadius
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Expand
+import TauCeti.RingTheory.Affinoid.ValueGroup
+public import TauCeti.RingTheory.Affinoid.Basic
 
 /-!
 # Strict affinoidness at positive polyradii

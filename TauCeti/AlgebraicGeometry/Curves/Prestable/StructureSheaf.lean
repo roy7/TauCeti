@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.Prestable
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.StructureSheaf
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Prestable families and the structure sheaf

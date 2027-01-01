@@ -9,10 +9,11 @@ public import TauCeti.Algebra.Torsor.Quotient
 public import TauCeti.CategoryTheory.Groupoid.Torsor
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
 public import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
-public import TauCeti.Topology.PathSpace.Prepend
+import TauCeti.Topology.PathSpace.Prepend
 import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace.Reversal
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Caps of contractible loops

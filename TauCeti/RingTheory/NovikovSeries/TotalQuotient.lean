@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.FiniteIndex
+import TauCeti.RingTheory.NovikovSeries.FiniteIndex
 import Mathlib.Data.DFinsupp.FiniteInfinite
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import TauCeti.Algebra.Regular.NatCast
@@ -13,6 +13,12 @@ import TauCeti.GroupTheory.Finiteness
 import TauCeti.RingTheory.Localization.FiniteFree
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
+public import Mathlib.RingTheory.Artinian.Defs
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.GroupTheory.Index
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # Total rings of fractions of Novikov series

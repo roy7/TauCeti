@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
-public import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Vector-valued compactness from scalar compactness

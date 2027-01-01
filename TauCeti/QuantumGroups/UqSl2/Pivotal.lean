@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Trace
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Trace
 public import TauCeti.QuantumGroups.UqSl2.Antipode
 public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
+import TauCeti.QuantumGroups.UqSl2.QuantumTrace
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Pivotal
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 
 /-!
 # The spherical category of finite-dimensional `U_q(sl₂)`-modules

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
-public import TauCeti.Algebra.Module.ZLattice.Rank
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import TauCeti.Algebra.Module.ZLattice.Rank
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
 public import Mathlib.NumberTheory.Real.Irrational
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lattices of one-dimensional complex tori

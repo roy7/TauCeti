@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 public import TauCeti.NumberTheory.ModularForms.LevelOne.CyclicIsogenyPolynomial
 import Mathlib.NumberTheory.Cyclotomic.Basic
@@ -17,6 +17,10 @@ import TauCeti.NumberTheory.ModularForms.LevelOne.IsogenyQExpansion
 import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
 import TauCeti.RingTheory.HahnSeries.Map
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
+import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # The classical modular polynomial

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.Product
+import TauCeti.RingTheory.Henselian.Product
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import Mathlib.RingTheory.ZMod.LocalRing
+public import Mathlib.RingTheory.LocalRing.Defs
+public import Mathlib.Data.ZMod.Defs
 
 /-!
 # Checks for products of henselian pairs

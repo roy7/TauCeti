@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.IterativeMethods.Chebyshev
 import Mathlib.Tactic.NormNum
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Checks for conjugate gradients

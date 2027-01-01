@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Analysis.Convex.Contractible
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Weak exactness descends along coverings

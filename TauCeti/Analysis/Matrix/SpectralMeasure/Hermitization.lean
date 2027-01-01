@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.LogarithmicPotential
+import TauCeti.Analysis.Matrix.SpectralMeasure.LogarithmicPotential
 public import TauCeti.Analysis.Matrix.SpectralMeasure.SingularValues
 
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.LinearAlgebra.Matrix.SecularEquation
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LogIntegral
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Girko's hermitization

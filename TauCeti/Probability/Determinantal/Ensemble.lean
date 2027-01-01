@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Determinant.Andreief
+import TauCeti.MeasureTheory.Integral.Determinant.Andreief
 public import TauCeti.MeasureTheory.Integral.Kernel.FiniteRank
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.PiWithDensity

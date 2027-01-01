@@ -7,8 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMap.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
 import TauCeti.RepresentationTheory.Induction.BaseChange
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.StableLattice
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import TauCeti.RepresentationTheory.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The decomposition map commutes with induction

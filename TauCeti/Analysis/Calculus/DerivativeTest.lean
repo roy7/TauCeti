@@ -7,7 +7,7 @@ Giada Franz, Riccardo Brasca
 module
 
 public import Mathlib.Analysis.Calculus.DerivativeTest
-public import TauCeti.Analysis.Calculus.Taylor.Integral
+import TauCeti.Analysis.Calculus.Taylor.Integral
 import TauCeti.Analysis.Calculus.SecondDerivative
 
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
@@ -21,6 +21,8 @@ import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Necessary and strict derivative tests

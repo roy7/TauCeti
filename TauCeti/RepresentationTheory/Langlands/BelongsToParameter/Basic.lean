@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
 public import TauCeti.LinearAlgebra.Eigenspace.EquivariantBlock
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Hecke modules that belong to a Langlands parameter

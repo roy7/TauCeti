@@ -9,11 +9,13 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 public import TauCeti.Geometry.Manifold.DifferentialForm.PointwiseRegularity
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
-public import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
-public import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Degree-one forms as sections of the bundle of fibrewise linear maps

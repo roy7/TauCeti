@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import TauCeti.Topology.Algebra.Group.ConjClasses
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Borel σ-algebra on conjugacy classes

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.OpenImmersion
-public import TauCeti.Algebra.MonoidAlgebra.Localization
+import TauCeti.Algebra.MonoidAlgebra.Localization
 public import TauCeti.Geometry.Toric.Algebraic.AffineScheme
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Face
+public import TauCeti.Geometry.Convex.Cone.Face.Exposed
+public import TauCeti.Geometry.Toric.Algebraic.Fan.Basic
 
 /-!
 # Face localizations of affine toric schemes

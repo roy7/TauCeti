@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Descent
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Descent
 public import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
 import TauCeti.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
 
 /-!
 # `U_P = -w` at a prime level

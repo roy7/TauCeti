@@ -8,13 +8,16 @@ module
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.CosetMap
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalized
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Gamma0
 
 import TauCeti.NumberTheory.ModularForms.AtkinLehner.DoubleCoset
 import TauCeti.Data.ZMod.Units
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Conjugation
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Trace
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Atkin–Lehner operators and Hecke operators

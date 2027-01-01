@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.SquareClasses
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm index of an unramified quadratic class

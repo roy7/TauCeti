@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sets.BaseChangeNhds
-public import TauCeti.Topology.Sheaves.Cech.FiniteFibers
+import TauCeti.Topology.Sheaves.Cech.FiniteFibers
 public import TauCeti.Topology.Sheaves.Cech.Functoriality
 public import TauCeti.Topology.Sheaves.Cech.Supports
 import Mathlib.CategoryTheory.Filtered.Final

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Presentation
-public import TauCeti.RingTheory.Huber.TensorProduct.Symmetry
+import TauCeti.RingTheory.Huber.TensorProduct.Presentation
+import TauCeti.RingTheory.Huber.TensorProduct.Symmetry
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.PlusWeak
-public import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.Maps.OpenQuotient
 
 import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Pair
 import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Pair
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.NoetherianType.Basic
 
 /-!
 # Completed base change of homomorphisms and pair morphisms of finite type

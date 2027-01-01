@@ -7,15 +7,16 @@ module
 
 public import Mathlib.RingTheory.Ideal.Lattice
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Link.Basic
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Isometry
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Isometry
 public import TauCeti.LinearAlgebra.Pi.Sum
-public import TauCeti.LinearAlgebra.SesquilinearForm.Link
+import TauCeti.LinearAlgebra.SesquilinearForm.Link
 public import TauCeti.LinearAlgebra.SesquilinearForm.Basic
 import Mathlib.RingTheory.Ideal.BigOperators
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Unipotent
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The link isometry of a Bessel isometry

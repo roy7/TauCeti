@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
-public import TauCeti.Algebra.Quaternion.BaseChange
+import TauCeti.Algebra.Quaternion.BaseChange
+public import TauCeti.Algebra.BrauerGroup.BaseChange
 
 /-!
 # Scalar extension of the Hasse invariant

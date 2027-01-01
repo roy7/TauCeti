@@ -9,6 +9,9 @@ public import TauCeti.Analysis.ODE.DiracSystem.Scattering.BoundaryTransmission
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Limit
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.Analysis.Complex.UpperHalfPlane.LocallyUniform
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The infinite-time reflection numerator

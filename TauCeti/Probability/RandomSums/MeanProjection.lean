@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Steinhaus.Projection
+import TauCeti.Probability.Distributions.Steinhaus.Projection
 public import TauCeti.Probability.RandomSums.Symmetry
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mean absolute projections of circular random variables

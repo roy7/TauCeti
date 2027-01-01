@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Trigonometric
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The imaginary-modulus transformation

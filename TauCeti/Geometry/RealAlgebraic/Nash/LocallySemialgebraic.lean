@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Nash.Comp
+import TauCeti.Geometry.RealAlgebraic.Nash.Comp
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Local
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.MeasureTheory.SetAlgebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Set.Lattice
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Locally semialgebraic sets and Nash germs

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DisplayFrame.Relative.Basic
-public import TauCeti.RingTheory.WittVector.Ramified.Jacobson
+import TauCeti.RingTheory.WittVector.Ramified.Jacobson
+public import TauCeti.RingTheory.WittVector.Ramified.Verschiebung
 
 /-!
 # The Witt `O`-frame

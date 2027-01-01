@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Bicartesian
+import TauCeti.CategoryTheory.Exact.Bicartesian
 public import TauCeti.CategoryTheory.Exact.Stable.Connecting
 
 /-!

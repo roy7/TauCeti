@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Abelianization.Defs
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.Group.Action.End
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.PresentedGroup
+public import Mathlib.GroupTheory.PresentedGroup
+public import Mathlib.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Crossed cocycles with values in a diagonalizable group

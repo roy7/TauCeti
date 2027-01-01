@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import TauCeti.Topology.Covering.DeckChange
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.ContMDiff.Contraction
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # Equivariant maps for deformations of a homomorphism

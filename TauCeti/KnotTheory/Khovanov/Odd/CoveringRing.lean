@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Group.Int.Units
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import TauCeti.RingTheory.Pullback
 import TauCeti.RingTheory.LocalRing.Pullback
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The covering ring `ℤ[π]/(π² − 1)`

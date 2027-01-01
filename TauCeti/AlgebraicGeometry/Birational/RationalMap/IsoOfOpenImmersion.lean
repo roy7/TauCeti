@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.RationalMap.ValuationRing
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.ValuationRing
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.FunctionField
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Proper schemes with valuation rings as local rings sharing a dense open

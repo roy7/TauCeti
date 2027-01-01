@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Projectivization
-public import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
+import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.CoordinateRing
+public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import Mathlib.Topology.Algebra.Projectivization
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The analytic topology on projective Weierstrass points

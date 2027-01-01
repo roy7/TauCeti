@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Torsion
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Base change of derived complete modules of finite rank over a discrete valuation ring

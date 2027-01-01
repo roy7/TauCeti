@@ -8,12 +8,17 @@ module
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Cyclic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.ZMod.Standard
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
-public import TauCeti.LinearAlgebra.IntegralLattice.Signature
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
+import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
+public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The root lattice of type `Aₙ` and its discriminant form

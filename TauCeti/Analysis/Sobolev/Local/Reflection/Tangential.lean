@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Reflection
+import TauCeti.Analysis.Sobolev.Local.Reflection
 public import TauCeti.Analysis.Complex.LaplaceReflection
 import TauCeti.Analysis.Sobolev.Local.Reflection.Odd
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tangential weak derivatives across the real axis

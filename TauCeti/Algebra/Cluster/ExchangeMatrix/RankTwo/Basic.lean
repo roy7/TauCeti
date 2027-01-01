@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.CartanCompanion
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
-public import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.SetTheory.Cardinal.Finite
 
 import Mathlib.Data.Set.Finite.Basic
 

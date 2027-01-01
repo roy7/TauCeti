@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Iterated
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Iterated.Local
+import TauCeti.Analysis.Sobolev.WeakDeriv.Iterated.Local
+public import TauCeti.MeasureTheory.Function.MemLpLoc
 
 /-!
 # Local Sobolev membership through global weak derivatives

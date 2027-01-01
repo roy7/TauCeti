@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Analysis.SpecialFunctions.Gaussian.RadialMoments
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian measures of dilations

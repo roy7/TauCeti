@@ -10,12 +10,13 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.CharP.Lemmas
-public import TauCeti.Algebra.Order.Ring.IsPowMul
+import TauCeti.Algebra.Order.Ring.IsPowMul
 import Mathlib.Algebra.CharP.Quotient
 import Mathlib.Algebra.Ring.Aut
 import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.FieldTheory.Perfect
 import TauCeti.Algebra.GroupWithZero.Units.Finite
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The quotient by a maximal ideal of a local ring

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Action
 public import TauCeti.CategoryTheory.Action.FunctorLift
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Coherent actions of the representations of powers from one functor

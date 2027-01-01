@@ -7,10 +7,14 @@ module
 
 public import TauCeti.RingTheory.DeltaRing.CompleteEnvelope
 public import TauCeti.RingTheory.Prismatic.Hom
-public import TauCeti.RingTheory.Prismatic.Orientation
+import TauCeti.RingTheory.Prismatic.Orientation
 import TauCeti.Algebra.Algebra.ULift
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Prismatic.ULift
+public import TauCeti.RingTheory.DeltaRing.Distinguished
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # General prismatic envelopes

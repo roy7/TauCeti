@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
 import TauCeti.Geometry.Symplectic.Floer.Tameness
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bubbles of Floer solutions on the plane in a closed manifold

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Matrix.Composition
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.NoncentralChi.Basic
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Probability.Distributions.NoncentralChiSquared.Moments
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Transforms
 
 /-!
 # Moments of noncentral chi laws

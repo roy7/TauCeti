@@ -8,9 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Topology.Algebra.Support.Complex
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Complex-valued smooth functions on real manifolds

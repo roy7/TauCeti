@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CrossedCocycle.Discretization
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.ExcursionFamily.Basic
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Localization
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Localization
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CrossedCocycle
 import TauCeti.Algebra.AlgebraicGroup.InvariantWord.GenericTuple
 import TauCeti.GroupTheory.Finiteness
 import TauCeti.RingTheory.PiTensorProduct.FiniteType
 import TauCeti.Topology.DenseRange
+public import TauCeti.Algebra.HopfAlgebra.Cointegral.Basic
 
 /-!
 # Condensed excursion families

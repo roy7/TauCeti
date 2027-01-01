@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
 public import TauCeti.Algebra.Homology.DG.Twisted.Map
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # Row-finite twisting cocycles along a morphism of DG algebras

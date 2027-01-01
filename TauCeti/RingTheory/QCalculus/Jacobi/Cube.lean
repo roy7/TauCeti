@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
-public import TauCeti.RingTheory.QCalculus.Jacobi.TripleProduct
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
+import TauCeti.RingTheory.QCalculus.Jacobi.TripleProduct
 import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.Data.Nat.Triangle
 import TauCeti.RingTheory.QCalculus.FormalProduct
+public import Mathlib.Combinatorics.Enumerative.Pentagonal.PowerSeries
 
 /-!
 # Jacobi's identity for the cube of the Euler product

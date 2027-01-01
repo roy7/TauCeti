@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Grading
 
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
+public import TauCeti.QuantumGroups.HalfAlgebra.Pairing
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Families satisfying the relations of Lusztig's radical

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Quotient
+import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
 import TauCeti.RingTheory.Polynomial.Truncated.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 
 /-!
 # The congruence filtration of a dynamic unipotent subgroup

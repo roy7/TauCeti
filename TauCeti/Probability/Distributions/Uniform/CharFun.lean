@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Analysis.Bochner.CharFun.Inversion
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.WithDensity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Integrability of the characteristic function of a uniform law

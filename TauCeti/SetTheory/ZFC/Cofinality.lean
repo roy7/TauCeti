@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Cofinality.Ordinal
-public import TauCeti.ModelTheory.SetTheory.Function
-public import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.ModelTheory.SetTheory.Function
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.SetTheory.ZFC.Basic
+public import Mathlib.SetTheory.ZFC.Ordinal
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Cofinal set functions

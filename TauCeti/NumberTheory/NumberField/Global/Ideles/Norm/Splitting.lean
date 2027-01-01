@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.KerProdEquiv
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.KerProdEquiv
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 
 /-!
 # The norm quotient of the idele class group

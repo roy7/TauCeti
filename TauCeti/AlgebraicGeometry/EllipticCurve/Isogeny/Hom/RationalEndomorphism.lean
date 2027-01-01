@@ -13,6 +13,10 @@ import TauCeti.Algebra.Ring.IsFormallyReal
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential.Scalar
 -- Proof-only: a formally real field has characteristic zero.
 import Mathlib.Algebra.Ring.Semireal.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Add
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Endomorphisms of elliptic curves over formally real fields

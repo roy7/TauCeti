@@ -7,8 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Frobenius
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Ring
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Frobenius
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Ring
 
 /-!
 # Frobenius reciprocity for Scharlau transfer of isometry classes

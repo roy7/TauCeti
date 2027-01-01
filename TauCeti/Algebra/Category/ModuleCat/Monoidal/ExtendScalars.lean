@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
-public import TauCeti.CategoryTheory.Monoidal.Functor
-public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Monoidality of the comparisons of extension of scalars, and uniqueness of tensor transformations

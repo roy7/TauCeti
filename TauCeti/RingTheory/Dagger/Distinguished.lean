@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.GaussNorm
-public import TauCeti.RingTheory.Dagger.Subst
+import TauCeti.RingTheory.Dagger.Subst
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Data.Finsupp.Weight
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Distinguished overconvergent series

@@ -11,6 +11,11 @@ import TauCeti.MeasureTheory.Integral.LayerCake.GoodLambda
 import TauCeti.MeasureTheory.Integral.Lebesgue.Supremum
 import TauCeti.Probability.Martingale.Local.GoodLambda
 import TauCeti.Probability.Martingale.Local.SquareCompensator
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.Progressive
+import TauCeti.Probability.Process.Stopping
+import TauCeti.Topology.Order.WithTop
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # The Burkholder–Davis–Gundy inequalities for continuous local martingales

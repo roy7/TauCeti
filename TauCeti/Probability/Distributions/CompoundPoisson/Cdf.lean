@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.Probability.Distributions.Dirac
+public import Mathlib.Probability.CDF
 
 /-!
 # Compound Poisson cumulative probabilities and masses

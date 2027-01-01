@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Representation.Basic
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Twists by cohomologous cocycles

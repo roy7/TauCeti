@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PowerIteration.Basic
+import TauCeti.Analysis.InnerProductSpace.PowerIteration.Basic
 public import TauCeti.Analysis.InnerProductSpace.Spectral.RayleighQuotient
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.Normed.Operator.PowerIteration
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Eigenbasis
 
 /-!
 # Rayleigh quotients along power iteration

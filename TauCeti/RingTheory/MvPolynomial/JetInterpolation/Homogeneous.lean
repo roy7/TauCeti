@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Homogeneous partial derivatives and affine first jets

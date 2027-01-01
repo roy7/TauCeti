@@ -7,9 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 public import TauCeti.NumberTheory.LocalField.FiniteGalois
-public import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.NumberTheory.LocalField.Uniformizer
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
-public import TauCeti.NumberTheory.LocalField.TamelyRamified.NormalClosure
+import TauCeti.NumberTheory.LocalField.TamelyRamified.NormalClosure
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.FieldTheory.Galois.FiniteLevel
@@ -22,6 +22,13 @@ import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Conjugacy
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Functoriality
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Containment
+import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # The maximal tamely ramified extension and wild inertia

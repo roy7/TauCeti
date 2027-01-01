@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
-public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
+import TauCeti.AlgebraicGeometry.Blowup.Pullback
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.AffineLine
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Basic
 public import TauCeti.Examples.AlgebraicGeometry.Blowup.Modification

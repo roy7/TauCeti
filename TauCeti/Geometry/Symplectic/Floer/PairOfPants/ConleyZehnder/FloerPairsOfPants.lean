@@ -10,13 +10,16 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.ODE.Regularity
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.EndStructure
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.FloerPairsOfPants
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Height
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a Floer pair of pants

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Core
 public import TauCeti.CategoryTheory.Monoidal.Free.TensorSignature.Interpretation
 public import TauCeti.CategoryTheory.Monoidal.Presentation.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
-public import TauCeti.CategoryTheory.Quotient.Monoidal.Functor
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.Quotient.Monoidal.Functor
 import TauCeti.CategoryTheory.Functor.Basic
 
 /-!

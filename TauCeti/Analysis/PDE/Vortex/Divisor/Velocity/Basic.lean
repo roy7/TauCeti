@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
-public import TauCeti.Analysis.PDE.Vortex.Gauge.Cohomology
+import TauCeti.Analysis.PDE.Vortex.Gauge.Cohomology
 public import TauCeti.Analysis.PDE.Vortex.Kernel.Tangent
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import TauCeti.RingTheory.Polynomial.SymmetricPower
+import TauCeti.Analysis.PDE.Vortex.Gauge.Laplacian
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.RingTheory.Polynomial.DegreeLT
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The velocity of the family of plane vortices over the divisor space

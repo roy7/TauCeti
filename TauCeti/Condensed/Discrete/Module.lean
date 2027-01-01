@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Condensed.Discrete.Module
-public import TauCeti.Condensed.Discrete.Basic
+import TauCeti.Condensed.Discrete.Basic
+public import Mathlib.Condensed.Discrete.Characterization
 
 /-!
 # Free and discrete condensed `R`-modules

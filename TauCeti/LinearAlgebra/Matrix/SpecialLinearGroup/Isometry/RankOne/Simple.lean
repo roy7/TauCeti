@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DerivedCentralQuotient
-public import TauCeti.GroupTheory.TitsSystem.NormalSubgroup
+import TauCeti.GroupTheory.DerivedCentralQuotient
+import TauCeti.GroupTheory.TitsSystem.NormalSubgroup
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.Bruhat
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.OppositeRoot
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.OppositeRoot
 import Mathlib.GroupTheory.Subgroup.Centralizer
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination

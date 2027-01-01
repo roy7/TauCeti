@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restricting local diffeomorphisms to the boundary

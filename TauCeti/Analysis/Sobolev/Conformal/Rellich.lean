@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
 import TauCeti.MeasureTheory.Function.Lp.FrechetKolmogorov
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Rellich's theorem and Peetre's argument on `W^{1,p}` of a conformal metric

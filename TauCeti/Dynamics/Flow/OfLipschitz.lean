@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Dynamics.Flow
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.Analysis.ODE.InitialCondition
+import TauCeti.Analysis.ODE.InitialCondition
 import Mathlib.Analysis.ODE.ExistUnique
 import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
 import TauCeti.Analysis.ODE.Gronwall.TwoSided
+public import TauCeti.Analysis.ODE.GlobalSolution
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The flow of a globally Lipschitz vector field

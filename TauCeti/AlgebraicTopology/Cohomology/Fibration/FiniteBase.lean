@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
 public import Mathlib.Topology.CWComplex.Classical.Finite
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.LinearAlgebra.Dimension.Exact
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # The cohomology of a fibration over a finite CW complex is bounded by that of its fibres

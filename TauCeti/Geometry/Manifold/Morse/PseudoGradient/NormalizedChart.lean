@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Disjoint linear Morse charts of an adapted pseudo-gradient

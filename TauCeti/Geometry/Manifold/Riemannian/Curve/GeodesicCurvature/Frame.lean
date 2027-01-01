@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.Connection
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.OrientedNormal
+import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.Connection
+import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.OrientedNormal
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Geodesic curvature in an orthonormal frame

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 public import TauCeti.Analysis.CStarAlgebra.GNS.Nondegenerate
-public import TauCeti.Analysis.CStarAlgebra.Quotient
+import TauCeti.Analysis.CStarAlgebra.Quotient
 public import TauCeti.Analysis.CStarAlgebra.State.Tracial
-public import TauCeti.Analysis.StarAlgebra.GNS.Basic
+import TauCeti.Analysis.StarAlgebra.GNS.Basic
 public import TauCeti.RingTheory.TraceFunctional.Radical
 import TauCeti.Algebra.Star.Subalgebra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trace kernel and faithful quotient descent of a tracial positive functional

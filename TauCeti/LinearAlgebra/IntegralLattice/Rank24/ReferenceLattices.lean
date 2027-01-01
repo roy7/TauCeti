@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Niemeier
 import Mathlib.Tactic.DeriveFintype
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The 24 Niemeier lattices

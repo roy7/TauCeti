@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Basic
 public import Mathlib.NumberTheory.NumberField.ClassNumber
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
+import TauCeti.RingTheory.DedekindDomain.Ideal.UnitsAway
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # The ray class group of a modulus is finite

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.Character
 public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.Algebra.Lie.Semisimple.Basic
 public import TauCeti.Algebra.Lie.CharacterTwist
-public import TauCeti.Algebra.Lie.Matrix.Single
+import TauCeti.Algebra.Lie.Matrix.Single
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 
 /-!

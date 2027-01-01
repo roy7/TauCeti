@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Tag
+import TauCeti.Combinatorics.SimpleGraph.Clique.Tag
 public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
 public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
-public import TauCeti.ModelTheory.RelationalConfiguration.IncidenceGraph
+import TauCeti.ModelTheory.RelationalConfiguration.IncidenceGraph
+import TauCeti.ModelTheory.RelationalConfiguration.ClassIso
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Countable graphs are Borel complete

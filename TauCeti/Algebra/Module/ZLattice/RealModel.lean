@@ -10,8 +10,9 @@ public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import TauCeti.Algebra.Module.ZLattice.RationalModel
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The real model of a positive definite rational lattice

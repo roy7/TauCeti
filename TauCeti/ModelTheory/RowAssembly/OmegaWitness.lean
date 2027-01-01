@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RowAssembly.BackAndForth
+import TauCeti.ModelTheory.RowAssembly.BackAndForth
 public import TauCeti.ModelTheory.Counting.Stratification
 import TauCeti.ModelTheory.BackAndForth.PureSet
 import TauCeti.ModelTheory.Scott.PureSet
 import Mathlib.SetTheory.Cardinal.Continuum
+public import TauCeti.ModelTheory.RowAssembly.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Data.ENat.Lattice
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # A countable structure of internal Scott rank `ω` whose `ω`-class has continuum-many models

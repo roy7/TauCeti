@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.Composition
+import TauCeti.AlgebraicGeometry.Birational.Composition
 public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
-public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 
 /-!
 # The topological degree of the second projection of a graph

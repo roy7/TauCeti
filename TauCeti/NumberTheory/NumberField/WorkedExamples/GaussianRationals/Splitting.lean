@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.CharZero.Infinite
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The splitting of `5` in `ℚ(i)`

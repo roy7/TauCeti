@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf
 public import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Geometry.Lie.Subgroup.Units.Inclusion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of the unitary group of a form

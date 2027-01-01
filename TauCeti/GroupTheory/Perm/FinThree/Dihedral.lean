@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 import TauCeti.GroupTheory.Perm.Fin
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 
 /-!
 # The symmetric group on three points is the dihedral group of order six

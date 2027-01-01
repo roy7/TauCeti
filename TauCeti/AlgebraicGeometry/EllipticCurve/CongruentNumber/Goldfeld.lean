@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.CongruentNumber.Model
 public import TauCeti.NumberTheory.ArithmeticStatistics.Goldfeld
 import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Isogeny
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Counting congruent-number twists in discriminant order

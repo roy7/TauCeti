@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.EquivariantPoint
-public import TauCeti.GroupTheory.CrossedCocycle.EquivariantPoint
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.EquivariantPoint
+import TauCeti.GroupTheory.CrossedCocycle.EquivariantPoint
+public import TauCeti.GroupTheory.CrossedCocycle.Coaction
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.EquivariantPoint
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct
 
 /-!
 # The universal crossed cocycle as a homomorphism to equivariant points

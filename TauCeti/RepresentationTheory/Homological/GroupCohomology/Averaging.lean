@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Contraction
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Contraction
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.RepresentationTheory.Invariants
 

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Ihara.Zeta
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # The Ihara zeta function of a cycle

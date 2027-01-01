@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Monomial
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Diagonal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Diagonal
 public import TauCeti.GroupTheory.Perm.Coxeter
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol
+import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # The monomial subgroup of the Steinberg group modulo its diagonal subgroup

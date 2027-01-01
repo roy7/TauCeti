@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Enclosure.Archimedean
+import TauCeti.NumberTheory.Enclosure.Archimedean
 public import TauCeti.NumberTheory.Enclosure.RootIsolation
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.FieldTheory.Minpoly.Field

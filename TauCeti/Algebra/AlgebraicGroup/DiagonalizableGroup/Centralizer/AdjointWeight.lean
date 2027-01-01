@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Central
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Central
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Smooth
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.InfinitesimalNeighborhood
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The intersection of the kernels of the roots is central

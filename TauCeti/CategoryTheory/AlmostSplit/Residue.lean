@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.Linear
-public import TauCeti.Algebra.Homology.ShortComplex.LocalEnd
-public import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
-public import TauCeti.CategoryTheory.AlmostSplit.Valuation
-public import TauCeti.RingTheory.Jacobson.MulOpposite
-public import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.Algebra.Homology.ShortComplex.LocalEnd
+import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
+import TauCeti.CategoryTheory.AlmostSplit.Valuation
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.RingTheory.LocalRing.Residue
+public import TauCeti.CategoryTheory.Preadditive.Radical.Valuation
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 
 /-!
 # The residue division rings of the end terms of an almost-split sequence

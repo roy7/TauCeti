@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Transfer.Degree
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
-public import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
-public import TauCeti.Topology.Category.TopCat.Action
+import TauCeti.AlgebraicTopology.Singular.Transfer.Degree
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+import TauCeti.Topology.Category.TopCat.Action
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import Mathlib.Topology.Covering.Quotient
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Singular chains of a quotient covering are coinvariants

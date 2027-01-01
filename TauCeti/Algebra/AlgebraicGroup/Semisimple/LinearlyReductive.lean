@@ -5,8 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Lie
-public import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Lie
+import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple affine groups are linearly reductive in characteristic zero

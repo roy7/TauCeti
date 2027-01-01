@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
-public import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Data.ENNReal.Inv
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Type and cotype obstructions from finite ℓᵖ blocks

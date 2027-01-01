@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm
-public import TauCeti.AlgebraicGeometry.LineBundle.Class
+import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
+import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
 import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Local
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
 
 /-!
 # The alternating form of a tensor product of line bundles

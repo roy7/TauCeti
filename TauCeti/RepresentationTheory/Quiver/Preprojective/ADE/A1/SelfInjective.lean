@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.A1.Basic
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Self-injectivity of the preprojective algebra of `A₁`

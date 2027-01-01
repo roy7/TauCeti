@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Approximating compact families of based loops by broken geodesics

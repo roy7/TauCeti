@@ -10,6 +10,8 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.MeasureTheory.Group.OpenSubgroup.Basic
 import TauCeti.MeasureTheory.Integral.IntegrableOn
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integrals over an open subgroup of functions factoring through a finite quotient

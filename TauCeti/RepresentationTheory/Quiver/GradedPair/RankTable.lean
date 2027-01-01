@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.PathRank
-public import TauCeti.LinearAlgebra.End.Nilpotent.Basic
+import TauCeti.LinearAlgebra.End.Nilpotent.Basic
 
 /-!
 # Finite tables of graded path ranks

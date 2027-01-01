@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Analysis.Normed.Operator.BoundedLinearMaps
+public import TauCeti.LinearAlgebra.Orientation.ShortExact
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orientations of the Y-slices of a Morse–Smale triple

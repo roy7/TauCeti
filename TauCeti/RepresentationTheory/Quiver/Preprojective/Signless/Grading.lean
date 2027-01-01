@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # The path-length grading of the signless preprojective algebra

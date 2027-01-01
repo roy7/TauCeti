@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.Distribution.Flat.Lipschitz.Pushforward
 public import TauCeti.Analysis.Distribution.TestFunction.SimplexCurrent
+import TauCeti.Analysis.Distribution.CutoffPushforward
+import TauCeti.Analysis.Distribution.Support
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary of the Lipschitz pushforward of a simplex

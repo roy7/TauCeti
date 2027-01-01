@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Orbit.CycleType
-public import TauCeti.NumberTheory.NumberField.FixedField
-public import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
-public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.DecompositionOrbits
+import TauCeti.GroupTheory.GroupAction.Orbit.CycleType
+import TauCeti.NumberTheory.NumberField.FixedField
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.DecompositionOrbits
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+public import Mathlib.RingTheory.Frobenius
+import Mathlib.NumberTheory.RamificationInertia.Unramified
+public import TauCeti.GroupTheory.Perm.Partition
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Frobenius cycle lengths and splitting in a fixed field

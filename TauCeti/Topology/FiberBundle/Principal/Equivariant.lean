@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Topology.FiberBundle.Principal.Basic
 public import TauCeti.Topology.FiberBundle.Principal.Equiv
-public import TauCeti.Topology.FiberBundle.Trivialization
-public import TauCeti.Topology.Maps.LocalSections
+import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.Maps.LocalSections
 
 /-!
 # Principal bundles receiving maps from a fibre bundle

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
 import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Raising
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weight characters and positive root actions in the E7 minuscule representation

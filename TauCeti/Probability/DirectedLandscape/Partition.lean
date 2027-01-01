@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.DirectedLandscape.Basic
 import TauCeti.Algebra.Order.BigOperators.Fin
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite partitions of the directed landscape

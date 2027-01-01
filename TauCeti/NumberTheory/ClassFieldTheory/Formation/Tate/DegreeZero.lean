@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Cup
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TrivialInt
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree-zero case of the Tate isomorphism

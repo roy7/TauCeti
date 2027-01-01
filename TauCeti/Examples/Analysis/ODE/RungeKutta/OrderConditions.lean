@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.RungeKutta.ClassicalRK4
-public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
-public import TauCeti.Analysis.ODE.RungeKutta.SecondOrder
-public import TauCeti.Analysis.ODE.RungeKutta.Order.Defect
-public import TauCeti.Analysis.ODE.RungeKutta.Order.Sufficiency
+import TauCeti.Analysis.ODE.RungeKutta.ClassicalRK4
+import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
+import TauCeti.Analysis.ODE.RungeKutta.SecondOrder
+import TauCeti.Analysis.ODE.RungeKutta.Order.Defect
+import TauCeti.Analysis.ODE.RungeKutta.Order.Sufficiency
 import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.Analysis.ODE.RungeKutta.Order.Necessity
+public import TauCeti.Analysis.ODE.RungeKutta.Order.Conditions
 
 /-!
 # Checks for the order conditions

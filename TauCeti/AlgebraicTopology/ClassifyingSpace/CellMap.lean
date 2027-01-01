@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.StandardComplex
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedMap
 
 /-!
 # Maps of simplices in Milnor's countable join

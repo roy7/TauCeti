@@ -6,10 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalEquivalence
-public import TauCeti.AlgebraicTopology.Quasicategory.FullyFaithful
-public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
-public import TauCeti.CategoryTheory.Localization.Predicate
-public import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.FullyFaithful
+import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+import TauCeti.CategoryTheory.Localization.Predicate
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.EssImage
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Localizations of simplicial sets at sets of edges

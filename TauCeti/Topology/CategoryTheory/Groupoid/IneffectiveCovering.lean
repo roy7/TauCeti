@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
 public import TauCeti.Topology.Covering.Degree
-public import TauCeti.Topology.Covering.Proper
+import TauCeti.Topology.Covering.Proper
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The covering of ineffective arrows

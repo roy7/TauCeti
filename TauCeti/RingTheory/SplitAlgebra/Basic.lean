@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.Ideal.Maps
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.RingTheory.TensorProduct.Quotient
 public import TauCeti.Algebra.Module.Generator
-public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
 public import TauCeti.RingTheory.RingHom.Pure
 
 import Mathlib.Tactic.NormNum

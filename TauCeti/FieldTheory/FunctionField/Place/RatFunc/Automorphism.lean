@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
-public import TauCeti.FieldTheory.RatFunc.Mobius
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.RatFunc.Mobius
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Where automorphisms of the rational function field send places

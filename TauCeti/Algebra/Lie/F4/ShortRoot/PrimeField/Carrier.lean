@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.GeneralLinearBaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The short-root type-F4 carrier over the prime field of characteristic two

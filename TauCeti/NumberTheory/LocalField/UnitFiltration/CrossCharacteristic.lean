@@ -12,6 +12,8 @@ import TauCeti.NumberTheory.LocalField.UnitFiltration.ProP
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Homomorphism
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Local characters in different residue characteristics

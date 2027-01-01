@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Pushforward
+public import Mathlib.Topology.Sheaves.Flasque
+import TauCeti.AlgebraicGeometry.ResidueDegree
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.ResidueField
+public import Mathlib.AlgebraicGeometry.Properties
 
 /-!
 # The skyscraper sheaf of a residue field

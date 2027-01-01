@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Order
+import TauCeti.Topology.Algebra.Group.Profinite.Order
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.FieldTheory.KrullTopology
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Cyclotomic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks: the primes `ℓ` with `ℓ^∞ ∣ [ℚ_S : ℚ]`

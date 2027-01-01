@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Immersion.Projection
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # The orthogonal normal bundle of an immersion

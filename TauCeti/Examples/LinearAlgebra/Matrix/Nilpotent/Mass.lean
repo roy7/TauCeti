@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.LinearAlgebra.Matrix.Nilpotent.Mass
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Masses of torsion modules in small length

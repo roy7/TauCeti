@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.BaseChange
 public import Mathlib.RingTheory.Finiteness.Basic
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.Finiteness.Descent
 import Mathlib.RingTheory.TensorProduct.Finite
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-!
 # Descent of finite maps of conjugacy quotients

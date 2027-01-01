@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.SaturatedLattice.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Range
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Ba
 import TauCeti.LinearAlgebra.Span.Range
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.CMField.SaturatedLattice.Orthogonal
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 
 /-!
 # Siegel's lemma over a CM field

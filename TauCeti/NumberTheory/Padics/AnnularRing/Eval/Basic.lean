@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Units.Hom
+import TauCeti.Algebra.Group.Units.Hom
 public import TauCeti.NumberTheory.Padics.AnnularRing.Localization
 public import TauCeti.NumberTheory.Padics.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Annulus evaluations on `ℤ_p⟦T, p/T⟧` and `H[1/T]`

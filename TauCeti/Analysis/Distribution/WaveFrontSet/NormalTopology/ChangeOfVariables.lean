@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Fourier.NonstationaryPhase.Basic
 import TauCeti.Analysis.LocallyConvex.DominatedSeries
 import TauCeti.Topology.Algebra.Module.Conic
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Cone
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+public import TauCeti.Analysis.Distribution.ChangeOfVariables
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of changes of variables in the normal topology

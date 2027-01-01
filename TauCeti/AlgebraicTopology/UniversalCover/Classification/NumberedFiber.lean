@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.FundamentalGroupAction
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.FundamentalGroupAction
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
 import Mathlib.Algebra.Group.Action.TransferInstance
 -- `monodromyRepresentation_def` rewrites with `Equiv.permutationRepresentation.eq_def`.
 import all TauCeti.Algebra.GroupAction.PermutationRepresentation
@@ -15,6 +15,11 @@ import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Basic
 import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Monodromy
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.Topology.Covering.Monodromy.Transitive
+public import TauCeti.Topology.Homotopy.Monodromy.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Basic
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import TauCeti.Topology.Covering.Category
 
 /-!
 # Numbered, pointed and bare connected covers of degree `n`

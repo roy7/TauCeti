@@ -6,12 +6,18 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Rescaling
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Rescaling
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.LeftTranslation
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Map
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Map
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.RepresentationTheory.Dual
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translation invariance of projective orbit images

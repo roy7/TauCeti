@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Projective.FiniteResolution
+import TauCeti.Algebra.Category.ModuleCat.Projective.FiniteResolution
 public import TauCeti.Algebra.Homology.ModuleCat.Minimal.Basic
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+public import TauCeti.CategoryTheory.Exact.Resolution.ProjectiveResolution
+import Mathlib.RingTheory.LocalRing.Module
 
 /-!
 # Bounded minimal free chain resolutions

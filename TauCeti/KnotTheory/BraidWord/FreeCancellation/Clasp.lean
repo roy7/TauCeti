@@ -10,6 +10,9 @@ import TauCeti.KnotTheory.BraidWord.DoubleCrossing.ExternalArcs
 import TauCeti.KnotTheory.BraidWord.CrossinglessComponents
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation
+import TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Free cancellation as an algebraic clasp

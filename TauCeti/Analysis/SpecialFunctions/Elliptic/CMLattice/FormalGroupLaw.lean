@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
-public import TauCeti.RingTheory.PowerSeries.Cubic.Addition
+import TauCeti.RingTheory.PowerSeries.Cubic.Addition
+public import TauCeti.RingTheory.MvPowerSeries.Subst.Subring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # The group law of a CM lattice is integral in `y`

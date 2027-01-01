@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Incidence equations and transverse parameters

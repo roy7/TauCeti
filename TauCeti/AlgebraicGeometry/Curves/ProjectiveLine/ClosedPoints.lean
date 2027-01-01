@@ -5,7 +5,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 import Mathlib.Logic.Equiv.Option
@@ -13,6 +13,12 @@ import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.FieldTheory.Finite.Irreducible.Count
 import TauCeti.Logic.Equiv.Sum
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed points of the projective line by degree

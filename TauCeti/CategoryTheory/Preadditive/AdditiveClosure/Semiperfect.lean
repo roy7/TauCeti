@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import Mathlib.CategoryTheory.Idempotents.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Semiperfect endomorphism rings in the additive closure of an indecomposable

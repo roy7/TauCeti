@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 import Mathlib.Analysis.Real.Cardinality
 import Mathlib.Order.Interval.Set.Infinite
+public import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Basic.Countable.Defs
 
 /-!
 # Cardinality instances for standard simplices

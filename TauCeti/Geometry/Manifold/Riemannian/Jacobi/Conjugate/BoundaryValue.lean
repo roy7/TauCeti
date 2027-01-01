@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Existence
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Existence
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The two-point boundary value problem for Jacobi fields

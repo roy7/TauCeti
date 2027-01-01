@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.CondExp
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Monotonicity
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.FiniteObservation
+import TauCeti.InformationTheory.ConditionalLabelEntropy.CondExp
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Monotonicity
+import TauCeti.InformationTheory.ConditionalLabelEntropy.FiniteObservation
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
 
 /-!
 # Entropy of increasing partitions

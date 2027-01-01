@@ -22,6 +22,7 @@ import TauCeti.MeasureTheory.Function.Lp.Holder
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # A weak product rule in a Gelfand triple with a rough derivative

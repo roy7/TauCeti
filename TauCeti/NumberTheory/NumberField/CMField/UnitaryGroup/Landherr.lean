@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.Transport
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.Transport
 import TauCeti.NumberTheory.NumberField.CMField.Landherr
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Landherr's theorem for hermitian spaces with an adelic frame

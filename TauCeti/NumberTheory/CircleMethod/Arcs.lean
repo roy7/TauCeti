@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.NumberTheory.DiophantineApproximation.Dirichlet
+import TauCeti.NumberTheory.DiophantineApproximation.Dirichlet
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 

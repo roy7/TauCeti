@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Coinduced.Level
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Coinduced character levels with trivial stabilizers

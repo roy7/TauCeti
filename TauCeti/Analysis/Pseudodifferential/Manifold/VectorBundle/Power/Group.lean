@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.ClassicalOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.ClassicalOperator
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
 import TauCeti.Basic.NNReal.MonoidHom
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rpow
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The one-parameter group of real powers of a positive elliptic operator on a bundle

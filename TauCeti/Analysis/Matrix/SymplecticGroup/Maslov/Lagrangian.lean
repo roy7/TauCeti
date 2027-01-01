@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.FrameChange
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Levi
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Levi
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.Analysis.Matrix.Polar
+import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Loops of symplectic matrices preserving a coordinate Lagrangian have Maslov index zero

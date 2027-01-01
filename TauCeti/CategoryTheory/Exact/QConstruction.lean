@@ -12,6 +12,8 @@ public import Mathlib.CategoryTheory.Core
 public import Mathlib.CategoryTheory.IsConnected
 public import Mathlib.CategoryTheory.Subobject.Lattice
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Kernel
+public import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Quillen's Q-construction of an exact category

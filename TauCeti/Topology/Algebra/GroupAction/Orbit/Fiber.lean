@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 
 /-!
 # Orbit spaces of fibres over an embedded orbit

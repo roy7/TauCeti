@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.Modular.Orbits
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Basic
+public import Mathlib.NumberTheory.Modular
 
 /-!
 # The kernel of the analytic diamond action

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ContinuousApproximation
-public import TauCeti.MeasureTheory.Integral.ContinuousMap
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed
-public import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+import TauCeti.MeasureTheory.Function.ContinuousApproximation
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
 public import TauCeti.MeasureTheory.VectorMeasure.RegularSubmodule
+import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.Analysis.Normed.Module.Ball.Retraction
 
 /-!
 # The Riesz representation of the dual of `C(X, 𝕜)`

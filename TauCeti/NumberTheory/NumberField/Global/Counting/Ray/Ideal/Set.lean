@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Counting.Ray.Coset
+import TauCeti.NumberTheory.NumberField.Global.Counting.Ray.Coset
 public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.IntegerSet
+public import TauCeti.NumberTheory.NumberField.Global.Counting.CongruenceLattice
 
 /-!
 # Elements of an ideal congruent to one, in the ray fundamental domain

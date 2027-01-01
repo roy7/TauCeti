@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.JetOperator
-public import TauCeti.Analysis.Sobolev.Strip.Basic
+import TauCeti.Analysis.Sobolev.Strip.Basic
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+public import TauCeti.Analysis.Sobolev.Strip.Jet
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The slice average on `L²` of the strip

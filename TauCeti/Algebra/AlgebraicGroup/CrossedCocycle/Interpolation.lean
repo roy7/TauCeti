@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.PolynomialPoints
+import TauCeti.Algebra.AlgebraicGroup.PolynomialPoints
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Polynomial interpolation of crossed cocycles

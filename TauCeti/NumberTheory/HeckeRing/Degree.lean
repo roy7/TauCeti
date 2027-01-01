@@ -5,8 +5,10 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Action
+import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Action
 public import Mathlib.Data.Finsupp.Weight
+public import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Basic
+public import TauCeti.NumberTheory.HeckeRing.One
 
 /-!
 # Hecke rings: the degree homomorphism

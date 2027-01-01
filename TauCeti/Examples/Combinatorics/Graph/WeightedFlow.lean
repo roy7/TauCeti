@@ -8,6 +8,18 @@ module
 import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.Graph.Connectivity.Flow.Basic
 public import TauCeti.Combinatorics.Graph.Union
+public import TauCeti.Combinatorics.Network.Flow
+import TauCeti.Combinatorics.Network.Acyclic
+import TauCeti.Combinatorics.Network.MinimumCut.Residual
+import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.AugmentingPath
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Algebra.Order.Group.ZMultiples
+import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Data.ENat.Lattice
+import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
 
 /-!
 # A bidirected flow on a weighted multigraph

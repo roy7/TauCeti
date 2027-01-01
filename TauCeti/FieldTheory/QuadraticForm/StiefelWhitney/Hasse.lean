@@ -7,6 +7,9 @@ module
 
 public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.Basic
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.Algebra.CrossedProduct.CupProduct
+public import TauCeti.Algebra.CrossedProduct.TwoTorsion
 
 /-!
 # The second Stiefel–Whitney class and the Hasse invariant

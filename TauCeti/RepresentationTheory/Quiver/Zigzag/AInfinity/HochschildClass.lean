@@ -9,6 +9,11 @@ public import Mathlib.LinearAlgebra.Matrix.Symmetric
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.IntrinsicFormality.Criterion
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Backtrack
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Trace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Nonzero quartic Hochschild classes of zigzag algebras

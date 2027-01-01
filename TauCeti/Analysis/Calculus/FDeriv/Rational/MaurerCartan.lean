@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Rational.Frame
+import TauCeti.Analysis.Calculus.FDeriv.Rational.Frame
 public import TauCeti.Analysis.Calculus.FDeriv.MaurerCartan
-public import TauCeti.FieldTheory.RatFunc.NumDenom
+import TauCeti.FieldTheory.RatFunc.NumDenom
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.Data.Matrix.Basic
+public import TauCeti.RingTheory.MatrixPolynomialAlgebra
+import TauCeti.Algebra.Polynomial.OfFn
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Rational right Maurer–Cartan forms

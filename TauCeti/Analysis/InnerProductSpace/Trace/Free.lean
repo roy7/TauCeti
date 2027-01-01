@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.Trace
-public import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.LinearAlgebra.Trace.Basic
 public import TauCeti.Topology.Algebra.Module.Trace
 import TauCeti.Algebra.Star.SelfAdjoint.BaseChange
 import TauCeti.Analysis.InnerProductSpace.Adjoint

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Wkp.Zero
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Functions bounded away from zero are far from `W^{k,∞}_0`

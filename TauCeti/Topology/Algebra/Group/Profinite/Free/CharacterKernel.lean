@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Character.Kernel
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Character.Kernel
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
 
 /-!
 # The kernel of a character of a free pro-`p` group trivial on all generators but one

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
-public import TauCeti.Geometry.Symplectic.Manifold.AreaHom
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Area
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Geometry.Symplectic.Manifold.AreaHom
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Area
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The classes of genus-zero pseudoholomorphic maps have positive area

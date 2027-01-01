@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Module.Ball.Action
 public import Mathlib.Analysis.Normed.Module.Connected
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Analysis.Normed.Module.Ball.Action
 
 /-!

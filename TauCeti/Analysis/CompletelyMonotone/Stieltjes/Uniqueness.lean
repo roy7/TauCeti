@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompleteBernstein
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.CompletelyMonotone.Laplace.Representation
+import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompletelyMonotone
 
 /-!
 # Uniqueness of the Stieltjes and complete Bernstein representations

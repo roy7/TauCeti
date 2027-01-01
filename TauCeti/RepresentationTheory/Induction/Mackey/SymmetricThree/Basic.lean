@@ -7,13 +7,18 @@ module
 
 public import Mathlib.GroupTheory.FiniteAbelian.Duality
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.GroupTheory.Perm.FinThree.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Determined
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
-public import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
-public import TauCeti.RepresentationTheory.Induction.Mackey.Reducible
-public import TauCeti.RepresentationTheory.Induction.PointStabilizer
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.Mackey.Reducible
+import TauCeti.RepresentationTheory.Induction.PointStabilizer
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.Induction.Permutation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Mackey on `S₃`: the point stabilizer against the alternating subgroup

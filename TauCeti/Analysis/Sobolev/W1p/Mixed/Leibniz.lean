@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Mixed.Multiplication
+import TauCeti.Analysis.Sobolev.W1p.Mixed.Multiplication
 public import TauCeti.MeasureTheory.Function.MemLpLoc
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
 import TauCeti.Data.ENNReal.Holder
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # The weak Leibniz rule for mixed-exponent products on Euclidean domains

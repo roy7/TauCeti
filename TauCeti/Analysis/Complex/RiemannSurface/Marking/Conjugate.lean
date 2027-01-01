@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Conjugate
 public import TauCeti.Analysis.Complex.RiemannSurface.Marking
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 import TauCeti.Geometry.Diffeomorphism.Composition
 import TauCeti.Geometry.Manifold.Complex.Diffeomorph
 import TauCeti.Geometry.Manifold.SmoothAmbientIsotopic.Composition
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 import Mathlib.Tactic.TypeStar
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orientation-reversing change of reference for marked Riemann surfaces

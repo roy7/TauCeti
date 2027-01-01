@@ -9,9 +9,11 @@ public import Mathlib.CategoryTheory.Monoidal.Preadditive
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
+import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
 public import TauCeti.CategoryTheory.ObjectProperty.BiproductRetractClosure
 import TauCeti.CategoryTheory.Monoidal.Subcategory.BiproductRetractClosure
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 
 /-!
 # Retracts of finite sums of tensor powers

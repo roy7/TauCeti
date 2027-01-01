@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Analysis.ODE.RungeKutta.ANStability
-public import TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability
+import TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability
 import Mathlib.Tactic.FieldSimp
+public import TauCeti.Analysis.ODE.RungeKutta.Implicit.Euler
 
 /-!
 # Checks for AN- and BN-stability

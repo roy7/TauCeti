@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.TensorProduct
-public import TauCeti.Algebra.BrauerGroup.Splitting
+import TauCeti.Algebra.CrossedProduct.TensorProduct
+import TauCeti.Algebra.BrauerGroup.Splitting
 public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import TauCeti.Algebra.CrossedProduct.BrauerClass
 
 /-!
 # Equal crossed-product classes come from cohomologous cocycles

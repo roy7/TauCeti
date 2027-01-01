@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.BumpFunction
-public import TauCeti.Analysis.Calculus.Morse.Generic
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
-public import TauCeti.Geometry.Manifold.Morse.Persistence
+import TauCeti.Analysis.Calculus.Morse.Generic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
+import TauCeti.Geometry.Manifold.Morse.Persistence
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Smoothing
+import TauCeti.Geometry.Manifold.Morse.Hessian
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Morse functions are dense

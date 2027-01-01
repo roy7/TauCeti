@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Saturating
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Saturating
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteMultiplier
 import TauCeti.Algebra.Algebra.Subalgebra.Matrix
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Star
 import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
 import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Multiplier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Lattice indices and finite multipliers at a split place

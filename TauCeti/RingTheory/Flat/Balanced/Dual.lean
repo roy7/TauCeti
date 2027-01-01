@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.Flat.Balanced.Dimension
 import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Dual
 import TauCeti.RingTheory.Flat.Balanced.Lambek
+import TauCeti.Algebra.Category.ModuleCat.CharacterModule
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flat dimension and character modules

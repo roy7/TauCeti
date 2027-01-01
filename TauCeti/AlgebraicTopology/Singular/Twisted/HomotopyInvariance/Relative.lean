@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Basic
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Basic
+import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
 
 /-!

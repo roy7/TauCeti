@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Sobolev.Comparison
+import TauCeti.Analysis.Complex.Pompeiu.Sobolev.Comparison
 public import Mathlib.Tactic.NormNum
+public import TauCeti.Analysis.Complex.Pompeiu.Sobolev.Basic
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # A nonzero square-root cone in the Sobolev Cauchy graph

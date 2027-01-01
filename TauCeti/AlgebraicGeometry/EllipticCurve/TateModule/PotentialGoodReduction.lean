@@ -6,12 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.GoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.GoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
 
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.DiscreteValuationRing
 import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.DivisionField
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Potential good reduction and the inertia image on the Tate module

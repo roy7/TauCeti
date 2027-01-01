@@ -7,14 +7,18 @@ module
 
 public import TauCeti.Geometry.Contact.Symplectization.Basic
 public import TauCeti.Geometry.Manifold.Flow.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 public import TauCeti.Geometry.Symplectic.Liouville.ContactType
-public import TauCeti.Geometry.Symplectic.Liouville.Scaling
-public import TauCeti.Topology.MetricSpace.InjectiveNeighborhood
+import TauCeti.Geometry.Symplectic.Liouville.Scaling
+import TauCeti.Topology.MetricSpace.InjectiveNeighborhood
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartialDiffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Topology.MetricSpace.ContinuousRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local Liouville flow out of a hypersurface

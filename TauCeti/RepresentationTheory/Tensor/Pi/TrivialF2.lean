@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
 public import TauCeti.RepresentationTheory.Tensor.Pi.Prepend
 import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Products of `𝔽₂`-valued maps on a tensor product of discrete representations

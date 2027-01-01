@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
 import TauCeti.FieldTheory.FunctionField.Place.Adic
 import TauCeti.FieldTheory.FunctionField.Place.Map
+public import TauCeti.Algebra.Module.ZLattice.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Analytic orders are the valuations of the elliptic function field

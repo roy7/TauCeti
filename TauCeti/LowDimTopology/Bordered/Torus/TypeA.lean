@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.PointedMatchedCircle
 public import TauCeti.LowDimTopology.Bordered.TypeA.OneStrand
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The solid-torus type `A` modules over the torus algebra

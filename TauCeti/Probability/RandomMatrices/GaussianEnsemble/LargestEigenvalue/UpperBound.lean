@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LargeDeviations.Weak
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.LowerBound
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.LowerBound
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.LargestTerm
 import TauCeti.Data.EReal.Operations
@@ -16,6 +16,10 @@ import TauCeti.Probability.Distributions.BetaGas.Normalizability
 import TauCeti.Probability.Distributions.BetaGas.OneParticle
 import TauCeti.Probability.Distributions.BetaGas.Semicircle
 import TauCeti.Probability.Distributions.Semicircle.LogPotential
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.Rate
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Principle
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # The upper bound of the largest-eigenvalue large deviations of the Gaussian beta gas

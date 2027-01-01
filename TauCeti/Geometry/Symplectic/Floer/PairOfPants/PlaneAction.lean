@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
 import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Calculus.ContDiff.Pi
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy of a negative PSS plane in terms of the action of its end

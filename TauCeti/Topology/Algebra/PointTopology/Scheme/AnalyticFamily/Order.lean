@@ -17,6 +17,7 @@ import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Chart
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Jet
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Algebraic and analytic orders on smooth curves

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
-public import TauCeti.LinearAlgebra.Orientation.WithLp
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
+import TauCeti.LinearAlgebra.Orientation.WithLp
 public import TauCeti.LinearAlgebra.QuadraticForm.WithLp.L2
 import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Assoc
 import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Map
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Basic
+public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Associativity of graded tensor products of complex Clifford modules

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 public import Mathlib.RingTheory.MvPowerSeries.Substitution
 
 import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Basic
+public import TauCeti.RingTheory.Huber.Bounded
 
 /-!
 # Weighted restricted series with unit weights

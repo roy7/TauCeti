@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.MeasureTheory.Function.Lp.ProdLp
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Maps and products of weak-derivative graph spaces

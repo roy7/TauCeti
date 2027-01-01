@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Lie.Tangent.Prod
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.Geometry.Manifold.Morse.Prod
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local cones of moment maps under translations, equivariant maps, subgroups and products

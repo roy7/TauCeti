@@ -7,17 +7,20 @@ module
 
 public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.NumberTheory.Padics.ProperSpace
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
 public import TauCeti.Topology.Algebra.Group.Profinite.Rank
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 import TauCeti.NumberTheory.Padics.Module
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.Profinite.Order
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The additive group of the p-adic integers

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.PosDef
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
 public import TauCeti.Analysis.OrthogonalPolynomials.Basic
 import TauCeti.Algebra.Polynomial.Star
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 
 /-!
 # Polynomial moments of the scalar spectral measure of a Hermitian matrix

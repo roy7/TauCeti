@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Normed.Algebra.Spectrum
 import Mathlib.Analysis.Matrix.Spectrum
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.NeumannSeries
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # Weak regular splittings

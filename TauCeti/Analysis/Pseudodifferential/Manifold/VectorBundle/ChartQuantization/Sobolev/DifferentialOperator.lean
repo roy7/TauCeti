@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Differential
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.DifferentialOperator
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.DifferentialOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev.Complexification
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
+public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A differential operator after a chart quantization on a vector bundle

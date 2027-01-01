@@ -9,10 +9,15 @@ public import Mathlib.Algebra.Module.CharacterModule
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.Tactic.TFAE
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.RingTheory.LocalRing.Socle
+import TauCeti.RingTheory.LocalRing.Socle
 
 import Mathlib.RingTheory.Flat.Tensor
 import TauCeti.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Matlis generators of a finite commutative ring

@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage.Amice
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage.LocallyAnalytic
 public import TauCeti.NumberTheory.Padics.MahlerBasis.BinomialAnalytic
 import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic stages of `ℤ_pᶥ` in Mahler coordinates and Lazard's criterion

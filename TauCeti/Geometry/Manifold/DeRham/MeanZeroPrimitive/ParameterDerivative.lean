@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive.Estimate
-public import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive.Parametric
+import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive.Estimate
+import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive.Parametric
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Mixed
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Parameter derivatives of mean-zero primitives

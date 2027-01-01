@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.ChevalleyRelations
+import TauCeti.Algebra.Lie.F4.ShortRoot.ChevalleyRelations
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Commuting simple-root subgroups of the F₄ carrier generated over 𝔽₂

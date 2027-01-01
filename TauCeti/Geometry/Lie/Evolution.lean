@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Lie.Exponential.Basic
 public import TauCeti.Geometry.Lie.RightInvariantVectorField
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Parametric
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Parametric
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Lie.FundamentalVectorField
 import TauCeti.Geometry.Manifold.ChartedSpace
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+public import TauCeti.Geometry.Manifold.Flow.Complete
+import TauCeti.Geometry.Lie.Interior
 
 /-!
 # The right evolution of a curve in the Lie algebra

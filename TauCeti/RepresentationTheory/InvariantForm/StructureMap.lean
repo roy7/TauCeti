@@ -8,10 +8,14 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import TauCeti.LinearAlgebra.SesquilinearForm.Balance
-public import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
 public import TauCeti.RepresentationTheory.QuaternionicStructure
 public import TauCeti.RepresentationTheory.RealForm
+import TauCeti.LinearAlgebra.SesquilinearForm.Complex
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Structure maps and invariant bilinear forms, against a fixed invariant Hermitian form

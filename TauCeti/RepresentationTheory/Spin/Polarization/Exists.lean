@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
 import TauCeti.RepresentationTheory.Spin.Polarization.Map
 import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
 import TauCeti.RepresentationTheory.Spin.Polarization.Split.Odd
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Existence of polarization data

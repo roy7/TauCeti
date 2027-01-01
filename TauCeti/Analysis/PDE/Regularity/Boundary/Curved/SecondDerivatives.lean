@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.MetricSpace.Holder
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Sobolev.W1p.Restriction
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Hessian
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Second derivatives up to a curved boundary

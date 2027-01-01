@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.ProjectiveDirection
-public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Transition
+import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Transition
 
 /-!
 # The toric plane blow-up and the incidence model

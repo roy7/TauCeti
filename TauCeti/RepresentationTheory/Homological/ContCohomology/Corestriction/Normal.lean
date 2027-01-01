@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction of corestriction from a normal subgroup

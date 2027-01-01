@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.WeightedGraph.Laplacian.Spectrum
+import TauCeti.Combinatorics.WeightedGraph.Laplacian.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Components
+public import TauCeti.Combinatorics.WeightedGraph.Laplacian.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Bipartite
 
 /-!
 # The multiplicity of the eigenvalue `2` of the normalized Laplacian

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.UnitaryCharacter
+import TauCeti.Analysis.CStarAlgebra.UnitaryCharacter
 public import TauCeti.RepresentationTheory.Continuous.Integrated.Basic
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+public import Mathlib.Topology.Algebra.PontryaginDual
+public import Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace
 
 /-!
 # Group characters detected by integrated operators

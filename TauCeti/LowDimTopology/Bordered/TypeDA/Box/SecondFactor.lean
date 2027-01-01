@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Cone
+import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Cone
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Tensor
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Equivalence
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of `P ⊠ Q` in its second factor

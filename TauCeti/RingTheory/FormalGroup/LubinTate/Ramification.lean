@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.LubinTate.DivisionField
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 public import TauCeti.RingTheory.Norm.Units
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.RingTheory.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ramification of Lubin–Tate division fields

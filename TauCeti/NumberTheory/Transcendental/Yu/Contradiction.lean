@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Yu.AuxiliaryCoefficients
-public import TauCeti.NumberTheory.Transcendental.Yu.MainInduction
+import TauCeti.NumberTheory.Transcendental.Yu.AuxiliaryCoefficients
+import TauCeti.NumberTheory.Transcendental.Yu.MainInduction
 
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.Transcendental.Yu.InductiveStep
+import TauCeti.NumberTheory.Transcendental.Yu.Liouville
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+import Mathlib.NumberTheory.Height.Projectivization
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The contradiction from Yu's auxiliary system

@@ -27,6 +27,7 @@ import TauCeti.Probability.Distributions.Semicircle.Chebyshev
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.AsymptoticLoopEquation
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.Fluctuation
 import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.Basic
 
 /-!
 # The central limit theorem for linear statistics of the Gaussian ensembles

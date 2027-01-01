@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Cover
+import TauCeti.Analysis.Matrix.Cartan.Closed.Cover
 import TauCeti.GroupTheory.Coset.Fiber
 public import TauCeti.Topology.Covering.Homeomorph
 import TauCeti.Topology.Covering.Proper
+public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Finite central covers of closed transpose-stable matrix groups

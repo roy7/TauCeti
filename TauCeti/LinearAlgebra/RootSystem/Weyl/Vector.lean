@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
-public import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+import Mathlib.Algebra.Order.Star.Int
 
 /-!
 # The Weyl vector of a base

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
 import Mathlib.CategoryTheory.LiftingProperties.ParametrizedAdjunction
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Anodyne extensions are weak homotopy equivalences

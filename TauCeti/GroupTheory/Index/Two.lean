@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.IntUnitsPower
-public import TauCeti.GroupTheory.Index.Indicator
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.GroupTheory.Index.Indicator
+import TauCeti.GroupTheory.QuotientGroup.Basic
 import Mathlib.GroupTheory.IndexNormal
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Subgroup.EqOn
 import TauCeti.GroupTheory.Subgroup.InvertingInvolution
+public import Mathlib.GroupTheory.Index
 
 /-!
 # A subgroup of index two inverted by one outside element

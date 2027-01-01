@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Zero
 import TauCeti.LinearAlgebra.Eigenspace.KernelChain
 import TauCeti.LinearAlgebra.QuadraticForm.Complex
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isotropic kernel vectors of skew-adjoint endomorphisms

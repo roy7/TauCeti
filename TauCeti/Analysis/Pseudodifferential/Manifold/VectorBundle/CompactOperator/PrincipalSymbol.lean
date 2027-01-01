@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RangeClosure
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.Closure
+import TauCeti.Analysis.Normed.Operator.RangeClosure
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.Closure
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Continuous
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.EssentialNorm
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Approximation
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Extension
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol on the norm closure of the operators of order `m`

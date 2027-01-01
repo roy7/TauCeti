@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Filtration.AmbientNullAugmentation
-public import TauCeti.Probability.Process.Indistinguishable
+import TauCeti.Probability.Process.Indistinguishable
+public import Mathlib.Probability.Process.Indistinguishable
 
 /-!
 # Adapted versions with a path property on every sample point

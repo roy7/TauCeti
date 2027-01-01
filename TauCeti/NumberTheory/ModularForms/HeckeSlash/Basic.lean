@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.Basic
 public import TauCeti.NumberTheory.ModularForms.SlashActionRat
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The slash sum over a double-coset decomposition

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Representability
+import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Representability
 public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.NaiveLevel
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 import TauCeti.Algebra.Module.ZMod.Exponent
 import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Descent
 import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.UniversalProperty
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.FiniteEtale
+public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Basic
+public import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
 
 /-!
 # The standard level problems as quotients of `[Γ(N)]`

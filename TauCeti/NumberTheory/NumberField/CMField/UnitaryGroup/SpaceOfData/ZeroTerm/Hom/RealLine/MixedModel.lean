@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real terms along a line as values of a mixed model

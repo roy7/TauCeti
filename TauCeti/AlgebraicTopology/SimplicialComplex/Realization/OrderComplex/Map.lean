@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.OrderComplex.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Coords
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Realizations of monotone maps of order complexes

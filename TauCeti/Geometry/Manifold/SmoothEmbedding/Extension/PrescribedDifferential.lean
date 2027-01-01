@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.PartitionOfUnity.MVFDeriv
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Extensions from a closed submanifold with prescribed differential

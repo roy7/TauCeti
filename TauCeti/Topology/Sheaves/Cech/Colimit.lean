@@ -10,8 +10,10 @@ public import Mathlib.CategoryTheory.Sites.GlobalSections
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Colimit
-public import TauCeti.Topology.Sheaves.Cech.Basic
+import TauCeti.Topology.Sheaves.Cech.Basic
 public import TauCeti.Topology.Sheaves.CoverSystems
+public import Mathlib.Topology.Sheaves.Sheaf
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Čech cohomology of presheaves on a topological space

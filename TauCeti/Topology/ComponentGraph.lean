@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import TauCeti.Topology.Irreducible
-public import TauCeti.Topology.NoetherianSpace.Decomposition
-public import TauCeti.Topology.Sober
+import TauCeti.Topology.NoetherianSpace.Decomposition
+import TauCeti.Topology.Sober
 
 import TauCeti.Topology.Connected.Basic
+public import Mathlib.Topology.Sober
+public import Mathlib.Topology.Connected.Basic
 
 /-!
 # The component graph of a topological space

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The two models of complex projective space are biholomorphic

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Euclidean.IntegralGeometry.Flat
-public import TauCeti.Probability.PointProcess.Poisson.Mecke
+import TauCeti.Probability.PointProcess.Poisson.Mecke
 import Mathlib.Analysis.Matrix.MeasurableSpace
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+import TauCeti.Analysis.Matrix.MeasurableSpace
+public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Poisson flat processes

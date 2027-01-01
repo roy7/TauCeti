@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.AEStabilizer
-public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+import TauCeti.MeasureTheory.Group.AEStabilizer
+import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 import TauCeti.Geometry.Lie.Exponential.OneParameter
 import TauCeti.LinearAlgebra.Submodule.Selection
 import Mathlib.Analysis.Real.Cardinality
+public import Mathlib.MeasureTheory.Measure.SeparableMeasure
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # A flow that detects invariant events

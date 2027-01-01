@@ -5,9 +5,10 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.TwoDimensional
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormSq
+import TauCeti.Analysis.InnerProductSpace.Symmetric.TwoDimensional
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormSq
 import Mathlib.Tactic.Ring
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # The Hessian identity on a Riemannian surface

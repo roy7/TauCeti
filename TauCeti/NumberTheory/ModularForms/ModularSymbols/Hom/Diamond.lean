@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Basic
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Boundary
 import TauCeti.RepresentationTheory.Stabilizer
 -- `OnePoint.mapGL_neg_one_smul` proves `coe_diamondBSymb_neg_one`.
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 
 /-!
 # Diamond operators on modular symbols

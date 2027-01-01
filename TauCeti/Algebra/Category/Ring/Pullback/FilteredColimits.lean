@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.Algebra.Category.Ring.Pullback
 
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 import Mathlib.CategoryTheory.Limits.ConcreteCategory.Filtered
+public import TauCeti.RingTheory.Pullback
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Filtered.Basic
 
 /-!
 # Fibre products of rings commute with filtered colimits

@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Euler
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
-public import TauCeti.Geometry.Symplectic.Liouville.Flow.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.VectorField.Basic
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Liouville vector field of a cotangent bundle

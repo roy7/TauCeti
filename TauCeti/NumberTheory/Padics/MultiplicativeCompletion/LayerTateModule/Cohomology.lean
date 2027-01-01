@@ -12,6 +12,14 @@ import Mathlib.Algebra.Field.Shrink
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Cohomology
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Existence of the Tate module of a finite layer

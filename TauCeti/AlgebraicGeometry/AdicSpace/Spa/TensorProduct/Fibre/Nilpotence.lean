@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Completion
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Completion
 public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
+import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
+public import Mathlib.Topology.Algebra.Valued.WithVal
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Topological nilpotence in a fibre spreads to a rational neighbourhood

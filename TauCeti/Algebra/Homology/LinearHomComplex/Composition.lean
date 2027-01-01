@@ -9,8 +9,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Braiding
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Braiding
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # Composition of cochains as a morphism of `R`-linear Hom complexes

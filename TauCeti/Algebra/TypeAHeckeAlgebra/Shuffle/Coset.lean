@@ -12,6 +12,10 @@ import Mathlib.LinearAlgebra.Pi
 import Mathlib.RingTheory.Nilpotent.Basic
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Algebra.Ring.Parity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.ZMod.IntUnitsPower
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Shuffle masks as minimal coset representatives, coset bases, and the sign gauge

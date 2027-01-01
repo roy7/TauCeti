@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Convex.Star
 public import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
-public import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import Mathlib.Order.UpperLower.Relative
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.MeasureTheory.Integral.Lebesgue.InitialSegment

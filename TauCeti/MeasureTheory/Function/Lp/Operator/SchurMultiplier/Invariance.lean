@@ -11,6 +11,8 @@ import Mathlib.MeasureTheory.Measure.WithDensityFinite
 import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.ChangeOfMeasure
 import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.MeasureTheory.Measure.Prod.Map
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schur multipliers under changes of the measure space

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
 public import TauCeti.Probability.Process.Cylinder
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # The conditional rectangle common ending for de Finetti

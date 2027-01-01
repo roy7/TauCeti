@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.NumberTheory.NumberField.SiegelsLemma
+import TauCeti.NumberTheory.NumberField.SiegelsLemma
 
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.NumberTheory.NumberField.House
+public import Mathlib.NumberTheory.NumberField.House
 
 /-!
 # Schneider's auxiliary function

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
 public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Discretizations for condensed crossed cocycles

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 
 /-!
 # The pointwise quotient presheaf of an affine group

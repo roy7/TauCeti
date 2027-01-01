@@ -7,10 +7,10 @@ module
 
 public import Mathlib.GroupTheory.Torsion
 public import Mathlib.RingTheory.ClassGroup.ExtendedHom
-public import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.Algebra.Group.Primary.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PrimaryRay.Basic
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.Algebra.Group.Primary.Coprime
 import TauCeti.FieldTheory.Galois.Abelian.Maximal
 import TauCeti.FieldTheory.Galois.Restriction
@@ -18,6 +18,10 @@ import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Conjugation
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Splitting
 import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
 import TauCeti.RingTheory.Ideal.PrimesOver.Transport
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # The `p`-Hilbert class field

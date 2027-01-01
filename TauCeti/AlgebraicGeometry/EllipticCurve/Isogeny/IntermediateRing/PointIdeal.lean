@@ -18,6 +18,10 @@ import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
 import Mathlib.RingTheory.Valuation.Integral
 -- Proof-only: `Valuation.IsTrivialOn.comap`, triviality on `F` restricted along the pullback.
 import TauCeti.RingTheory.Valuation.IsTrivialOn
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ideal of a point in the intermediate ring of an isogeny

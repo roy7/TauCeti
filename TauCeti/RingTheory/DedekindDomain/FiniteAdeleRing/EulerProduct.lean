@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Submodule.Zeta
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SubmoduleLocal
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SubmoduleLocal
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 
 /-!
 # The Euler product of the submodule zeta function of `Ô^ι`

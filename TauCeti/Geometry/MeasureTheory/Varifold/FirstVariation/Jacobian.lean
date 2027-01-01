@@ -5,9 +5,12 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.Topology.Grassmannian.StarProjection.NormDet
+import TauCeti.Topology.Grassmannian.StarProjection.NormDet
 public import TauCeti.Analysis.Calculus.ParametricFDeriv
 public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Derivative
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Euclidean tangential Jacobians

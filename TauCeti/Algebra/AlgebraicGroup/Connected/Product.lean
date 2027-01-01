@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
 public import TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Properties
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
-public import TauCeti.AlgebraicGeometry.Geometrically.Connected
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.RingTheory.Idempotents.Connected.TensorProduct
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connectedness and identity components of products of affine groups

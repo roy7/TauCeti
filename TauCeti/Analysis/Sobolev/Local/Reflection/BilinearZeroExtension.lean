@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Reflection
+import TauCeti.Analysis.Sobolev.Local.Reflection
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+public import TauCeti.Analysis.Complex.ReImTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weak Leibniz rule for extension by zero across the real axis

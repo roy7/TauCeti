@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.MonoidalComp
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Coherence of corestriction for finite projective comodules

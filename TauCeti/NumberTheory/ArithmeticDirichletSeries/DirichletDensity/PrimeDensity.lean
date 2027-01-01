@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.BoundedCoefficients
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
 public import TauCeti.NumberTheory.NumberField.ResidueDegree
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.TendstoOfTendstoExp
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
@@ -14,6 +14,9 @@ import TauCeti.Analysis.SpecialFunctions.Log.OneDivSub
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Densities of functions on the primes of degree one

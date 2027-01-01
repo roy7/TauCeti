@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.Matrix.Basis
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Defs
+import Mathlib.CategoryTheory.HomCongr
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extraction of F-symbols

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.HoffmanWielandt
-public import TauCeti.Probability.Moments.Chebyshev
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.HoffmanWielandt
+import TauCeti.Probability.Moments.Chebyshev
+import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mean-square perturbations of random spectral statistics

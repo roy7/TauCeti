@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.HessianMultiplier.Basic
-public import TauCeti.Analysis.Fourier.MihlinHormander
+import TauCeti.Analysis.Fourier.MihlinHormander
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Homogeneous
 import TauCeti.Analysis.Fourier.Postcomposition
 import TauCeti.MeasureTheory.Function.Lp.Norm

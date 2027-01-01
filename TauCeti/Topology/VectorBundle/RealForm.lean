@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.TotallyReal.Complex
 public import TauCeti.Topology.VectorBundle.Subbundle
 import TauCeti.LinearAlgebra.TotallyReal.Frame
 import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Projection onto a maximal totally real subbundle

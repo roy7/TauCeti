@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
-public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
+import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 
 /-!

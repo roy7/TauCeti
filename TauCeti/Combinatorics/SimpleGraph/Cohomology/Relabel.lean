@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Basic
+import TauCeti.Combinatorics.SimpleGraph.Cohomology.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Module
-public import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Combinatorics.SimpleGraph.Maps
+public import Mathlib.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Relabelling graph cohomology

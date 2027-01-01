@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.CircleContinuation.Basin
+import TauCeti.Analysis.Calculus.Morse.CircleContinuation.Basin
 public import TauCeti.Geometry.Manifold.Morse.Circle
 import TauCeti.Algebra.AddCircle
 import TauCeti.Topology.Circle.AddCircle
+public import TauCeti.Analysis.Calculus.Morse.CircleContinuation.Basic
 
 /-!
 # The circle continuation counterexamples

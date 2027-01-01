@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Jacobi.Orthogonality
+import TauCeti.Analysis.SpecialFunctions.Jacobi.Orthogonality
 public import TauCeti.Analysis.SpecialFunctions.Zonal.Polynomial
 public import TauCeti.RingTheory.MvPolynomial.Harmonic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Orthogonality of the zonal polynomials

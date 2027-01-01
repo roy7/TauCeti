@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.TangentSpace.Affine
+import TauCeti.AlgebraicGeometry.TangentSpace.Affine
 import Mathlib.Algebra.Module.SpanRankOperations
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
 
 /-!
 # Dimension and regularity at a rational point

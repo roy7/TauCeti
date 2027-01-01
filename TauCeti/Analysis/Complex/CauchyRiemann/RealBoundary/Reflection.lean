@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Complex.Wirtinger.RealBoundary.Reflection
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Comparison
 import TauCeti.Analysis.Complex.Wirtinger.Regularity
 import TauCeti.Analysis.Complex.Wirtinger.Similarity.Examples
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Linear Cauchy–Riemann equations with a real boundary condition: reflection

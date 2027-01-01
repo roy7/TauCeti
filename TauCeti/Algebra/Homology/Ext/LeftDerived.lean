@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 public import Mathlib.CategoryTheory.Abelian.LeftDerived
 public import Mathlib.CategoryTheory.Linear.Yoneda
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.CategoryTheory.Abelian.LeftDerived.Comp
 public import TauCeti.CategoryTheory.Abelian.Projective.Ext
 

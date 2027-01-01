@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Analytic.TaylorSeries
 public import Mathlib.RingTheory.PowerSeries.Expand
+import TauCeti.Analysis.Calculus.DSlope.Basic
 
 /-!
 # Taylor expansion under a power substitution

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Wave front sets of complex functionals: conjugation, real and imaginary parts

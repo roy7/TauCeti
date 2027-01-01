@@ -15,6 +15,7 @@ import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Triangle.Group
 import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.GroupTheory.Index.Torsion
 import TauCeti.GroupTheory.TriangleGroup.FreeProduct
+import TauCeti.NumberTheory.Modular.Relations
 
 /-!
 # Free-product decomposition and subgroup index divisibility for `PSL(2, ℤ)`

@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.HalfAlgebra.Coproduct.Integral
 
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Submodule
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The reversal of the specialized half and its coproduct

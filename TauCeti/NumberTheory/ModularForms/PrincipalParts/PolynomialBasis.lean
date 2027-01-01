@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.StdBasis
-public import TauCeti.LinearAlgebra.LinearIndependent.Polynomial
+import TauCeti.LinearAlgebra.LinearIndependent.Polynomial
 public import TauCeti.NumberTheory.ModularForms.PrincipalParts.PolynomialAction
 import TauCeti.RingTheory.HahnSeries.Multiplication
+public import TauCeti.NumberTheory.ModularForms.VectorValued.Slash
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Principal parts and the free `ℂ[J]`-module of weak forms

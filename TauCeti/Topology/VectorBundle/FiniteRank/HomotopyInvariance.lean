@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
-public import TauCeti.Topology.VectorBundle.HomotopyInvariance
+import TauCeti.Topology.VectorBundle.HomotopyInvariance
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Homotopy invariance of pullbacks of finite-rank bundle cores

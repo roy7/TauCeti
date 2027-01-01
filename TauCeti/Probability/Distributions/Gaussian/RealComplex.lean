@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.LpSpan
+import TauCeti.Probability.Distributions.Gaussian.LpSpan
 import TauCeti.Analysis.SpecialFunctions.Airy.Coefficients
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Scalar real and circular Gaussian moment comparison

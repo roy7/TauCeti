@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Finite
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Forest
-public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
 
 /-!
 # Examples of bridge forests

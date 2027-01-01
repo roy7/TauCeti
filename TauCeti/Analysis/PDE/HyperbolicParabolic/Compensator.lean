@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
 
 /-!
 # Compensating matrices

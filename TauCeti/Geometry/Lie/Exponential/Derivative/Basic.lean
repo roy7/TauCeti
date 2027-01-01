@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 public import TauCeti.Geometry.Lie.Interior
 public import TauCeti.Geometry.Lie.RightInvariantVectorField
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Chart
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Derivative of the Lie-group exponential

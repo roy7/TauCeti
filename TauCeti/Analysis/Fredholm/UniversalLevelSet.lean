@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.ContinuousInverse
-public import TauCeti.Analysis.Fredholm.Parametric
+import TauCeti.Analysis.Fredholm.Parametric
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # Universal level sets of Fredholm families

@@ -11,7 +11,7 @@ public import Mathlib.FieldTheory.Perfect
 import Mathlib.FieldTheory.AlgebraicClosure
 import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
 import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.RatFunc.Valuation

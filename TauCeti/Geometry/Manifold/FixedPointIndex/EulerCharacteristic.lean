@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.Morse.Generic.Basic
 import TauCeti.Geometry.Manifold.Morse.PoincareHopf
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorField.FixedPointIndex
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fixed-point index of the identity of a compact manifold

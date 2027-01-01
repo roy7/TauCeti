@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.LocallyConstant
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Representability
+import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Representability
 import TauCeti.CategoryTheory.Limits.Types.Products
+import TauCeti.AlgebraicGeometry.FiniteEtale.Quotient
 
 /-!
 # Finite étale covers are the finite locally constant sheaves

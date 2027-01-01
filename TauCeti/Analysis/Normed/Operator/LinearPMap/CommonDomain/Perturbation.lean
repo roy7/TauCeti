@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
+import TauCeti.Analysis.Fredholm.Basic
 
 /-!
 # Relatively compact symmetric perturbations over a compactly embedded domain

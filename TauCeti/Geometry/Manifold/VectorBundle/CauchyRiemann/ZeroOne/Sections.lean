@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth sections and forms of a real Cauchy–Riemann operator

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Basic
-public import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Basic
+import TauCeti.RingTheory.Huber.Completion.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.DenseRange
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The adic spectrum is unchanged by completion

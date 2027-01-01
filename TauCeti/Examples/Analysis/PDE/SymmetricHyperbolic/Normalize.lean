@@ -7,6 +7,34 @@ module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Normalize.Basic
 import TauCeti.Analysis.Matrix.Sqrt
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Analysis.Matrix.Sqrt.ContDiff
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Exponential.Derivative
+import TauCeti.Analysis.SpecialFunctions.Exponential.Map
+import TauCeti.Analysis.SpecialFunctions.Exp.DividedDifference
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.Normed.Algebra.Exponential
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Data.Finsupp.Antitone
+import TauCeti.Data.Finsupp.Card
+import TauCeti.LinearAlgebra.Eigenspace.Comp
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.LinearAlgebra.Complex.Realification.Index
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
 
 /-!
 # Checks for the normalization of the time coefficient

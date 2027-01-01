@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PresentationIndependence
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Discrete
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Discrete
+import TauCeti.RingTheory.Huber.LocalizationTopology.Discrete
 
 /-!
 # Comparison maps of rational subsets of a discrete Huber pair

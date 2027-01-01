@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.DualFrame
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.Analysis.Complex.Order
+import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Realizing cross Gram matrices of Bessel frames

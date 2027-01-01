@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Subalgebra.Unitization
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.Data.Matrix.Basis
-public import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
+import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 
 /-!
 # Nonunital examples: a square-zero matrix algebra and its unitization

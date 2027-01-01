@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import TauCeti.Analysis.ODE.TrajectoryOperator
-public import TauCeti.MeasureTheory.Function.Lp.Holder
+import TauCeti.MeasureTheory.Function.Lp.Holder
 import TauCeti.Algebra.Module.LinearMap.Index
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Sobolev.Leibniz
 import TauCeti.MeasureTheory.Function.LpSeminorm.FDeriv
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changes of trivialization of the trajectory operator

@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.PowerSeries.Log
 public import TauCeti.Combinatorics.Enumerative.ExponentialFormula
 public import TauCeti.Combinatorics.Enumerative.Stirling.Basic
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Exponential generating functions of the Stirling numbers of the first kind

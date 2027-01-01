@@ -7,12 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
-public import TauCeti.RingTheory.KoszulComplex.Regular
+import TauCeti.RingTheory.KoszulComplex.Regular
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.TensorProduct
 import TauCeti.LinearAlgebra.SymmetricAlgebra.ExteriorPower
 import TauCeti.LinearAlgebra.SymmetricAlgebra.RegularSequence
+public import TauCeti.RingTheory.KoszulComplex.Basic
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # The Koszul complex with coefficients in an algebra

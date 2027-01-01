@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
 import TauCeti.Geometry.Symplectic.Floer.Compactness.EnergyDensity
 import TauCeti.Geometry.Symplectic.Floer.Tameness
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
+import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer solutions with locally bounded energy densities converge in `C¹`

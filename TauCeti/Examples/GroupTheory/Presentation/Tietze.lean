@@ -7,6 +7,9 @@ module
 
 public import TauCeti.GroupTheory.Presentation.Tietze
 public import Mathlib.Data.ZMod.Basic
+public import Mathlib.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.FreeGroup.Basic
 
 /-!
 # Examples of changing generators in presentations

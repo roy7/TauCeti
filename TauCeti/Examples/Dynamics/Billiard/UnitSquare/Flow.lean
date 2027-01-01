@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Dynamics.Billiard.PolygonalTable.Flow
 public import TauCeti.Examples.Dynamics.Billiard.UnitSquare.SingularSet
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The billiard flow of the unit square

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 public import TauCeti.Analysis.Calculus.EulerDeriv.Basic
 public import Mathlib.NumberTheory.ModularForms.Derivative
+import TauCeti.Analysis.Complex.Periodic.Basic
 
 /-!
 # Normalized derivatives of raw cusp functions

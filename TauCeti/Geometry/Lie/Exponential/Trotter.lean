@@ -4,9 +4,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.Analysis.Calculus.Deriv.Slope
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Log
+import TauCeti.Analysis.Calculus.Deriv.Slope
+import TauCeti.Geometry.Lie.Exponential.Derivative.Log
 public import TauCeti.Geometry.Lie.Interior
+public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 
 /-!
 # The Trotter product formula

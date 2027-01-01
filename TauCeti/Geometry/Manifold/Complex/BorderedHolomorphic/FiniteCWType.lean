@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.DefiningFunction
-public import TauCeti.Geometry.Manifold.Morse.CWModel.RegularSublevel
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.DefiningFunction
+import TauCeti.Geometry.Manifold.Morse.CWModel.RegularSublevel
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Finite CW type of compact bordered Riemann surfaces

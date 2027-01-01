@@ -10,9 +10,10 @@ public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Sobolev.GraphStep.Density
 import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
-import TauCeti.MeasureTheory.Function.Lp.CastMeasure
-import TauCeti.MeasureTheory.Function.Lp.Young
+public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.Young
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convolution on vector-valued `W^{1,p}`

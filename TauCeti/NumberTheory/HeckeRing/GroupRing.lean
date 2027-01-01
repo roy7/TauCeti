@@ -13,6 +13,7 @@ import TauCeti.Algebra.MonoidAlgebra.LeftCoset
 import TauCeti.NumberTheory.HeckeRing.Associativity
 import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Representatives of the Hecke ring in the group ring

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Stabilizer
+import TauCeti.AlgebraicGeometry.GroupAction.Stabilizer
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Rational points of stabilizers

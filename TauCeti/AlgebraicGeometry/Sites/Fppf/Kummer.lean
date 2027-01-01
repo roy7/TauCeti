@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Cohomology
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.MultiplicativeGroup
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Kummer
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Kummer
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 
 /-!
 # The fppf Kummer sequences

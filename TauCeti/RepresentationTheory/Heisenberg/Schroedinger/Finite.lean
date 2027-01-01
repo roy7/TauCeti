@@ -14,6 +14,7 @@ import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.LinearAlgebra.PerfectPairing.Finite
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The finite Schrödinger model

@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Conti
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Eigenspace
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Gap
 import TauCeti.Analysis.Normed.Algebra.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Cluster spaces and Riesz idempotents

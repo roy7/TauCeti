@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Augment
 public import Mathlib.CategoryTheory.Abelian.Projective.Resolution
-import TauCeti.Algebra.Homology.Augment
-import TauCeti.Algebra.Homology.ShortComplex.Exact
+public import TauCeti.Algebra.Homology.Augment
+public import TauCeti.Algebra.Homology.ShortComplex.Exact
 public import TauCeti.Algebra.Homology.ChainComplex.Exact
 
 /-!

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 public import Mathlib.Topology.VectorBundle.Riemannian
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import Mathlib.Geometry.Manifold.BumpFunction
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Seco
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Tensoriality
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 
 /-!
 # The covariant derivative of the curvature tensor

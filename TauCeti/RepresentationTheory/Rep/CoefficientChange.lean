@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.RepresentationTheory.RestrictScalars
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Change of coefficients as functors on representations

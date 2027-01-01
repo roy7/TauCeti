@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.IndexOne
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.MovingBoundary
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.MovingBoundary
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.Complex.Trigonometric
 import Mathlib.Analysis.Complex.CauchyIntegral

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 public import TauCeti.RepresentationTheory.LevelForms.Basic
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.RepresentationTheory.LevelForms.Branching
+public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.RepresentationTheory.Continuous.Schur
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Petersson normalization for level forms at a definite place

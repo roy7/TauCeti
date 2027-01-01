@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 import TauCeti.Analysis.Sobolev.BesselPotential.Conjugation
 import TauCeti.Analysis.Sobolev.BesselPotential.MatrixMultiplier
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The chart Sobolev space of a bundle is its distributional Sobolev space

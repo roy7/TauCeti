@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
 import TauCeti.AlgebraicGeometry.GroupScheme.FaithfullyFlat
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
+public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.Basic
 
 /-!
 # Isogenies of abelian schemes

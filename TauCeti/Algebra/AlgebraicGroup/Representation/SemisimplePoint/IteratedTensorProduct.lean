@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct.Factor
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Semisimple points of a finite product of affine groups

@@ -8,10 +8,11 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import Mathlib.Combinatorics.SimpleGraph.Finite
 public import Mathlib.Data.Fintype.Lattice
-public import TauCeti.NumberTheory.Markoff.Descent
+import TauCeti.NumberTheory.Markoff.Descent
 
 import Mathlib.Data.Set.Card
 import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import TauCeti.NumberTheory.Markoff.Basic
 
 /-!
 # The positive Markoff graph is a tree

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Analysis.Normed.Module.Alternating.Curry
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import TauCeti.LinearAlgebra.BilinearForm.Contact.NormalForm
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # The linear normal form of a contact covector on a normed space

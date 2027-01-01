@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Haar.Matrix.SpecialLinearTwo
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 import TauCeti.Topology.Algebra.Group.Cocompact
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # Haar measure on `PSL(2, ℝ)`

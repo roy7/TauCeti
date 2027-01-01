@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.ContinuousMap.Parameter
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
 import TauCeti.Analysis.Sobolev.GraphStep.ContDiff
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.Calculus.ContinuousMap.Local
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Superposition operators on continuous `W^{1,p}` functions

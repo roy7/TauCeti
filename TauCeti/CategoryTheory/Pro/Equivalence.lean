@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Pro.Basic
-public import TauCeti.CategoryTheory.Limits.Indization.Equivalence
+import TauCeti.CategoryTheory.Limits.Indization.Equivalence
 public import Mathlib.CategoryTheory.Limits.Preserves.Opposites
 
 /-!

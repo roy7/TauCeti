@@ -10,13 +10,14 @@ public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.Kaehler.Basic
 public import Mathlib.RingTheory.TensorProduct.Free
 public import Mathlib.RingTheory.Unramified.Basic
-public import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.RingTheory.FittingIdeal.Content
 import Mathlib.RingTheory.IsAdjoinRoot
 import TauCeti.RingTheory.FittingIdeal.Matrix
 import TauCeti.RingTheory.Kaehler.Basic
 import TauCeti.RingTheory.Kaehler.Polynomial
 import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The differentials of a hypersurface

@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 
 /-!
 # Adjoint weights of a closed subgroup with a weight torus

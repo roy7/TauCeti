@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Topology.Constructions.DoubleAlong.Basic
 public import TauCeti.Topology.Compactification.OnePoint.UnitCircleInversion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The double of the closed disc is the Riemann sphere

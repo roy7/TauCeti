@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Cocharacter
+import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Cocharacter
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Jumps
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Polynomial vanishing on the translate of a weight torus

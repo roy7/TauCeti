@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert–Schmidt operators as `ℓ²` families of columns

@@ -8,11 +8,16 @@ module
 public import Mathlib.Topology.Sheaves.Functors
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Quotient
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Transport
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Transport
 
 import Mathlib.Topology.Sheaves.Limits
 import TauCeti.Algebra.Algebra.Subalgebra.Equalizer
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Units
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.Topology.Category.TopCommRingCat.Limits
+public import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The structure presheaf of the Frobenius orbit space

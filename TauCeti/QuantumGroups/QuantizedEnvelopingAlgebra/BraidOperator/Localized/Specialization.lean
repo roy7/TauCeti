@@ -12,6 +12,7 @@ import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.BaseChange
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Localized.Factorization
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.SimpleRootFactorization
 import TauCeti.RingTheory.TensorProduct.BaseChange.Range
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 /-!
 # Specialization of the simple root factors of the localized positive and negative parts

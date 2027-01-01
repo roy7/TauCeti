@@ -15,6 +15,7 @@ import Mathlib.Probability.Kernel.Composition.Lemmas
 import Mathlib.Probability.Kernel.Composition.WithDensity
 import Mathlib.Probability.Kernel.WithDensity
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Separable
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
 
 /-!
 # Coding measures that are finite on a countable partition

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Measurable
-public import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
+import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Measurable projections onto derivative ranges

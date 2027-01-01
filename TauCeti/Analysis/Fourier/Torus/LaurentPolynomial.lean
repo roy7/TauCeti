@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Topology.ContinuousMap.Compact
-public import TauCeti.Algebra.MonoidAlgebra.CharEval.TorusCharacter
+import TauCeti.Algebra.MonoidAlgebra.CharEval.TorusCharacter
 public import TauCeti.Analysis.Fourier.Torus.FiniteCharacter
 public import TauCeti.Topology.Circle.AddCircle
 import Mathlib.Analysis.Fourier.AddCircleMulti

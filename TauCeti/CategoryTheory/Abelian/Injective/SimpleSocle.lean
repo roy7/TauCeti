@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
 import Mathlib.CategoryTheory.Preadditive.Schur
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # Restriction to a simple socle

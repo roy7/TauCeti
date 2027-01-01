@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.Path.Comparison
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Adjunction
-public import TauCeti.CategoryTheory.Bicategory.Path.Adjunction.Evaluation
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Strict
+import TauCeti.CategoryTheory.Bicategory.Path.Adjunction.Evaluation
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Strict
+public import TauCeti.CategoryTheory.Bicategory.Path.Adjunction.Basic
 
 /-!
 # Adjunctions in represented globular path 2-categories

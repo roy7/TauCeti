@@ -10,6 +10,8 @@ public import TauCeti.KnotTheory.Grid.Homology.HatBigrading
 import TauCeti.KnotTheory.Grid.XHomotopy.SimplyBlocked
 import TauCeti.LinearAlgebra.Dimension.DirectSum
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigraded series of simply blocked knot-grid homology

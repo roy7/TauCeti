@@ -17,6 +17,7 @@ import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Pythagoras
 import TauCeti.Analysis.NonlinearEquations.Broyden.Convergence
 import TauCeti.Analysis.NonlinearEquations.DennisMore
 import TauCeti.Analysis.SpecificLimits.SqrtSubSq
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Superlinear convergence of Broyden's method

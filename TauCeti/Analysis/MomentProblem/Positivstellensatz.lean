@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Pi.Interval
-public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Handelman
+import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Handelman
 public import TauCeti.Analysis.MomentProblem.Haviland
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.Algebra.BigOperators.MultiIndexChoose
+import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Positivstellensatz
+public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.MvPolynomial
 
 /-!
 # Moment forms of the Archimedean Positivstellensätze

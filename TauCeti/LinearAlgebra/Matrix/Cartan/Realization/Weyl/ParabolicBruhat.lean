@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.RealCoroot
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Real reflections in parabolic Bruhat order

@@ -11,17 +11,20 @@ public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 public import Mathlib.Geometry.Manifold.Sheaf.Smooth
 public import Mathlib.Topology.LocallyConstant.Basic
 public import Mathlib.Topology.Sheaves.LocallySurjective
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.MFDeriv.Constancy
-public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cohomology
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cohomology
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Pullback
-public import TauCeti.Topology.Sheaves.Exact
+import TauCeti.Topology.Sheaves.Exact
 public import TauCeti.Topology.Sheaves.LocallyConstant.Basic
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Topology.Covering.AddCircle
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
 import TauCeti.Geometry.Manifold.Topology
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+public import Mathlib.Algebra.Category.Grp.AB
 
 /-!
 # The smooth exponential sequence of a manifold

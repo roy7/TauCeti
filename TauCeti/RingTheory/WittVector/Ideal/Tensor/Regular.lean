@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.RingTheory.WittVector.Ideal.Reduction
+import TauCeti.RingTheory.WittVector.Ideal.Reduction
 import TauCeti.RingTheory.Regular.TensorProduct
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.Algebra.Regular.NatCast
+public import TauCeti.RingTheory.WittVector.Ideal.Basic
 
 /-!
 # Regularity of `p` on tensor products with a Witt ideal

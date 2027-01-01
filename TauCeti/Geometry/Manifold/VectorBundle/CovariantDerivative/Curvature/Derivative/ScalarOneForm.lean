@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.DifferentialForm.BilinearField
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 
 /-!
 # The covariant derivative of the curvature of a twisted connection

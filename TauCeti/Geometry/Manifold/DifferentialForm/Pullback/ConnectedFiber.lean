@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.NullDirection
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.ModelSpace
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
-public import TauCeti.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.LinearAlgebra.Multilinear.Quotient
+import TauCeti.Analysis.Calculus.DifferentialForm.NullDirection
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.ModelSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.LinearAlgebra.Multilinear.Quotient
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Closed forms with vertical null directions descend along submersions with connected fibres

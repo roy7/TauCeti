@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.Conjugate
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Separation
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Conjugate
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Separation
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.TitsSystem
+public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
 
 /-!
 # Conjugate standard parabolics of a Tits system: examples

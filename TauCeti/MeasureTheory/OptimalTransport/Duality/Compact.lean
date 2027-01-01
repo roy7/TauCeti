@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Topology.UniformSpace.HeineCantor
-public import TauCeti.MeasureTheory.MeasurableSpace.Metric
-public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Compact
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+import TauCeti.MeasureTheory.MeasurableSpace.Metric
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Compact
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
 import TauCeti.MeasureTheory.Integral.Bochner.Fintype
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
 
 /-!
 # Strong Kantorovich duality for continuous costs on compact spaces

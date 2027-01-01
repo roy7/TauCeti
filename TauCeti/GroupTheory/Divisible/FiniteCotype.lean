@@ -18,6 +18,9 @@ import TauCeti.Algebra.Module.Torsion.Subgroup
 import TauCeti.GroupTheory.Divisible.Padic
 import TauCeti.GroupTheory.Index.Exact
 import TauCeti.GroupTheory.PGroup.TorsionBy
+import TauCeti.GroupTheory.Divisible.Splitting
+import TauCeti.GroupTheory.Divisible.Torsion
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Abelian `p`-groups with finite `p`-torsion

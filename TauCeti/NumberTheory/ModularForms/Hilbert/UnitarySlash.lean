@@ -11,6 +11,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Geometry.Manifold.Algebra.Monoid
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
+import Mathlib.Geometry.Manifold.MFDeriv.Basic
 
 /-!
 # The unitary slash for Hilbert modular forms

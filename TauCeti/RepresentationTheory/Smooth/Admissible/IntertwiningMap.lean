@@ -11,6 +11,7 @@ import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Intertwining.EndCenter
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Smooth.FinitelyGenerated
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Intertwining maps into admissible representations

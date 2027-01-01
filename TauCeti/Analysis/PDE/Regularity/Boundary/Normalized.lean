@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Boundary.GeneralData
-public import TauCeti.Analysis.PDE.Regularity.Boundary.ScalarDivergence
+import TauCeti.Analysis.PDE.Regularity.Boundary.GeneralData
+import TauCeti.Analysis.PDE.Regularity.Boundary.ScalarDivergence
 import TauCeti.Analysis.PDE.Regularity.Boundary.Divergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.SMul
+import TauCeti.Analysis.PDE.Regularity.Boundary.BoundaryValues
+import TauCeti.Analysis.PDE.Regularity.Boundary.DirichletHolder
+import TauCeti.Analysis.PDE.Regularity.Boundary.Oscillation
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Holder.OpenSet.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # De Giorgi's boundary estimates, normalized by `λ`

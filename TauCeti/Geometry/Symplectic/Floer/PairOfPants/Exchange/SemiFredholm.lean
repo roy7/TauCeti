@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.Topology.Instances.Real.TSupport
 import TauCeti.Topology.Algebra.Support
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimate along the input-exchange family

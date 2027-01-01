@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.ChevalleyRelations
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Mixed-sign simple-root relations in the integral short-root G₂ carrier

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Harmonic
-public import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.MarkovChain.Harmonic
+import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Probability.RandomWalk.Group.Finite
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Harmonic functions of finite Markov chains: examples

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Reduction
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
-public import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
+import TauCeti.Topology.Algebra.Valued.Integer
 public import TauCeti.RingTheory.Huber.Reduction
-public import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.Analysis.Normed.Ring.UnitBall
 public import Mathlib.Algebra.MvPolynomial.Nilpotent
 public import Mathlib.Topology.Algebra.Valued.LocallyCompact
 

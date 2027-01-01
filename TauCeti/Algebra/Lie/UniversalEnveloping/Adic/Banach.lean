@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.BaseChange
-public import TauCeti.Analysis.LocallyConvex.LatticeGauge.Basic
+import TauCeti.Analysis.LocallyConvex.LatticeGauge.Basic
 public import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
 
 import TauCeti.LinearAlgebra.FreeModule.LinearOrder
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Coordinates
-import TauCeti.Topology.Algebra.Valued.NormedValued
+public import TauCeti.Topology.Algebra.Valued.NormedValued
 
 /-!
 # The Banach algebra `Û(L)_K`

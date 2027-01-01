@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 

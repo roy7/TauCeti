@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+public import Mathlib.AlgebraicGeometry.AffineSpace
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!
 # Étale coordinates on an open of a scheme

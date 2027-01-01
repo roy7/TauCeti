@@ -10,6 +10,10 @@ public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CauchyPotential
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Const
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.DuhamelPotential
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Operator
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The heat equation in the parabolic Hölder spaces of every order

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.BadPrimes
-public import TauCeti.RingTheory.DedekindDomain.SelmerGroup
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Card
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Etale
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Card
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Etale
 import TauCeti.RingTheory.Valuation.Root.Monic
+public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 /-!
 # Step 6 of the weak Mordell–Weil theorem: the image of the descent map lies in `A(S,2)`

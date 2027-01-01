@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.Geometry.Convex.Cone.Alternative
 public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import TauCeti.LinearAlgebra.Matrix.ColumnBasis
@@ -17,6 +17,7 @@ import TauCeti.Logic.Function.Extend
 import TauCeti.LinearAlgebra.Matrix.MaximalMinor
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Data.Matrix.DotProduct
 
 /-!
 # Nonnegative solutions of linear systems

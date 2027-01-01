@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Covering
+import TauCeti.AlgebraicTopology.UniversalCover.Covering
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
 
 /-!
 # Changing the basepoint of a universal cover

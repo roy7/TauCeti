@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Quotient.SmoothFunctions
-public import TauCeti.RepresentationTheory.Induction.AlmostConjugate
+import TauCeti.Geometry.Manifold.Quotient.SmoothFunctions
+import TauCeti.RepresentationTheory.Induction.AlmostConjugate
+public import TauCeti.Geometry.Manifold.GroupAction.SmoothFunctions
+public import TauCeti.GroupTheory.AlmostConjugate
+public import TauCeti.Geometry.Manifold.Quotient.Descent
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Sunada's theorem for smooth functions on orbit spaces

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.ZMod
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Basic
 import TauCeti.Algebra.AlgebraicGroup.Frobenius.FiniteField
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange

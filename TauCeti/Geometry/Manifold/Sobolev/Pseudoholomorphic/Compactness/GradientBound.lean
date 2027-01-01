@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Compactness
-public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Compactness.ManifoldTarget
+import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Compactness
+import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Compactness.ManifoldTarget
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Norm
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.ChartBound
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Regularity
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic
+public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compactness of pseudoholomorphic maps into a manifold under gradient bounds

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.AevalZariski
 import TauCeti.Algebra.Polynomial.Semiconj
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Frobenius identities: characteristic polynomials annihilating a second representation

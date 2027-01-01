@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.CommMon
+import TauCeti.CategoryTheory.Monoidal.CommMon
 public import TauCeti.CategoryTheory.Monoidal.Internal.Module
 public import TauCeti.RingTheory.Almost.Monoidal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost algebras over a basic setup

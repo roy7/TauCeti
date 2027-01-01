@@ -13,6 +13,7 @@ import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Matrix
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Cycle
 import TauCeti.LinearAlgebra.Matrix.SylvesterMap.Resolvent
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The contour solution of the Sylvester equation over a cycle

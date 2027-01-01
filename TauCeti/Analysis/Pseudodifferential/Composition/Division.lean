@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Classical
-public import TauCeti.Analysis.Pseudodifferential.Composition.Differential
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Composition.Differential
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 
 /-!
 # Division by an elliptic classical symbol

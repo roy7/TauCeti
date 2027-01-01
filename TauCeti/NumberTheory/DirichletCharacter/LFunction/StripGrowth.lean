@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
 import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Conductor-uniform growth of Dirichlet `L`-functions on vertical strips

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Presentation
 public import Mathlib.RingTheory.TensorProduct.Maps
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension of the quiver Hecke algebra

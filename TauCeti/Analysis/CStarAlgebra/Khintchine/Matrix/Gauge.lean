@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
 
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Analysis.Normed.Module.Seminorm.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 /-!
 # Rademacher and row/column Schatten gauges for matrices

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
-public import TauCeti.Analysis.PDE.Vortex.Multiplier
-public import TauCeti.Analysis.PDE.Vortex.WindingPhase
+import TauCeti.Analysis.PDE.Vortex.Multiplier
+import TauCeti.Analysis.PDE.Vortex.WindingPhase
 public import TauCeti.Analysis.Sobolev.BesselPotential.Algebra
 public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import TauCeti.Analysis.Sobolev.BesselPotential.SmoothMultiplier
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
 
 /-!
 # The plane vortex equation on the Sobolev scale

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Normal.Closure
-public import TauCeti.FieldTheory.GaloisGroups.Stabilizer
+import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.FieldTheory.GaloisGroups.Stabilizer
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.FieldTheory.Galois.FixedField
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # Polynomial Galois groups and normal closures

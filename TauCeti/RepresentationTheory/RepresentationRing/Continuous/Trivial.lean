@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous
 
 /-!
 # Trivial representations in the continuous representation ring

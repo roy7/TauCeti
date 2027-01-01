@@ -8,11 +8,12 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 public import Mathlib.CategoryTheory.Sites.Canonical
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
-public import TauCeti.CategoryTheory.Sites.Canonical
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
+import TauCeti.CategoryTheory.Sites.Canonical
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Map
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Cocycle
 import TauCeti.CategoryTheory.Sites.Over.Basic
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.H1
 
 /-!
 # Torsors under a group object of a site

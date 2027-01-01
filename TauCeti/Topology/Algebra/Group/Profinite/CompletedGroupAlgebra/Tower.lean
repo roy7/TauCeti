@@ -9,6 +9,11 @@ public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.QuotientTower
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The completed group algebra along a tower of finite quotients

@@ -8,6 +8,9 @@ module
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
 
 /-!
 # Truncated means under a geometric tail

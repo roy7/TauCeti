@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Free
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Free
 import TauCeti.RingTheory.PowerSeries.Evaluation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.KerReduction
+import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
+import TauCeti.RingTheory.MvPowerSeries.Substitution
 
 /-!
 # Division by a unit in the elliptic formal group

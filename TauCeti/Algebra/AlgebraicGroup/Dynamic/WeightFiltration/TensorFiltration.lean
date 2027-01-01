@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.TensorFiltration
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Comparison
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Cocharacters with the same tensor filtration

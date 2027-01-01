@@ -17,6 +17,7 @@ import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A gap estimate for convex combinations of commuting projections

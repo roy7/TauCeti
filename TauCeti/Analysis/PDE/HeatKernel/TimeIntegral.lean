@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.ParametricIntegral
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.MeasureTheory.Integral.RpowLaplace
 import TauCeti.MeasureTheory.Integral.RieszPotential.Composition
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Time integrals of the heat kernel

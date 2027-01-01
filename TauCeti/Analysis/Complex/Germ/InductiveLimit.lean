@@ -8,10 +8,12 @@ module
 public import TauCeti.Analysis.Complex.Germ.Algebra
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bounded
 public import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
-public import TauCeti.Analysis.LocallyConvex.CompactInductiveLimit
+import TauCeti.Analysis.LocallyConvex.CompactInductiveLimit
 public import Mathlib.Analysis.LocallyConvex.StrongTopology
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Topology.MetricSpace.Thickening
+public import TauCeti.Analysis.LocallyConvex.DualProjectiveLimit
+public import TauCeti.Analysis.LocallyConvex.FinalTopology
 
 /-!
 # Holomorphic germs along a compact set as an inductive limit

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ChargeConjugation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SelfDualQuadraticTwoForm
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.ConjugateDeterminant
 import TauCeti.Geometry.Manifold.FiberBundle.Associated.EquivariantMap
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Topology.VectorBundle.Associated.Extension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Self-dual two-forms of the charge conjugate of a `Spinᶜ` structure

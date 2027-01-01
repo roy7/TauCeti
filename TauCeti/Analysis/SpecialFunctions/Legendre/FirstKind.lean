@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.Legendre.Equation
 import TauCeti.Analysis.SpecialFunctions.Legendre.GeneralizedEquation
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
 import TauCeti.RingTheory.Polynomial.ShiftedLegendre.Rodrigues
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # The Legendre functions of the first kind

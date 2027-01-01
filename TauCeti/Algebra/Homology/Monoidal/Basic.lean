@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Monoidal
-public import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Basic
+public import Mathlib.Algebra.Homology.Additive
 
 /-!
 # The tensor product of morphisms of homological complexes

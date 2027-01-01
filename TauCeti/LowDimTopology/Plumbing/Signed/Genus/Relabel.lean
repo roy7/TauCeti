@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Plumbing.Cube.Map
+import TauCeti.LowDimTopology.Plumbing.Cube.Map
 public import TauCeti.LowDimTopology.Plumbing.Map
 public import TauCeti.LowDimTopology.Plumbing.Signed.Genus.Basic
 public import TauCeti.LowDimTopology.Plumbing.Signed.Relabel
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # A change of the vertex order of the integral lattice complex

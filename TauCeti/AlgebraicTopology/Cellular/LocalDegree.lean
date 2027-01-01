@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.Incidence
 public import TauCeti.AlgebraicTopology.Cellular.Map
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
 
 /-!
 # Cellular incidence numbers as local degrees of attaching maps

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
 public import Mathlib.MeasureTheory.Measure.Support
 public import Mathlib.Topology.Perfect
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 
 /-!
 # The spectrum of a projection-valued measure on a class of vectors

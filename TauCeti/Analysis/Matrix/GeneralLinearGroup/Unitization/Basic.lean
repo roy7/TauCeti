@@ -8,10 +8,12 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
 public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
 public import TauCeti.Analysis.Normed.Algebra.Unitization.Continuity
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitization
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` of a nonunital algebra through the unitization

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.LocalPotentials
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Integrating one-forms with local potentials along continuous paths

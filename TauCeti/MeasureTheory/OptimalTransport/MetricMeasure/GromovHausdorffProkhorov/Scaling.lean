@@ -9,6 +9,10 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Parametrization
 import TauCeti.Topology.EMetricSpace.Basic
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import Mathlib.Probability.Moments.Variance
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Scaling and the Gromov–Hausdorff–Prokhorov distance

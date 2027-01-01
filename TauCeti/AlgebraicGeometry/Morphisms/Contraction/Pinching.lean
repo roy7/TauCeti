@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.Recognition
 import TauCeti.AlgebraicGeometry.IdealSheaf.MayerVietoris
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The target of a contraction as a pinching of a residual subscheme

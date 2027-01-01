@@ -10,6 +10,7 @@ public import TauCeti.Probability.BrownianMotion.ContinuumRandomTree
 public import TauCeti.Probability.Process.SkorokhodSpace.Unit.Vervaat
 import TauCeti.Probability.BrownianMotion.Donsker
 import TauCeti.Probability.HasLaw
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: the drift of Brownian motion and its Vervaat transform

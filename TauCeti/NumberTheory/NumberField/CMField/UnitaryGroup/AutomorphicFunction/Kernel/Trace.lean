@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Kernel.Form
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Kernel.Form
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Level.Operator
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Family
@@ -15,6 +15,13 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCu
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
+public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Traces on automorphic forms as integrals of the kernel

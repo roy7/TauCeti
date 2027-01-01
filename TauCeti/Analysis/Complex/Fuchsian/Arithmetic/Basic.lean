@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.FiniteIndex
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.FiniteIndex
 import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+public import Mathlib.NumberTheory.ModularForms.Cusps
 
 /-!
 # Finite-index modular groups as cofinite Fuchsian groups

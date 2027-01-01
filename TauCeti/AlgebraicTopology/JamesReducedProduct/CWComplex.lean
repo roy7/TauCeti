@@ -17,6 +17,7 @@ import TauCeti.Topology.CWComplex.Classical.CompactSupport
 import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 import TauCeti.Topology.CWComplex.Classical.Zero
 import TauCeti.Topology.Separation.InvFunOn
+import TauCeti.Topology.Convenient.CompactlyGenerated
 
 /-!
 # The CW structure of the James reduced product

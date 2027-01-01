@@ -8,12 +8,12 @@ module
 public import Mathlib.Algebra.Polynomial.Derivation
 public import Mathlib.RingTheory.Derivation.Lie
 public import TauCeti.Algebra.CharP.LinearMaps
-public import TauCeti.Algebra.Lie.AdjointAction.Frobenius
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.AdjointAction.Frobenius
+import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Algebra.Lie.Restricted.Basic
-public import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.RingTheory.Derivation.Basic
 public import TauCeti.RingTheory.Derivation.BaseChange
-public import TauCeti.RingTheory.Derivation.Lie
+import TauCeti.RingTheory.Derivation.Lie
 public import TauCeti.RingTheory.Derivation.Localization
 public import TauCeti.RingTheory.Kaehler.DualDerivation
 -- Non-public: `TauCeti.Algebra.CharP.Lemmas`, `TauCeti.Algebra.Polynomial.Derivative`, and

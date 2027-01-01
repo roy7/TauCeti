@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Degree
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Degree
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic
+import TauCeti.Combinatorics.Graph.Delete
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Degrees of cut vertices in the block--cut forest of a multigraph

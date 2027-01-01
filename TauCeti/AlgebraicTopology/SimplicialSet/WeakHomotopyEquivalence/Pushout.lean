@@ -10,6 +10,7 @@ import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
 import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Pullback
 import TauCeti.CategoryTheory.Monoidal.Closed.Pushout
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The gluing lemma for weak homotopy equivalences of simplicial sets

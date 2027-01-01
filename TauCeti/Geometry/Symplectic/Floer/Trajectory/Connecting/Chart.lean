@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.ModuliSpace
 import TauCeti.Analysis.Calculus.ContDiff.Translation
@@ -24,6 +24,7 @@ import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.InfinitesimalTran
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Isolation
 import TauCeti.Topology.ContinuousMap.Bounded.ToContinuousMap
 import TauCeti.Topology.OpenPartialHomeomorph.CompactImage
+import Mathlib.Algebra.Module.LinearMap.DivisionRing
 
 /-!
 # Charts of the moduli space of connecting trajectories

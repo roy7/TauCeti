@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Approximation
-public import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
 public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
-public import TauCeti.Topology.Algebra.Module.DenseBaseChange
+import TauCeti.Topology.Algebra.Module.DenseBaseChange
 import TauCeti.Topology.Constructions.Pi
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Strong approximation for an algebraic function field

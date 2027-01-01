@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.KDecompositio
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.KMethod
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.PowerFunctional
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Swap
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The second mean and the `K`-method norm for all exponents

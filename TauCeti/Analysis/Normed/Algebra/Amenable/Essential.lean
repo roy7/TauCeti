@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.Amenable.Basic
-public import TauCeti.Analysis.Normed.Algebra.Derivation.Essential
+import TauCeti.Analysis.Normed.Algebra.Derivation.Essential
+import TauCeti.Analysis.Normed.Algebra.Derivation.Basic
+import TauCeti.Analysis.Normed.Module.Essential
+public import TauCeti.Topology.Algebra.Module.Essential
+public import Mathlib.Topology.ApproximateUnit
 
 /-!
 # Reduction of amenability to essential bimodules

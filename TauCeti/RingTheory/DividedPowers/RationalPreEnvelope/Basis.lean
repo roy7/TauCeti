@@ -11,6 +11,8 @@ import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.LinearAlgebra.Basis.Basic
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.TensorProduct.Free
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # One-variable basis of the rational divided power pre-envelope

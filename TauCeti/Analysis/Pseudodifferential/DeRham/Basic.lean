@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.DeRham.Symbol
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+public import TauCeti.Analysis.Pseudodifferential.Quantization
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Comp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The exterior derivative on `ℝⁿ` as a classical symbol

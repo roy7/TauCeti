@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.Comp.Basic
-public import TauCeti.LinearAlgebra.Determinant.Exact.Dual
+import TauCeti.LinearAlgebra.Determinant.Exact.Dual
+import TauCeti.RingTheory.Finiteness.Finsupp
+public import TauCeti.LinearAlgebra.Determinant.Dual
 
 /-!
 # The composition law of determinant lines and dual maps

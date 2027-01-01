@@ -12,6 +12,9 @@ public import Mathlib.Probability.Independence.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Distributions.ChiSquared.Tail
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Pi
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Gaussian estimator of the trace of a positive semidefinite matrix

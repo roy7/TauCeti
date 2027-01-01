@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Classification
 import TauCeti.Analysis.Calculus.FDeriv.Comp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Williamson type of a nondegenerate singular point

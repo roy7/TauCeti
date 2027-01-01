@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Montel
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Montel
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CountableSeminorms
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 
 /-!
 # Smooth subsequence extraction from eventual chart bounds

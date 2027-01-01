@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.FirstOrder
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.FiberMap
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # First-order operators with smooth zeroth-order term on higher-order Sobolev sections

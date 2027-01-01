@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Coxeter.Basic
-public import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.Reflection
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Matrix
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The order of a product of two simple reflections

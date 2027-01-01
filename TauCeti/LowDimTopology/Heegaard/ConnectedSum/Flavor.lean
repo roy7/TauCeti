@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.LinearAlgebra.Quotient.Prod
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Grading
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Minus
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Homology
-public import TauCeti.LowDimTopology.Heegaard.Grading
-public import TauCeti.LowDimTopology.Heegaard.LensSpace.Grading
+import TauCeti.LowDimTopology.Heegaard.Grading
+import TauCeti.LowDimTopology.Heegaard.LensSpace.Grading
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The flavored homology and the Maslov gradings of connected sums with `S¹ × S²`

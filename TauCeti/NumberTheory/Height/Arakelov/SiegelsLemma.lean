@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.KernelBasis
+import TauCeti.NumberTheory.Height.Arakelov.KernelBasis
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.NumberTheory.Height.Arakelov.Subspace.Bounds
+import TauCeti.NumberTheory.Height.Arakelov.BombieriVaaler
+public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
+public import TauCeti.NumberTheory.NumberField.SubspaceIntegerPoints
+public import TauCeti.Algebra.Module.ZLattice.RationalSubspace
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Siegel's lemma via Arakelov subspace heights

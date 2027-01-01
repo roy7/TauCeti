@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
+import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
-public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
+import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The homology of a DG local system as a representation of the fundamental group

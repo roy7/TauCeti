@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Roots
-public import TauCeti.LinearAlgebra.Charpoly.Quotient
-public import TauCeti.Probability.Kernel.Matrix.Transition
-public import TauCeti.Probability.Kernel.Reachability
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.Probability.Kernel.Matrix.Transition
+import TauCeti.Probability.Kernel.Reachability
 public import TauCeti.Probability.MarkovChain.DirichletForm
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Kernel.Invariance
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Strong lumpability of Markov chains

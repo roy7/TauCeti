@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
-public import TauCeti.RingTheory.DedekindDomain.Different
+import TauCeti.RingTheory.DedekindDomain.Different
 public import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.FieldTheory.Separable.FractionRing.Basic
+public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # The different exponent of an extension of local fields

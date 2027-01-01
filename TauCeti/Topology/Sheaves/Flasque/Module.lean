@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Module
 public import TauCeti.Topology.Sheaves.Flasque.Locality
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Flasque
 import TauCeti.Topology.Sheaves.LocallyConstant.Basic
+import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+public import TauCeti.CategoryTheory.Sites.GlobalSections
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Flasque sheaves of modules are acyclic, also with supports

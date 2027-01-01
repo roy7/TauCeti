@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.LinearAlgebra.Basis.RangeSpan
-public import TauCeti.RingTheory.Isocrystal.DecentBasis
+import TauCeti.LinearAlgebra.Basis.RangeSpan
+import TauCeti.RingTheory.Isocrystal.DecentBasis
 public import TauCeti.RingTheory.Isocrystal.StandardBlock
 import TauCeti.RingTheory.Flat.IsBaseChange
 

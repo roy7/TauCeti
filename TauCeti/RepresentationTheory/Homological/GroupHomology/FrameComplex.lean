@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Basic
 public import TauCeti.RepresentationTheory.Rep.OfMulAction
 import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # The augmented complex of unimodular frames

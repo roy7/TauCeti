@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Action
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.LeftLinear
-public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Pullback.Descent
+import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Pullback.Descent
 
 /-!
 # Linear equivariant lifts of a family of strict central character fibers

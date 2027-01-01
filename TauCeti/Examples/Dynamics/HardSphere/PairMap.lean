@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.HardSphere.PairMap.Basic
 public import TauCeti.Examples.Dynamics.HardSphere.UnitTorusContacts
 import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: pair maps

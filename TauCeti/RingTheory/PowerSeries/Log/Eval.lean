@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Algebra.Logarithm
 public import Mathlib.RingTheory.PowerSeries.Log
 public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluation of the formal logarithm

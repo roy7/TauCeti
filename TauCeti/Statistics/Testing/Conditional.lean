@@ -18,6 +18,8 @@ import TauCeti.Statistics.ExponentialFamily.Joint
 import TauCeti.Statistics.ExponentialFamily.LogPartition
 import TauCeti.Statistics.Testing.NeymanPearson
 import TauCeti.Statistics.Testing.Unbiased
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Conditional tests with a nuisance parameter

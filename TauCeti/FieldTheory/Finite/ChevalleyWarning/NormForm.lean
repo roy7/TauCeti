@@ -7,7 +7,9 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.FieldTheory.Finite.Extension
-import TauCeti.RingTheory.Norm.Generic
+public import TauCeti.RingTheory.Norm.Generic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Norm forms and the sharpness of Warning's first theorem

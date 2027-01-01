@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.Casimir.Symbol
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.PoissonBracket.LieModule
+import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.PoissonBracket.LieModule
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Sl2Casimir.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.PoissonBracket.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 
 /-!
 # Zero-fibre Casimir symbol and Poisson-centrality for `sl₂`

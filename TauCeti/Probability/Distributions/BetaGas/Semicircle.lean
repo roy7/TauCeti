@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.BetaGas.LogarithmicEnergy
-public import TauCeti.Probability.Distributions.Semicircle.LogPotential
+import TauCeti.Probability.Distributions.Semicircle.LogPotential
 import TauCeti.Analysis.PositiveDefinite.Kernel.Logarithmic
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
 import TauCeti.MeasureTheory.Measure.Prod.Diagonal
-import TauCeti.Probability.Distributions.Semicircle.LocationScale
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 import TauCeti.Probability.Distributions.Semicircle.Moments
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The semicircle law is the Gaussian equilibrium measure

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
 public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
+import TauCeti.Topology.Algebra.Projectivization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Euler characteristic of complex projective space

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
-public import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Joyal's theorem on special outer horns, parametrized

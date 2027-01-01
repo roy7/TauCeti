@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
 public import TauCeti.Geometry.Symplectic.Manifold.Aspherical
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+public import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The first Chern number of a cotangent bundle vanishes on spheres and tori

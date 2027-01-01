@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Sections
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Sections
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalBasis
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 /-!
 # Finite locally free modules `M^Δ` on a formal spectrum

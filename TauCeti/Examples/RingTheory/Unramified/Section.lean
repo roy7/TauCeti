@@ -8,6 +8,9 @@ module
 import TauCeti.RingTheory.Unramified.Section.Idempotent
 import Mathlib.RingTheory.Etale.Pi
 import Mathlib.RingTheory.Henselian
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import TauCeti.RingTheory.Unramified.Diagonal
 
 /-!
 # Tests for sections of unramified algebras

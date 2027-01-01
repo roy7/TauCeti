@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.MetricGradient.Basic
 public import TauCeti.Dynamics.Flow.OfLipschitz
-public import TauCeti.Dynamics.Flow.Stable
+import TauCeti.Dynamics.Flow.Stable
 import TauCeti.Analysis.Calculus.ContDiff.Translation
 import TauCeti.Analysis.Calculus.Morse.GlobalChart
 import TauCeti.Analysis.Calculus.Morse.Stable
 import TauCeti.Analysis.Calculus.ProjectionGraph
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Dynamics.Flow.Chart
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global stable and unstable manifolds of the gradient flow of a variable metric

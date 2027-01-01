@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Robba.Basic
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Topology.Algebra.GroupWithZero
 import TauCeti.RingTheory.Robba.OpenDisc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Outer radii for Frobenius lifts on the Robba ring

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
-public import TauCeti.CategoryTheory.GrothendieckGroup.ObjectCodeMonoid
+import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
+import TauCeti.CategoryTheory.GrothendieckGroup.ObjectCodeMonoid
 import TauCeti.GroupTheory.FreeGroup.GeneratorEquiv
+public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
+public import TauCeti.CategoryTheory.GrothendieckGroup.Split
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Isomorphism classes of finite-dimensional vector spaces

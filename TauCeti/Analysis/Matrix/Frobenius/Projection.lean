@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Algebra.Star.Projection.Commute
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
 import TauCeti.LinearAlgebra.Trace.Idempotent
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Frobenius norms of orthogonal projections

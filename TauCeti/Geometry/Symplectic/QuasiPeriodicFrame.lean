@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.BilinearForm.Isometry
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.Topology.Algebra.Order.Floor
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth paths of linear symplectic maps and quasi-periodic symplectic frames

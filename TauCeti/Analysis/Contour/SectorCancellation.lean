@@ -5,8 +5,9 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Analysis.Contour.TangentForcing
+import TauCeti.Analysis.Contour.TangentForcing
 import TauCeti.Analysis.Contour.HigherOrder.Asymptotics
+public import TauCeti.Analysis.Contour.RegularityConditions
 
 /-!
 # Sector-even cancellation at a flat crossing

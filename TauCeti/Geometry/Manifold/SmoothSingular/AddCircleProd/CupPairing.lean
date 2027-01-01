@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Map
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.CupProduct
-public import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.CupProduct
+import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
 import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Orthogonal
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed forms that detect the classes of `(ℝ / pℤ) × Y` not pulled back from `Y`

@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.CategoryTheory.Monoidal.Tor
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.Algebra.Category.ModuleCat.Projective.QuotientResolution
+import TauCeti.Algebra.Category.ModuleCat.Projective.QuotientResolution
 
 import Mathlib.Algebra.Category.ModuleCat.Descent
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
@@ -25,8 +25,12 @@ import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.LinearAlgebra.End.TensorProduct
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.LinearAlgebra.End.TensorProduct
+public import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.LinearAlgebra.End.LocallyNilpotent
 
 /-!
 # `Tor` of modules: flatness, short exact sequences and locally nilpotent endomorphisms

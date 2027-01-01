@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
+import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
 public import TauCeti.Analysis.Holder.Iterated
-public import TauCeti.Analysis.Holder.Normed
+import TauCeti.Analysis.Holder.Normed
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution

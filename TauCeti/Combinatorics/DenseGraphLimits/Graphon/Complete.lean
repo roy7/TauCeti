@@ -5,9 +5,11 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.CutNormLimit
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.UnitIntervalModel
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.CutNormLimit
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.UnitIntervalModel
 import TauCeti.MeasureTheory.OptimalTransport.Chain
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Completeness of unit-interval graphons

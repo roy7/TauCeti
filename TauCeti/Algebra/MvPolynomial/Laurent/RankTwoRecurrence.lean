@@ -9,6 +9,7 @@ public import TauCeti.Algebra.LinearRecurrence.Alternating
 public import TauCeti.Algebra.MvPolynomial.Laurent.Denominator
 
 import Mathlib.Tactic.FinCases
+import TauCeti.Algebra.MvPolynomial.Division
 
 /-!
 # Denominator vectors along the rank-two Laurent recurrence

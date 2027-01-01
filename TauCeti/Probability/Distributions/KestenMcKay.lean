@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Arcsine.PDF
 import TauCeti.Probability.Distributions.Semicircle.InverseMoment
 import TauCeti.Probability.Distributions.Semicircle.Moments
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Kesten–McKay law

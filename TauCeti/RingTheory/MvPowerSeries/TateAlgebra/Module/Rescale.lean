@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.MulAction
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Rescale
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Norm
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 
 /-!
 # Rescaling module-valued restricted series

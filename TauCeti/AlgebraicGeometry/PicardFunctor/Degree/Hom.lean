@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
 public import Mathlib.Topology.LocallyConstant.Algebra
 public import Mathlib.AlgebraicGeometry.Sites.ConstantSheaf
-public import TauCeti.CategoryTheory.Sites.ShortExact
+import TauCeti.CategoryTheory.Sites.ShortExact
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.Topology.ContinuousMap.LocallyConstant
 import TauCeti.Topology.LocallyConstant.Fiber
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.Topology.LocallyConstant.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # The degree homomorphism of the relative Picard sheaf

@@ -12,6 +12,7 @@ import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 import TauCeti.Algebra.Lie.ToEndPow
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weyl symmetry of the weight multiplicities of integrable Kac–Moody modules

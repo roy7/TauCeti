@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+import TauCeti.Geometry.Manifold.SmoothApprox.Basic
 public import TauCeti.Topology.PathSpace.Seamed.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Fract
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
 import TauCeti.Geometry.Manifold.Instances.UniversalCover
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Smooth representatives of paths of seamed paths

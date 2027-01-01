@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.HochschildCohomology.Matrix.Basic
 public import TauCeti.RingTheory.CyclicCohomology.PeriodicCohomology
 import Mathlib.Algebra.FiveLemma
 import TauCeti.Algebra.Algebra.NatCast
+public import TauCeti.RingTheory.CyclicCohomology.ExactSequence
 
 /-!
 # Matrix Morita invariance of cyclic and periodic cyclic cohomology

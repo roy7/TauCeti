@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Degree
+import TauCeti.NumberTheory.Multiquadratic.Degree
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
 public import Mathlib.Data.Int.NatAbs
 public import Mathlib.RingTheory.Int.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import TauCeti.Algebra.Squarefree
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # Square-class independence of prime discriminants

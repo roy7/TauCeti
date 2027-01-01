@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
-public import TauCeti.Analysis.Semigroups.Dissipative.Hypocoercivity
+import TauCeti.Analysis.Semigroups.Dissipative.Hypocoercivity
 public import TauCeti.Examples.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Hypocoercivity
 
 /-!
 # Worked example: the damped oscillator

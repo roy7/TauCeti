@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
@@ -14,6 +14,9 @@ import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.PSeries
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import TauCeti.Analysis.Matrix.PosDef
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Divergence of the Wishart cone integral off the positive-definite cone

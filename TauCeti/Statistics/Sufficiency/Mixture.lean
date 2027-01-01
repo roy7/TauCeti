@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Statistics.Experiments.Mixture
 public import TauCeti.Statistics.Sufficiency.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Preservation of sufficiency under countable mixtures

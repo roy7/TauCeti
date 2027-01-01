@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.CategoryTheory.Category.Preorder
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The presheaf on classical affinoid subdomains

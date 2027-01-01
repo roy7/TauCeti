@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Cylinder
-public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Kernel.Symplectic
-public import TauCeti.Geometry.Symplectic.Flux.Cylinder
+import TauCeti.Geometry.Manifold.DeRham.Cylinder
+import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Kernel.Symplectic
+import TauCeti.Geometry.Symplectic.Flux.Cylinder
+public import TauCeti.Geometry.Symplectic.Manifold.Cylinder
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The kernel of the compactly supported flux on a cylinder

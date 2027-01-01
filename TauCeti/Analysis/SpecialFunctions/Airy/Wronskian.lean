@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Airy.Equation
+import TauCeti.Analysis.SpecialFunctions.Airy.Equation
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+public import TauCeti.Analysis.SpecialFunctions.Airy.Basic
 
 /-!
 # Airy functions: rotated solutions and their Wronskians

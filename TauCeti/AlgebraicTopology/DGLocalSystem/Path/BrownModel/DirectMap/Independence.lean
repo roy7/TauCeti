@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Functoriality
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
 
 /-!
 # Brown's isomorphism does not depend on the Brown model

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.LocalProperties.IntegrallyClosed
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.RingTheory.Valuation.ValuationRing.Criterion
+import TauCeti.RingTheory.Valuation.ValuationRing.Criterion
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import Mathlib.Algebra.Polynomial.Expand
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic

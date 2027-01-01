@@ -15,6 +15,7 @@ import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.LocalLimit.Nonlattice
 import TauCeti.Probability.LocalLimit.RealLattice
 import TauCeti.Topology.Order.Lattice
+import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # The largest probability of an interval in a local limit theorem

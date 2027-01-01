@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import Mathlib.RingTheory.Invariant.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
+import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # Prime orbits over CM subfields

@@ -6,14 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.LocalEstimate
-public import TauCeti.Geometry.Manifold.Flow.Periodic
+import TauCeti.Geometry.Manifold.Flow.Periodic
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.Pullback
+import TauCeti.Geometry.Symplectic.Floer.Pullback
 import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Fredholm
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
@@ -22,6 +22,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ConleyZehnder.As
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Height
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev.ZerothOrder
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator along a sphere with moving input ends is Fredholm

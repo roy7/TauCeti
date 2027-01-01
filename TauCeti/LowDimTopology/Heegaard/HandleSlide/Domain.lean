@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Nice
-public import TauCeti.LowDimTopology.Heegaard.RelativeGrading
-public import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.Nice
+import TauCeti.LowDimTopology.Heegaard.RelativeGrading
+import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
 import TauCeti.GroupTheory.Perm.Cycle.Invariant
+public import TauCeti.LowDimTopology.Heegaard.HandleSlide
 
 /-!
 # Domains, periodic domains and admissibility after a handle slide

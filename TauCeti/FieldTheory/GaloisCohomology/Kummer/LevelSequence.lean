@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.TensorPower
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
 import TauCeti.FieldTheory.GaloisCohomology.TateTwist
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.PowMonoidHom
 

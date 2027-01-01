@@ -6,7 +6,11 @@ Authors: Giada Franz, The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.BumpFunction.LogCutoffProfile
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Radial
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Radial
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The logarithmic cutoff at the centre of a normal ball

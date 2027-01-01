@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.BaseChange
+import TauCeti.RingTheory.Huber.TensorProduct.BaseChange
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
 
 /-!
 # Checks for successive completed base change

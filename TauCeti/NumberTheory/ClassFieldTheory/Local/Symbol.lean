@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Steinberg
+import TauCeti.FieldTheory.GaloisCohomology.Steinberg
 public import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.RestrictScalars
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 
 /-!
 # The cohomological local symbol

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Moment
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Moment
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
 
 /-!
 # Markov kernels acting on finite-moment Wasserstein spaces

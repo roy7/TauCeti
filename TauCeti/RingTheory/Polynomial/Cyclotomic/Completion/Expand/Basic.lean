@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 
 import TauCeti.Data.Nat.GCD
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-!
 # Power maps `q ↦ q ^ a` of cyclotomic completions

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
-public import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive.Estimate
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.Chart
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive.Estimate
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.Chart
+public import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 
 /-!
 # The mean-zero primitive depends continuously on the form

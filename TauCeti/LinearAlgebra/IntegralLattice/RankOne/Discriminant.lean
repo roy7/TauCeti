@@ -10,6 +10,9 @@ public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Level
 
 import Mathlib.Tactic.LinearCombination
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Duality and discriminants of rank-one lattices

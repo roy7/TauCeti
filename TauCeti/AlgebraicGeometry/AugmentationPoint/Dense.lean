@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.FiniteType.PointSeparation
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Density of rational points over an algebraically closed field

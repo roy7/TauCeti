@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ChernIdentity
-public import TauCeti.Analysis.PDE.SeibergWitten.L2Bounds
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Measure
+import TauCeti.Analysis.PDE.SeibergWitten.ChernIdentity
+import TauCeti.Analysis.PDE.SeibergWitten.L2Bounds
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Measure
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # Taubes's scaled `L²` energy bound at large parameter

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Degree
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Basic
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
 import TauCeti.AlgebraicGeometry.Pullback.FieldValued
+import TauCeti.AlgebraicGeometry.PicardFunctor.MultiplicativeAbel
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Abel–Jacobi maps land in `Pic⁰`

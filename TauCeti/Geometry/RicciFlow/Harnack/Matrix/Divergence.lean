@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Endomorphism.SecondDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Endomorphism.SecondDerivative
 public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.PrescribedJet
 public import TauCeti.Geometry.RicciFlow.Harnack.ThreeTensor
 public import TauCeti.Geometry.RicciFlow.Harnack.TwoTensor

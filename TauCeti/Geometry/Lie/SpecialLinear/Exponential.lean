@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.ContinuousFunctor
+import TauCeti.Geometry.Lie.ContinuousFunctor
 public import TauCeti.Geometry.Lie.SpecialLinear.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Lie algebra and the exponential of `SL(n, 𝕜)`

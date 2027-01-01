@@ -7,15 +7,21 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.DetSubgroup
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Scalar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Scalar
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeilRestriction
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Extension
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Extension
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TotallyDisconnected
 import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 import TauCeti.Topology.Homeomorph.IsEmbedding
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 
 /-!
 # Finite adelic levels of the Hilbert group

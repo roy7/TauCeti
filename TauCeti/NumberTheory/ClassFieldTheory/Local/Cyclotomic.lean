@@ -23,6 +23,11 @@ import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Cyclotomic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.Norm.Equiv
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import TauCeti.NumberTheory.LocalField.Frobenius.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.Algebra.CharP.LocalRing
 
 /-!
 # Local Artin symbols on roots of unity

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.GaussPoint
+import TauCeti.RingTheory.Valuation.Continuous.Adic
+import TauCeti.RingTheory.Valuation.Integers
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Analytic points of `Spa(A_inf, A_inf)` outside `𝒴`

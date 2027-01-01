@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Induction
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Induction
 
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Data.Fin.PrefixCount
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
 /-!
 # The Möbius inverse of the constant function and the Steinberg alternating sum

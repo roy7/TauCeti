@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.RealInterpolation
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Contraction
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.Contraction
 public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion

@@ -22,6 +22,7 @@ import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Cutdown
 import TauCeti.Analysis.CStarAlgebra.Ideal
 import TauCeti.Analysis.CStarAlgebra.RieszDecomposition
 import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # The Pedersen ideal of a C⋆-algebra

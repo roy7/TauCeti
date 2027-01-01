@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient
-public import TauCeti.Topology.Algebra.GroupAction.Effective
+import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Manifold.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Effective
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Submersion
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
 
 /-!
 # Orbit manifolds of proper actions with a single stabilizer

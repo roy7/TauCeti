@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.RealAddValuation
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 
 /-!
 # The unit filtration through the real additive valuation

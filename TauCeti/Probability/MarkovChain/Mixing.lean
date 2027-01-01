@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Composition.TotalVariation
+import TauCeti.Probability.Kernel.Composition.TotalVariation
 public import Mathlib.Probability.Kernel.Invariance
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Map
 import TauCeti.Analysis.SpecificLimits.BlockDecay
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Worst-case total variation distances and mixing times for Markov chains

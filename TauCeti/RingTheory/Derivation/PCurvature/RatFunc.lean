@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.RatFunc.Derivation
-public import TauCeti.RingTheory.Derivation.PCurvature.RankOne
+import TauCeti.RingTheory.Derivation.PCurvature.RankOne
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!

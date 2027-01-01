@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import Mathlib.Analysis.Complex.Order
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The topological `K⁰` group of a space

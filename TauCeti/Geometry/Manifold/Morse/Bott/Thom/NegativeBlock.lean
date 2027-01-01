@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.NegativeBlock
-public import TauCeti.Geometry.Manifold.Morse.Bott.NegativeDisc
+import TauCeti.Geometry.Manifold.Morse.Bott.NegativeDisc
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
 public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.Topology.VectorBundle.Thom.SegmentHomotopy
+public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The characteristic map of a normal form under a fibrewise linear map and a change of metric

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.WeylModule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced.HighestWeight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced.HighestWeight
 import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The universal property of the Weyl modules of `GLₙ`

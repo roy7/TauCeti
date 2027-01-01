@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DividedPowerAlgebra.Init
 public import Mathlib.Algebra.DirectSum.Internal
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.RingTheory.GradedAlgebra.Generators
 
 /-!
 # Homogeneous pieces of the divided power algebra

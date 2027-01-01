@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
-public import TauCeti.Algebra.Homology.ShortComplex.Limit
+import TauCeti.Algebra.Homology.ShortComplex.Limit
 import Mathlib.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Group cohomology commutes with products

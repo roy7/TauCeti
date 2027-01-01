@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.LinearHomComplex.MappingCocone.Basic
 public import TauCeti.Algebra.Homology.LinearHomComplex.MappingCocone.Precomp
 public import TauCeti.Algebra.Homology.LinearHomComplex.MappingCone
 public import TauCeti.Algebra.Homology.LinearHomComplex.MappingConePrecomp
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Hom complexes and the cone squares of the dg nerve

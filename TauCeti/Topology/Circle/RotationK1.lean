@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.RotationLoop
 public import TauCeti.Topology.Circle.CoordinateRing
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The rotation matrix over the real circle is not stably elementary

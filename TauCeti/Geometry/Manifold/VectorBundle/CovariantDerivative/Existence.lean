@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 
 /-!
 # Existence of covariant derivatives

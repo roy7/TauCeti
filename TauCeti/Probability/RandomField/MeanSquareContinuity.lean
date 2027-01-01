@@ -8,9 +8,9 @@ module
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import Mathlib.Probability.Moments.Covariance
-public import TauCeti.Probability.RandomField.CanonicalDist
+import TauCeti.Probability.RandomField.CanonicalDist
 public import TauCeti.Probability.RandomField.CenteredLp
-public import TauCeti.Probability.RandomField.Stationary
+import TauCeti.Probability.RandomField.Stationary
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Const

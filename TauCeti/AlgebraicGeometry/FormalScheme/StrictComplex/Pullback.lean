@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.FormalScheme.StrictComplex.GrothendieckGroup
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.HomologyAnnihilator
 import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Functor
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalBasis
 
 /-!
 # Inverse images of strict complexes with formal support

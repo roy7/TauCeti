@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.Topology.CWComplex.Classical.CellularApproximation
+import TauCeti.Topology.CWComplex.Classical.CellularApproximation
 import TauCeti.AlgebraicTopology.Disk
 import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Cellular approximation of maps of spheres

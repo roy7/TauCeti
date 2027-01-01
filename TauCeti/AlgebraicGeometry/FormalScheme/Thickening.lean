@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Quotient
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Thickenings of a formal scheme

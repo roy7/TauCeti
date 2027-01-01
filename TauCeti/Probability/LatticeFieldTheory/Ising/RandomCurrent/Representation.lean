@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
 public import TauCeti.Probability.LatticeFieldTheory.Ising.RandomCurrent.Basic
 
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 import TauCeti.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.Probability.Distributions.Rademacher.Int
+import TauCeti.Probability.LatticeFieldTheory.SingleSite
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # The random current representation of the Ising model

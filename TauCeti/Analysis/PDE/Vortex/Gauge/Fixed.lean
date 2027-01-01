@@ -12,6 +12,7 @@ public import TauCeti.Analysis.PDE.Vortex.Deformation
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 
 /-!
 # The gauge-fixed vortex operator at a general field

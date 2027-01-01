@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Basic
-public import TauCeti.Algebra.Module.PseudoCoherent.IsogenyCokernel
+import TauCeti.Algebra.Module.PseudoCoherent.IsogenyCokernel
 import TauCeti.RingTheory.WittVector.Units
+public import TauCeti.Algebra.Module.PseudoCoherent.FiniteProjectiveDimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Isogeny cokernels over Witt vectors

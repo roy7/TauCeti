@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Topology.UniformSpace.Equicontinuity.Cauchy
+public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 
 /-!
 # Pointwise limits of completely positive maps

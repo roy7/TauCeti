@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
-public import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
 public import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
-public import TauCeti.Algebra.Homology.Ext.Equivalence
+import TauCeti.Algebra.Homology.Ext.Equivalence
 public import TauCeti.CategoryTheory.Adjunction.Additive
 public import TauCeti.CategoryTheory.Equivalence.Pow
+public import TauCeti.Algebra.Module.GradedModule.Generated
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-!
 # The shift identities of the graded Ext-Euler characteristic

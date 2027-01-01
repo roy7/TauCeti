@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Analysis.Calculus.SecondDerivative.Mul
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical Hessians of products at second-order zeros

@@ -18,6 +18,8 @@ import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
 import TauCeti.Topology.Algebra.ValuativeRel.AdicTopology
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 
 /-!
 # Scaling of Haar measure on `ι → K` under integral matrices

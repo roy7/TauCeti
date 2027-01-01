@@ -13,6 +13,8 @@ import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Quadratic.Galois
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Field
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Dyadic host fields

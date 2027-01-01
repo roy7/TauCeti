@@ -22,6 +22,7 @@ import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.FieldTheory.Normal.FixedField
 import TauCeti.RingTheory.IsTensorProduct.Pushout
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Scalar extension of a generated field extension

@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.InteriorRegularity
+import TauCeti.Analysis.PDE.Parabolic.InteriorRegularity
 import TauCeti.Analysis.Calculus.FDeriv.RowDivergence
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Analysis.PDE.EnergyForm.Antisymmetric
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Improved regularity for parabolic equations with nonsymmetric principal coefficients

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 public import Mathlib.RingTheory.DedekindDomain.SInteger
-public import TauCeti.GroupTheory.Finiteness
+import TauCeti.GroupTheory.Finiteness
 
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 
 /-!
 # Finite generation of the `S`-units

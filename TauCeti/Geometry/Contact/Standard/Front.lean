@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Contact.Isotropic
 public import TauCeti.Geometry.Contact.Standard
-public import TauCeti.Topology.Codiscrete
+import TauCeti.Topology.Codiscrete
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Legendrian curves in the standard contact space and their fronts

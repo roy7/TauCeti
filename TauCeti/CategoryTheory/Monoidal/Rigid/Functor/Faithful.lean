@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import Mathlib.CategoryTheory.Preadditive.Schur
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 import TauCeti.CategoryTheory.Abelian.Exact
 import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Exact tensor functors are faithful

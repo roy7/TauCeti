@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.OneParameter.Smooth
+import TauCeti.RepresentationTheory.Continuous.OneParameter.Smooth
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector
+public import TauCeti.Geometry.Manifold.Algebra.TypeTags
 
 /-!
 # Smooth vectors of representations of the real line: checks

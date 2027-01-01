@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.InteriorAngle
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle.Between
-public import TauCeti.Geometry.Euclidean.Angle.Oriented.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle.Between
+import TauCeti.Geometry.Euclidean.Angle.Oriented.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane
+public import Mathlib.Geometry.Euclidean.Angle.Oriented.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
 
 /-!
 # The oriented angle between two geodesics and the side of a line

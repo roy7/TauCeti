@@ -7,15 +7,16 @@ module
 
 public import TauCeti.Analysis.Distribution.MicrolocalRegularity
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
 public import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.Complex
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 
 /-!
 # Microlocal regularity of distributions on manifolds, chart by chart

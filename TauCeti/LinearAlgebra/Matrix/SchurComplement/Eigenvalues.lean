@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Interlacing
 import TauCeti.Analysis.Matrix.Eigenvalues.Order
 import TauCeti.LinearAlgebra.Matrix.SchurComplement.PosSemidef
 import TauCeti.LinearAlgebra.Matrix.SchurComplement.Rank
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Eigenvalues of a generalized Schur complement

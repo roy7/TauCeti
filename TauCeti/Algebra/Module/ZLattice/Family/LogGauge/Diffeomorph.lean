@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.ContMDiff
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The logarithmic gauge is a diffeomorphism

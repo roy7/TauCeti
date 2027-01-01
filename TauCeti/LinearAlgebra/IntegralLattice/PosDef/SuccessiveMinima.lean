@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.Order.Minimal
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Successive minima of integral lattices

@@ -8,6 +8,9 @@ module
 import TauCeti.RingTheory.Prismatic.Ainf
 import TauCeti.RingTheory.Prismatic.Crystalline
 import TauCeti.RingTheory.Prismatic.Perfect
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for the torsion bound on perfect prisms

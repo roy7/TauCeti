@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Product
 public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Unital
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The maximal tensor product of unital C*-algebras

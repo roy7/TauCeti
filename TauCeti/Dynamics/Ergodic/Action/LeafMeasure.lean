@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.SubordinatePartition
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.Data.ENNReal.Inv
-public import TauCeti.MeasureTheory.MeasurableSpace.Prod
+import TauCeti.Data.ENNReal.Inv
+import TauCeti.MeasureTheory.MeasurableSpace.Prod
 public import Mathlib.Probability.ConditionalProbability
 
 /-!

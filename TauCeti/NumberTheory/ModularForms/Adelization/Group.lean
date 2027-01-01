@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
-public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Components
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
+import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Components
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Rat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic

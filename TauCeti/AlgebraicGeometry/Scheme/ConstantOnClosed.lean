@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.AlgebraicGeometry.PullbackCarrier
-public import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.KrullDimension.Irreducible
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal

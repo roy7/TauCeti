@@ -9,6 +9,8 @@ public import TauCeti.Geometry.RicciFlow.DeTurck
 public import TauCeti.Geometry.RicciFlow.DeTurck.CoordinateDerivatives
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.NondegenerateMetric
 import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Christoffel
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # The Ricci–DeTurck source in a manifold chart

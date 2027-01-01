@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
-public import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
+import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.LinearAlgebra.LinearMap.Comp
+public import Mathlib.Algebra.Homology.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # The cochain complex of a balanced tensor product of DG modules

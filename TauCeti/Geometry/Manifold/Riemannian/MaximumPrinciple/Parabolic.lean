@@ -5,11 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
 import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.QuadraticReaction
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import Mathlib.Tactic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Parabolic comparison principles on manifolds with evolving metrics

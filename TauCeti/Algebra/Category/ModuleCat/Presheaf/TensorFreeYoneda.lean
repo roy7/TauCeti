@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.FreeYoneda
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Pushforward
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Pushforward
 
 /-!
 # Morphisms out of the tensor product with a free presheaf on a representable

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.Analysis.Complex.RootsOfUnity.Circle
+import TauCeti.Analysis.Complex.RootsOfUnity.Circle
 public import TauCeti.Geometry.Sphere.Circle
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.SerreFibration.Basic
 public import TauCeti.Topology.Homotopy.SerreFibration.Exact
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.PathComponent
 import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Inner
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # The exact homotopy sequence of the power maps of the circle

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Exponential
-public import TauCeti.Probability.Distributions.Gamma.Cdf
-public import TauCeti.Probability.Process.Poisson.Regularization
+import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Process.Poisson.Regularization
 import TauCeti.Probability.Distributions.Poisson.Tail
 import TauCeti.Probability.Process.HittingTime.Countable
 import TauCeti.Probability.Process.HittingTime.Monotone
+public import TauCeti.Probability.Process.Poisson.Filtered
+import TauCeti.Probability.Process.HittingTime
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import TauCeti.Probability.Cdf
+public import Mathlib.Dynamics.HittingTime
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Arrival times and gamma laws for filtered Poisson processes

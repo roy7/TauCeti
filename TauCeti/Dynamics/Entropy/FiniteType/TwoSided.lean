@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Entropy.FiniteType
+import TauCeti.Dynamics.Entropy.FiniteType
 public import TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided
 import Mathlib.Dynamics.TopologicalEntropy.Semiconj
 import Mathlib.Dynamics.TopologicalEntropy.Subset
+public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # Topological entropy of two-sided one-step subshifts of finite type

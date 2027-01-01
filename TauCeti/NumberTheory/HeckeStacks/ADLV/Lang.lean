@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.GroupTheory.FixedSubgroup.Coset
-public import TauCeti.GroupTheory.TwistedConjClasses
+import TauCeti.GroupTheory.TwistedConjClasses
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Levi.IwahoriFiltration
 import TauCeti.GroupTheory.DoubleCoset.Identity

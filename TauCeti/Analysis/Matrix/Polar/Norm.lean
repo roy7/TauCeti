@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Matrix.OpUnitBall
 public import TauCeti.Analysis.Matrix.Polar.Rectangular
 import TauCeti.Analysis.InnerProductSpace.Polar.Norm
 import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The operator norm of the matrix polar factor

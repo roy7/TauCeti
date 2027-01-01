@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Remainder
-public import TauCeti.Analysis.Complex.Wirtinger.CoefficientCompactness
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity.CoefficientEquation
+import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Remainder
+import TauCeti.Analysis.Complex.Wirtinger.CoefficientCompactness
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.CoefficientEquation
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.MeasureTheory.Measure.NewtonMoments
+import TauCeti.Analysis.Polynomial.PrescribedPowerSums
+public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+import TauCeti.Analysis.Polynomial.SymmetricPower
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Limits of the Newton coefficients of the slices of closed two-forms

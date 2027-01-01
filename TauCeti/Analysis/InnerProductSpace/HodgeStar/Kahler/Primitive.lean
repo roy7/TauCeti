@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.LinearAlgebra.ExteriorPower.NumberOperator
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Lie.Sl2.Associative
 
 /-!
 # Pointwise hard Lefschetz, primitive `k`-vectors and the Lefschetz decomposition

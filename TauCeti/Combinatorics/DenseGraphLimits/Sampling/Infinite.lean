@@ -6,9 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.MeasureTheory.Measure.ProductKernel
+public import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # The joint sampling law of a graphon

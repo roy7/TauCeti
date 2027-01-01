@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergSteenrod
+import TauCeti.AlgebraicTopology.EilenbergSteenrod
 public import TauCeti.AlgebraicTopology.EilenbergSteenrod.Reduced
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular homology as a homology pretheory

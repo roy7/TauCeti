@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.IsManifold.Pi
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
 import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of the rotation torus action

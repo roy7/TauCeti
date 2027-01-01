@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
-public import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
-public import TauCeti.Analysis.Normed.Module.Alternating.Complex
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
+import TauCeti.Analysis.Normed.Module.Alternating.Complex
 import TauCeti.Analysis.Calculus.FDeriv.AlmostComplexType
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Flat formula for Dolbeault differentiation on open subsets

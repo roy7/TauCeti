@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Polynomial.TensorProduct
 import TauCeti.RingTheory.Polynomial.Truncated.Basic
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Scalar-valued polynomial laws along lines with nilpotent slope

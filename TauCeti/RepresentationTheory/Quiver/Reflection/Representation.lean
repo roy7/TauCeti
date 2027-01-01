@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.EqToHom
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Basic
 public import TauCeti.RepresentationTheory.Quiver.Reflection.DimensionVector
-public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.CategoryTheory.PathCategory.MorphismProperty
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflecting a representation at a sink

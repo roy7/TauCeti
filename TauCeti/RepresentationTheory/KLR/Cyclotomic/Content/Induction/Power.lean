@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Composite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Decomposition
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Iterated cyclotomic induction and divided powers

@@ -15,6 +15,7 @@ import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.PowerSeries.ColoredEuler
 import TauCeti.RingTheory.PowerSeries.EulerTransform
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The multiset construction on combinatorial classes

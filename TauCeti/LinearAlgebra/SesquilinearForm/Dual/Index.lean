@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # The index of a lattice in its dual is the valuation of the Gram determinant

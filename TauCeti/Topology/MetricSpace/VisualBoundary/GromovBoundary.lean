@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Real
 public import TauCeti.Topology.MetricSpace.VisualBoundary.Basic
+public import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Isometry
+import TauCeti.Topology.MetricSpace.GromovProduct
+import TauCeti.Topology.MetricSpace.Length.Ray
 
 /-!
 # From the visual boundary to the Gromov boundary

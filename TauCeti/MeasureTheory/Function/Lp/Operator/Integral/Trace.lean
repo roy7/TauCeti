@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt
+import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trace of a product of integral operators

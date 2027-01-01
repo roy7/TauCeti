@@ -14,6 +14,9 @@ import TauCeti.Analysis.Complex.DivisorFactorization
 import TauCeti.Analysis.Complex.InfiniteProd
 import TauCeti.Analysis.Normed.Ring.InfiniteProd.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Analysis.Normed.Module.MultipliableUniformlyOn
+import TauCeti.Topology.Algebra.InfiniteSum.UniformOn
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # Weierstrass canonical products of arbitrary genus and entire factorization

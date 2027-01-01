@@ -8,9 +8,14 @@ module
 public import Mathlib.Topology.Algebra.RestrictedProduct.Basic
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Diagonal
+import TauCeti.Topology.Algebra.RestrictedProduct.Diagonal
 
 import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Kernel
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The idele group of an algebraic function field

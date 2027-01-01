@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.NonabelianH1
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Conjugacy
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Conjugacy
+public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Splitting
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonabelian first cohomology of ordinary inertia extensions

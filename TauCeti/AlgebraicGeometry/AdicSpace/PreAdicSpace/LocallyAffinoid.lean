@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Restrict
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Sheaf
 public import TauCeti.Topology.Sheaves.Adapted
 public import TauCeti.Topology.Spectral.LocallySpectral
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pre-adic spaces: locally affinoid objects of `𝒱^pre`

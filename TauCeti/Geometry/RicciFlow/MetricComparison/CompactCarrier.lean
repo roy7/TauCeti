@@ -5,8 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.MetricComparison.Local
+import TauCeti.Geometry.RicciFlow.MetricComparison.Local
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 
 /-!
 # Compact localization for Ricci flow

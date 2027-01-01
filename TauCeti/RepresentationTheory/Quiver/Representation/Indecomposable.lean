@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.FunctorCategory
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 public import TauCeti.RepresentationTheory.Quiver.Representation.Injective.Basic
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Acyclic
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Acyclic
+import TauCeti.Combinatorics.Quiver.Path.Power
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 
 /-!
 # The vertex representations of an acyclic quiver: indecomposability and distinctness

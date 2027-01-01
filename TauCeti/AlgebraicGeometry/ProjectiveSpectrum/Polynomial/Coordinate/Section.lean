@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+public import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Basic
+public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Tautological coordinates on polynomial projective space

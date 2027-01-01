@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+import TauCeti.Analysis.Convex.MongeAmpere.Transport
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Brenier and Aleksandrov solutions of the Monge–Ampère equation

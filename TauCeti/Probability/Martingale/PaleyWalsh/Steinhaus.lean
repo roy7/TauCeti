@@ -9,6 +9,7 @@ public import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Steinhaus randomization including the initial value

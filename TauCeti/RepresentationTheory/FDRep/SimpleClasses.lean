@@ -11,6 +11,9 @@ import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.CharacterTable.Completeness
 import TauCeti.RepresentationTheory.Simple.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The simple classes of the category of representations of a finite group

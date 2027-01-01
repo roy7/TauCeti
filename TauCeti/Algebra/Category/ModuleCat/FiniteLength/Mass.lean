@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.CategoryTheory.Groupoid.Mass.Basic
 public import TauCeti.LinearAlgebra.Matrix.Nilpotent.Mass
 public import TauCeti.RingTheory.QCalculus.Series
@@ -16,12 +16,16 @@ import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Module.Shrink
 import Mathlib.Combinatorics.Enumerative.Partition.Basic
 import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
-import TauCeti.Algebra.Module.DiscreteValuationRing.ElementaryDivisors
+public import TauCeti.Algebra.Module.DiscreteValuationRing.ElementaryDivisors
 import TauCeti.Analysis.SpecialFunctions.QPochhammer.Binomial
 import TauCeti.LinearAlgebra.LinearMap.SurjectionCount
 import TauCeti.LinearAlgebra.LinearMap.SurjectionCount.Limit
 import TauCeti.RingTheory.DiscreteValuationRing.SubmoduleCount
 import TauCeti.RingTheory.Length
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The mass of the modules of given length over a discrete valuation ring

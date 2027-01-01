@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
 import TauCeti.Topology.Maps.DomRestrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of `C¹` pseudoholomorphic curves from almost complex surfaces

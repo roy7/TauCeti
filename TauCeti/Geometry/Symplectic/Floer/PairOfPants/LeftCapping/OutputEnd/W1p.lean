@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.OutputEnd
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 
 /-!
 # Gluing a cylinder operator into the recentred output end of the capped surface, on `W^{1,p}`

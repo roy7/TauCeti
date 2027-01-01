@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bounded holomorphic functions continuous up to the boundary

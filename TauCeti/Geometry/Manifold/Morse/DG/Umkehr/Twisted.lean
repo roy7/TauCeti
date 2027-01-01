@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients.Shift
-public import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso.Comp
+import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients.Shift
+import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso.Comp
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.OrientationTwist
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Umkehr map of DG Morse complexes twisted by the orientation local systems

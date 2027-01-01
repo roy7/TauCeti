@@ -13,6 +13,9 @@ import TauCeti.Analysis.Matrix.Hermitian.Congruence
 import TauCeti.Analysis.Matrix.PosDef.Measurable
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.SelfAdjoint
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The ratio of two positive definite matrices

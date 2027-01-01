@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+public import Mathlib.Basic.Sign.Defs
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The height Hessian on the tangent model of a coadjoint orbit

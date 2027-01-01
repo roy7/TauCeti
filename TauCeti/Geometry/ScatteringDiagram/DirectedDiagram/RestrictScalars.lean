@@ -12,6 +12,7 @@ public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.RestrictScalars
 import all TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Map
 import all TauCeti.Geometry.ScatteringDiagram.DirectedWall.Map
 import all TauCeti.Geometry.ScatteringDiagram.DirectedWall.RestrictScalars
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Restriction of scalars for directed scattering diagrams

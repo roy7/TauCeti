@@ -8,13 +8,14 @@ module
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
 import Mathlib.Topology.Homeomorph.Quotient
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.QR
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
 
 /-!
 # The flag manifold of `GL n` is `U(n) / T`

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Unital
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Unital
+public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Product
+public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Unital
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Associativity of the maximal tensor product of unital C*-algebras

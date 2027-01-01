@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.DistanceTransiti
 public import TauCeti.Combinatorics.SimpleGraph.Hamming
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.InformationTheory.Hamming
+import TauCeti.Combinatorics.SimpleGraph.Diam
 
 /-!
 # Hamming graphs are distance-regular

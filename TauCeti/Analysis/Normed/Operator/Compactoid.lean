@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.Normed.Module.Compactoid
 public import TauCeti.Analysis.Normed.Operator.CompletelyContinuous
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators with compactoid image

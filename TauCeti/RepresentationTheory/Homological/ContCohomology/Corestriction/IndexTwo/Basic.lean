@@ -8,6 +8,8 @@ module
 public import Mathlib.GroupTheory.IndexNormal
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import TauCeti.GroupTheory.Index.Two
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction at index two, and the conjugation `res ∘ cor - id`

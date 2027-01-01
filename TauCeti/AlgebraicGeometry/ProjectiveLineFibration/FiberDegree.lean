@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveLineFibration.Basic
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Intersection
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Relative
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The fibre degree of a line bundle on a fibration by projective lines

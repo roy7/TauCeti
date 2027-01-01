@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.Polynomial
+import TauCeti.LinearAlgebra.Matrix.Rank.Polynomial
 public import TauCeti.Topology.Algebra.MvPolynomial.Zariski.Module
 import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.LinearAlgebra.Matrix.Rank
 
 /-!
 # Generic ranks of restricted powers in linear families

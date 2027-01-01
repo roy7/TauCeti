@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Basic
 public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 

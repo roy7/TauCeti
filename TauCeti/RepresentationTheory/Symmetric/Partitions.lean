@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.ConjFinite
 public import Mathlib.GroupTheory.Perm.Cycle.PossibleTypes
-public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Partitions and conjugacy classes of permutations

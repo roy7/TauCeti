@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Meromorphic.Order
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 public import TauCeti.NumberTheory.DirichletCharacter.Conductor
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
-public import TauCeti.NumberTheory.PrimeFactors.Bounds
+import TauCeti.NumberTheory.PrimeFactors.Bounds
 import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
 
 /-!

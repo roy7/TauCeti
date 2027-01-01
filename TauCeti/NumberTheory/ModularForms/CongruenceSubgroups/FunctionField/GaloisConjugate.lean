@@ -19,6 +19,11 @@ import TauCeti.NumberTheory.ModularForms.CuspComplementDescent
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import Mathlib.FieldTheory.AlgebraicClosure
 import Mathlib.RingTheory.RootsOfUnity.Minpoly
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
+import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Galois conjugates of modular forms of level `N`

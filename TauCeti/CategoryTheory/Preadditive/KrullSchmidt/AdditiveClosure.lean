@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Skeletal
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 
 /-!
 # Additive closures in a Krull-Schmidt category

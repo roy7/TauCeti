@@ -7,7 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
 public import TauCeti.AlgebraicTopology.Cellular.Map
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cellular maps act on cellular chains with local coefficients

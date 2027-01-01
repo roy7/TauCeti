@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 public import TauCeti.Algebra.Homology.TotalComplex.ExtendShift
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Augmentation
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Augmentation
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Cofinal
+public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 /-!
 # Čech hypercohomology commutes with shifts

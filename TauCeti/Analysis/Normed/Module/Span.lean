@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.LinearIndependent
+import TauCeti.Analysis.Normed.Module.LinearIndependent
 import TauCeti.Topology.PiCurry
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Unions of spans of independent families

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Deformation
-public import TauCeti.Topology.Homotopy.Extension.Sublevel
-public import TauCeti.Topology.Homotopy.Extension.Tower
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Topology.Homotopy.Extension.Sublevel
+import TauCeti.Topology.Homotopy.Extension.Tower
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.RegularValue
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Sublevels at regular values are closed cofibrations

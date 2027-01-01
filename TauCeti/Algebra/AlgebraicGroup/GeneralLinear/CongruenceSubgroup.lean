@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 
 import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.ProP
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Congruence subgroups of the general linear group

@@ -7,12 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.Geometry.Sphere.Circle
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.Geometry.Sphere.Circle
 public import TauCeti.Topology.Sphere.StandardCircle
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.Topology.Circle.Degree
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
 
 /-!
 # The fundamental class of the circle

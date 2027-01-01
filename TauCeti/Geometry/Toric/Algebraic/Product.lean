@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Pullbacks
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Product
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Product
 public import TauCeti.Geometry.Toric.Algebraic.AffineScheme
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Product
 

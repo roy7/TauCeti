@@ -11,6 +11,9 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Fin.Basic
 import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Algebraic clasp insertion in PD-codes

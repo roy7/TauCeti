@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.PartitionOfUnity
-public import TauCeti.Analysis.Sobolev.Wkp.ShiftedMollification
+import TauCeti.Analysis.Sobolev.LipschitzDomain.PartitionOfUnity
+import TauCeti.Analysis.Sobolev.Wkp.ShiftedMollification
 import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth functions up to the boundary are dense in `W^{k,p}` of a bounded Lipschitz domain

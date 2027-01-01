@@ -13,9 +13,10 @@ public import Mathlib.GroupTheory.GroupAction.FixedPoints
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.Perm.Cycle.Type
-public import TauCeti.Algebra.Group.Conj
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Almost-conjugate subgroups

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal.Evaluation
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transversality of evaluation along Floer maps into a manifold

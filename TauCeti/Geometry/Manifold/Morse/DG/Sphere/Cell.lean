@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Fibration
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Chain
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Fibration
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Chain
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Boundary
+public import TauCeti.Geometry.Manifold.Morse.Sphere.TrajectorySpace
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Basic
+public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cell chain system of the height function on the sphere

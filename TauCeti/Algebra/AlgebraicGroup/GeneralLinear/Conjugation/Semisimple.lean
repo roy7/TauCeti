@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Chevalley
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Faithful
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Chevalley
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Faithful
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Semisimple
 import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.Algebra.Group.Conj
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Coaction
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semisimple classes and the points of `Conj_{GLₙ}`

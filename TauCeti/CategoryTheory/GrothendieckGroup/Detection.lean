@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
-public import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
+import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Detecting independence by additive invariants

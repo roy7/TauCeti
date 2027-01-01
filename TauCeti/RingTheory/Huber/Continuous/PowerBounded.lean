@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.PowerBounded
-public import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+public import TauCeti.RingTheory.Valuation.Continuous.Basic
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # A continuous archimedean valuation is bounded by one on the power-bounded elements

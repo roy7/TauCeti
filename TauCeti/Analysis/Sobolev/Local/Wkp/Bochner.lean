@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.Local.Iterated
 import TauCeti.Analysis.Sobolev.GraphStep.Derivative
 import TauCeti.Analysis.Sobolev.GraphStep.Local
 import TauCeti.Analysis.Sobolev.GraphStep.Locality
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev classes and Banach-valued `W^{k,p}`

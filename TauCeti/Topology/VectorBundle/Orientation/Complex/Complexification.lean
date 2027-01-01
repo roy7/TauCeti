@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Complexification
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The Euler class of the complexification of a real bundle

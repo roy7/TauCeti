@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.Center
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Basic
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Basic
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # The deformed `sl₂` Casimir element in the PBW Rees algebra

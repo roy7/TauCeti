@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.WedgeSum
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.WedgeSum
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.WedgeSum
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.UniversalCover
+import TauCeti.Geometry.Manifold.LocallyContractible
 
 /-!
 # Deck transformations of the universal cover of a wedge of circles

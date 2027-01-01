@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass.Twisted
-public import TauCeti.Geometry.Manifold.Orientation.Cover.LivesOver
+import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass.Twisted
+import TauCeti.Geometry.Manifold.Orientation.Cover.LivesOver
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+public import TauCeti.Geometry.Manifold.Orientation.Cover.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology.Twisted
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The twisted fundamental class of the total space of a fibration

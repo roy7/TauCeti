@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Homogenize.Roots
-public import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import TauCeti.Algebra.Polynomial.Homogenize.Roots
+import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
 public import TauCeti.FieldTheory.RealClosure.Discs
 import Mathlib.FieldTheory.Perfect
+public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.Algebra.Ring.Semireal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The roots of the interval transform and the three circles

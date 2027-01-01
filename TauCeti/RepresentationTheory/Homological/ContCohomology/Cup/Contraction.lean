@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cohomology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cup products of classes of contracted complexes

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace.FullColumns
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace.FullColumns
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
 
 /-!
 # Multi-place bideterminant expansion and uniqueness

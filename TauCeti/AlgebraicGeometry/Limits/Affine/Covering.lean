@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Transition
+import TauCeti.AlgebraicGeometry.Limits.Affine.Transition
 
 import TauCeti.Topology.Spectral.Limits.Detection
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Open families and constructible containment under affine inverse limits

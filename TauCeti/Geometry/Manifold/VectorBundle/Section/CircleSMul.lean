@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
+import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 
 /-!
 # Smooth circle-valued maps acting on smooth sections

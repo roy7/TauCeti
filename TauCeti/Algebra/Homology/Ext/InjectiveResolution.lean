@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Ext.AcyclicResolution
-public import TauCeti.CategoryTheory.Abelian.Injective.Ext
+import TauCeti.CategoryTheory.Abelian.Injective.Ext
 
 import TauCeti.Algebra.Ring.NegOnePow
+public import Mathlib.CategoryTheory.Abelian.Injective.Ext
+public import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 
 /-!
 # Comparing cocycle classes of injective resolutions

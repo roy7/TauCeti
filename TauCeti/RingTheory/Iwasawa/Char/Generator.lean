@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Iwasawa.LambdaInvariant
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Generators of the characteristic ideal of an Iwasawa module

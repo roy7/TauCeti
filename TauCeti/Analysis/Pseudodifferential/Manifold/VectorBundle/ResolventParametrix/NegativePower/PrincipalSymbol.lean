@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.NegativePower
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.NegativePower
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.PrincipalSymbol
+public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol of the fractional negative powers of an operator of Laplace type on a bundle

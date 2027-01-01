@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.RankOneHom
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.ChangeOfDatum
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Extend
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
 
 /-!
 # The essential image of change of root datum

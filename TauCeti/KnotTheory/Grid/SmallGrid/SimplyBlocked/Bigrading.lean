@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.HatBigrading
-public import TauCeti.KnotTheory.Grid.SmallGrid.SimplyBlocked.Homology
+import TauCeti.KnotTheory.Grid.SmallGrid.SimplyBlocked.Homology
+public import TauCeti.KnotTheory.Grid.Unknot.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The simply blocked bigrading of the two-by-two unknot

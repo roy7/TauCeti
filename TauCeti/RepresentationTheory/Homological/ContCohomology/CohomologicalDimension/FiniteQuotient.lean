@@ -7,6 +7,76 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Simple
 public import TauCeti.RepresentationTheory.Induction.Restriction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.CategoryTheory.Simple
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Field.ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ExponentP
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
+import TauCeti.Topology.Algebra.Group.Torsion
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Data.ENat.LeastBound
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Acyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import TauCeti.Algebra.Category.ModuleCat.Topology.Zero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.Algebra.Module.ZMod.Extend
+import TauCeti.Algebra.Exact.Hom
+import TauCeti.Topology.Algebra.GroupAction.FixedPoints
+import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
+import TauCeti.Topology.CompactOpen
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.GroupTheory.GroupAction.PiTransport
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.GroupTheory.GroupAction.Effective
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.Algebra.Group.Hom.Instances
+import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.Algebra.Group.Quotient.Section
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Group.Hom.Lift
+import TauCeti.Algebra.Group.Prod
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Testing cohomological dimension on simple representations of finite quotients

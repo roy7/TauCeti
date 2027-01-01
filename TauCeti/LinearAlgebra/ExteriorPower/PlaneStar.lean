@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.ExteriorStar
+import TauCeti.LinearAlgebra.ExteriorPower.ExteriorStar
 
 import TauCeti.LinearAlgebra.Alternating.TopDegree
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+public import TauCeti.LinearAlgebra.ExteriorPower.Volume
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # The exterior operator of a sesquilinear form on a plane

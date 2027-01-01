@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 

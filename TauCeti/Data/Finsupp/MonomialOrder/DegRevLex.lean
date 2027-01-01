@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.MonomialOrder.DegLex
-public import TauCeti.Data.Finsupp.Colex
+import TauCeti.Data.Finsupp.Colex
 
 /-!
 # Graded reverse lexicographic monomial ordering

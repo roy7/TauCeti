@@ -7,8 +7,10 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
 public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
-public import TauCeti.GroupTheory.Coxeter.Matsumoto
-public import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 
 /-!
 # The Demazure product of words and of elements

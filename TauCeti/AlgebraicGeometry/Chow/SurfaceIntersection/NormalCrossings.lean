@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Boundary
-public import TauCeti.AlgebraicGeometry.NormalCrossings.Strata
+import TauCeti.AlgebraicGeometry.NormalCrossings.Strata
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProperIntersection
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.RationalPoint.AlgClosed
+public import TauCeti.AlgebraicGeometry.NormalCrossings.Strict
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Intersection weights of a strict normal crossings boundary

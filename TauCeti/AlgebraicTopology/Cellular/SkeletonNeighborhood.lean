@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.Chains
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Neighborhood
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
 
 /-!
 # The skeletal pair and the skeleton with the cell cores removed

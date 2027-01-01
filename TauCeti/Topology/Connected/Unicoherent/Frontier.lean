@@ -9,6 +9,8 @@ public import TauCeti.Topology.Connected.Unicoherent.Basic
 import TauCeti.Topology.Connected.Complement
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Frontier.LocallyConnected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected frontiers in unicoherent spaces

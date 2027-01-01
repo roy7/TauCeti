@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The formal power series of the negation isogeny

@@ -10,6 +10,8 @@ public import TauCeti.Combinatorics.Enumerative.ExponentialFormula.BellPolynomia
 public import TauCeti.Order.Partition.Setoid
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Setoid
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.Data.Setoid.Finite
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Formal moments and cumulants

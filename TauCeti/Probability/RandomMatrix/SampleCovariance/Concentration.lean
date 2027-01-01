@@ -6,13 +6,17 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.RandomMatrix.SampleCovariance.ExpectedSpectralMeasure
-public import TauCeti.Probability.Independence.Matrix
+import TauCeti.Probability.Independence.Matrix
 
 import TauCeti.Analysis.Matrix.SampleCovariance.Rank
 import TauCeti.Analysis.Matrix.SpectralMeasure.RankPerturbation
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.Probability.McDiarmid.Independent
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+import TauCeti.Analysis.Matrix.SampleCovariance.Measurable
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.Independence.Basic
+import TauCeti.LinearAlgebra.Matrix.Rank
 
 /-!
 # Concentration of sample covariance spectral measures

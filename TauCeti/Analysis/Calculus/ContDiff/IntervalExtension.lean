@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
-public import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
+import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Borel
 import TauCeti.Analysis.Calculus.Jet.Realization
 

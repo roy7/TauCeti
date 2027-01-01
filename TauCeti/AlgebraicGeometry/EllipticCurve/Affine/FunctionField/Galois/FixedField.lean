@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.FixedField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.FixedField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Galois.Basic
 public import Mathlib.FieldTheory.Galois.Infinite
 

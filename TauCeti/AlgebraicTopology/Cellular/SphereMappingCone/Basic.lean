@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.End
-public import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+import TauCeti.Algebra.Category.ModuleCat.End
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
 public import TauCeti.Topology.CWComplex.Classical.Sphere.MappingCone
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.Sphere.Puncture
 
 /-!
 # The cellular differential of `Sⁿ ∪_f Dⁿ⁺¹`

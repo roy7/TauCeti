@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
+import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Calculus.IteratedFDeriv.FDerivApply
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 
 /-!
 # Seminorm estimates for translates of Schwartz functions

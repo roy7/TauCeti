@@ -14,6 +14,9 @@ import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Probability.Distributions.Gaussian.EuclideanNorm
 import TauCeti.Probability.RandomSums.Norm.Universe
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The optimal circular-to-real Gaussian comparison constant

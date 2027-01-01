@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.O
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Monotone
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
 
 /-!
 # Bounding the cost of Ostrowski digits

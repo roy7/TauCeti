@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ChartChange
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ChartChange
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ClosedCurve
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Glue
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Glue
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal model structure on a line bundle given by bundle charts

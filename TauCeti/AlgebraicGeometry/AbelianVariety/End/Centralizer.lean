@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Simple
-public import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
+import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
 import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 import TauCeti.AlgebraicGeometry.AbelianVariety.End.Stable
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Coefficient
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
 import TauCeti.LinearAlgebra.Dimension.DivisionRing
+import TauCeti.AlgebraicGeometry.AbelianVariety.End.TangentSpace
 
 /-!
 # The centralizer of a division algebra of maximal degree acting on an abelian variety

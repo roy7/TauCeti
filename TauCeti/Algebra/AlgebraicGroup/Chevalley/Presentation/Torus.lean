@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.SimpleWeyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.SimpleWeyl
 import Mathlib.GroupTheory.NoncommPiCoprod
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The torus of Steinberg's presented group

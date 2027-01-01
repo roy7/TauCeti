@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Distribution.Flat.Simplex.Subdivision.AffineChain
 public import TauCeti.Analysis.Distribution.Rectifiable.Integral.Basic
 public import TauCeti.Analysis.Distribution.TestFunction.Cone
 import TauCeti.Analysis.Distribution.Rectifiable.SimplexPushforward
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Compactly supported top-degree primitives

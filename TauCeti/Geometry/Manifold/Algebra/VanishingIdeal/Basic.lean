@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Hadamard
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.RingTheory.Ideal.IsAugmentation
+public import Mathlib.Geometry.Manifold.BumpFunction
 
 /-!
 # The vanishing ideal of a point and its cotangent space

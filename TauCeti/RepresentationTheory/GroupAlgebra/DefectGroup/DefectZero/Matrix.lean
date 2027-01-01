@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Simple
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Simple
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Algebra
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Matrix blocks have defect zero

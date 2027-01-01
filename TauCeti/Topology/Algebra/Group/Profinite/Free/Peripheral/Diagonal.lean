@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
 
 /-!
 # The diagonal power map is not peripheral in rank at least three

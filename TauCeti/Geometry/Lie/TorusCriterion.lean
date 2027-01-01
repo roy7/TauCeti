@@ -5,17 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.Sphere.PointedMap
-public import TauCeti.AlgebraicTopology.UniversalCover.Torus.EilenbergMacLane
-public import TauCeti.Geometry.Lie.Adjoint.Compact
-public import TauCeti.Geometry.Lie.CartanThreeForm
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
-public import TauCeti.Geometry.Lie.Exponential.Commute
-public import TauCeti.Geometry.Lie.Integration
-public import TauCeti.Geometry.Lie.ModelTransport
-public import TauCeti.RepresentationTheory.SU2.LieGroup
+import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
+import TauCeti.AlgebraicTopology.Sphere.PointedMap
+import TauCeti.AlgebraicTopology.UniversalCover.Torus.EilenbergMacLane
+import TauCeti.Geometry.Lie.Adjoint.Compact
+import TauCeti.Geometry.Lie.CartanThreeForm
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
+import TauCeti.Geometry.Lie.Exponential.Commute
+import TauCeti.Geometry.Lie.Integration
+import TauCeti.Geometry.Lie.ModelTransport
+import TauCeti.RepresentationTheory.SU2.LieGroup
 import TauCeti.Analysis.Complex.Circle.Torsion
+public import TauCeti.RepresentationTheory.SU2.StandardBasis
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The torus criterion for compact Lie groups

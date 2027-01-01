@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Classification
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Splitting
+import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Classification
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Splitting
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
-public import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orthogonal decomposition of nondegenerate quadratic modules of odd order

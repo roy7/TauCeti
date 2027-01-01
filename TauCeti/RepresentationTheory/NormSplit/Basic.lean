@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Maschke
 public import Mathlib.RepresentationTheory.Rep.Iso
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.RelativeNorm
 import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
 import TauCeti.RepresentationTheory.Rep.Projective
 

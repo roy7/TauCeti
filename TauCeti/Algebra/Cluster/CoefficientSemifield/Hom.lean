@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Basic
 public import Mathlib.Algebra.Ring.Equiv
+import Mathlib.Tactic.SetLike
 
 /-!
 # Homomorphisms of coefficient semifields

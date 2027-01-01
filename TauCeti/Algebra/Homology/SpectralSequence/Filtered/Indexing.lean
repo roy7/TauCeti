@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.BidegreeAssignment
-public import TauCeti.Algebra.Homology.SpectralSequence.Reindex
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import TauCeti.Algebra.Homology.SpectralSequence.Reindex
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+public import TauCeti.CategoryTheory.Subobject.Cokernel
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Classical indexing of the spectral sequence of a filtered complex

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Minimal
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Vertex separators of a pair of vertices

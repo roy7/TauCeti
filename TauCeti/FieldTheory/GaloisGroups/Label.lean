@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.FieldTheory.GaloisGroups.Degree
 public import TauCeti.FieldTheory.GaloisGroups.Discriminant.Field
-public import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.FieldTheory.GaloisGroups.Orbits
 public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Parity
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Primitive
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Solvable
+import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.Solvable.Basic
 
 /-!
 # The transitive-group label of a polynomial

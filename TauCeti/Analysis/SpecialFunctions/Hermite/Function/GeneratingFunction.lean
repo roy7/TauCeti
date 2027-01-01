@@ -17,6 +17,9 @@ import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
 import TauCeti.Analysis.SpecificLimits.SqrtFactorial
 import TauCeti.RingTheory.Polynomial.Hermite.GeneratingFunction
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The generating function of the Hermite functions

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Comparison
+import TauCeti.Analysis.Convex.MongeAmpere.Comparison
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Analysis.Normed.Operator.Determinant
 import Mathlib.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.Hessian
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.Convex.Continuous
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Viscosity solutions of the Monge–Ampère equation

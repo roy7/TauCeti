@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Map
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Map
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The isotropy representation on the normal bundle of a submanifold of fixed points

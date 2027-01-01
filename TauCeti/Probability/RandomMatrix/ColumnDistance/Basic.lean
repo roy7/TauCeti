@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.Moments.SubspaceDistance
-public import TauCeti.Probability.Independence.Matrix
+import TauCeti.Probability.Moments.SubspaceDistance
+import TauCeti.Probability.Independence.Matrix
 import TauCeti.Analysis.InnerProductSpace.Projection.SupSpan
 import TauCeti.Analysis.Normed.Module.FiniteSpan
 import TauCeti.Probability.Independence.Integration
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Distances of independent columns from the span of the other columns

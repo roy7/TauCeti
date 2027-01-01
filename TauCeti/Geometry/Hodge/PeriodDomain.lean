@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.Tate.Basic
+import TauCeti.LinearAlgebra.Dimension.BaseChange
 
 /-!
 # Points of a period domain

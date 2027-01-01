@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Bochner
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Bochner
 public import TauCeti.Data.ENNReal.InterpolatedExponent
 public import TauCeti.Probability.RandomSums.Duality
 public import TauCeti.Probability.RandomSums.FirstChaos.Truncation
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Map
 import TauCeti.Probability.RandomSums.FirstChaos.Product.Truncation
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Range
 import TauCeti.Topology.Algebra.Module.Equiv.Submodule
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Real interpolation of closed spans of coefficient sums

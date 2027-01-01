@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Action
 public import TauCeti.Geometry.Symplectic.Groupoid
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Symplectic actions of symplectic groupoids

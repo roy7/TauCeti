@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The local invariants of a Brauer class, indexed by all places

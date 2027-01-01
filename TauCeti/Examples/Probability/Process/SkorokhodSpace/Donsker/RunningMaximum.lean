@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.BrownianMotion.FirstPassage
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 public import TauCeti.Probability.Process.SkorokhodSpace.Donsker.RunningMaximum
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Examples: running maxima and first-passage times of random walks

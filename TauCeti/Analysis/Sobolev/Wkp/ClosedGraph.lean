@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Normed.Operator.Banach
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regularity estimates from qualitative regularity

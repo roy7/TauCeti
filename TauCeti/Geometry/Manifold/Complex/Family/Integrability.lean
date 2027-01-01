@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.EndomorphismLieDeriv
-public import TauCeti.Geometry.Manifold.Complex.Family.Block
+import TauCeti.Geometry.Manifold.Complex.Family.Block
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Finrank
 import Mathlib.Tactic.Module
+public import TauCeti.Geometry.Manifold.Complex.Family.Nijenhuis
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Integrability of product-trivialized almost complex families

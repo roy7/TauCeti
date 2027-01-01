@@ -7,12 +7,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Flat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Flat
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 public import Mathlib.AlgebraicGeometry.Fiber
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 
 /-!
 # Exactness of flat pullback

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FilledHull
-public import TauCeti.Topology.Schoenflies.LocallyFlat
+import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Topology.Schoenflies.LocallyFlat
 import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.Topology.Compactification.OnePoint.Sphere
 import TauCeti.Topology.Compactification.OnePoint.FilledHull
+import TauCeti.Topology.Schoenflies.Disc
+import TauCeti.Topology.Schoenflies.Components
+import TauCeti.Geometry.Manifold.LocallyFlat.Brown
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+public import TauCeti.Topology.FilledHull
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The generalized Schoenflies theorem in finite-dimensional real normed spaces

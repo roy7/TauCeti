@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PopulationSampling.Finite
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import Mathlib.Data.Finset.Preimage
 import Mathlib.Data.Set.Card
 import TauCeti.Logic.Function.Update
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
+import TauCeti.Probability.UniformSampling
 
 /-!
 # The one-pair population: fibres and exact sampling discrepancy

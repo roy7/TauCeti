@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Finite
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PCenter
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Finite
+import TauCeti.Algebra.Lie.UniversalEnveloping.PCenter
 public import TauCeti.Algebra.Subalgebra.Center.Basic
 public import Mathlib.LinearAlgebra.Dimension.Free
 public import Mathlib.RingTheory.FiniteType
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+public import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Finite generation over central subalgebras

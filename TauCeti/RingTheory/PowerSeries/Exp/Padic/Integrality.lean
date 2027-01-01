@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Subst
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Subst
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.Analysis.Polynomial.Ultra
 import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
 import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
 import Mathlib.Analysis.Normed.Algebra.Ultra
+import TauCeti.RingTheory.MvPowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.RingTheory.PowerSeries.Exp
+import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Divisibility of `exp(G) - 1`, integral logarithms and prime-to-`p` roots

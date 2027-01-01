@@ -9,7 +9,7 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import TauCeti.Analysis.Convex.FiniteMean
-public import TauCeti.LinearAlgebra.Matrix.Trace.Pow
+import TauCeti.LinearAlgebra.Matrix.Trace.Pow
 
 /-!
 # The empirical second-moment matrix

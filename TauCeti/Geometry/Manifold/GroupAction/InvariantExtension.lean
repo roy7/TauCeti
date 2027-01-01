@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Cutoff
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Invariant extension of invariant functions for proper group actions

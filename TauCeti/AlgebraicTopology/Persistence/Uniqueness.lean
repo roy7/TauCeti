@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Persistence.Interval
-public import TauCeti.LinearAlgebra.InvariantBasisNumber
+import TauCeti.LinearAlgebra.InvariantBasisNumber
 import TauCeti.Algebra.Category.ModuleCat.FunctorCategory
 import TauCeti.Algebra.Category.ModuleCat.Products
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition

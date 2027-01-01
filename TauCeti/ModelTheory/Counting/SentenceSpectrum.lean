@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Counting.Morley
-public import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Spectrum
+import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Spectrum
+public import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Sentence spectra and single-sentence splits for countable model counting

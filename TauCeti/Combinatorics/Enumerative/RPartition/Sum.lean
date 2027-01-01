@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.RPartition.Basic
+import Mathlib.Data.ZMod.Defs
 
 /-!
 # `2`-partitions as partitions of a disjoint union

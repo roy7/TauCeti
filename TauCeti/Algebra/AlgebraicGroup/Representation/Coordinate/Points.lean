@@ -13,6 +13,10 @@ public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The matrix of the action of a point

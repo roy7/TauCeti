@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Complexity
-public import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Instances and depth of first-order formulas

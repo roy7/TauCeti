@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # Independence number and universal vertices

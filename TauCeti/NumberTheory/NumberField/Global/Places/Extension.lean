@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Norm
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Norm
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Norm
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 
 /-!
 # Normalized absolute values under a finite extension

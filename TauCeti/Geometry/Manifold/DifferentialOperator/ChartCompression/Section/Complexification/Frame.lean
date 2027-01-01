@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sections of a complexified vector bundle in the complexified frames

@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.Local
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Limits of scalar tests in measure: measurability and norm bounds

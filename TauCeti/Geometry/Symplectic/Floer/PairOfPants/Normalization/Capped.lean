@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Symplectic.Complex.Line
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing the end Hamiltonians of the capped comparison family

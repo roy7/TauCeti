@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Continuity of ordered Hermitian eigenvalues

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.ReesAlgebra.AnalyticSpread
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import TauCeti.RingTheory.ReesAlgebra.AssociatedGraded
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The analytic spread of the maximal ideal of a regular local ring

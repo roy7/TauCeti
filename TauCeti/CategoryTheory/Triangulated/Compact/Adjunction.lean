@@ -13,6 +13,8 @@ public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
 
 import Mathlib.Tactic.TFAE
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Right adjoints that preserve coproducts

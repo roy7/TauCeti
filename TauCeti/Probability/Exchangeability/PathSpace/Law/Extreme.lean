@@ -7,9 +7,13 @@ module
 
 -- Public: the finitary permutation action on path space with its ergodicity interface, the
 -- zero-one characterisation of i.i.d. laws, and the extremality of ergodic actions.
-public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Ergodic
-public import TauCeti.Probability.Exchangeability.PathSpace.Law.ZeroOne
+import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Ergodic
+import TauCeti.Probability.Exchangeability.PathSpace.Law.ZeroOne
 public import TauCeti.MeasureTheory.Group.ErgodicExtreme
+public import TauCeti.Probability.Process.PathLaw.FinitaryAction
+public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Extreme exchangeable laws

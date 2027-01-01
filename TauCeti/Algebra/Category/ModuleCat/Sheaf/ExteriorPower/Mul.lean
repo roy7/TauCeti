@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Mul
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
-public import TauCeti.CategoryTheory.GradedObject.MonObj
+import TauCeti.CategoryTheory.GradedObject.MonObj
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Exterior multiplication of module sheaves

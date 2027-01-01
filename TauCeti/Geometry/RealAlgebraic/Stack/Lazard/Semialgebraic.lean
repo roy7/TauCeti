@@ -10,6 +10,7 @@ public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.SharedRoots
 import TauCeti.Geometry.RealAlgebraic.Stack.Root.Count
 import Mathlib.FieldTheory.IsRealClosed.Real
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semialgebraicity of Lazard stacks

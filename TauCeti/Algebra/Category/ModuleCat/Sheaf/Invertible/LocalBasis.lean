@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
 
 /-!
 # Invertible sheaves from local bases

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Polynomial.Path
-public import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Analysis.Normed.Group.Pi
 
 /-!
 # Polynomial norms

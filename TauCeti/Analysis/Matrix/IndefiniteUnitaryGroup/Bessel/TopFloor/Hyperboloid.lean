@@ -20,6 +20,11 @@ import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The hyperboloid measure and top-floor chart law over `ℂ`

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Flow.WeakBundle
+import TauCeti.Dynamics.HyperbolicSet.Flow.WeakBundle
 public import TauCeti.Topology.VectorBundle.Complementary.Projection
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.Topology.VectorBundle.Riemannian.ComplementBound
+public import TauCeti.Dynamics.HyperbolicSet.Flow.Basic
 
 /-!
 # Continuity of the splitting of a hyperbolic set of a flow

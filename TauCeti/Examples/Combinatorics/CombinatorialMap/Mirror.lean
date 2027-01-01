@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.Mirror
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import TauCeti.Combinatorics.CombinatorialMap.Mirror
+import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The mirror image of the figure eight

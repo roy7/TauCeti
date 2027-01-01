@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Centralizer
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Centralizer
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Splitting off the last letter of an extension of a centralizer

@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.GorensteinProjective.Frobenius
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 public import Mathlib.CategoryTheory.ObjectProperty.ShiftAdditive
+public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Stable cycles of complete resolutions

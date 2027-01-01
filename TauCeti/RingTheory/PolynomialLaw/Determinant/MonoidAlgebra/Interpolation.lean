@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PolynomialLaw.Determinant.MonoidAlgebra.CoordinateRing
+import TauCeti.RingTheory.PolynomialLaw.Determinant.MonoidAlgebra.CoordinateRing
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Algebra.Algebra.Hom.Pi
 public import Mathlib.Topology.Algebra.Group.Pointwise
+public import TauCeti.RingTheory.PolynomialLaw.Determinant.MonoidAlgebra.CoefficientChange
 
 /-!
 # Interpolation of determinants from their reductions

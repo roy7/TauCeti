@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Map
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Map
 public import TauCeti.Geometry.Manifold.Morse.DG.Continuation
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Opposite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The continuation cocycle of `-f`

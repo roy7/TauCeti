@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Set.PowersetCard
+import TauCeti.Data.Set.PowersetCard
+public import Mathlib.Data.Set.PowersetCard
 
 /-!
 # Totally colored three-uniform hypergraphs

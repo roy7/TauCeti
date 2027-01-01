@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.WittVector.Frobenius
 public import Mathlib.RingTheory.WittVector.Verschiebung
 public import Mathlib.RingTheory.WittVector.Teichmuller
 public import Mathlib.RingTheory.Derivation.Basic
-public import TauCeti.RingTheory.WittVector.Truncated.Ghost
+import TauCeti.RingTheory.WittVector.Truncated.Ghost
 public import TauCeti.RingTheory.WittVector.Truncated.Teichmuller
 public import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
 import TauCeti.Algebra.MvPolynomial.PDeriv

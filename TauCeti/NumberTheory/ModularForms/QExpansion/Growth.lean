@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Exponential growth at `i∞` and meromorphic cusp functions

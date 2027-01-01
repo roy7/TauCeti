@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basic
 
 /-!
 # The numbered simple-root generators of the split type-D Lie algebra

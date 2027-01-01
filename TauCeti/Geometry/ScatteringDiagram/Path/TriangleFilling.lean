@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralComplex.TriangleFilling
+import TauCeti.Geometry.Convex.PolyhedralComplex.TriangleFilling
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
-public import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
+import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
 
 import Mathlib.Tactic.Group
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Subcomplex
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 
 /-!
 # Reduction of crossing words to transverse triangles

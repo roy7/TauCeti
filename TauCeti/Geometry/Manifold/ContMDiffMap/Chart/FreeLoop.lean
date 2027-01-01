@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular free loops in the weak Whitney topology

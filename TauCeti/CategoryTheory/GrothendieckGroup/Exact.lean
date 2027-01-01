@@ -9,6 +9,7 @@ public import TauCeti.Algebra.BigOperators.AlternatingSum
 public import TauCeti.CategoryTheory.Exact.Equivalence
 public import TauCeti.CategoryTheory.Exact.ExtensionClosed
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
+public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Exact `K₀` of a Quillen exact category

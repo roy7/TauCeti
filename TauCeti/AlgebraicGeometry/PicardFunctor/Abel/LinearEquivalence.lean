@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
 import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Local
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisors with the same image under the represented Abel morphism

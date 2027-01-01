@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.SumMulLogOneAdd
 import TauCeti.Combinatorics.Optimization.QuadraticBinary.Exp
 import TauCeti.InformationTheory.KullbackLeibler.Finite
 import TauCeti.InformationTheory.KullbackLeibler.Tilted
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 
 /-!
 # Restricted Boltzmann machines: adding a hidden unit

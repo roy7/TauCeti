@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Leray
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Leray
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme
@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparate
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Contraction
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Dimension
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import TauCeti.AlgebraicGeometry.Cohomology.Leray
+public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cohomology along modifications: injectivity on `H¹(𝒪)` and vanishing above the dimension

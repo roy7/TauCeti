@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.LaplaceTransform.Decay
 import TauCeti.Analysis.SpecialFunctions.Airy.RayIntegral
 import TauCeti.MeasureTheory.Integral.Exp.PowerDecay
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 
 /-!
 # The real integrals of the Airy functions

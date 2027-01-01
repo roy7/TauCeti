@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
 
 /-!
 # The associated graded algebra of the enveloping centre

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Probability.Process.ContinuousAE
+import TauCeti.Probability.Process.ContinuousAE
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # From trajectory identities to the pointwise pricing equation

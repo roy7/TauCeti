@@ -6,12 +6,14 @@ Authors: Claude
 module
 
 public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
 public import TauCeti.RepresentationTheory.QuotSMulTop
 public import TauCeti.RepresentationTheory.RestrictScalars
 import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Induction.TrivialSubgroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate cohomology of modules induced and coinduced from the trivial subgroup

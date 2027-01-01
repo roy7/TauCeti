@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.BrownianMotion.Filtered
-public import TauCeti.Probability.LevyProcesses.Poisson.Basic
+import TauCeti.Probability.BrownianMotion.Filtered
+import TauCeti.Probability.LevyProcesses.Poisson.Basic
 import TauCeti.Probability.LevyProcesses.Martingale
 import TauCeti.Probability.Process.Poisson.Existence
 import TauCeti.Probability.Process.Poisson.Martingale
+public import TauCeti.Probability.Process.Poisson.Filtered
+import TauCeti.Probability.LevyProcesses.CharFun
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # The martingales of the Poisson process and of Brownian motion

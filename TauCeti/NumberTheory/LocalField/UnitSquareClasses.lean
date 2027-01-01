@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.SquareClass
-public import TauCeti.NumberTheory.LocalField.Units.Decomposition
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
+import TauCeti.NumberTheory.LocalField.SquareClass
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.NumberTheory.LocalField.MultiplicativeGroup
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.NumberTheory.LocalField.Uniformizer
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.NumberTheory.LocalField.Henselian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Group.Subgroup.Even
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unit square classes of a local field

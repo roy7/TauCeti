@@ -11,6 +11,10 @@ public import TauCeti.Analysis.Optimization.NonlinearProgramming.Lagrangian
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Analysis.Calculus.LocalExtr.SecondOrderNecessary
 import TauCeti.Analysis.Optimization.NonlinearProgramming.MangasarianFromovitz
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Basic.Finite.Sum
 
 /-!
 # The second-order necessary condition of nonlinear programming

@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
 import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.JordanCurve
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Orientation of nearby Jordan curves

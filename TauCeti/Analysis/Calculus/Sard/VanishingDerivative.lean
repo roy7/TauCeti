@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Sard.Oscillation
+import TauCeti.Analysis.Calculus.Sard.Oscillation
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Analysis.Calculus.Sard.MorseVanishing.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.MeasureTheory.Measure.LocallyNull
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Sard's theorem on the locus where the derivative vanishes

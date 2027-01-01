@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.FreeProbability.Distribution.Convergence
 public import Mathlib.Topology.Algebra.Star
 public import Mathlib.Topology.Order.OrderClosed
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # Limits of star distributions

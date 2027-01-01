@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Quotient.Subquotient
+import TauCeti.LinearAlgebra.Quotient.Subquotient
 import Mathlib.RingTheory.Ideal.Span
 
 /-!

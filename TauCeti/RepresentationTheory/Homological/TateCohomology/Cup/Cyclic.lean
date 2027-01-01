@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Character
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ZeroLeft
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 
 /-!
 # Cup product with the connecting class of a character of a cyclic group

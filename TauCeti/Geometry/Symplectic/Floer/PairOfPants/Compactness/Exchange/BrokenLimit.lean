@@ -5,20 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Bubble.Tree
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Levels
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.LimitOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Offset
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Bubble.Tree
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Offset
 import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Geometry.Symplectic.Floer.Compactness.RemovableSingularity.Discrete
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.TotalEnergy
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
-import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.Limit
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Solutions of the input-exchange family converge to a broken configuration

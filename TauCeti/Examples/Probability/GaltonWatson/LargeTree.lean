@@ -9,6 +9,9 @@ public import TauCeti.Probability.GaltonWatson.LargeTree
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
 import TauCeti.Probability.GaltonWatson.Regeneration
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: the heights of one large critical tree

@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Canonical
 import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+public import Mathlib.Topology.VectorBundle.Hom
 
 /-!
 # The canonical line of a complex curve is the tangent dual

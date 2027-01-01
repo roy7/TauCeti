@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Olivine.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Specialization
 
 import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 
 /-!
 # The deformation ideal of the olivine spectrum

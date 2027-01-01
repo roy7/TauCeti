@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Closed
+import TauCeti.Probability.Gibbs.Closed
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+public import TauCeti.Probability.Gibbs.Specification
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Existence and uniqueness of Gibbs measures by compactness

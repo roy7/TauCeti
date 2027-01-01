@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import Mathlib.Algebra.Polynomial.HasseDeriv
 public import Mathlib.Data.Matrix.Basis
-public import TauCeti.RingTheory.HochschildCohomology.CupProduct.Derivations
-public import TauCeti.RingTheory.HochschildCohomology.CupProduct.GradedCommutative
+import TauCeti.RingTheory.HochschildCohomology.CupProduct.Derivations
+import TauCeti.RingTheory.HochschildCohomology.CupProduct.GradedCommutative
+public import TauCeti.LinearAlgebra.Multilinear.Comp.Gerstenhaber
+public import TauCeti.RingTheory.HochschildCohomology.CupProduct.Basic
 
 /-!
 # Graded commutativity of the cup product in low degrees

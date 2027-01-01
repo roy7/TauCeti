@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Logarithm
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Logarithm
 public import TauCeti.Algebra.AlgebraicGroup.QuasiUnipotentPoint.Monodromy
 public import TauCeti.RingTheory.Nilpotent.QuasiUnipotent
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
@@ -13,6 +13,13 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Algebra.Module.Rat
 import TauCeti.LinearAlgebra.Matrix.Charpoly.ConjugatePow
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Quasi-unipotent points of linear groups

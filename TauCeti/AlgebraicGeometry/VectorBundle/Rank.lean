@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Topology.LocallyConstant.Basic
 public import Mathlib.Topology.Sets.Closeds
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
-public import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.LocallyConstant.Fiber
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalBasis
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Presentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Monoidal
 
 /-!
 # The rank of a finite locally free sheaf

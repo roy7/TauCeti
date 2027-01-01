@@ -9,6 +9,8 @@ public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Bas
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sectional
 import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.CurvatureOperator.Cone
 import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ThreeDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sectional curvature and the curvature reaction in dimension three

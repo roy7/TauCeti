@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BrauerAlgebra.Basic
-public import TauCeti.Combinatorics.Brauer.TwoStrands
+import TauCeti.Combinatorics.Brauer.TwoStrands
 
 /-!
 # The Brauer algebra on two strands, by generators and relations

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Strip.Independence
-public import TauCeti.Probability.Kernel.ConditionalRandomization
+import TauCeti.Probability.Exchangeability.Arrays.Strip.Independence
+import TauCeti.Probability.Kernel.ConditionalRandomization
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Independent coding of crossing array strips

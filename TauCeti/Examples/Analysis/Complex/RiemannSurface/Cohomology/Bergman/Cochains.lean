@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.Bergman.Cochains
-public import TauCeti.Geometry.Manifold.CoordinateBall
+import TauCeti.Geometry.Manifold.CoordinateBall
 
 /-!
 # Finite coordinate covers and native Bergman coboundaries

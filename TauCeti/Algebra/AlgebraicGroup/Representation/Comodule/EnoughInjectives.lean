@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Cat
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Enough injectives for point representations

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Biproducts
 
 /-!
 # Direct sums of `𝒪ₓ`-modules

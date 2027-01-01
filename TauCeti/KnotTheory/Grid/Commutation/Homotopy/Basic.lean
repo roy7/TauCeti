@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Hexagon
 public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homotopy equation of a grid commutation

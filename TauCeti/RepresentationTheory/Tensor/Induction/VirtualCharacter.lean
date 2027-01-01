@@ -29,6 +29,7 @@ import TauCeti.GroupTheory.QuotientGroup.Index
 import TauCeti.RepresentationTheory.Induction.Character
 import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.RepresentationTheory.Tensor.Induction.PrimeIndex
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Tensor induction and virtual characters

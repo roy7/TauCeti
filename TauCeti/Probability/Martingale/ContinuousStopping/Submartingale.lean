@@ -20,6 +20,7 @@ import TauCeti.Probability.Martingale.CountableStopping.Submartingale
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Stopping
 import TauCeti.Probability.Process.StoppingApproximation
+import TauCeti.Data.Set.Countable
 
 /-!
 # Optional sampling for right-continuous submartingales

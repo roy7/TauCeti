@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Core.Parametrix
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Core.Parametrix
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Parametrix
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.UnitaryFrame
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Fredholm.ClosedRange
 
 /-!
 # The linearized operator of a pair of pants is Fredholm

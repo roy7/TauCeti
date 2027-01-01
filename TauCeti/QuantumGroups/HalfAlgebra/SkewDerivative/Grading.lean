@@ -9,6 +9,8 @@ public import TauCeti.Algebra.FreeAlgebra.Grading
 public import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative
 
 import TauCeti.Algebra.DirectSum.Lowering
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The multidegree of the skew derivatives of the free algebra

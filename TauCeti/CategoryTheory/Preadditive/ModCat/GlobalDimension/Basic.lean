@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.GlobalDimension
-public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+public import Mathlib.CategoryTheory.Preadditive.SingleObj
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 /-!
 # Global dimension for one-object categories

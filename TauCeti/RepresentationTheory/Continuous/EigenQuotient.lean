@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.EigenQuotient
-public import TauCeti.RepresentationTheory.Continuous.Spanned
+import TauCeti.RepresentationTheory.Continuous.Spanned
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Algebra.Monoid.Defs
 
 /-!
 # Continuity of eigenquotients

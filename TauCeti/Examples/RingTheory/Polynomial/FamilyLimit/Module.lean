@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Module.Basic
-public import TauCeti.RingTheory.Polynomial.FamilyLimit.Module
+import TauCeti.RingTheory.Polynomial.FamilyLimit.Module
 
 import TauCeti.Algebra.Polynomial.Module.Regular
 import TauCeti.RingTheory.Ideal.Operations

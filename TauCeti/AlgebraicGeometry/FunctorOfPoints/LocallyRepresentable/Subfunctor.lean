@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.LocallyRepresentable.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Composition
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Composition
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.AffineSubfunctor.Zariski
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Sheaf
 import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic

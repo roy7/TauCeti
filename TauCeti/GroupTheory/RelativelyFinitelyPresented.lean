@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coprod.Finiteness
-public import TauCeti.GroupTheory.FinitelyPresentedGroup
+import TauCeti.GroupTheory.Coprod.Finiteness
+import TauCeti.GroupTheory.FinitelyPresentedGroup
+public import Mathlib.GroupTheory.CoprodI
+public import Mathlib.GroupTheory.FinitelyPresentedGroup
 
 /-!
 # Groups finitely presented relative to a family of subgroups

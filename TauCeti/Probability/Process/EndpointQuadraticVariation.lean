@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.QuadraticVariation
-public import TauCeti.Analysis.QuadraticSums.EndpointChange
+import TauCeti.Analysis.QuadraticSums.EndpointChange
 
 /-!
 # Endpoint independence for weighted quadratic sums

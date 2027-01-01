@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
-public import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.RingTheory.Polynomial.Roots
 import Mathlib.RingTheory.Coprime.Lemmas
 import TauCeti.Algebra.Polynomial.Splits
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Counting roots of a monic polynomial by its factorizations

@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 public import TauCeti.Topology.VectorBundle.Associated.Circle.OrbitSpace.Bundle
 import TauCeti.Topology.Algebra.GroupAction.TorsionOnStabilizers
 import TauCeti.Topology.FiberBundle.Principal.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a character over an orbit space

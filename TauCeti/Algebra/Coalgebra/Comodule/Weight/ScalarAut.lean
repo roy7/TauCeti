@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
 public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.BaseChange
 import TauCeti.Algebra.DirectSum.Internal
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Scalar automorphisms and weight spaces of a base-changed comodule

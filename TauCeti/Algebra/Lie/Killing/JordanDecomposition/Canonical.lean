@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Killing.JordanDecomposition.Basic
+import TauCeti.Algebra.Lie.Killing.JordanDecomposition.Basic
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # Canonical internal Jordan decomposition

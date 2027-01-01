@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Restrict
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Proper.Fiber.Vanishing
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The first direct image of the structure sheaf of a proper flat family

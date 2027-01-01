@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Grading
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.GroupTheory.Perm.Inversion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Determinant of a graded Hermitian form

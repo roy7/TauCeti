@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.PPartition.GeneratingFunction
+import TauCeti.Combinatorics.Enumerative.PPartition.GeneratingFunction
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.Algebra.Order.Antidiag.Pi
 import TauCeti.Combinatorics.Enumerative.PPartition.Chain
+public import TauCeti.Combinatorics.Enumerative.PPartition
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Functions compatible with a permutation

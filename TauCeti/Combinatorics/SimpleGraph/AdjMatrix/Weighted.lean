@@ -13,6 +13,7 @@ import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Inertia
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Weighted adjacency matrices and coclique bounds

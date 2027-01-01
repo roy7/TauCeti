@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.Normed.Module.RCLike.Basic
-public import TauCeti.Analysis.Normed.Group.Cover
+import TauCeti.Analysis.Normed.Group.Cover
+public import Mathlib.Topology.MetricSpace.Cover
 
 /-!
 # Operator norms and sphere nets

@@ -7,8 +7,9 @@ Authors: jcguu95
 module
 public import TauCeti.Algebra.Vertex.Graded.Transport
 public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Module.Submodule.Map
+import Mathlib.Data.Nat.Choose.Multinomial
 /-! # Transport of complete bounded-below vertex operator algebras
 
 A linear equivalence transports all integer weight spaces, their finite-dimensionality,

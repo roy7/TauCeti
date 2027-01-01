@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
-public import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Topology.ContinuousMap.Ascoli
 
 /-!
 # Equicontinuous curves in `ℓ²` without compact closure

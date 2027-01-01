@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-public import TauCeti.Analysis.ODE.InitialCondition
+import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.Analysis.ODE.InitialCondition
+public import TauCeti.Analysis.ODE.GlobalSolution
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Local smooth flows on Banach spaces

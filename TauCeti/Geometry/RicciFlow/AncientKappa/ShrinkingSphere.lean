@@ -5,8 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.AncientKappa.Einstein
+import TauCeti.Geometry.RicciFlow.AncientKappa.Einstein
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.RicciFlow.AncientKappa.Basic
+public import TauCeti.Geometry.RicciFlow.Einstein
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
 
 /-!
 # The round shrinking sphere as an ancient κ-solution

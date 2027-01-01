@@ -18,6 +18,7 @@ import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Trace.RealAlgebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Inertia and signature of Hermite's matrix over a real closed field

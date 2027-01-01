@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivat
 import TauCeti.Geometry.Lie.Exponential.LocalInverse
 import TauCeti.Geometry.Manifold.FiberBundle.Associated.Section
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Small Sobolev sections with smooth gauge function

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.Model
 import TauCeti.Algebra.Group.Submonoid.Closure
 import TauCeti.Algebra.Group.Submonoid.Telescoping
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 
 /-!
 # The simply connected root datum of type `Bₙ`

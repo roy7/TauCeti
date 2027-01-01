@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
-public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
+import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 public import TauCeti.CategoryTheory.Localization.Monoidal.Preadditive
-public import TauCeti.CategoryTheory.Localization.Triangulated
-public import TauCeti.CategoryTheory.Shift.CommShift.Two
+import TauCeti.CategoryTheory.Localization.Triangulated
+import TauCeti.CategoryTheory.Shift.CommShift.Two
+public import Mathlib.CategoryTheory.Shift.CommShiftTwo
+public import Mathlib.CategoryTheory.Triangulated.Functor
 
 /-!
 # Monoidal localizations of triangulated categories

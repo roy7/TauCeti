@@ -8,6 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Hessenberg.Defs
 public import TauCeti.NumericalAnalysis.BackwardError.TwoSidedReflection
 import TauCeti.Data.List.OfFn
+import TauCeti.NumericalAnalysis.BackwardError.OrthogonalSimilarity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Backward stability of the Householder reduction to Hessenberg form

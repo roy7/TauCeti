@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Submersion
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Submersion
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ChartFamily
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 import TauCeti.Analysis.Distribution.OfFun
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pullback
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Product
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Products of scalar distributions on a manifold

@@ -19,6 +19,11 @@ import TauCeti.RingTheory.Dagger.DaggerAlgebra.FaithfullyFlat
 import TauCeti.RingTheory.Dagger.DaggerAlgebra.ModuleTopology
 import TauCeti.RingTheory.Huber.OpenMapping
 import TauCeti.Topology.Algebra.Ring.Basic
+import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Finite morphisms of dagger algebras and their completions

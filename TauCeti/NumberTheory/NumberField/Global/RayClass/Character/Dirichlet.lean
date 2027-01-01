@@ -13,6 +13,8 @@ public import TauCeti.NumberTheory.NumberField.Global.RayClass.Rat
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ray class characters of `ℚ` and Dirichlet characters

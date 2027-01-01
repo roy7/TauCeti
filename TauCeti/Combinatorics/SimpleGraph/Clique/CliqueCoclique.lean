@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Group.Action.Pretransitive
 public import Mathlib.Algebra.Order.Group.Action.End
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Transitive.Hom
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # The clique–coclique bound

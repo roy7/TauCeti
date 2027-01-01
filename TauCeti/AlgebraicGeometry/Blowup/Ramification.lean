@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.Blowup.Restriction
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.Data.List.OfFn
 import TauCeti.RingTheory.Ideal.AffineBlowup.Jacobian
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The ramification ideal of a blowup

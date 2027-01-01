@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Algebra.Bilinear
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mod-two Morse diagonal and the Leibniz rule of the Morse cup product

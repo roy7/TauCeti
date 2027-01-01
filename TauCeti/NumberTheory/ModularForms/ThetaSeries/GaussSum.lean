@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Reciprocity
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.CosetSplitting
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Reciprocity
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.CosetSplitting
 public import TauCeti.Algebra.Module.ZLattice.SignedDiscriminant
 import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashActions
+public import TauCeti.Algebra.Module.ZLattice.GaussSum
+public import TauCeti.Algebra.Module.ZLattice.Quotient
 
 /-!
 # The closed formula for lattice Gauss sums

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Restriction
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Trans
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction of trivial coefficients in a tower

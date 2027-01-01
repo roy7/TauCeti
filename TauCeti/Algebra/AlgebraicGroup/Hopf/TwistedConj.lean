@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.TwistedConj
 
-import TauCeti.Algebra.Algebra.Equiv
+public import TauCeti.Algebra.Algebra.Equiv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Twisted conjugacy on the points of an affine group

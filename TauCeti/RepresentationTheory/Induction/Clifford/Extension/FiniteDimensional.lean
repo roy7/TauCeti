@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.FiniteDimensional
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite-dimensional Clifford reconstruction

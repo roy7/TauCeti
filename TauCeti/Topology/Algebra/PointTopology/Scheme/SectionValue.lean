@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # The point topology and the values of regular functions

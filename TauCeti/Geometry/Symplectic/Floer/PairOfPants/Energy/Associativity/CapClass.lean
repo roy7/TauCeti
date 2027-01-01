@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity.Area
+import TauCeti.Geometry.Symplectic.Floer.Cap.Action
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity.Area
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds.Cylindrical
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of the associativity family at cap classes of its asymptotic orbits

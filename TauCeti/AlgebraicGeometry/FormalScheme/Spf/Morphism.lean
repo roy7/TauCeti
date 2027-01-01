@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Functoriality
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Functoriality
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Quotient
 
 import TauCeti.Topology.Sheaves.Functors
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Map
+import TauCeti.AlgebraicGeometry.StructureSheaf
 
 /-!
 # Morphisms of formal spectra

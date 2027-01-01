@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.NormDet
 public import Mathlib.Analysis.InnerProductSpace.Positive
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Unitarity from a unitary irreducible restriction to a normal subgroup

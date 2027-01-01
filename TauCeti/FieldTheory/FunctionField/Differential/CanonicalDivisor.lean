@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Uniqueness
+public import TauCeti.FieldTheory.FunctionField.Differential.Weil
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
+public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The divisor of a Weil differential, and the Riemann–Roch theorem

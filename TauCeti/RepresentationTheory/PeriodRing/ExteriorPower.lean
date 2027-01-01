@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 import TauCeti.LinearAlgebra.Multilinear.Span
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Exterior powers of period-admissible representations

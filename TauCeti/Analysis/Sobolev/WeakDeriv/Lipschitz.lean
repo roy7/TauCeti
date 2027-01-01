@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Rademacher
+import TauCeti.Analysis.Calculus.Rademacher
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Analysis.Calculus.LineDeriv.Measurable
 import TauCeti.Analysis.Sobolev.WeakDeriv.Coordinates
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # Locally Lipschitz functions are weakly differentiable

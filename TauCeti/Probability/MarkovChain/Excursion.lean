@@ -9,6 +9,11 @@ public import TauCeti.Probability.MarkovChain.CycleSum
 public import TauCeti.Probability.Process.Excursion.MarkovChain
 import Mathlib.Probability.StrongLaw
 import TauCeti.Probability.MarkovChain.Returns
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Excursions of a Markov chain from an arbitrary initial law

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Strict derivatives of binary maps in preferred charts

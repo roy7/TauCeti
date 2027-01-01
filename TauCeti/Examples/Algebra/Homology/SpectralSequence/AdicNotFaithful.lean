@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.End
+import TauCeti.Algebra.Category.ModuleCat.End
 public import TauCeti.Algebra.Category.ModuleCat.Filtration.Complete
-public import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
+import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Hom
 public import TauCeti.Algebra.Homology.SpectralSequence.ZeroDifferentials
-public import TauCeti.CategoryTheory.Preadditive.NSMul
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.CategoryTheory.Preadditive.NSMul
+import TauCeti.RingTheory.Ideal.Operations
 
 /-!
 # Check: the spectral sequence component does not determine a morphism

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.BirchSwinnertonDyer.Quotient
-public import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Basic
+public import TauCeti.NumberTheory.LSeries.Continuation
+public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The statement of the Birch–Swinnerton-Dyer conjecture over `ℚ`

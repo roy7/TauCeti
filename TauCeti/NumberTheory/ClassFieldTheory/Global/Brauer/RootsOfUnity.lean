@@ -7,12 +7,18 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 import TauCeti.NumberTheory.NumberField.Global.Ideles.RootsOfUnity
 import TauCeti.RingTheory.RootsOfUnity.Character
+public import Mathlib.NumberTheory.NumberField.AdeleRing
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The character of the idelic roots of unity attached to a Brauer class

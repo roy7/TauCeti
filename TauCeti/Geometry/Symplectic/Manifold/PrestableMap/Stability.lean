@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.MapGroupoid
 public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap
 import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The stability theorem for prestable maps

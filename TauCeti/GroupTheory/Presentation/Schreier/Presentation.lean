@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Presentation.Schreier.Rewriting
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.PresentedGroup
+public import Mathlib.GroupTheory.PresentedGroup
 
 /-!
 # Presentations of stabilizers by signed Schreier rewriting

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Comparison
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Length
+import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Comparison
+import TauCeti.Analysis.Normed.Module.TypeCotype.Length
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.UnitRandomization
+import TauCeti.Probability.RandomSums.UnitRandomization
 import TauCeti.Probability.RandomSums.Norm.PiLp
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
 import TauCeti.MeasureTheory.Function.Lp.PiLp
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Submultiplicativity of finite type and cotype constants

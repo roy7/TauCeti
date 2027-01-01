@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.BaseChange
+import TauCeti.Algebra.Category.CommAlgCat.BaseChange
 public import TauCeti.RingTheory.WeilRestriction.Basic
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Points of an affine Weil restriction

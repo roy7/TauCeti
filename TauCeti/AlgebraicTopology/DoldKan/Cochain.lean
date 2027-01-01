@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.TruncLE
 public import TauCeti.AlgebraicTopology.DoldKan.Monoidal
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.SimplicialGroup.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.SimplicialGroup.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Forget
+public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 
 /-!
 # From cochain complexes to Kan complexes

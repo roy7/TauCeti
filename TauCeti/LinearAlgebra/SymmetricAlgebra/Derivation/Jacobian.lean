@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.RingTheory.Derivation.Algebraic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
 
 /-!
 # Jacobians in a symmetric algebra

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Topology.DiscreteSubset
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Compact subsets of weak polyhedra

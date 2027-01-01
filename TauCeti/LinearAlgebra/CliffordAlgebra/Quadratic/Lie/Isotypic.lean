@@ -8,13 +8,13 @@ module
 public import Mathlib.Algebra.Lie.CartanCriterion
 public import Mathlib.Algebra.Lie.Rank
 public import TauCeti.Algebra.Lie.GeneralLinear.Radical
-public import TauCeti.Algebra.Lie.HighestWeight.Isotypic
+import TauCeti.Algebra.Lie.HighestWeight.Isotypic
 public import TauCeti.Algebra.Lie.Multiplicity
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.LeftRegular
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 
 import TauCeti.Algebra.Lie.CartanExists
-import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 import TauCeti.Algebra.Lie.HighestWeight.Weyl.Dimension
 import TauCeti.Algebra.Lie.UniversalEnveloping.Multiplicity
 import TauCeti.Algebra.Lie.Weights.Dimension
@@ -23,6 +23,14 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Casimir
 import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.HighestWeight
 import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.KostantWeights
+public import TauCeti.Algebra.Lie.Isotypic
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
+import TauCeti.Algebra.Lie.DirectSum
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Kostant's isotypy theorem

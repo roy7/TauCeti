@@ -9,6 +9,8 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Data.EReal.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Checks: a semidefinite program with a duality gap

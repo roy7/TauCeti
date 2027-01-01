@@ -11,6 +11,7 @@ import TauCeti.Algebra.Algebra.Subalgebra.LinearMap
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.ModifiedForm.Commutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.DividedPower
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Vandermonde
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The relations of the modified form

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.ChangeOfVariables
+import TauCeti.Analysis.Fourier.ChangeOfVariables
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Linear coordinate invariance of Banach-valued Fourier multiplier bounds

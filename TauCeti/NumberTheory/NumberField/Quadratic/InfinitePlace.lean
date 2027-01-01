@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
 import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # The infinite places of a quadratic field `ℚ(√d)`

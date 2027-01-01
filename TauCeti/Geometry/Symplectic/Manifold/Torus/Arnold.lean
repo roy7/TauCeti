@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Torus.Degenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Arnold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.Manifold
+import TauCeti.Geometry.Manifold.Morse.Torus.Degenerate
+import TauCeti.Geometry.Symplectic.Hamiltonian.Arnold
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.Manifold
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+public import TauCeti.Geometry.Manifold.Morse.MinCriticalCount
+public import TauCeti.Geometry.Manifold.Morse.Torus.Basic
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Fixed points of small autonomous Hamiltonians on the symplectic torus

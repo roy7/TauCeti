@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
-public import TauCeti.AlgebraicTopology.Singular.Cubical.TotallyDisconnected
+import TauCeti.AlgebraicTopology.Singular.Cubical.TotallyDisconnected
 
 /-!
 # The chain module of a totally disconnected space

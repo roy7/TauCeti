@@ -7,11 +7,12 @@ module
 
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.LinearAlgebra.Lagrange
-public import TauCeti.Algebra.Polynomial.Bivariate.Basic
-public import TauCeti.RingTheory.PowerSeries.Additive
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.RingTheory.PowerSeries.Additive
 import Mathlib.Data.Nat.Choose.Lucas
 import TauCeti.Algebra.Polynomial.XPow.Span
 import TauCeti.RingTheory.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # Additive polynomials

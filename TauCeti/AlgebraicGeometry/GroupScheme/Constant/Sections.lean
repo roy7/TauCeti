@@ -12,10 +12,11 @@ public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Sections
 public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Section
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.SectionAction
 import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Sections of constant group schemes, and monoid schemes which are disjoint unions of sections

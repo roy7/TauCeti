@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.BaseChange
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.TensorGeneration
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Tensor powers of the standard representation generate the representations of `SLₙ`

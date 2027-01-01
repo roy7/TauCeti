@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Analysis.Sobolev.Semiclassical.Basic
+import TauCeti.Analysis.Sobolev.Semiclassical.Basic
 public import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
 import TauCeti.Analysis.Calculus.CoordinateDeriv.LpNorm
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Raising semiclassical estimates by commutators

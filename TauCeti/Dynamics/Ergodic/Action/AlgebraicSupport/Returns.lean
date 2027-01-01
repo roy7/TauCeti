@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
-public import TauCeti.MeasureTheory.Measure.Support.Projected
+import TauCeti.MeasureTheory.Measure.Support.Projected
 import Mathlib.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Compactness.Lindelof
 

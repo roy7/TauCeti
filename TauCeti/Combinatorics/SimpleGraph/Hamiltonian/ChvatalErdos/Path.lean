@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.ChvatalErdos.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.ChvatalErdos.Basic
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
 import TauCeti.Combinatorics.SimpleGraph.Clique.UniversalVertex
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.UniversalVertex
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The Chvátal–Erdős condition for Hamiltonian paths

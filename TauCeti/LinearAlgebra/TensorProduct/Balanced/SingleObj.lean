@@ -9,15 +9,15 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Opposite
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Linear
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Functor
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Functor
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.HomRight
 
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import TauCeti.Algebra.Category.ModuleCat.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Swap
 import all TauCeti.LinearAlgebra.TensorProduct.Balanced.HomRight

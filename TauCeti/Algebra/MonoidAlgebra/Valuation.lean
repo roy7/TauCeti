@@ -9,9 +9,13 @@ public import Mathlib.Algebra.MvPolynomial.Degrees
 public import Mathlib.Data.Finsupp.Weight
 public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.Valuation.ExtendToLocalization
-public import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.MonoidAlgebra.Grading
 
 import TauCeti.RingTheory.Valuation.AddValuation
+public import TauCeti.RingTheory.GradedAlgebra.Degree.Width
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+import Mathlib.Algebra.CharP.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Weight valuations of additive monoid algebras

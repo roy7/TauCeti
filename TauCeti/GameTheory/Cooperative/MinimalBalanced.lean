@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GameTheory.Cooperative.BondarevaShapley
+import TauCeti.GameTheory.Cooperative.BondarevaShapley
 public import Mathlib.Analysis.Convex.Extreme
 public import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.Analysis.Convex.Cone.Caratheodory
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Convex.Extreme
 import TauCeti.Analysis.Convex.KreinMilman
 import TauCeti.Analysis.Convex.Polyhedron.HoffmanKruskal
 import Mathlib.LinearAlgebra.Matrix.Dual
+public import TauCeti.GameTheory.Cooperative.Balanced
+public import TauCeti.GameTheory.Cooperative.Core
+import TauCeti.LinearAlgebra.LinearIndependent.Basic
 
 /-!
 # Minimal balanced collections and the sharp Bondareva–Shapley theorem

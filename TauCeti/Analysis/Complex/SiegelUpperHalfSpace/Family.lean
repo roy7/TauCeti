@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.Action
-public import TauCeti.Algebra.Module.ZLattice.Family.Fiber
+import TauCeti.Algebra.Module.ZLattice.Family.Action
+import TauCeti.Algebra.Module.ZLattice.Family.Fiber
 public import TauCeti.Analysis.Complex.SiegelPeriodMatrix
 public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Manifold
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Topology
 import TauCeti.LinearAlgebra.LinearMap.Range
+public import TauCeti.Algebra.Module.ZLattice.Family.LinearAction
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+import TauCeti.Algebra.Module.ZLattice.Family.Topology
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The Siegel universal family

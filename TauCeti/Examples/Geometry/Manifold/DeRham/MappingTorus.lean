@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
 
 /-!
 # Examples: the period of a closed orbit and the sign of its exponent

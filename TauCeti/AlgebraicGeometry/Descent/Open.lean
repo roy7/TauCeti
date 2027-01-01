@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Descent.AffineMorphism
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+import TauCeti.CategoryTheory.EquivalenceRelation
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Descent of stable open subschemes

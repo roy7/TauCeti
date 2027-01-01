@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ChainMap
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Direction
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Direction
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.OrientingCoordinates
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SourceBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.TargetBroken
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orientation near the broken ends of a Morse–Smale pair, read through crossing times

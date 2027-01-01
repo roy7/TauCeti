@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.OrthogonalQuotient
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Quadratic
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.OrthogonalQuotient
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Quadratic
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Quotient
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Golay code as discriminant glue for Construction A

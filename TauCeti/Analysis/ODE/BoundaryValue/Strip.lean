@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.BoundaryValue.Sobolev
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
 import TauCeti.Analysis.ODE.BoundaryValue.Rellich
 import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.IndexLocalization
 import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 
 /-!
 # The linearized Floer operator on a strip with Lagrangian boundary conditions

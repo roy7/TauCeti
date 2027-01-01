@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.PowerSeries.Substitution
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Naturality of root evaluation and Taylor expansion

@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Module.LinearMap.Polynomial
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
-public import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 
 import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.Algebra.Polynomial.Homogenize
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # The resultant of a pair of binary forms

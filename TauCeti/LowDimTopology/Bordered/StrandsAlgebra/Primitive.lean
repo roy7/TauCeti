@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.StrandCount
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Generators
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The primitive idempotents of the strands algebra and of the matched subalgebra

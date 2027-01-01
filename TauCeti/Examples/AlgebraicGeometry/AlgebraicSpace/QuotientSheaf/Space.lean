@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleEquivRel.Examples
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Space
 import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Represented
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UnderlyingMap
 
 /-!
 # Checks: quotients of schemes by étale equivalence relations

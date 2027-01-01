@@ -8,9 +8,12 @@ module
 public import Mathlib.Topology.Algebra.Group.Basic
 public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.Homeomorph.TransferInstance
-public import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Algebra.GroupAction.TypeTags
 public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The topological group extension built from a continuous factor set

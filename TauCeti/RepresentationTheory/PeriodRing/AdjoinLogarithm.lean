@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.PeriodRing.Regular
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Polynomial.Taylor.Action
+import TauCeti.Algebra.Polynomial.Taylor
 
 /-!
 # Adjoining a logarithm to a period field

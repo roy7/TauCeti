@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Star.LinearMap
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Kronecker products and conjugation of coordinate operators

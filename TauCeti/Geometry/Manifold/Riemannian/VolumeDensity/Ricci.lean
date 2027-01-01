@@ -5,14 +5,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Ricci.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normal
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Ricci.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normal
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Volume
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
 import TauCeti.Geometry.Manifold.Riemannian.TangentSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ricci upper volume comparison on a normal ball

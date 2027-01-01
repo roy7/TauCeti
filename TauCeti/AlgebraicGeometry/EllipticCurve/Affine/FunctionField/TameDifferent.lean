@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Different
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Different
 public import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX
 -- Proof-only: the genus of `K(x)`.
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Ramification
+public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A tame example: `y² = x³ - x`

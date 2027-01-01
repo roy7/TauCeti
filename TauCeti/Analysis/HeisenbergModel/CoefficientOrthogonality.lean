@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Analysis.HeisenbergModel.StoneVonNeumann
+import TauCeti.Analysis.HeisenbergModel.StoneVonNeumann
 import Mathlib.Analysis.Convolution
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.HeisenbergModel.CompletionRepresentation
 
 /-!
 # Orthogonality relations for the coefficients of a representation with a vacuum vector

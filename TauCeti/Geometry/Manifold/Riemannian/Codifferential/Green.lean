@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Green's formulas, formal adjointness, and positivity of the Hodge Laplacian

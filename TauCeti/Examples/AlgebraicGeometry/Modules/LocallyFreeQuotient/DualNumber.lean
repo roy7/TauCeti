@@ -8,8 +8,12 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
 public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
 public import TauCeti.RingTheory.TrivSqZeroExt
-public import TauCeti.RingTheory.Kaehler.DualNumber
+import TauCeti.RingTheory.Kaehler.DualNumber
 public import Mathlib.Algebra.DualNumber
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Check: the dual numbers in characteristic other than `2`

@@ -5,7 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Analysis.Calculus.IntervalIntegral.Inverse
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Bounded-speed reparametrization

@@ -8,6 +8,7 @@ module
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.Witt
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
 import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Regression examples: Witt decomposition of hermitian spaces

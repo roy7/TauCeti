@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Cycle
+import TauCeti.Analysis.Complex.Pompeiu.Cycle
 public import TauCeti.Analysis.Contour.Cycle.Jordan
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Cauchy–Pompeiu formula on finitely connected Jordan regions

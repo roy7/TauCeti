@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Topology.Constructions.ReducedSuspension
 public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The suspension homomorphism on homotopy groups

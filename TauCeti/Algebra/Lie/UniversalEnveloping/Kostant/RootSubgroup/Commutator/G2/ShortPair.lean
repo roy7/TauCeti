@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.G2.ShortPair
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.G2.ShortPair
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Basic
 
 /-!
 # The G₂ short-pair relation for Kostant root subgroups

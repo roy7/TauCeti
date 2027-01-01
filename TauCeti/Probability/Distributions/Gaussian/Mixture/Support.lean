@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.Mixture.Multivariate
 import TauCeti.Probability.Distributions.Mixture.Support
 import TauCeti.MeasureTheory.Measure.Dirac
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Topological support of multivariate Gaussian mixtures

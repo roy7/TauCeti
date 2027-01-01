@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import TauCeti.LinearAlgebra.Matrix.SimilarityClass.Extension
 import TauCeti.LinearAlgebra.Matrix.SimilarityClass.Indecomposable
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Values
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Mackey
+import TauCeti.Algebra.Polynomial.Module.AEval
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Every cuspidal function is one of Green's

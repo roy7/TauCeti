@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Zeeman
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Certificate
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Certificate
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The dunce hat

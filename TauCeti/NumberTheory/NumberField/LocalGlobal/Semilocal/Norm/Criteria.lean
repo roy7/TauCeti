@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
 import TauCeti.Analysis.Normed.Field.Powers
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.NormTrace.BaseChange
 
 /-!
 # Local norms at a finite place from limits of global norms

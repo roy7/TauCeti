@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
-public import TauCeti.Geometry.Lie.Subgroup.Torus
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Lie.Subgroup.CartanChart
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
 import TauCeti.Topology.Algebra.Group.Quotient.Covering
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The full flag manifold as the coadjoint orbit of a generator of the torus

@@ -9,8 +9,8 @@ public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 public import Mathlib.Topology.Algebra.Valued.LocallyCompact
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.JInvariant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
-public import TauCeti.Topology.Algebra.ValuativeRel.Norm
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
+import TauCeti.Topology.Algebra.ValuativeRel.Norm
 -- Proof-only: the unit-`c₄` minimality criterion and Tate's test for split multiplicative
 -- reduction on an equation whose reduction is singular at the origin.
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
@@ -25,6 +25,7 @@ import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 import TauCeti.Topology.Algebra.Valued.NormedValued
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reduction of the Tate curve

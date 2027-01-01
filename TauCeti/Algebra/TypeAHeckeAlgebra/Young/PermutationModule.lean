@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Symmetrizer
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Young permutation modules of type-`A` Iwahori–Hecke algebras

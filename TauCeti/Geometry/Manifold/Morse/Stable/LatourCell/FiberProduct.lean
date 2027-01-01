@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Corners.CornerChart
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
 import TauCeti.Geometry.Manifold.Corners.FiberProduct
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Breaks
 import TauCeti.LinearAlgebra.Dimension.LinearMap
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fibre products with a Latour cell

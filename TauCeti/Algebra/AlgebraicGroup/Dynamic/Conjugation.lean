@@ -5,17 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
+import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.Bialgebra.Hom.Convolution
 import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Conjugate cocharacters and the Levi subgroups of a dynamic parabolic

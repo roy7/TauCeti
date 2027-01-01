@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.Weyl.Integration
+import TauCeti.RepresentationTheory.SU2.Weyl.Integration
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 import TauCeti.MeasureTheory.Group.Conjugation
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.RepresentationTheory.SU2.Borel
+public import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Haar probability in the conjugacy angle

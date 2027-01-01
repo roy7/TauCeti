@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Martingale.Convergence.UniformIntegrable
 import TauCeti.Probability.Martingale.SingleJump
 import TauCeti.Probability.Martingale.SquareIntegrable.Complete
+import TauCeti.Probability.Process.Stopping
 
 /-!
 # Square-integrable martingales with a single jump

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.Sum
-public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Bipartite
+import TauCeti.Combinatorics.Enumerative.PerfectMatching.Bipartite
+public import TauCeti.Combinatorics.Enumerative.PerfectMatching
 
 /-!
 # Brauer diagrams

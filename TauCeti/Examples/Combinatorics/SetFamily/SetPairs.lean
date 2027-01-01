@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Powerset
-public import TauCeti.Combinatorics.SetFamily.SetPairs
+import TauCeti.Combinatorics.SetFamily.SetPairs
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import TauCeti.Data.Finset.Powerset

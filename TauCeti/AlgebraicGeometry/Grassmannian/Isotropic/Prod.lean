@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Basic
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Products of isotropic Grassmannians

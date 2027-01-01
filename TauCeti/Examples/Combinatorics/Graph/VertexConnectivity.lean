@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Multigraph vertex-connectivity examples

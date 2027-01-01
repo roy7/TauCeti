@@ -9,7 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
 public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 import TauCeti.Algebra.AlgebraicGroup.Center.Lie
@@ -20,6 +20,16 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.GroupLike
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cocentral
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Central subgroups of linearly reductive groups are of multiplicative type

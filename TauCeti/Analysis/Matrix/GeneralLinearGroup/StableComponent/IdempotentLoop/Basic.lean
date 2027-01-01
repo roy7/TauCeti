@@ -9,7 +9,7 @@ public import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
 public import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.LinearLoop
 public import TauCeti.LinearAlgebra.Matrix.Idempotent.Monoid
-public import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.RingTheory.GrothendieckRing
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
 public import TauCeti.Topology.ContinuousMap.Algebra
 -- `RealTopologicalVectorSpace.contractibleSpace` makes the coefficient algebras connected, as the
@@ -19,6 +19,10 @@ import TauCeti.Algebra.Ring.Idempotent.Basic
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.LoopLinearization
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Loops of idempotents in the stable component group

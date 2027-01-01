@@ -10,6 +10,8 @@ import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.LinearAlgebra.TensorProduct.Retraction
 import TauCeti.RepresentationTheory.PeriodRing.Filter.Subrepresentation
 import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.FixedRatio
+import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Functoriality of `B_max`-admissibility

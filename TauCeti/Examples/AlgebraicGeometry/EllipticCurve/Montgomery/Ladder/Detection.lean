@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Ladder.Detection
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Suyama.Point
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Ladder.Detection
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Suyama.Point
+import TauCeti.NumberTheory.LcmUpto
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Examples of Montgomery ladder reduction and factor detection

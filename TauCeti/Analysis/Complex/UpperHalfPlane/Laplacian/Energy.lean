@@ -16,6 +16,8 @@ import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Analysis.Complex.UpperHalfPlane.Smoothness
 import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The energy of the hyperbolic Laplacian

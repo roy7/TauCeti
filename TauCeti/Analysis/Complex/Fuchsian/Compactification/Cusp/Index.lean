@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Ramification
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Ramification
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Tower
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart
 
 /-!
 # The cusp index as a local ramification exponent

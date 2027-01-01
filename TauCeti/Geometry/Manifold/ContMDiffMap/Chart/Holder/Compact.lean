@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Inclusion
 import TauCeti.Analysis.Holder.Inclusion
 import TauCeti.Analysis.Normed.Operator.Compact.Domination
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Compactness of the inclusions between Hölder spaces on a compact manifold

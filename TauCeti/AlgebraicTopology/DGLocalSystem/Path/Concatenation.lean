@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing.Augmentation
-public import TauCeti.Algebra.Homology.DG.Bimodule.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing.Augmentation
+import TauCeti.Algebra.Homology.DG.Bimodule.QuasiIso
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Associator
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Homotopy
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Homotopy
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Concatenation of the chain bimodules of Moore paths

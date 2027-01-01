@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Mixed.Strictness
+import TauCeti.Geometry.Hodge.Mixed.Strictness
 import TauCeti.LinearAlgebra.Submodule.Independent
+import TauCeti.Geometry.Hodge.Mixed.Decomposition
+public import TauCeti.Geometry.Hodge.Mixed.DeligneSplitting
+import TauCeti.Order.CompactlyGenerated
 
 /-!
 # Sub-mixed Hodge structures

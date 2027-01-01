@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Ordered.Cover
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ordered Abel–Jacobi morphisms

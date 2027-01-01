@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.Zero
+import TauCeti.AlgebraicGeometry.Curves.Genus.Zero
 import TauCeti.AlgebraicGeometry.Curves.Degree.Normalization
 import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
 import TauCeti.AlgebraicGeometry.Curves.Genus.Normalization
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Genus-zero curves with a line bundle of degree one

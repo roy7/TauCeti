@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Decomposition
-public import TauCeti.AlgebraicGeometry.SpecialFiber.EffectiveCartier
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.SpecialFiber.Decomposition
+import TauCeti.AlgebraicGeometry.SpecialFiber.EffectiveCartier
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Vertical
 import TauCeti.RingTheory.LocalRing.Spectrum
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The special fibre is linearly equivalent to zero

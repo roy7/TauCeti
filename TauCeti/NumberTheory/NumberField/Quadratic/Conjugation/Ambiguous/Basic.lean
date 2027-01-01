@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.TotallyPositive
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.ClassGroup
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Hilbert90
+import TauCeti.NumberTheory.NumberField.TotallyPositive
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.ClassGroup
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Hilbert90
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+public import Mathlib.RingTheory.ClassGroup.Basic
 
 /-!
 # Ambiguous ideals of a quadratic field

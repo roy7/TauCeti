@@ -11,6 +11,8 @@ public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Space
 import TauCeti.Analysis.Normed.Operator.ObliqueProjection
 import TauCeti.LinearAlgebra.Submodule.Relation.Projective
 import TauCeti.NumericalAnalysis.FiniteElement.HDivConformity
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Correction of commuting approximations in the Raviart–Thomas spaces

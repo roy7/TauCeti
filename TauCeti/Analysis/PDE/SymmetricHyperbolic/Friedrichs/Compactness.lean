@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.TimeDifference
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.TimeDifference
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Time
 import TauCeti.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Coefficients
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.UniformBounds
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compactness of Friedrichs' scheme

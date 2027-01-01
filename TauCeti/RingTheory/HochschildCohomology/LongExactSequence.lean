@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.RingTheory.HochschildCohomology.Functoriality
-public import TauCeti.LinearAlgebra.PiTensorProduct.Projective
+import TauCeti.LinearAlgebra.PiTensorProduct.Projective
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import TauCeti.LinearAlgebra.Multilinear.Exact
+public import TauCeti.LinearAlgebra.Multilinear.Exact
 
 /-!
 # The long exact sequence of Hochschild cohomology in the coefficients

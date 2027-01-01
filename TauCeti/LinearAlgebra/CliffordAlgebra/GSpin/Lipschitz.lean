@@ -7,10 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.CliffordGroup
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Action
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Norm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Norm
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Clifford group and the Lipschitz group

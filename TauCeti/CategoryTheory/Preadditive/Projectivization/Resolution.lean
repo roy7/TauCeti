@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
-public import TauCeti.Algebra.Homology.Ext.PreadditiveYoneda
+import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
+import TauCeti.Algebra.Homology.Ext.PreadditiveYoneda
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 
 /-!
 # Projectivizing a finite coresolution

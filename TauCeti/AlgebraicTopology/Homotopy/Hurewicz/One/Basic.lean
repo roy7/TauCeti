@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
-public import TauCeti.Topology.Homotopy.Path
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
-public import TauCeti.GroupTheory.Abelianization.Basic
+import TauCeti.Topology.Homotopy.Path
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.GroupTheory.Abelianization.Basic
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+public import Mathlib.Topology.Subpath
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # The Hurewicz theorem in degree one

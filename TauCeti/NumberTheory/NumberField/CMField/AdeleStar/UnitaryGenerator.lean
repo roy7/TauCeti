@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ConjFreeModulus
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Generator
-public import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Algebra.Star.Unitary.Basic
 
 /-!
 # The unitary generator of a modulus of a CM field

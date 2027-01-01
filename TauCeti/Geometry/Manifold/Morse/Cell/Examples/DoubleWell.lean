@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Analysis.Real.Sqrt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Morse cells of the double-well function

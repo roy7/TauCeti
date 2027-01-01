@@ -6,6 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+import TauCeti.Algebra.ContinuedFractions.Approximations
+public import Mathlib.Analysis.Normed.Group.Quotient
+import TauCeti.Data.Rat.BoundedDen
+public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+public import TauCeti.Data.Rat.BoundedDen
+public import TauCeti.Algebra.ContinuedFractions.Approximations
 
 /-!
 # Convergents are best approximations

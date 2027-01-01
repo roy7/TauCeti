@@ -6,18 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.Descent.Affine
-public import TauCeti.AlgebraicGeometry.Descent.Gluing
-public import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
-public import TauCeti.AlgebraicGeometry.Descent.QuasiAffine
-public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
-public import TauCeti.CategoryTheory.EffectiveEpi.Refinement
+import TauCeti.AlgebraicGeometry.Descent.Affine
+import TauCeti.AlgebraicGeometry.Descent.Gluing
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+import TauCeti.AlgebraicGeometry.Descent.QuasiAffine
+import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
+import TauCeti.CategoryTheory.EffectiveEpi.Refinement
 import Mathlib.AlgebraicGeometry.Morphisms.Descent
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
+public import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of schemes affine or quasi-affine over the cover along fpqc morphisms

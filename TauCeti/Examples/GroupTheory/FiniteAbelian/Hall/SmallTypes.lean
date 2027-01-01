@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.Enumerative.Partition.DivisorSum
 import TauCeti.Combinatorics.Enumerative.Partition.Small
 import TauCeti.GroupTheory.FiniteAbelian.Hall.Column
 import TauCeti.GroupTheory.FiniteAbelian.TypeCount
+import TauCeti.Combinatorics.Young.Partitions
 
 /-!
 # Hall numbers and Hall products of small types

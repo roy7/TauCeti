@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Submonoid.MulAction
-public import TauCeti.Algebra.Ring.Subsemiring.Pointwise
-public import TauCeti.LinearAlgebra.LinearIndependent.Powers
+import TauCeti.Algebra.Group.Submonoid.MulAction
+import TauCeti.Algebra.Ring.Subsemiring.Pointwise
+import TauCeti.LinearAlgebra.LinearIndependent.Powers
 import Mathlib.Tactic.Group
+public import Mathlib.Algebra.Ring.Subsemiring.Pointwise
+public import Mathlib.Algebra.Ring.Action.ConjAct
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Faithfulness under one skew exchange

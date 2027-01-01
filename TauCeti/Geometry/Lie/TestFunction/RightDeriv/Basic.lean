@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 public import TauCeti.Geometry.Lie.TestFunction.Topology
 
 import TauCeti.Geometry.Lie.InvariantVectorField.Commutation
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Right differentiation of test functions on a Lie group

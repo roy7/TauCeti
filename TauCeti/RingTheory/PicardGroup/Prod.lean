@@ -8,7 +8,8 @@ module
 public import Mathlib.RingTheory.PicardGroup
 public import Mathlib.RingTheory.Ideal.Prod
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.Algebra.Algebra.Prod
 
 /-!
 # The Picard group of a product of rings

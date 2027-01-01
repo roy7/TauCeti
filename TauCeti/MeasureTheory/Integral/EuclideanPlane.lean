@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Geometry.Euclidean.Circle
 import TauCeti.MeasureTheory.Integral.Circle.LIntegral
 import TauCeti.MeasureTheory.Integral.PolarCoord
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polar integration on the Euclidean plane

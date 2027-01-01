@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Equiv
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Laurent expansions under semilinear field isomorphisms

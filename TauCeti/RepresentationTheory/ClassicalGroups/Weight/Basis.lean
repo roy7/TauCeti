@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 -- The coordinates of a joint eigenvector against a diagonalizing basis.
-public import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 -- `TauCeti.weightSpace` and its membership criterion; this module also re-exports
 -- `Matrix.GeneralLinearGroup.diagonal` and the characters `TauCeti.weightChar` of the diagonal
 -- torus.
 public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.LinearIndependent.SpanEq
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weight spaces read off a basis of weight vectors

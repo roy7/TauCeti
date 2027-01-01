@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
-public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
+import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 import TauCeti.Data.Finsupp.Factorial
 import TauCeti.Data.Finsupp.Weight
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The jet series of a datum

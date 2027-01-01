@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.FirstOrder.HigherOrder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Covariant derivatives on higher-order Sobolev sections and the connection norm

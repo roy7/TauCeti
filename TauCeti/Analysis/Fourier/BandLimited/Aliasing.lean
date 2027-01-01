@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Fourier.BandLimited
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.RealFrequencySeries
 import TauCeti.MeasureTheory.Function.ToIntervalMod
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The aliasing error of the sampling series

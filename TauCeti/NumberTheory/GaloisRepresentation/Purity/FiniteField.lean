@@ -11,13 +11,15 @@ public import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 
 import Mathlib.Tactic.ComputeDegree
-import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Analysis.Complex.FieldEmbedding
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.Padics.Cardinality
 import TauCeti.NumberTheory.Padics.Hensel
 import TauCeti.NumberTheory.Padics.UnitsCharacter
 import TauCeti.NumberTheory.WeilNumber.Embedding
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # `ℓ`-adic characters of the Galois group of a finite field

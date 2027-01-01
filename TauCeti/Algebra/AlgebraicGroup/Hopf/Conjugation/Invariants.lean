@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Coaction
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.IntegrallyClosed
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
+import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.IntegrallyClosed
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.LinearlyReductive
+public import TauCeti.Algebra.Bialgebra.GeometricallyReductive
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ring of conjugation invariants of a reductive group

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
 import TauCeti.AlgebraicGeometry.Modules.Sections
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Relative differentials and formally unramified morphisms

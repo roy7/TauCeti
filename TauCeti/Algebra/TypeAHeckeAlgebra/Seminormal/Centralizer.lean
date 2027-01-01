@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Tail
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Commutative relative commutants in the split Hecke tower

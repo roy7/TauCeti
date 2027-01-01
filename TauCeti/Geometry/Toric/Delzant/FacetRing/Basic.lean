@@ -9,7 +9,7 @@ public import Mathlib.Algebra.MvPolynomial.Basic
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.Geometry.Toric.Delzant.Simplex
-public import TauCeti.RingTheory.MvPolynomial.Ideal.SquarefreeMonomial
+import TauCeti.RingTheory.MvPolynomial.Ideal.SquarefreeMonomial
 
 /-!
 # The facet presentation ring of a Delzant polytope

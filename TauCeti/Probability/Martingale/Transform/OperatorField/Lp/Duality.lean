@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Duality
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Adjoint
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Duality
+import TauCeti.Probability.Martingale.Transform.OperatorField.Adjoint
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.LpOperator
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
 import TauCeti.MeasureTheory.Function.Lp.BochnerDual.OperatorNorm
@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 import TauCeti.Probability.Martingale.Convergence.Generated
 import TauCeti.Probability.Martingale.Transform.OperatorField.FiniteTestDuality
 import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Extension
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.MeasureTheory.Function.Holder
 
 /-!
 # The adjoint of a martingale transform on `Lᵖ`

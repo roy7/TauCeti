@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.RigidInnerTwist.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Pure inner twists of an affine group

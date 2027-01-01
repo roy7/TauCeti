@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.PDE.SeibergWitten.Naturality
+import TauCeti.Analysis.PDE.SeibergWitten.Naturality
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
 public import TauCeti.Topology.VectorBundle.SpinStructure.TwoForm
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+public import TauCeti.Analysis.PDE.SeibergWitten.QuadraticTwoForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Clifford map and the quadratic two-form on the half-spinors of a `Spinᶜ` structure

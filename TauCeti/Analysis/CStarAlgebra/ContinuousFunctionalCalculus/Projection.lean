@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Star.StarProjection
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity
-public import TauCeti.Analysis.Normed.Algebra.Spectrum
+import TauCeti.Analysis.Normed.Algebra.Spectrum
 import TauCeti.Topology.Algebra.Indicator
 
 /-!

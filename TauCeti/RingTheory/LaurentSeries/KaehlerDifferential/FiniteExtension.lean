@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Trace
-public import TauCeti.RingTheory.LaurentSeries.Level.ModuleTopology
+import TauCeti.RingTheory.LaurentSeries.Level.ModuleTopology
 public import TauCeti.RingTheory.LaurentSeries.Level.Residue
+public import TauCeti.RingTheory.LaurentSeries.Level.Topology
+import TauCeti.RingTheory.LaurentSeries.Level.Trace
+public import TauCeti.RingTheory.LaurentSeries.Level.Adjoin
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Level and level-chart comparisons for continuous one-forms on Laurent extensions

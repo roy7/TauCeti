@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.CupPairing
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.CircleProduct
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.CupPairing
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.CircleProduct
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 
 import TauCeti.LinearAlgebra.BilinearForm.HyperbolicPair
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 
 /-!
 # The intersection form of `(ℝ / pℤ) × Y_φ` has `b₂⁺ = b₂⁻ = 1`

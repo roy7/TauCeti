@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Restriction
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.Support
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.LinearAlgebra.Multilinear.Basis
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Cutoff
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Distribution.LineDeriv
 import TauCeti.Analysis.Distribution.Order
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.LinearAlgebra.Dual.Codimension
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Distributions supported at a point

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Product
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Comap
+import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.BaseChange
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 
 /-!
 # Base change of the successive quotients of a flag

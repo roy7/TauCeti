@@ -12,6 +12,8 @@ import Mathlib.RingTheory.Norm.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import TauCeti.RingTheory.IntegralOrder.Discriminant
 import TauCeti.RingTheory.Trace.Regular.Opposite
+import TauCeti.RingTheory.Semisimple.Trace.Form
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Minkowski's bound for the class index of an order

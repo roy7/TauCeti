@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
 public import TauCeti.CategoryTheory.Exact.Product
 
 import TauCeti.RingTheory.Patching.Projective
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 
 /-!
 # Finitely generated projective modules over a product of rings

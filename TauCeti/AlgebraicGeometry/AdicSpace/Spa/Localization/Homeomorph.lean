@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
 
 /-!
 # The adic spectrum of a topological localization

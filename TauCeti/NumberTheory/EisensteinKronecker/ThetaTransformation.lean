@@ -17,6 +17,8 @@ import TauCeti.Analysis.Fourier.FourierCharDeriv
 import TauCeti.Analysis.Fourier.Poisson.Lattice
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Harmonic
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The theta transformation formula of the Eisenstein–Kronecker theta function

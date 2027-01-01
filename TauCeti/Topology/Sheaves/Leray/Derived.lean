@@ -11,6 +11,9 @@ import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 import TauCeti.CategoryTheory.Limits.Lattice
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.Topology.Sheaves.Cech.Flasque
+import TauCeti.Topology.Sheaves.Flasque.Basic
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 
 /-!
 # Leray covers compute Čech and derived cohomology on compact Hausdorff spaces

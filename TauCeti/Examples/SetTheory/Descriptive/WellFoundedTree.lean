@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Descriptive.KleeneBrouwer
+import TauCeti.SetTheory.Descriptive.KleeneBrouwer
+public import TauCeti.SetTheory.Descriptive.WellFoundedTree
 
 /-!
 # Regression examples: bodies, tree ranks and the Kleene–Brouwer order

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Burkholder.LowerBound
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.LowerBound
 import TauCeti.Probability.Martingale.PaleyWalsh.Hilbert
 import TauCeti.Probability.Martingale.PaleyWalsh.Subordination.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Hilbert-space UMD cube bounds

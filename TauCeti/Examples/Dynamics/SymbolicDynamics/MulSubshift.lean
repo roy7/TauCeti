@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.SymbolicDynamics.MulSubshift
+import TauCeti.Dynamics.SymbolicDynamics.MulSubshift
+public import TauCeti.Dynamics.SymbolicDynamics.Subshift
 
 /-!
 # Check: the action on configurations of `ℤ` and Mathlib's shift

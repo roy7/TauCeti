@@ -7,15 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 public import Mathlib.CategoryTheory.Sites.Point.Skyscraper
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.CategoryTheory.Sites.Point.Representable
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.Point.Representable
 import TauCeti.CategoryTheory.Functor.ReflectsIso.Limits
 import TauCeti.CategoryTheory.Limits.Types.Coproducts
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+public import Mathlib.CategoryTheory.SingleObj
 
 /-!
 # Finite étale covers as étale sheaves

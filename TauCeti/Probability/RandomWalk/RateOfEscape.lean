@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Independence.ConvolutionPower
 public import TauCeti.Probability.RandomWalk.Group.Speed
 public import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.MeasureTheory.Group.Convolution.Integrable

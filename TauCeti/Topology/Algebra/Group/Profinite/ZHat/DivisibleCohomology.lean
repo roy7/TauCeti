@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Divisible
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.CohomologicalDimension
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Divisible
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.CohomologicalDimension
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+public import Mathlib.GroupTheory.Divisible
 
 /-!
 # Second cohomology of the profinite integers with divisible coefficients

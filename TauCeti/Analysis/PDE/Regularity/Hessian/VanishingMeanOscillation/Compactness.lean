@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Compactness
+import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Compactness
 import TauCeti.Analysis.PDE.Ellipticity.Basic
 import TauCeti.Analysis.PDE.Ellipticity.VanishingMeanOscillation
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 
 /-!
 # Compactness of uniformly elliptic coefficient fields with a common VMO modulus

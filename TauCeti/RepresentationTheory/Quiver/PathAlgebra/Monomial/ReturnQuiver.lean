@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Monomial.TrivialExtension
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Monomial.TrivialExtension
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Map
 public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Monomial.Basis
+public import TauCeti.Algebra.TrivSqZeroExt.Dual.Basic
 
 /-!
 # The return-arrow quiver of a monomial algebra

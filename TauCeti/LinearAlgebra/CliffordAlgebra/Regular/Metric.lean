@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Regular.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
+import TauCeti.LinearAlgebra.CliffordAlgebra.Regular.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
 public import Mathlib.Analysis.InnerProductSpace.Defs
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.BaseChange
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The positive metric on real regular Clifford spinors

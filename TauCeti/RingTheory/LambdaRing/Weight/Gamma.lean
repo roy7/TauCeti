@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.RingTheory.LambdaRing.NonUnital.Gamma
+import TauCeti.RingTheory.LambdaRing.NonUnital.Gamma
 public import TauCeti.RingTheory.LambdaRing.NonUnital.SquareZero
 public import TauCeti.RingTheory.LambdaRing.Weight.Basic
 import Mathlib.RingTheory.Flat.TorsionFree
@@ -14,6 +14,9 @@ import TauCeti.Algebra.Module.Submodule.Lattice
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.LambdaRing.Gamma.Adams
 import TauCeti.RingTheory.LambdaRing.Gamma.ZerothQuotient
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The weight decomposition of a special λ-ring

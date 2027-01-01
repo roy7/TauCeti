@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Dynamics.Flow.ClosedOrbit
 public import TauCeti.Geometry.Contact.StableHamiltonian.Flow
-public import TauCeti.Geometry.Manifold.Flow.ClosedOrbit
+import TauCeti.Geometry.Manifold.Flow.ClosedOrbit
 import TauCeti.Dynamics.Flow.PeriodBound
 import TauCeti.Geometry.Manifold.Flow.NondegenerateOrbit
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Closed orbits of the characteristic flow of a stable Hamiltonian structure

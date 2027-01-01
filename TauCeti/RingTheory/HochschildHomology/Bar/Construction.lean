@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RingTheory.HochschildHomology.Functoriality
 public import TauCeti.RingTheory.HochschildHomology.InnerBimodule
-public import TauCeti.Algebra.TensorProduct.Module
-import TauCeti.AlgebraicTopology.SimplicialObject.Augment
+import TauCeti.Algebra.TensorProduct.Module
+public import TauCeti.AlgebraicTopology.SimplicialObject.Augment
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+public import Mathlib.Algebra.Azumaya.Defs
 
 /-!
 # The two-sided bar construction of an algebra

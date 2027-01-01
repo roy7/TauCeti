@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Fourier.L2Multiplier.Operator
 public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
-public import TauCeti.Analysis.PDE.Incompressible.Fourier
+import TauCeti.Analysis.PDE.Incompressible.Fourier
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.Fourier.Postcomposition
+public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
 
 /-!
 # The Leray projection of complex `L²` fields

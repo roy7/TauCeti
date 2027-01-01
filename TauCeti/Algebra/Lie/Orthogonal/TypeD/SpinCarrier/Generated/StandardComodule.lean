@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Basic
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.CompletelyReducible
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.CompletelyReducible
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.StandardComodule
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Levi
 
 /-!
 # The full spin representation of the generated type-D subgroup

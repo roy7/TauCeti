@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.NormalForm
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
 
 /-!
 # Multiplication of type-`A` preprojective normal forms

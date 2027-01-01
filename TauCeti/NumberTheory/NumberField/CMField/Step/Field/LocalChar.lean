@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.Step.Field.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.BaseChange
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.BaseChange
 import TauCeti.Analysis.Normed.Field.Powers
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Grunwald
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalInertia
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Conjugation
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Steps of prime degree with a prescribed local character

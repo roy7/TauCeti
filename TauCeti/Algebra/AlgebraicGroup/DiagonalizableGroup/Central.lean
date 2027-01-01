@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Character
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.Derived.Character
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Regular
 import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Central diagonalizable subgroups and the derived subgroup

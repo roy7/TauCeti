@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.L2
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.HaarAverage
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.Average
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.Average
+public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 
 /-!
 # The equivariant index of Haar averages of norm approximations

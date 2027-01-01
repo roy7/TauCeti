@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Group.Commutator
 public import Mathlib.FieldTheory.Galois.Profinite
-public import TauCeti.FieldTheory.Normal.Embeddings
+import TauCeti.FieldTheory.Normal.Embeddings
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.AlgebraicClosure
 import TauCeti.Algebra.Field.Subfield.Basic
 import TauCeti.Algebra.Group.Subgroup.Normalizer
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
+import TauCeti.RingTheory.IntegralClosure.Subfield
 
 /-!
 # The largest totally real or CM subfield

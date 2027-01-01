@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
-public import TauCeti.Algebra.Homology.DerivedCategory.EssentiallySmall
+import TauCeti.Algebra.Homology.DerivedCategory.EssentiallySmall
 public import TauCeti.CategoryTheory.GrothendieckGroup.Derived.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
 

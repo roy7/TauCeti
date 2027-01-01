@@ -9,11 +9,13 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.Geometry.Manifold.Submersion
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
 
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.Submersion.Basic
+public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Lie groups covered by local diffeomorphisms

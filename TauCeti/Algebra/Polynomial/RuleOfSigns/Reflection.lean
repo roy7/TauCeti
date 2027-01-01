@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Polynomial.RuleOfSigns
 public import Mathlib.Algebra.Polynomial.Roots
-public import TauCeti.Algebra.Polynomial.Comp.NegX
-public import TauCeti.Data.Multiset.Filter
-public import TauCeti.Data.SignType.Parity
+import TauCeti.Algebra.Polynomial.Comp.NegX
+import TauCeti.Data.Multiset.Filter
+import TauCeti.Data.SignType.Parity
 
 /-!
 # Sign variations of `f(x)` and `f(-x)`

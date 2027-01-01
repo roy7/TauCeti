@@ -8,8 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.ValuativeCriterion
-public import TauCeti.AlgebraicGeometry.Grassmannian.Points
-public import TauCeti.RingTheory.Grassmannian.ValuationRing
+import TauCeti.AlgebraicGeometry.Grassmannian.Points
+import TauCeti.RingTheory.Grassmannian.ValuationRing
+public import TauCeti.AlgebraicGeometry.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Chart.Locus
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 
 /-!
 # The Grassmannian scheme is proper

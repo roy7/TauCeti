@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.Data.Fin.Basic
-public import TauCeti.RepresentationTheory.KLR.Grading
+import TauCeti.Data.Fin.Basic
+import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.RepresentationTheory.KLR.Presentation
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
 public import TauCeti.Data.Matrix.Lift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Crossings of disconnected colours

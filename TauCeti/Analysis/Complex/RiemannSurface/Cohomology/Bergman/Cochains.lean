@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Restriction
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
 public import TauCeti.Topology.VectorBundle.Trivialization
 public import TauCeti.Topology.OpenPartialHomeomorph.ChartOpens

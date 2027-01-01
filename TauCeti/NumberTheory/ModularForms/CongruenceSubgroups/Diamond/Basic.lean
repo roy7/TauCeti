@@ -8,7 +8,10 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Normalizer
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.Data.Setoid.Basic
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # Diamond actions on congruence-subgroup orbit spaces

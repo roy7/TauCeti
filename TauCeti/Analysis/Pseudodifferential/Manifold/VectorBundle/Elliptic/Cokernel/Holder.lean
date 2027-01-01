@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection.Holder
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection.Holder
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Characterization
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.IntegralInner
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Holder
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Holder
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Solvability of elliptic equations between bundles on the Hölder spaces

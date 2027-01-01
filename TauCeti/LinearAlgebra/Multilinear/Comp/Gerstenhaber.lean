@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.LinearAlgebra.Multilinear.Basic
-public import TauCeti.Data.Nat.SeqBlock
+import TauCeti.Data.Nat.SeqBlock
 public import TauCeti.LinearAlgebra.Graded.Insertion
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases

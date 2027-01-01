@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Sigma
 public import TauCeti.RingTheory.Derivation.DifferentialOperator
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Differential operators on disjoint unions of manifolds

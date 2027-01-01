@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.ZPow
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
-public import TauCeti.NumberTheory.NahmSeries.CoordinateRing
+import TauCeti.NumberTheory.NahmSeries.CoordinateRing
+public import TauCeti.NumberTheory.NahmSeries.Equations
+public import TauCeti.NumberTheory.Nahm.Clearing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Laurent Jacobian of the signed Nahm equations

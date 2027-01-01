@@ -6,10 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Classifying
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.TautologicalLine
 public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Factorization
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Invertible quotients pulled back from a projective bundle

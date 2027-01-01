@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Signed
-public import TauCeti.Algebra.Homology.DG.Twisted.TwoGenerators
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.Signed
+import TauCeti.Algebra.Homology.DG.Twisted.TwoGenerators
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Eigenvector
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.Algebra.MonoidAlgebra.Units
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The twisted complex of the circle over the group ring

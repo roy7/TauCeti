@@ -6,16 +6,29 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
-public import TauCeti.AlgebraicGeometry.Limits.Descent
-public import TauCeti.AlgebraicGeometry.Limits.MorphismProperty
-public import TauCeti.AlgebraicGeometry.Pullback.Over
-public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact.Over
-public import TauCeti.CategoryTheory.Filtered.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
-public import TauCeti.CategoryTheory.Monoidal.Mod.OfMap
-public import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.MorphismProperty
+import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact.Over
+import TauCeti.CategoryTheory.Filtered.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+import TauCeti.CategoryTheory.Monoidal.Mod.OfMap
+import TauCeti.CategoryTheory.MorphismProperty.Limits
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
+import TauCeti.CategoryTheory.Monoidal.Mod.Faithful
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import Mathlib.AlgebraicGeometry.Morphisms.WeaklyEtale
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Spreading out actions and torsors along cofiltered limits

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.SignComparison
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
+import TauCeti.Algebra.Lie.Chevalley.SignComparison
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.RootDatum
 
 import Mathlib.Tactic.FinCases
+public import TauCeti.Algebra.Lie.Chevalley.Transport
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
 
 /-!
 # Sign comparison of Chevalley constants on small root data

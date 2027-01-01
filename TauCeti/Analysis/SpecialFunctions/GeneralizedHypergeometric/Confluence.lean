@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
 import TauCeti.Analysis.SpecialFunctions.Pochhammer
 import TauCeti.RingTheory.Polynomial.Pochhammer
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # Confluence limits of the generalized hypergeometric function

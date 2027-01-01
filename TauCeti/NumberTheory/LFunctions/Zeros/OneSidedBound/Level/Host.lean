@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.Basic
 
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LogarithmicWindow
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PrincipalLevel
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RootDiscriminant
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.WindowSupply
+public import TauCeti.NumberTheory.ModularForms.ThetaLift.Level
 
 /-!
 # The auxiliary prime pair and the host level prime

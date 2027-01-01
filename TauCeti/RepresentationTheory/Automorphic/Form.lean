@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
+import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
 public import TauCeti.RepresentationTheory.Automorphic.DerivedAction
 public import TauCeti.Analysis.Asymptotics.ModerateGrowth
 public import TauCeti.RepresentationTheory.GFinite

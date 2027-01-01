@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Unipotent.Phase
+import TauCeti.NumberTheory.NumberField.CMField.AddChar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The unipotent law of the matrix slices of `Hom(V, T)`

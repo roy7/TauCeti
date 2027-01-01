@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
 public import TauCeti.AlgebraicTopology.Singular.Fibration.PuncturedBase
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Puncture
+import TauCeti.AlgebraicTopology.Singular.Fibration.Disk
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
 
 /-!
 # The skeletal quotient over a top cell and the local homology along a fibre

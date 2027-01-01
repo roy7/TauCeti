@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.RootWeight
-public import TauCeti.Algebra.Lie.D4.Tripled.Generated.WeightTorus
+import TauCeti.Algebra.Lie.D4.Tripled.Generated.WeightTorus
 import TauCeti.Algebra.Lie.Matrix.IntegralCast
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 
 /-!
 # Simple-coroot differentials of the generated tripled D₄ group

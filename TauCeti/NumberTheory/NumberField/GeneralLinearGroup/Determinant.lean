@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
-public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
+import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
 
 /-!
 # The norm of the determinant as a character of `GL_n`

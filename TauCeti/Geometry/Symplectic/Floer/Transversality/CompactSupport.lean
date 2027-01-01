@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Parametric
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Surjective
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Surjective
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.Topology.UniformSpace.Equicontinuity.Prod
+public import Mathlib.Analysis.Convex.Uniform.Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local parametric transversality for compactly supported Hamiltonian variations

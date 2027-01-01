@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorField.LieBracket
+import TauCeti.Geometry.Manifold.VectorField.LieBracket
 public import TauCeti.Geometry.Lie.Interior
 public import TauCeti.Geometry.Lie.Tangent.LeftInvariantDerivation
 public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+public import TauCeti.Geometry.Lie.Basic
 
 /-!
 # The Lie equivalence between derivations and the identity tangent space

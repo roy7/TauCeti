@@ -15,6 +15,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.Unit.Extrema
 import TauCeti.Probability.Process.SkorokhodSpace.Unit.Measurable
 import TauCeti.Topology.Order.LeftRightLim
 import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # The Vervaat transform of càdlàg paths on the unit interval

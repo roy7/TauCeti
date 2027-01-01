@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Eigenbasis
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Count
-public import TauCeti.LinearAlgebra.LinearPMap.PointSpectralSubspace
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Count
+import TauCeti.LinearAlgebra.LinearPMap.PointSpectralSubspace
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.MinMax
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.NormalizedMetric
+public import TauCeti.Geometry.Manifold.Morse.IsometricChart
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The low-lying eigenvalues of the Witten Laplacian on a closed manifold

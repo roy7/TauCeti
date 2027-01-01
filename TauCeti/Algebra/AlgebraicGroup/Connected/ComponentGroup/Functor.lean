@@ -6,8 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Group
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
 import Mathlib.Topology.Connected.TotallyDisconnected
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Functoriality of the component group

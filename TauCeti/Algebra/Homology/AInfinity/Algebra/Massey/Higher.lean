@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Massey
 public import TauCeti.LinearAlgebra.TensorCoalgebra.BlockWord
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Higher Massey products of A-infinity algebras

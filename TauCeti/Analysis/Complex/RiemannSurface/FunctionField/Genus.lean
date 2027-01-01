@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The genus of the field of meromorphic functions

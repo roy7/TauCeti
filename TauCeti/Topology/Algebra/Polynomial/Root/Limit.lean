@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.Topology.Algebra.Polynomial.Basic
+public import Mathlib.Topology.Algebra.Ring.Basic
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Degree.Defs
 
 /-!
 # Limits of polynomial roots

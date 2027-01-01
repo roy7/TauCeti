@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.LinearAlgebra.PiTensorProduct.Restricted
 import TauCeti.LinearAlgebra.PiTensorProduct.Map
 

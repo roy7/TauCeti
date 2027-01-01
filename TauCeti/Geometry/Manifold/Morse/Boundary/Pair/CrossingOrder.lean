@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Direction
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Direction
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.OrientingCoordinates
 import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SourceBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.TargetBroken
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The orientation of a Morse–Smale pair near its broken ends follows the crossing time

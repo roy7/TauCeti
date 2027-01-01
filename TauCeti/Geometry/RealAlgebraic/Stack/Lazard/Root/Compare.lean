@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Compare
+import TauCeti.Geometry.RealAlgebraic.Stack.Compare
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Root.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Comparing the indexed roots of Lazard fibres across the base

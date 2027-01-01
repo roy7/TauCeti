@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.Bialgebra.Equiv
 public import TauCeti.Algebra.Group.Invertible
-public import TauCeti.Data.Matrix.Mul
+import TauCeti.Data.Matrix.Mul
 public import TauCeti.LinearAlgebra.Matrix.Congruence
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 public import TauCeti.QuantumGroups.FreeOrthogonal.Star
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose

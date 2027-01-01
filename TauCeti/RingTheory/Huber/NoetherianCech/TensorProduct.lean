@@ -7,8 +7,14 @@ module
 
 public import Mathlib.RingTheory.Localization.Finiteness
 public import TauCeti.RingTheory.Huber.NoetherianCech.Completion
-public import TauCeti.RingTheory.Huber.LocalizationTopology.TensorProduct
+import TauCeti.RingTheory.Huber.LocalizationTopology.TensorProduct
 import TauCeti.Topology.Algebra.Module.TensorProduct
+public import TauCeti.RingTheory.Huber.LocalizationTopology.RatLoc
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Tensor products in the completed rational Čech complex

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Automorphism
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Automorphism
 import TauCeti.FieldTheory.FunctionField.Consequences.LinearSystem.Generation
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rigidity of automorphisms of a function field

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
-public import TauCeti.Analysis.Sobolev.BesselPotential.PlaneShear
+import TauCeti.Analysis.Sobolev.BesselPotential.PlaneShear
+public import TauCeti.Analysis.Distribution.SchwartzSpace.PlaneShear
 
 /-!
 # Shears of the plane on the Besov space `B¹_{2,2}`

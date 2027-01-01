@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.VertexCover
+import TauCeti.Combinatorics.SimpleGraph.VertexCover
 public import TauCeti.Logic.Propositional.ConflictGraph.Basic
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+public import Mathlib.Combinatorics.SimpleGraph.VertexCover
 
 /-!
 # Cliques and vertex covers for clause occurrences

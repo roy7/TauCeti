@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric
-public import TauCeti.Combinatorics.SimpleGraph.Matching.TutteBerge
+import TauCeti.Combinatorics.SimpleGraph.Matching.TutteBerge
 import TauCeti.Combinatorics.SimpleGraph.Density
+public import Mathlib.Combinatorics.SimpleGraph.Matching
 
 /-!
 # Every edge lies in a perfect matching when all edge boundaries are large

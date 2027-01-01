@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Compatible pairs in the explicit-to-algebraic cohomology comparison

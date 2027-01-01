@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.Geometry.Manifold.Gluing.Basic
+import TauCeti.Geometry.Manifold.Gluing.Basic
 public import TauCeti.Geometry.Manifold.Instances.Sigma
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Holomorphic
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Pullback
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Analysis.Complex.Fuchsian.Descent
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The Riemann surface structure on the adelic quotients for `GL₂` over `ℚ`

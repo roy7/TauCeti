@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Neg
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Pointed
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The group law of an elliptic curve commutes with base change

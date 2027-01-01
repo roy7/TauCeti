@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.Cone.ClosedChamber
-public import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
-public import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Reflection
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.OrbitSpace
+import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
+import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Reflection
+import TauCeti.Geometry.Lie.Subgroup.Weyl.OrbitSpace
 import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
 import TauCeti.RepresentationTheory.Continuous.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.RepresentationTheory.OrbitSpace
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.RepresentationTheory.InvariantForm
 
 /-!
 # Closed Weyl chambers parametrize the adjoint and coadjoint orbits

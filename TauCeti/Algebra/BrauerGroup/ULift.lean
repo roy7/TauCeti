@@ -12,6 +12,7 @@ import TauCeti.Algebra.BrauerGroup.Splitting
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.RingTheory.Finiteness.Small
 import Mathlib.RingTheory.SimpleRing.Congr
+import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!
 # The Brauer group of a universe lift

@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Duality
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
 import TauCeti.CategoryTheory.Monoidal.Rigid.SplitSimpleFamily
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rigidity in terms of the extracted F-symbols

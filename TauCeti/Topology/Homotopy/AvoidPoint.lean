@@ -12,6 +12,7 @@ public import Mathlib.Topology.Homotopy.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Geometry.Manifold.SmoothApprox.NowhereZero
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Homotoping a map off a point of a higher-dimensional chart

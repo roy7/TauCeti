@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Prime-discriminant subfield lattices

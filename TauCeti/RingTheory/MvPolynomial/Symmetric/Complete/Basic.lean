@@ -13,6 +13,7 @@ import Mathlib.Data.Finset.Sym
 import TauCeti.Data.Sym.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Evaluating the complete homogeneous symmetric polynomial

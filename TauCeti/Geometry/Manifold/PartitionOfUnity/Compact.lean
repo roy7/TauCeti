@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Geometry.Manifold.Algebra.Monoid
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions

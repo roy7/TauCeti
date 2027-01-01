@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Remainder
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Remainder
+public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
 
 /-!
 # Polynomial certificates for SAGBI subduction

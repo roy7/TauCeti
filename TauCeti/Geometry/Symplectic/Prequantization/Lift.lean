@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Circle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Circle
 public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.VectorField
 public import TauCeti.Geometry.Symplectic.Prequantization.Equivariant
 public import TauCeti.Geometry.Symplectic.Prequantization.Operator
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The prequantum lift of a function

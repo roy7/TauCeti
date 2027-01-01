@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.ShiftedHarderNarasimhan
 import TauCeti.AlgebraicGeometry.LineBundle.Dual
 import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Map
 import TauCeti.LinearAlgebra.Projectivization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The instability of a vector bundle of rank two on a curve

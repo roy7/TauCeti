@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
 public import TauCeti.RepresentationTheory.Continuous.Reduction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Reductions of integral models of characters

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.ExponentialBounds
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Data.Nat.Log
+import TauCeti.Data.Nat.Log
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SearchModulus
 
 /-!

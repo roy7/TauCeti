@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hölder continuity of interval integrals

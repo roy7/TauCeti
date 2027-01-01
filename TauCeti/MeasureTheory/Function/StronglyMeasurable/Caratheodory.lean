@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteSupport
 
 /-!

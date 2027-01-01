@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Amplitude.Expansion
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Continuity of the reduction of an amplitude to its left symbol

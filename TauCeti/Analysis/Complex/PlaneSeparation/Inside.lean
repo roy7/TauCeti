@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
 -- Supplies the locally convex, hence locally connected, instance on the complex plane.
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -15,6 +15,11 @@ import TauCeti.Topology.Closure
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Compactification.OnePoint.FilledHull
 import TauCeti.Topology.Frontier
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Jordan curve theorem: the inside of a Jordan curve is connected

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
-public import TauCeti.Analysis.PDE.SeibergWitten.ConjugationSign
+import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
+import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
+import TauCeti.Analysis.PDE.SeibergWitten.ConjugationSign
+public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The point-pairing sign of charge conjugation along the zero-order homotopy

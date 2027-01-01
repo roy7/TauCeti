@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complex wave front set of a distributional section of a complex bundle

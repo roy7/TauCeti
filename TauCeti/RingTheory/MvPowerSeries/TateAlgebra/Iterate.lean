@@ -7,8 +7,12 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.TateAlgebra
 public import Mathlib.RingTheory.MvPowerSeries.Equiv
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Iteration of Gauss-normed restricted series in one variable

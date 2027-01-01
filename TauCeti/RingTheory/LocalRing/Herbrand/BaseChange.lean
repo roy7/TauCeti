@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LocalRing.Herbrand.Basic
-public import TauCeti.RingTheory.LocalRing.RamificationGroup.BaseChange
+import TauCeti.RingTheory.LocalRing.RamificationGroup.BaseChange
+public import TauCeti.Algebra.TensorProduct.BaseChange
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Ramification filtrations after flat scalar extension

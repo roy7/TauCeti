@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.GluedSolution
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Exhaustion
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.GluedSolution
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Exhaustion
 import TauCeti.Analysis.Normed.Operator.ApproximateInverse
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Gluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # PSS planes converging to a broken plane are glued solutions

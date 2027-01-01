@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Sqrt.ContDiff
+import TauCeti.Analysis.Matrix.Sqrt.ContDiff
 import Mathlib.Tactic.FinCases
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The square root of a symmetric `2 × 2` matrix

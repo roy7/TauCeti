@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Matrix.Cartan.Closed.SpecialLinear
 public import TauCeti.Geometry.Lie.RealReductive.Basic
 public import TauCeti.Geometry.Lie.SpecialLinear.Exponential
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Equiv
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # `SL(n, ℝ)` as a real reductive group

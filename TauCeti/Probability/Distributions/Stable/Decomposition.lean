@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Stable.Basic
-public import TauCeti.Probability.Distributions.Stable.Cutoff
+import TauCeti.Probability.Distributions.Stable.Cutoff
 import TauCeti.MeasureTheory.Measure.LevyConvergence
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
+import TauCeti.Probability.Distributions.Stable.LevyMeasure.LevyKhintchine
+import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
 
 /-!
 # Large-jump and small-jump factors of stable laws

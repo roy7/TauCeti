@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Dense
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Open
 import TauCeti.Algebra.Algebra.Hom
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Blocks
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Parametrizing the integral Chevalley big cell

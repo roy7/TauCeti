@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Pow
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The power map is a local diffeomorphism away from `0`

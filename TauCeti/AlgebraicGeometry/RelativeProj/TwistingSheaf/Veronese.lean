@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Localization
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Localization
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Veronese
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf
 public import TauCeti.AlgebraicGeometry.RelativeProj.Veronese
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 -- isomorphism and the glued module, including in the types of the comparison isomorphisms.
 import all TauCeti.AlgebraicGeometry.RelativeProj.Veronese
 import all TauCeti.AlgebraicGeometry.Modules.Gluing
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The twisting sheaves of the relative `Proj` of a Veronese subalgebra

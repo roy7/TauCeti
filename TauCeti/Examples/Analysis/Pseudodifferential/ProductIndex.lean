@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Torus.Quantization
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Completion
 public import TauCeti.Analysis.Pseudodifferential.Symbol.ConicLift
+import TauCeti.Analysis.Fredholm.Adjoint
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
 
 /-!
 # Checks for the external product of two elliptic operators

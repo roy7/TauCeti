@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Homology.Linear
 public import TauCeti.Algebra.Homology.SquareZero.ShortExact
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
 public import TauCeti.KnotTheory.Grid.Homology.Unblocked
+import TauCeti.Algebra.Homology.OneObject
 
 /-!
 # The exact sequence relating unblocked and simply blocked grid homology

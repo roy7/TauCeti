@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
-public import TauCeti.RingTheory.PicardGroup.RankOne
-public import TauCeti.RingTheory.Spectrum.Prime.Rank.Decomposition
+import TauCeti.RingTheory.PicardGroup.RankOne
+import TauCeti.RingTheory.Spectrum.Prime.Rank.Decomposition
 public import TauCeti.RingTheory.Spectrum.Prime.Rank.Idempotent
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.Idempotents.Module
 
 /-!
 # The determinant of a finite projective module of varying rank

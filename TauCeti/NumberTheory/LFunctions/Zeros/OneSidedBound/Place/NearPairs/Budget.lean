@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.NearPairs.Losses
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.NearPairs.Losses
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.NearPairs.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.FactorialLoss
+public import TauCeti.NumberTheory.ComplexMultiplication.NumbersAtPrime
 
 /-!
 # Small-prime coupling budget for theta derivatives

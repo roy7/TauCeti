@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Ideal.Operations
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic

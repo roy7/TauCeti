@@ -10,6 +10,11 @@ public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 import Mathlib.RingTheory.LocalProperties.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Injectivity of projective conjugation coordinates

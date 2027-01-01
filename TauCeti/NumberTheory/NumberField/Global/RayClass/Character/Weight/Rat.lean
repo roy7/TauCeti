@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.Dirichlet
-public import TauCeti.NumberTheory.LSeries.Convolution
+import TauCeti.NumberTheory.LSeries.Convolution
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Dirichlet
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
 import TauCeti.NumberTheory.NumberField.Ideal.DegreeOne

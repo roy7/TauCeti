@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
-public import TauCeti.Analysis.Sobolev.BesselPotential.FourierWeight
-public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Sobolev.BesselPotential.FourierWeight
+import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+import TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
+public import Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Sobolev embedding with the homogeneous seminorm

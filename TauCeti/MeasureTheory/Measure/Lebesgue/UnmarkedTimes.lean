@@ -7,7 +7,9 @@ module
 
 import Mathlib.Order.DiscreteOrder
 public import TauCeti.Order.MarkedFlag
-public import TauCeti.MeasureTheory.Measure.Lebesgue.IntervalEstimates
+import TauCeti.MeasureTheory.Measure.Lebesgue.IntervalEstimates
+import TauCeti.Order.Height
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # A quantitative bound for unmarked times

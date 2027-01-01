@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
-public import TauCeti.FieldTheory.FunctionField.Differential.Wronskian
+import TauCeti.FieldTheory.FunctionField.Differential.Wronskian
+public import TauCeti.RingTheory.Derivation.Wronskian.Basic
+public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass weight as the order of a Wronskian

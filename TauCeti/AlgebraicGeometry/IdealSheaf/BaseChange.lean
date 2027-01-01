@@ -12,10 +12,12 @@ public import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.AlgebraicGeometry.Morphisms.RingHomProperties
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.CategoryTheory.Comma.Over
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Section
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Base change of ideal sheaves

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 
 /-!
 # Christoffel symbols of a nondegenerate Levi-Civita connection in a chart

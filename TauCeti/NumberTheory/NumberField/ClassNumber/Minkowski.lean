@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 
 import Mathlib.Analysis.Real.Pi.Bounds
+public import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # The Minkowski bound for the class group

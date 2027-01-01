@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Exceptional.Six.Kernel
-public import TauCeti.LinearAlgebra.ExteriorPower.Determinant
+import TauCeti.RepresentationTheory.Spin.Exceptional.Six.Kernel
+import TauCeti.LinearAlgebra.ExteriorPower.Determinant
+public import TauCeti.RepresentationTheory.Spin.Exceptional.Six.ExteriorSquare
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry
 
 /-!
 # The special orthogonal exterior-square action of `SL₄`

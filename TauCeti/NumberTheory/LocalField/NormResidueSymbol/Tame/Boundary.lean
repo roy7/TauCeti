@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.SymbolGroup
 import TauCeti.GroupTheory.Complement.Retraction
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.RingTheory.MilnorK.UniqueDivisibility
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The tame boundary on `K₂` of a local field

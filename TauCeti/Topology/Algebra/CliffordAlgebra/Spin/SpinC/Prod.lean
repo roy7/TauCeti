@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Prod
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Prod
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Prod
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuity of the `Spinᶜ` homomorphism on orthogonal sums

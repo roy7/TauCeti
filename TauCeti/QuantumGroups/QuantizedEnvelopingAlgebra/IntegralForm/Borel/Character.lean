@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Triangular
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The characters of the Borel subalgebra of a specialized integral form

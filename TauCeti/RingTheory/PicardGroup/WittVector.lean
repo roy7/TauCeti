@@ -13,6 +13,7 @@ import TauCeti.RingTheory.PicardGroup.Frobenius
 import TauCeti.RingTheory.PicardGroup.Quotient
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.PicardGroup.BaseChange
 
 /-!
 # Picard groups of quotients of Witt vectors

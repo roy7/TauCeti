@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Square
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mod-two Morse boundary of the opposite function

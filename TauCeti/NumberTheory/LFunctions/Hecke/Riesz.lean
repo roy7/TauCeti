@@ -7,12 +7,16 @@ module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
-public import TauCeti.NumberTheory.LFunctions.Hecke.Nonvanishing
+import TauCeti.NumberTheory.LFunctions.Hecke.Nonvanishing
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.NormCoeff
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Boundary
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Cancellation
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 
 /-!
 # First Riesz sums of nontrivial ray class characters

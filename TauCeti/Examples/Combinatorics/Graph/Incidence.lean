@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Incidence.Union
+import TauCeti.Combinatorics.Graph.Incidence.Union
+public import TauCeti.Combinatorics.Graph.Union
+public import TauCeti.Combinatorics.Graph.Incidence.Basic
 
 /-!
 # Counting parallel edges and loops in a union

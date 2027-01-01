@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Comparison.Area.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OrientationLift
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OrientationLift
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.MeasureTheory.Integral.Bochner.Alternating
 
 /-!
 # Planar area against the canonical manifold orientation

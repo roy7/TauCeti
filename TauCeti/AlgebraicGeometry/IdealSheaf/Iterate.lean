@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Product
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
-public import TauCeti.CategoryTheory.Endomorphism.Power.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.CategoryTheory.Endomorphism.Power.Basic
 import TauCeti.Topology.Sets.Closeds
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # Products of successive pullbacks of an ideal sheaf

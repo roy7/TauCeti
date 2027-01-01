@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Order.Filter.Germ.Basic
 public import TauCeti.Geometry.Manifold.Foliation.Chart
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.Immersion.Differential
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.LinearAlgebra.Prod.Graph
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Transversals of a foliation

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.BoundedAbove
+import TauCeti.MeasureTheory.OptimalTransport.Duality.BoundedAbove
+import TauCeti.MeasureTheory.OptimalTransport.Duality.CyclicalMonotonicity
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
 
 /-!
 # The Schachermayer--Teichmann theorem

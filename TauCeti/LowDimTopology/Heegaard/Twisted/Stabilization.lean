@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Stabilization
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The twisted hat complex is unchanged by stabilization

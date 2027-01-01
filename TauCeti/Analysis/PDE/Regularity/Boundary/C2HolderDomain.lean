@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
 public import TauCeti.Analysis.Holder.OpenSet.Frontier
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.IteratedGradient.Multilinear
 import TauCeti.Analysis.Holder.C2HolderBoundary.Flattening
@@ -20,6 +20,8 @@ import TauCeti.Analysis.Sobolev.W1p.Multiplication
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # `C^{2,α}` regularity of the Dirichlet problem on a domain with `C^{2,α}` boundary

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
-public import TauCeti.Data.ZMod.Three
+import TauCeti.Data.ZMod.Three
 public import TauCeti.NumberTheory.Quaternion.Order.Hurwitz.Map
-public import TauCeti.NumberTheory.Quaternion.Order.Units
+import TauCeti.NumberTheory.Quaternion.Order.Units
 import TauCeti.Algebra.Quaternion.Basic
 import TauCeti.Algebra.Quaternion.SpecialLinear
 import TauCeti.Algebra.Quaternion.SplittingCriterion

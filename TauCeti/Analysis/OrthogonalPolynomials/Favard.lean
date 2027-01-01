@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
 public import TauCeti.RingTheory.Polynomial.ThreeTermRecurrence.Functional
 import TauCeti.Analysis.OrthogonalPolynomials.Hankel
 import TauCeti.LinearAlgebra.Matrix.Hankel.Hamburger
+import TauCeti.LinearAlgebra.Matrix.Hankel.PosSemidef
 
 /-!
 # Favard's theorem

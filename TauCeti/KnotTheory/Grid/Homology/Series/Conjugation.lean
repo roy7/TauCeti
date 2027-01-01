@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Symmetry
-public import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
-public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Transpose
+import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Symmetry
+import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Transpose
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+public import TauCeti.Algebra.Bigraded.Conjugation
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The conjugation symmetry of simply blocked grid homology

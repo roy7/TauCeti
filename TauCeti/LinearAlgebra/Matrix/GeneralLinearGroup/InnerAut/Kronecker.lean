@@ -9,8 +9,8 @@ public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 import TauCeti.LinearAlgebra.Matrix.Kronecker.MulLeftMulRight
 
 /-!

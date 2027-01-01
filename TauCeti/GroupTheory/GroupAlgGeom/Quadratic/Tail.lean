@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Basic
 public import TauCeti.GroupTheory.GroupAlgGeom.SumVars
-import Mathlib.GroupTheory.QuotientGroup.Basic
+public import Mathlib.GroupTheory.QuotientGroup.Basic
 import TauCeti.Data.Set.Function
 import TauCeti.GroupTheory.Subgroup.NormalClosure
 import TauCeti.Logic.Function.Basic

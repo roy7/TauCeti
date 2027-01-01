@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.CompletelyBounded
-public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Transpose.Schatten
 import TauCeti.Analysis.InnerProductSpace.L2.Star
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Duality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The transpose is its own dual for the trace pairing

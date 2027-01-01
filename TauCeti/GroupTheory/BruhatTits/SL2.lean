@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.Order.WithTop.Untop0
 public import Mathlib.RingTheory.Valuation.Basic
 public import TauCeti.GroupTheory.BruhatTits.Valuation
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.RankOne
 import TauCeti.Algebra.Order.Floor.Ring

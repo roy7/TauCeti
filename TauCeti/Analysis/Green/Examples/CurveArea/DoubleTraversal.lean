@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A circle traversed twice

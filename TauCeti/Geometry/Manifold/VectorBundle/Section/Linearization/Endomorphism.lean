@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The linearization of a field of tangent endomorphisms in a chart

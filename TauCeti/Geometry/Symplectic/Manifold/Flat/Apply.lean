@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evaluating flat maps of two-forms

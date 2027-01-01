@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convolution.Young
+import TauCeti.Analysis.Convolution.Young
 import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Constructions.Pi.Cond
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Group.Opposite
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.AEMeasurable
 import TauCeti.Probability.Moments.MarcinkiewiczZygmund
+public import TauCeti.MeasureTheory.Group.Convolution.Basic
 
 /-!
 # The Croot–Sisask lemma on almost periodicity of convolutions

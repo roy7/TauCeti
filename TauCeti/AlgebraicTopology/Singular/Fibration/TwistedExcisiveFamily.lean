@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Excisive
-public import TauCeti.Topology.CWComplex.Classical.RadialNeighborhood
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Excisive
+import TauCeti.Topology.CWComplex.Classical.RadialNeighborhood
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Preimages of families of subcomplexes, with local coefficients

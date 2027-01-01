@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Normed.Lp.Inclusion
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert–Schmidt operators through the inclusions `ℓ¹ → ℓ² → ℓ∞`

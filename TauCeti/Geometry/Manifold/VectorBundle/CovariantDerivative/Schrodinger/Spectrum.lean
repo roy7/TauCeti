@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Schrodinger.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Schrodinger.Regularity
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Index
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SuccessiveMinima
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Manifold.VectorBundle.Section.InfiniteDimensional
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Schrodinger.Form
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spectrum and Morse index of a Schrödinger operator on a vector bundle

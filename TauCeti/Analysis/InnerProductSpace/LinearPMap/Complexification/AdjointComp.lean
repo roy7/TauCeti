@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complexification and the operator `T†T`

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.FieldTheory.RatFunc.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.PurelyTranscendental
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.PurelyTranscendental
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Anisotropic quadratic forms over purely transcendental extensions

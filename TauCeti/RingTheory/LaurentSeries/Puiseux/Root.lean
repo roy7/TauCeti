@@ -14,6 +14,7 @@ import TauCeti.RingTheory.LaurentSeries.Root
 import TauCeti.RingTheory.PowerSeries.Hensel
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
 import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Data.Rat.NumDenDvd
 
 /-!
 # Roots and level membership in the Puiseux field

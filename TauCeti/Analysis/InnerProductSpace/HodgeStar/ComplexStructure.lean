@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 -- Private: adapted orthonormal bases of an orthogonal complex structure are used only in proofs.
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The compatible complex structure of a self-dual two-form in dimension four

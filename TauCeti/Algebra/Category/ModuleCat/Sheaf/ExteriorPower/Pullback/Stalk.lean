@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Pullback
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Stalk
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Stalk
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 
 /-!
 # Pullback commutes with exterior powers on ringed spaces

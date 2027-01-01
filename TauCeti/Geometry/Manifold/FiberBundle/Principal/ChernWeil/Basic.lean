@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.InvariantPolynomial
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.MultilinearPow
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
 import TauCeti.Geometry.Lie.Functor
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Bianchi
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Chern–Weil forms

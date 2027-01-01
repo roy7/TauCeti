@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Basic
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Assembly
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak derivative of the chart data of a Sobolev tuple

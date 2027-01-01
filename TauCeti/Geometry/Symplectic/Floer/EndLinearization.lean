@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Estimate
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The linearized Floer operator on a cylindrical end

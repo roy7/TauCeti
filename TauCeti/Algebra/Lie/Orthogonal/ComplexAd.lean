@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Algebra.Star.UnitaryStarAlgAut
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Unitary
 public import TauCeti.RepresentationTheory.LieHom
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The conjugation action of the real orthogonal group on complex matrices

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Araki
-public import TauCeti.RingTheory.FormalGroup.Typical.Universal
+import TauCeti.RingTheory.FormalGroup.Typical.Universal
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
 import TauCeti.Data.Nat.Cast.Prime
 import TauCeti.RingTheory.FormalGroup.Hazewinkel.Araki
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Araki's generators of the universal `p`-typical law

@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.RootLattice
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.RealModel
+import TauCeti.Algebra.Module.ZLattice.RootLattice
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.RealModel
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Nebentypus
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.GeneralLevel
 import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Basic
 import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.Algebra.Module.ZLattice.ModelShell
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The theta series of D₄

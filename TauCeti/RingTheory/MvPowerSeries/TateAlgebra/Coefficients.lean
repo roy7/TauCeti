@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 
 /-!
 # The coefficient model of the unit-radius Tate algebra

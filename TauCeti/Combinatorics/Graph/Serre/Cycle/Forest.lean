@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Path.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!

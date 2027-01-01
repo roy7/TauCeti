@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Relative
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Support
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell.Relative
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Relative
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Support
+import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell.Relative
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver.Relative
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
 
 /-!
 # Classes living over the fundamental class of a base with boundary, on Brown's twisted complex

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Complex.Conjugate
 public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Totally real subspaces of the conjugate

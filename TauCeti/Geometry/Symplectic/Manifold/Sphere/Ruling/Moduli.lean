@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
 public import TauCeti.Topology.ContinuousMap.UnparametrizedMap
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
+import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The one-marked moduli spaces of the ruling classes of `S² × S²`

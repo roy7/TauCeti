@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
 public import TauCeti.Combinatorics.SimpleGraph.FirstEntranceTree
-public import TauCeti.Probability.MarkovChain.Reachability
-public import TauCeti.Probability.MarkovChain.Recurrence
+import TauCeti.Probability.MarkovChain.Reachability
+import TauCeti.Probability.MarkovChain.Recurrence
+public import TauCeti.Probability.Process.Markov.Chain
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The first-entrance tree of the random walk

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.MonicFactorization
-public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Quotient
+import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.MonicFactorization
+import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Quotient
 import TauCeti.LinearAlgebra.Quotient.SpanSingleton
+public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Slopes
+import TauCeti.Algebra.SkewMonoidAlgebra.Valuation
+import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Division
+import TauCeti.Algebra.SkewMonoidAlgebra.NoZeroDivisors
+public import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Formal threshold splitting of cyclic skew Laurent modules

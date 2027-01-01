@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.Galois
+import TauCeti.Algebra.Bialgebra.GroupLike.Galois
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rational characters are the Galois-fixed geometric characters

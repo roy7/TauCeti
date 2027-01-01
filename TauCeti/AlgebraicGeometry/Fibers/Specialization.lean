@@ -8,7 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Birational.RationalMap.ValuationRing
 public import TauCeti.AlgebraicGeometry.Fibers.BaseChange
 public import TauCeti.AlgebraicGeometry.Fibers.Composition
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Section
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Section
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Specialization of rational points of the generic fibre

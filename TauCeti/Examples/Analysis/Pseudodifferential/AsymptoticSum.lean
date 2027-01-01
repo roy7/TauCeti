@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.CutoffInverse
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+import TauCeti.Analysis.Pseudodifferential.Symbol.CutoffInverse
+import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 import TauCeti.Analysis.Pseudodifferential.Symbol.HighFrequency
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Remainder
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Examples: classical expansions and asymptotic sums of symbols

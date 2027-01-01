@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 import Mathlib.Tactic.LinearCombination
+import TauCeti.GroupTheory.SemidirectProduct
 
 /-!
 # Derived subgroup of the affine group

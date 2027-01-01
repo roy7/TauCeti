@@ -11,17 +11,19 @@ public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 -- Mathlib does not expose the finite-set definition needed for scalar invariance.
 import all Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
-public import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
-public import TauCeti.LinearAlgebra.QuadraticForm.PosDef
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
-public import TauCeti.LinearAlgebra.Submodule.Prod.Basic
+import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.Submodule.Prod.Basic
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
+public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 
 /-!
 # Definiteness and the signature of a quadratic form

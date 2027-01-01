@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Lebesgue.FiberRatio
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.AtomComparison
+import TauCeti.MeasureTheory.Integral.Lebesgue.FiberRatio
+import TauCeti.InformationTheory.ConditionalLabelEntropy.AtomComparison
 public import TauCeti.InformationTheory.ConditionalLabelEntropy.Mass
 
 /-!

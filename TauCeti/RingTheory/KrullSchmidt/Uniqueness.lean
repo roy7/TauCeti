@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Equiv.Option
-public import TauCeti.RingTheory.KrullSchmidt.Exchange
+import TauCeti.Logic.Equiv.Option
+import TauCeti.RingTheory.KrullSchmidt.Exchange
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
+import TauCeti.Order.SupIndep
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # The Krull-Schmidt theorem

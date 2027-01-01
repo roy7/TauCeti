@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Classification
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Classification
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Pullback
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Tensor
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.GroupCocycle
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.Exponential
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.SingularCohomology
-public import TauCeti.Topology.Sheaves.Cech.Pullback
+import TauCeti.Topology.Sheaves.Cech.Pullback
 import TauCeti.Topology.FiberBundle.Countable
 import TauCeti.Topology.FiberBundle.Pullback.Atlas
+public import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
+import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Principal circle bundles on a smooth good cover are classified by Čech `H²(C; ℤ_M)`

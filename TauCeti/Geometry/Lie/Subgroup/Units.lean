@@ -8,9 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Differential
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
 public import TauCeti.Topology.Algebra.Group.Connected
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.LinearAlgebra.Matrix.ToLin
@@ -21,6 +21,11 @@ import TauCeti.Geometry.Lie.Subgroup.Immersed.LieAlgebra
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Geometry.Lie.Functor
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra and tangent spaces of a subgroup of the units of a normed algebra

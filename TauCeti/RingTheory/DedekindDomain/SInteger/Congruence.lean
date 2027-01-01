@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Quotient
 public import TauCeti.RingTheory.DedekindDomain.Ideal.Congruence
+import Mathlib.RingTheory.DedekindDomain.Factorization
 
 /-!
 # The finite multiplicative congruence quotient

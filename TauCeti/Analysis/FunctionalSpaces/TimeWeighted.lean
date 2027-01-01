@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-public import TauCeti.Topology.ContinuousMap.Bounded.Normed
+import TauCeti.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Analysis.Normed.Operator.Bilinear
 
 /-!
 # Time-weighted spaces of continuous functions

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Jacobson.Radical
-public import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 import TauCeti.RingTheory.Ideal.Idempotent.Reduction
 import TauCeti.RingTheory.Ideal.Maps
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Left heredity ideals

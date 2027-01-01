@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+import TauCeti.Analysis.CStarAlgebra.Matrix.Order
 public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Analysis.Matrix.PosSemidef.FinTwo
+import TauCeti.Analysis.Matrix.PosSemidef.FinTwo
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order
 
 /-!

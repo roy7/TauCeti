@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.StarConvex
+import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.StarConvex
 public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Excision
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
 
 /-!
 # Classes supported on the core of a framed tube and on a closed tube about it

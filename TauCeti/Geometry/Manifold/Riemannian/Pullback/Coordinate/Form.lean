@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # A Riemannian metric in coordinates, as a field of bilinear forms

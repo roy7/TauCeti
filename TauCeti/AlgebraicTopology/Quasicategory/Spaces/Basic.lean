@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialCategory.SimplicialObject
-public import TauCeti.AlgebraicTopology.SimplicialNerve.Quasicategory
+import TauCeti.AlgebraicTopology.SimplicialNerve.Quasicategory
 import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 import TauCeti.CategoryTheory.Enriched.Ordinary.Basic
+public import Mathlib.AlgebraicTopology.SimplicialNerve
+public import Mathlib.AlgebraicTopology.Quasicategory.Basic
 
 /-!
 # The simplicial category of Kan complexes and the quasicategory `Spaces`

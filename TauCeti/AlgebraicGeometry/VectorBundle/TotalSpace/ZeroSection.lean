@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
 import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The zero section of a total space and the vanishing of sections

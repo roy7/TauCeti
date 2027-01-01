@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Regular.RegularSequence
 public import Mathlib.RingTheory.RingHom.Flat
 import TauCeti.RingTheory.Depth.WeaklyRegular
 import TauCeti.RingTheory.MvPolynomial.Triangular
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Vanishing below the depth, axiomatically

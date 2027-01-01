@@ -7,11 +7,19 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 public import TauCeti.AlgebraicGeometry.Pullback.FirstProjection
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiSeparated
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Over
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.Topology.LocallyConstant.Fiber
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pointwise degree of relative Picard classes

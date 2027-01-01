@@ -17,6 +17,9 @@ import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Complex.RealRank
 import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.Symplectic.RealRank
 import TauCeti.Algebra.Lie.Symplectic.SpecialLinear
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Values of the real rank

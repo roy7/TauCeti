@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.OffDiagonal
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
-public import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.OffDiagonal
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
+import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Marcinkiewicz interpolation between two finite exponents

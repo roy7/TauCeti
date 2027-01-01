@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.Derivation.Gauge.Basic
 public import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.Algebra.Lie.BaseChange.Basic
@@ -22,6 +22,9 @@ import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.RingTheory.PowerSeries.DifferentialEquation
 import TauCeti.RingTheory.PowerSeries.Exp.Basic
 import TauCeti.RingTheory.PowerSeries.Jet.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Horizontal reductions of a connection on the formal disc

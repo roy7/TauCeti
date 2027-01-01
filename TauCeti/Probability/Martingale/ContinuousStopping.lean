@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.Probability.Martingale.CountableStopping
+import TauCeti.Probability.Martingale.CountableStopping
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -16,6 +16,10 @@ import TauCeti.Probability.Martingale.ContinuousStopping.Submartingale
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Stopping
 import TauCeti.Probability.Process.StoppingApproximation
+public import TauCeti.Probability.Process.StopIndicator
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Topology.Order.WithTop
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Optional sampling for right-continuous martingales

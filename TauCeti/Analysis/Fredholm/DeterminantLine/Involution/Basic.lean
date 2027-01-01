@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
+import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
+import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
 public import TauCeti.Analysis.Fredholm.Involution
 public import TauCeti.Analysis.Normed.Operator.Eigenspace
 public import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
 public import TauCeti.LinearAlgebra.TensorProduct.Separation
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinant lines of operators commuting with involutions

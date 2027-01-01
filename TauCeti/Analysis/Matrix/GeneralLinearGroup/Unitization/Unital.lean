@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` through the unitization agrees with `K₁` of a unital algebra

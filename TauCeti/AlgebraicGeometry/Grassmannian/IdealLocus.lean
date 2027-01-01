@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
-public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
+import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
 public import TauCeti.AlgebraicGeometry.Grassmannian.Congr
-public import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
+import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!
 # Closed subschemes of the Grassmannian scheme cut out by ideals of points

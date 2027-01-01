@@ -8,6 +8,7 @@ module
 public import TauCeti.SecondOrderArithmetic.Coding.Pairing
 import Mathlib.Tactic.Ring
 import TauCeti.ModelTheory.Semantics
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Canonical codes and `Σ⁰₀`-definability of integers in models of `RCA₀`

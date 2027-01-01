@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
+import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
 public import TauCeti.Geometry.Manifold.SmoothSingular.Smoothing
 public import TauCeti.Geometry.Manifold.DeRham.Map
 public import TauCeti.Algebra.Homology.Kronecker
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+public import TauCeti.Geometry.Manifold.SmoothSingular.Chains
+public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Periods of closed forms on integral smooth singular and singular homology

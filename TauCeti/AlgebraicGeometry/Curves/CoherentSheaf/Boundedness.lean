@@ -16,6 +16,15 @@ import TauCeti.AlgebraicGeometry.Curves.Projectivity
 import TauCeti.AlgebraicGeometry.LineBundle.Twisted.DualCohomology
 import TauCeti.AlgebraicGeometry.Modules.Biprod
 import TauCeti.CategoryTheory.Abelian.SerreClass.Noetherian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+import TauCeti.AlgebraicGeometry.Curves.Degree.Power
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Boundedness of coherent sheaves on a curve

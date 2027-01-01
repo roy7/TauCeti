@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.ApproxProd
-public import TauCeti.NumberTheory.Height.Primitive
+import TauCeti.NumberTheory.Height.Primitive
 
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.GeneralProd
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Primitive
+import TauCeti.NumberTheory.Height.SInteger
+public import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 
 /-!
 # The affine product of a system of linear forms

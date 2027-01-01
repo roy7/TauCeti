@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.BochnerIntegral
-public import TauCeti.Analysis.Analytic.Composition
-public import TauCeti.Analysis.Analytic.Constructions
-public import TauCeti.Analysis.Quaternion.Forms
+import TauCeti.Analysis.Analytic.BochnerIntegral
+import TauCeti.Analysis.Analytic.Composition
+import TauCeti.Analysis.Analytic.Constructions
+import TauCeti.Analysis.Quaternion.Forms
 public import TauCeti.Analysis.Quaternion.Kernel
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Box
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.ContinuousMap.Algebra
 import TauCeti.Topology.ContinuousMap.Compact
+public import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 
 /-!
 # Power-series expansion and real analyticity of Cauchy–Fueter potentials

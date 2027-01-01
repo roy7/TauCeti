@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Bot
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Interval.Bot
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Interval.Bot
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Duality
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.OrdinalSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+public import TauCeti.AlgebraicTopology.SimplexCategory.TopBotDuality
+public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
 
 /-!
 # Realization of interval gluing into bottom-preserving walking-adjunction cells

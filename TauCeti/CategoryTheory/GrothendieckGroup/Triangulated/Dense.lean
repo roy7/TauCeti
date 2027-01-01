@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.Split.Dense
+import TauCeti.CategoryTheory.GrothendieckGroup.Split.Dense
 public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Small
-public import TauCeti.CategoryTheory.Triangulated.Dense
+import TauCeti.CategoryTheory.Triangulated.Dense
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.CategoryTheory.ObjectProperty.StableClasses
+import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.CategoryTheory.Triangulated.Biproduct
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Dense triangulated subcategories are classified by triangulated `K₀`

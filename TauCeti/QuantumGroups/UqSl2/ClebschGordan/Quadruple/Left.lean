@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Pentagon
-public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.FamilyTensor
+import TauCeti.QuantumGroups.UqSl2.ClebschGordan.FamilyTensor
 
 /-!
 # Complete coordinates for the fully left-associated fourfold tensor

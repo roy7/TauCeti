@@ -11,6 +11,9 @@ import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.SpecialFunctions.Gaussian.HolomorphicReproducing
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Reproducing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The unitary orbital integral as a reproducing kernel

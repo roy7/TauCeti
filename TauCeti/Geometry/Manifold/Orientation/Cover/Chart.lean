@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 
 /-!
 # Orientations read through a chart

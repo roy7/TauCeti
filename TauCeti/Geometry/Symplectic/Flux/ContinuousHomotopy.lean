@@ -5,18 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
-public import TauCeti.Geometry.Manifold.DeRham.PathIntegral
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
-public import TauCeti.Geometry.Manifold.SmoothSingular.Torus
-public import TauCeti.Geometry.Symplectic.Flux.Reparam
-public import TauCeti.Geometry.Symplectic.Flux.Sweep
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+import TauCeti.Geometry.Manifold.DeRham.PathIntegral
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Manifold.SmoothSingular.Torus
+import TauCeti.Geometry.Symplectic.Flux.Reparam
+import TauCeti.Geometry.Symplectic.Flux.Sweep
 import Mathlib.Topology.Algebra.Order.Floor
 import TauCeti.Algebra.AddCircle.Fract
 import TauCeti.Geometry.Manifold.ContMDiff.Fract
 import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+import TauCeti.Geometry.Symplectic.Flux.Trans
+public import TauCeti.Geometry.Symplectic.Flux
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The flux is invariant under continuous homotopy

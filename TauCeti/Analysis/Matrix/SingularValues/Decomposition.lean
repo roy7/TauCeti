@@ -5,8 +5,9 @@ Authors: Bastiaan Braams, Claude
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SingularValues
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The singular value decomposition in matrix form

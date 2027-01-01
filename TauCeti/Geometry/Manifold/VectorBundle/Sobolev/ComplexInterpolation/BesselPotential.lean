@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.OrderInterpolation
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
-import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
+import TauCeti.Analysis.Sobolev.BesselPotential.OrderInterpolation
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.LinearAlgebra.Complex.Module
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex interpolation of the Bessel-potential spaces of a vector bundle

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.LinearAlgebra.End.CharP
+import TauCeti.LinearAlgebra.End.CharP
 
 import TauCeti.LinearAlgebra.End.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness

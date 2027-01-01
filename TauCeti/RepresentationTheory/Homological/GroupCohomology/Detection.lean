@@ -7,11 +7,13 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Evaluation
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Evaluation
 import Mathlib.GroupTheory.Abelianization.Defs
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Detecting first cohomology classes by two restrictions

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Plucker.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.RankOne
+import TauCeti.AlgebraicGeometry.Grassmannian.Plucker.Basic
+import TauCeti.AlgebraicGeometry.Grassmannian.RankOne
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.AlgebraicGeometry.Grassmannian.Basic
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 
 /-!
 # Projectivity of the Grassmannian

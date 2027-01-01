@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Continuous.LpKoopman
 import TauCeti.MeasureTheory.Function.Lp.Operator.Orbit
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 import TauCeti.RepresentationTheory.Continuous.Subrepresentation
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Unitary models of strongly continuous representations of compact groups

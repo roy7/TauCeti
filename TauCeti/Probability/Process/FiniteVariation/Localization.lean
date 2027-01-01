@@ -9,6 +9,7 @@ public import Mathlib.Probability.Martingale.BorelCantelli
 public import TauCeti.Probability.Process.FiniteVariation
 import TauCeti.Probability.Process.LevelLocalizer
 import TauCeti.Topology.EMetricSpace.BoundedVariation.LeftApproximation
+import TauCeti.Probability.Process.LocalProperty
 
 /-!
 # Localization of the variation of a process

@@ -8,10 +8,12 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Permutation
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Permutation
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.Probability.HasLaw
 import TauCeti.MeasureTheory.Constructions.Pi.Sum
+public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Basic
+public import TauCeti.Data.Fin.Sum
 
 /-!
 # De Bruijn's integration formulas

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.AdicCompletion.MulSemiringAction
+import TauCeti.RingTheory.AdicCompletion.MulSemiringAction
 public import TauCeti.RingTheory.AdicCompletion.TensorProduct
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
 
 import TauCeti.RingTheory.AdicCompletion.LocalRing
@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Invariant.Finite
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Finite
 import TauCeti.RingTheory.RegularLocalRing.RingEquiv
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Invariants of a finite group and completion of local rings

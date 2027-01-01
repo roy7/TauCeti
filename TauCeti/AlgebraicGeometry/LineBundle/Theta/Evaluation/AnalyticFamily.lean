@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Isomorphism
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Isomorphism
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
 
 /-!
 # Theta evaluation along an analytic family

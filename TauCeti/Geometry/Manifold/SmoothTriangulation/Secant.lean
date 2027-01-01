@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.SecantEstimate
 import TauCeti.Analysis.Convex.StdSimplex.Faces
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Secant maps of smooth triangulations

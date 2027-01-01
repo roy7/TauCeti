@@ -8,7 +8,8 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Subgraph
 public import Mathlib.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Data.ENat.Lattice
+import TauCeti.Data.ENat.Lattice
+public import Mathlib.Data.ENat.Lattice
 
 /-!
 # The edge connectivity of a simple graph

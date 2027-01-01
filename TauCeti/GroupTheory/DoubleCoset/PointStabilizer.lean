@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.GroupTheory.DoubleCoset.Identity
 public import Mathlib.Algebra.Group.End
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.Group
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # The double cosets of a point stabilizer in a symmetric group

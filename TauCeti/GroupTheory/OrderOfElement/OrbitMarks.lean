@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Words.MarkClusters
-public import TauCeti.GroupTheory.OrderOfElement.NoRelation
+import TauCeti.GroupTheory.OrderOfElement.NoRelation
+public import TauCeti.Combinatorics.Additive.NoRelation
 
 /-!
 # Cyclic words marked by intersections with a power image

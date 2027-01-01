@@ -17,12 +17,13 @@ import Mathlib.Analysis.Normed.Ring.Lemmas
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Topology.Algebra.Monoid
 import Mathlib.Topology.Order.Compact
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Rank.Closed
 import TauCeti.LinearAlgebra.Matrix.Rank.Factorization
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
 import TauCeti.Logic.Equiv.Prod
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # The Tucker format of tensors

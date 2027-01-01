@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.DimensionVector
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Reflection.Root
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # A positive definite Tits form forces finite representation type

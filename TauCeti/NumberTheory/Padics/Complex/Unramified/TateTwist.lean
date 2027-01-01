@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.Padics.Complex.TateTwist
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.NormalizedTrace
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Unramified
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 
 /-!
 # Tate's theorem over the maximal unramified extension of `ℚ_p`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Matrix
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Matrix
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Positive nonsimple short-root homomorphisms of the short-root G₂ carrier

@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Module.LinearMap.Defs
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Commutation
 import TauCeti.Data.Set.Card
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Differential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Mod-two chain homotopies counting trajectories of index `-1`

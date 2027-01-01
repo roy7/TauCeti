@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.FixedPoints
+import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 
 import Mathlib.RingTheory.Localization.Finiteness
 import TauCeti.NumberTheory.Padics.Complex.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Analysis.Normed.Field.Instances
 
 /-!
 # Galois characterization and approximation by integral subring towers in `ℂ_p`

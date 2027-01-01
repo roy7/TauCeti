@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Discriminant
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Discriminant
 import Mathlib.Tactic.NormNum.IsSquare
 import TauCeti.Data.ZMod.Two
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 
 /-!
 # Integer multiples of `⟨1⟩` in the Witt ring

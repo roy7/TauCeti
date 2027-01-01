@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Prestackification.Universal
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Universal

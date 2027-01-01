@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Colength
+import TauCeti.LinearAlgebra.Matrix.Colength
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.DivisorConstant
 import Mathlib.Tactic.Ring
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Colength from the two end factors of an edge Hecke matrix

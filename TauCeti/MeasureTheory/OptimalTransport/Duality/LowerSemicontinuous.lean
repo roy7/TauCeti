@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.Compact
+import TauCeti.MeasureTheory.OptimalTransport.Duality.Compact
 import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction
 import TauCeti.MeasureTheory.OptimalTransport.Duality.Attainment
 import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Compact
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
 
 /-!
 # Kantorovich duality for lower-semicontinuous costs

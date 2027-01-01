@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The phase space of the spherical pendulum as a smooth manifold

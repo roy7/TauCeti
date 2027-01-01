@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Coefficients
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Coefficients
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
 import TauCeti.Geometry.Manifold.Complex.Analytic
@@ -14,6 +14,12 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Adjoint
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal model structure on the total space of a line bundle

@@ -14,6 +14,8 @@ import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Law
 import TauCeti.Probability.Moments.Covariance.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mean and variance of Gaussian quadratic forms

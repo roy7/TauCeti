@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
 public import TauCeti.RingTheory.Kaehler.DeRham.LieDerivative.Basic
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # Lie derivatives on algebraic de Rham cohomology

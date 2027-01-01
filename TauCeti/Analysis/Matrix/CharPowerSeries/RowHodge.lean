@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.Face
-public import TauCeti.Analysis.Matrix.CharPowerSeries.Rearrangement
-public import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.Analysis.Matrix.CharPowerSeries.Rearrangement
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 import TauCeti.Analysis.Matrix.CharPowerSeries.Weight
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import TauCeti.Topology.Order.DecreasingRearrangement.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Row Hodge lower polygons of principal-minor series

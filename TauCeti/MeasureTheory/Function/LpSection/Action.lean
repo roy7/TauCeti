@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.LpSection.Dense
-public import TauCeti.MeasureTheory.Function.LpSection.StrongContinuity
+import TauCeti.MeasureTheory.Function.LpSection.StrongContinuity
 public import TauCeti.RepresentationTheory.Continuous.GraphSpace
-public import TauCeti.RepresentationTheory.Compact.GFiniteDensity
+import TauCeti.RepresentationTheory.Compact.GFiniteDensity
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman
 public import TauCeti.Topology.VectorBundle.IsometricAction
+public import TauCeti.MeasureTheory.Function.LpSection.BundleMap
+public import TauCeti.RepresentationTheory.GFinite
 
 /-!
 # The `Lᵖ`-section representation of a group acting on a vector bundle

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.CechDescent
-public import TauCeti.CategoryTheory.Limits.Shapes.WidePushout.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.CechDescent
+import TauCeti.CategoryTheory.Limits.Shapes.WidePushout.Basic
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.ShortExact
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
 
 /-!
 # Flat base change for the relative cohomology of represented points

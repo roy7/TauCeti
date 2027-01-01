@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Dimension
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Restriction
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
 import Mathlib.Data.Nat.Cast.Order.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.LinkStar
 
 /-!
 # Stellar subdivision at a face

@@ -20,7 +20,7 @@ import Mathlib.Topology.Order.Lattice
 import TauCeti.Analysis.Convex.Cone.Extension
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.MeasureTheory.Function.AEEqOfIntegral.Continuous
-import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Compact
 import TauCeti.MeasureTheory.Measure.Subtype
 import TauCeti.MeasureTheory.OptimalTransport.Disintegration

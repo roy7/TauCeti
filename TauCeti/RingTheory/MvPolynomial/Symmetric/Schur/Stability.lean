@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Stability of the symmetric polynomials of a fixed degree

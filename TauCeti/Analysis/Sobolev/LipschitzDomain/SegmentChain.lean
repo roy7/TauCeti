@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Calculus.MeanValue
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 

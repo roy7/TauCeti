@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
-public import TauCeti.Probability.Martingale.Symmetrization
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
+import TauCeti.Probability.Martingale.Symmetrization
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.Probability.Martingale.Difference.OnCover
+public import TauCeti.Probability.Martingale.Difference.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Randomized martingale bounds including the initial value

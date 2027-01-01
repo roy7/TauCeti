@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Equivariant.Basic
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.CategoryTheory.Extensive
 import TauCeti.CategoryTheory.Inserter.Limits
 import TauCeti.CategoryTheory.NatTrans.IsoLocus
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+public import Mathlib.CategoryTheory.Galois.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The Galois category of equivariant finite étale covers

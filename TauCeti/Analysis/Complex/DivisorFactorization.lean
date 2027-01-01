@@ -5,13 +5,15 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.BranchLogRoot
-public import TauCeti.Analysis.Meromorphic.Order
-public import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Complex.BranchLogRoot
+import TauCeti.Analysis.Meromorphic.Order
+import TauCeti.Analysis.Meromorphic.Divisor
 public import Mathlib.Analysis.Meromorphic.NormalForm
 public import Mathlib.Analysis.Meromorphic.FactorizedRational
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Convex.SimplyConnected
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Holomorphic functions with equal divisors differ by an exponential factor

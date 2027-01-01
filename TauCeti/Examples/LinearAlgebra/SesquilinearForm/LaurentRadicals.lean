@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Regular
+import TauCeti.Algebra.Polynomial.Laurent.Regular
 public import TauCeti.LinearAlgebra.SesquilinearForm.LaurentSpecialization
 public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Basic
 

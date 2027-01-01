@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fin.Tuple.Basic
-public import TauCeti.Data.Setoid.Finite
+import TauCeti.Data.Setoid.Finite
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Data.Setoid.Basic
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Equality patterns of pairs of tuples

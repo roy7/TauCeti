@@ -15,6 +15,7 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.IteratedTensorProduct
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 
 /-!
 # Finite products of general linear groups

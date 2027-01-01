@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 public import TauCeti.Topology.WedgeSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Points with no Euclidean neighbourhood

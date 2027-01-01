@@ -7,14 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Subobject.ArtinianObject
 public import Mathlib.CategoryTheory.Subobject.NoetherianObject
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
-public import TauCeti.RingTheory.Nilpotent.Annihilator
+import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
+import TauCeti.RingTheory.Nilpotent.Annihilator
 
 import Mathlib.Order.OrderIsoNat
 import TauCeti.CategoryTheory.Preadditive.ModCat.Artinian
 import TauCeti.CategoryTheory.Preadditive.ModCat.Noetherian
 import TauCeti.Data.List.ProdOfFn
 import TauCeti.Order.ModularLattice.ChainCondition
+public import TauCeti.Algebra.GroupWithZero.Annihilator
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 /-!
 # Nil subsets of endomorphism rings of Artinian and Noetherian modules

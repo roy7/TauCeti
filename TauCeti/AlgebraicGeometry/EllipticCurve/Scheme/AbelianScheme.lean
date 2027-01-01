@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AbelianVariety
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
 
 /-!
 # The abelian scheme of an elliptic Weierstrass curve

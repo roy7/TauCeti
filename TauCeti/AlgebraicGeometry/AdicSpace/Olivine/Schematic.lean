@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Valuation.Center
 import TauCeti.RingTheory.Valuation.RestrictToConvex
 import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 
 /-!
 # Schematic closed subsets of the olivine spectrum

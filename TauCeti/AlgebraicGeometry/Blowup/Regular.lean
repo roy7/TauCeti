@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
+import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.Blowup.BaseChange
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Descent
 import TauCeti.RingTheory.Ideal.AffineBlowup.Regular
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Blowing up a regular surface at a point

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # One-forms in tangent coordinates

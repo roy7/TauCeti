@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.RingTheory.GradedAlgebra.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Pushforward along a map out of a Frobenius algebra

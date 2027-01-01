@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ModularLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The modular short-root coordinate space in type F₄

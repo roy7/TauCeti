@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
 import TauCeti.Algebra.Group.Subgroup.ModularLaw
 import TauCeti.RepresentationTheory.Coinvariants.Stages
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Transitivity of the Jacquet functor

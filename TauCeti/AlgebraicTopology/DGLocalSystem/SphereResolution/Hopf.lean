@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution.Coefficients
-public import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Hopf
+import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution.Coefficients
+import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Hopf
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+import TauCeti.AlgebraicTopology.DGLocalSystem.OrbitHomology
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 
 /-!
 # The sphere `S²` with coefficients in the DG local system of the Hopf fibration

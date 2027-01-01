@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
-public import TauCeti.Examples.Algebra.Category.ModuleCat.FiniteProjective.KZero.Relative
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
+import TauCeti.Examples.Algebra.Category.ModuleCat.FiniteProjective.KZero.Relative
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Relative
 import TauCeti.Algebra.Group.Prod
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Relative
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The arithmetic Milnor square modulo five

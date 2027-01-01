@@ -7,8 +7,8 @@ module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.CoefficientRing
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+import TauCeti.RingTheory.GradedAlgebra.Generators
 
 import Mathlib.LinearAlgebra.DirectSum.Basis
 import Mathlib.LinearAlgebra.FreeModule.PID

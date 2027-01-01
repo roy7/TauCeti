@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Young.BorderStripTableau
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.MurnaghanNakayama
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Schur polynomials times products of power sums

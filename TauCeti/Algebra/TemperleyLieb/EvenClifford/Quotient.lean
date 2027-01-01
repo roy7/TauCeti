@@ -14,6 +14,10 @@ import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Radical
+public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Jones quotient at `δ = √2` as an even Clifford algebra

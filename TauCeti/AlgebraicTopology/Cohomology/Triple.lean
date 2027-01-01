@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import TauCeti.AlgebraicTopology.Singular.Triple
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The long exact sequence of a triple in relative singular cohomology

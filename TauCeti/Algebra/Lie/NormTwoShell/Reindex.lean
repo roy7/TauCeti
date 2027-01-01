@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.NormTwoShell.CoverLift
-import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.Data.Matrix.DotProduct
 
 /-!
 # Relabelling the vertices of the signed shell Lie algebra

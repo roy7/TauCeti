@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
-public import TauCeti.NumberTheory.NewtonPolygon.Entire
+import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
+import TauCeti.NumberTheory.NewtonPolygon.Entire
 public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
-public import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
-public import TauCeti.RingTheory.PowerSeries.Entire.Product
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
+import TauCeti.RingTheory.PowerSeries.Entire.Product
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.RingTheory.PowerSeries.Weierstrass.ZeroCount
+import TauCeti.RingTheory.PowerSeries.Restricted.GoodZero
+public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+public import TauCeti.RingTheory.PowerSeries.Entire.Topology
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 
 /-!
 # Counting zeros with multiplicity by Newton polygons

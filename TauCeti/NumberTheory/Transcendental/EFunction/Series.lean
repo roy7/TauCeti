@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Analytic.OfScalars
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import Mathlib.Analysis.SpecialFunctions.Exponential
 public import TauCeti.RingTheory.PowerSeries.Borel
-public import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
 public import TauCeti.RingTheory.PowerSeries.Radius
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.SmoothSeries
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 import TauCeti.Algebra.Order.GroupWithZero.Pow
+public import TauCeti.RingTheory.PowerSeries.EvalAt
 
 /-!
 # Factorial-divided power series `eFun` under geometric coefficient bounds

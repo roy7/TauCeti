@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Basic
-public import TauCeti.RingTheory.StrictHenselization.FinitePresentation
+import TauCeti.RingTheory.StrictHenselization.FinitePresentation
 
 import Mathlib.RingTheory.Finiteness.FinitePresentationLocal
+public import TauCeti.RingTheory.StrictHenselization.Algebra
 
 /-!
 # Products of standard tame covers over a strict henselization

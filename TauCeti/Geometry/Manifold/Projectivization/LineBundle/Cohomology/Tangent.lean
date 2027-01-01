@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Tangent
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!
 # The first cohomology of the tangent bundle of `ℂPᵐ⁺¹` along a line vanishes

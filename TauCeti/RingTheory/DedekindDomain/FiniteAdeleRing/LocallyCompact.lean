@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.LocalField.Topology
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-public import TauCeti.RingTheory.DedekindDomain.Countable
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
 
 /-!
 # Local compactness and second countability of finite adele rings

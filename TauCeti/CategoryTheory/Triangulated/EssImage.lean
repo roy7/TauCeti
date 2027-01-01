@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Limits.FullSubcategory
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
-public import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
 
 /-!

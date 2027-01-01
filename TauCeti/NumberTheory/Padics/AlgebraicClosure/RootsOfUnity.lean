@@ -10,7 +10,7 @@ public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.Algebra.CharP.LocalRing
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.ResidueField
 public import TauCeti.Topology.Algebra.Valued.RootsOfUnity
-public import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import TauCeti.FieldTheory.Minpoly.MultisetProd
@@ -22,6 +22,9 @@ import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.NumberTheory.LocalField.Unramified.Existence
 import TauCeti.RingTheory.RootsOfUnity.LocalRing
 import TauCeti.Topology.Algebra.Valued.Integer
+public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
+public import TauCeti.RingTheory.RootsOfUnity.ZMod
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Roots of unity in the algebraic closure of `ℚ_p`

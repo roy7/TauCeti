@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.ComplementaryFrobenius
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Equivariant.Galois
-public import TauCeti.AlgebraicGeometry.FiniteEtale.NormalProduct
+import TauCeti.AlgebraicGeometry.FiniteEtale.NormalProduct
 public import TauCeti.CategoryTheory.Galois.Product
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
 import TauCeti.AlgebraicGeometry.Frobenius.Partial.Clopen
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Drinfeld's lemma: equivariant covers and the product of the fundamental groups

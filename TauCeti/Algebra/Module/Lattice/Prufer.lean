@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PruferDomain.Projective
+import TauCeti.RingTheory.PruferDomain.Projective
 public import Mathlib.Algebra.Module.Lattice.Basic
+public import TauCeti.RingTheory.PruferDomain.Basic
 
 /-!
 # Projectivity of lattices over Prüfer domains

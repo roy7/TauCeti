@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
 public import TauCeti.MeasureTheory.Measure.Decomposition.SingularContinuous
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.MeasurableSpace.Disjointed
 import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic
 
 /-!
 # Spectral types and the Lebesgue decomposition of diagonal measures

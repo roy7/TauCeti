@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Coeff
-public import TauCeti.Data.Finsupp.Order
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Data.Finsupp.Order
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Euler characteristics of unbounded bigraded formal power series

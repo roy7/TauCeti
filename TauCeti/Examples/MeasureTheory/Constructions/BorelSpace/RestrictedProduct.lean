@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.RestrictedProduct
+import TauCeti.MeasureTheory.Constructions.BorelSpace.RestrictedProduct
 public import Mathlib.Topology.Instances.ZMod
+public import TauCeti.Topology.Algebra.RestrictedProduct.Box
+public import Mathlib.MeasureTheory.MeasurableSpace.Defs
 
 /-!
 # Singletons, open boxes, and stage-coset σ-algebras in `Πʳ _ : ℕ, [ZMod 4, 2ℤ/4]`

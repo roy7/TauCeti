@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Regularity
 public import TauCeti.LinearAlgebra.LinearPMap.PointSpectralSubspace
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.MinMax
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # The eigenform decomposition of the Witten Laplacian

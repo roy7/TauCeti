@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.StrictMoser
+import TauCeti.Geometry.Contact.StrictMoser
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Geometry.Contact.Interpolation
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.Flow.Parametric
 import TauCeti.Geometry.Manifold.Flow.Transport
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.Metrizable
+import TauCeti.Geometry.Contact.Family
+public import TauCeti.Geometry.Manifold.VectorField.Transverse
+public import TauCeti.Geometry.Contact.Reeb
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Strict relative Moser stability for contact forms agreeing along a transverse slice

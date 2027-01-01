@@ -5,13 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Restrict
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Coherent higher direct images for proper morphisms

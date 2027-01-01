@@ -14,6 +14,7 @@ import TauCeti.Algebra.Module.InvariantFactors
 import TauCeti.LinearAlgebra.Matrix.AEval.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion.Module
 import TauCeti.RingTheory.Polynomial.QuotientSpan
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The invariant factors of square matrices over a field

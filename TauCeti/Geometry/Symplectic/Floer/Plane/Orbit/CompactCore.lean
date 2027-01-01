@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
+import TauCeti.Geometry.Symplectic.Floer.Plane.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of PSS planes with core perturbations at cap classes, uniformly over families

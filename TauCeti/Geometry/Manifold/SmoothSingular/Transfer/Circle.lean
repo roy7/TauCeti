@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothSingular.Circle
+import TauCeti.Geometry.Manifold.SmoothSingular.Circle
 public import TauCeti.Geometry.Manifold.SmoothSingular.Transfer.Obstruction
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Obstruction to point-retract smooth-chain transfer on the circle

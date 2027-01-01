@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Equiv.Pi
-public import TauCeti.AlgebraicTopology.Cohomology.Local.OrientedProduct
+import TauCeti.AlgebraicTopology.Cohomology.Local.OrientedProduct
 public import TauCeti.AlgebraicTopology.Cohomology.Local.ZeroClass
 public import TauCeti.Analysis.Complex.Euclidean.Finrank
 public import TauCeti.Topology.ContinuousMap.Pi
 import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
+public import TauCeti.AlgebraicTopology.Cohomology.Local.Cross
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Products of the zero classes of complex coordinates

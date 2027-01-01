@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Regularized
-public import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
-public import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
+import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
 
 /-!
 # Regularizing Riesz symbols by an extra frequency

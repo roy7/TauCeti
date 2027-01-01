@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
-public import TauCeti.LinearAlgebra.Matrix.LeibnizPart
-public import TauCeti.RingTheory.Invariant.Galois
+import TauCeti.LinearAlgebra.Matrix.LeibnizPart
+import TauCeti.RingTheory.Invariant.Galois
 
 /-!
 # Discriminants of number fields are squares minus four times integers

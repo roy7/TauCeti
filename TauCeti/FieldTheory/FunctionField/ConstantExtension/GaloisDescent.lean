@@ -7,7 +7,7 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.FunctionField.GeometricDegree
-public import TauCeti.FieldTheory.Galois.SemilinearDescent
+import TauCeti.FieldTheory.Galois.SemilinearDescent
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 import Mathlib.FieldTheory.Galois.Infinite
@@ -16,6 +16,10 @@ import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
 import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Galois descent of function fields

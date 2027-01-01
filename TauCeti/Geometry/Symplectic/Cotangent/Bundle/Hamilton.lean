@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Mul
+import TauCeti.Analysis.Normed.Operator.Mul
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Hyperregular
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ModelSpace
-public import TauCeti.Geometry.Symplectic.Cotangent.SignConvention
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ModelSpace
+import TauCeti.Geometry.Symplectic.Cotangent.SignConvention
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamilton's equations on the cotangent bundle of a normed space

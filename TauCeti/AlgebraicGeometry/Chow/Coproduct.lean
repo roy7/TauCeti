@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
 public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.Topology.LocallyFinsupp.Comap
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
 
 /-!
 # Cycles and Chow groups of a coproduct of schemes

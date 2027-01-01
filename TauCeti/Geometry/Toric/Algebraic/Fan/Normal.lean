@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Scheme
-public import TauCeti.Geometry.Toric.Algebraic.Normal
+import TauCeti.Geometry.Toric.Algebraic.Normal
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
 
 /-!
 # Normality of toric schemes of finite fans

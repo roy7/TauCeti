@@ -29,6 +29,7 @@ import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Base change of Witt vectors along tensor products of rings with surjective Frobenius

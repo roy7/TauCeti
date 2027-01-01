@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Basic
+import TauCeti.Algebra.BigOperators.Finset.Range
 
 /-!
 # Primitive elements of the reduced tensor coalgebra

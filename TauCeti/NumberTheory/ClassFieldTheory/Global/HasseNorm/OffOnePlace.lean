@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalN
 import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.LocalNorm
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.ProductFormula
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local norms at all places but one

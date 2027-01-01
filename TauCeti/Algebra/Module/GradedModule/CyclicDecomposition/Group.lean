@@ -7,12 +7,15 @@ module
 
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.QuotientGroup.Defs
-public import TauCeti.Algebra.Module.GradedModule.CyclicDecomposition.Basic
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.CyclicDecomposition.Basic
+import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Quotient
 import Mathlib.GroupTheory.QuotientGroup.ModEq
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Order.SupIndep
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Homogeneous cyclic decomposition for gradings by an abelian group

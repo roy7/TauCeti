@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.AnalyticPoints.DoubleCosetFiber
+import TauCeti.Geometry.Shimura.AnalyticPoints.DoubleCosetFiber
 public import TauCeti.Geometry.Shimura.ShimuraData.CenterQuotient
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.NeatLevel.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Effective
+import TauCeti.Topology.Algebra.GroupAction.Effective
 import TauCeti.Geometry.Shimura.AnalyticPoints.Map
 import TauCeti.Geometry.Shimura.ShimuraData.ProperAction
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SArithmetic.RealPoints
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Geometry.Shimura.AnalyticPoints.Basic
+import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.RingTheory.Henselian
+public import TauCeti.GroupTheory.GroupAction.Effective
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Topology.Algebra.PointTopology.Separation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The effective action of the arithmetic groups of a Shimura datum

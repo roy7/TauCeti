@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Primes of `p`-adic embeddings under the Galois group

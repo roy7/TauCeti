@@ -8,8 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Quotient.Basic
-public import TauCeti.Algebra.Polynomial.Module.Localization
+import TauCeti.Algebra.Polynomial.Module.Localization
 import Mathlib.Algebra.Polynomial.Div
+import TauCeti.Algebra.Polynomial.Module.AEval
+public import Mathlib.Algebra.Polynomial.Module.AEval
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # Local cokernel of a split characteristic matrix

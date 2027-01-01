@@ -12,6 +12,8 @@ public import TauCeti.LinearAlgebra.RootSystem.Weyl.StabilizerFactorization
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.DoubleFlat
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.BasedAut
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Face
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The parabolic factorization of a shrunken Iwahori–Weyl element

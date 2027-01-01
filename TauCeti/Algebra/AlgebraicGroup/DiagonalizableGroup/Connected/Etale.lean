@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Connected.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Exact
-public import TauCeti.Algebra.MonoidAlgebra.Etale
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Connected.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Exact
+import TauCeti.Algebra.MonoidAlgebra.Etale
 import Mathlib.GroupTheory.SchurZassenhaus
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Connected–étale sequences for finite diagonalizable groups

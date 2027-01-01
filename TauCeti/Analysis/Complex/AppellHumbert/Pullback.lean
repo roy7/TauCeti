@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Translation
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.Analysis.Calculus.FDeriv.Comp
+import Mathlib.Analysis.Calculus.FDeriv.Linear
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pullback of Appell–Humbert data

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Convex.SupportFunction
 import TauCeti.Analysis.Convex.Separation
 import TauCeti.Topology.EMetricSpace.Bounded
+import TauCeti.Analysis.InnerProductSpace.Continuous
 
 /-!
 # The width function of a set

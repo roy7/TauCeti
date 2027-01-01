@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Bipartite
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
 
 /-!
 # Balanced bipartitions of Hamiltonian graphs

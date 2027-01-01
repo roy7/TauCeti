@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Self-dual energies against the Riemannian measure

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.HermitianBarrier
-public import TauCeti.Analysis.PDE.SeibergWitten.LogModulusRatio
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.HermitianBarrier
+import TauCeti.Analysis.PDE.SeibergWitten.LogModulusRatio
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.Analysis.Calculus.DifferentialForm.Curl
 import TauCeti.Analysis.InnerProductSpace.Laplacian.ExponentialDecay
+import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Exponential decay of flat limits away from the zeros of the spinor

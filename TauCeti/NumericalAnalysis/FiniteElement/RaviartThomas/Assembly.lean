@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Interpolation
 public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Assembly of the canonical Raviart–Thomas interpolant

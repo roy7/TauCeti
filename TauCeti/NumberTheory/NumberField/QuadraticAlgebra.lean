@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.Algebra.Order.Ring.Square
 import Mathlib.Data.Rat.Lemmas
 
 /-!

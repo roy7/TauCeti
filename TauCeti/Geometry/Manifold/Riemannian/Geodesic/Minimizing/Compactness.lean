@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 public import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distance
 import TauCeti.Topology.EMetricSpace.Component
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Compact neighbourhoods of finite radius in a complete Riemannian extended metric space

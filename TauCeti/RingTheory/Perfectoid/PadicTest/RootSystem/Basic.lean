@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.PeriodicSequences.Hom
-public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Units
-public import TauCeti.RingTheory.Perfectoid.PadicTest.NearZeros
+import TauCeti.Algebra.Algebra.PeriodicSequences.Hom
+import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Units
+import TauCeti.RingTheory.Perfectoid.PadicTest.NearZeros
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.GroupTheory.Divisible.Rat
+import Mathlib.Data.Nat.Choose.Multinomial
+public import TauCeti.Algebra.Algebra.PeriodicSequences
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Root systems of units of a `p`-adic test and periodic sequences over its tilt

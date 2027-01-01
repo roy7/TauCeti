@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
 public import TauCeti.RepresentationTheory.HeckeOperator.Retraction
+import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
 
 /-!
 # Realization of split Hecke operator compositions

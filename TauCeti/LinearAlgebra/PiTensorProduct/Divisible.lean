@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Generators
-public import TauCeti.LinearAlgebra.TensorProduct.Divisible
+import TauCeti.LinearAlgebra.TensorProduct.Divisible
 import TauCeti.Algebra.Module.LinearMap.End
 
 /-!

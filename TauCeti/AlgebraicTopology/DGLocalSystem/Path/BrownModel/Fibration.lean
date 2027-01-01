@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BasepointChange
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Point
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BasepointChange
+import TauCeti.Topology.PathSpace.Moore.Replacement.Point
+public import TauCeti.Topology.PathSpace.Moore.Replacement.Append
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing
 
 /-!
 # The fibration comparison of a Brown model

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DieudonneComplex.Verschiebung.Filtration
 import Mathlib.Tactic.Abel
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 
 /-!
 # The finite Verschiebung quotients of a saturated Dieudonné complex

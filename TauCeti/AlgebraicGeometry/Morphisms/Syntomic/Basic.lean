@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.RingHom.StandardSyntomic
-public import TauCeti.AlgebraicGeometry.Morphisms.StandardSyntomic
+import TauCeti.AlgebraicGeometry.Morphisms.StandardSyntomic
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 
 /-!
 # Syntomic morphisms of fixed relative dimension

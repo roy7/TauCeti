@@ -6,16 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
-public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.ParityDimension
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.PeriodRelation
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Parity
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Eisenstein
+import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.ParityDimension
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.PeriodRelation
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Parity
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Eisenstein
 
 import TauCeti.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import TauCeti.NumberTheory.ModularForms.LevelOne.LFunction
 import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.LValue
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.TraceReduction
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.Finrank
+public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.CuspForm
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ExchangeRelations
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Basic
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.LinearAlgebra.Basis.Diagonal
 
 /-!
 # The Eichler–Shimura period-polynomial isomorphism at level one

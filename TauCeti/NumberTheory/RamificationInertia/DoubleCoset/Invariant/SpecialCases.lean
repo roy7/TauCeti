@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.GroupTheory.DoubleCoset.Identity
 
 /-!
 # The double coset law for special subgroups

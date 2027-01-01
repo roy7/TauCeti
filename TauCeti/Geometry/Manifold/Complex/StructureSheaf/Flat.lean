@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Hyperplane
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Hyperplane
 public import Mathlib.RingTheory.RingHom.Flat
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Noetherian
 import TauCeti.RingTheory.Flat.LocalCriterion
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Flatness of holomorphic germs over a factor

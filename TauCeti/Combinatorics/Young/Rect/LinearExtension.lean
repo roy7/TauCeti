@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.LinearExtension.Basic
-public import TauCeti.Combinatorics.Young.Rect.TwoRow
+import TauCeti.Combinatorics.Young.Rect.TwoRow
 import TauCeti.Combinatorics.Young.CellPoset
+public import TauCeti.Combinatorics.Young.Rect.Basic
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Linear extensions of a product of two chains

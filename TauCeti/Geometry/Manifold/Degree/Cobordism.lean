@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Degree.Continuous
-public import TauCeti.Geometry.Manifold.Degree.Global
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
-public import TauCeti.Geometry.Manifold.RegularValue.Fibre
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+import TauCeti.Geometry.Manifold.RegularValue.Fibre
 import TauCeti.Geometry.Manifold.Boundary.SmoothMap
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+import TauCeti.Geometry.Manifold.Sard.EqualDimension
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+public import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Maps.Proper.Basic
 
 /-!
 # Cobordism invariance of the mapping degree

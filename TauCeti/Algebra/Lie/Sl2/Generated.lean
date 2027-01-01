@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Lie.Sl2.Casimir.Basic
 -- `TauCeti.lieModuleEquivOfEqTop` are used only inside proofs.
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.Subalgebra.Top
+import TauCeti.Algebra.Lie.Sl2.Classification
+public import TauCeti.Algebra.Lie.Sl2.Standard
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 
 /-!
 # A primitive vector generates a copy of `V(n)`

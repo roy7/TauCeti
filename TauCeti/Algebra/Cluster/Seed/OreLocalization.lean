@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Cluster.BasedChart.OreLocalization
 public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Cluster seeds in their generated skew field

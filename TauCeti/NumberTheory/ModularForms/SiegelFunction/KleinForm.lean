@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Sigma
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Sigma
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.KleinForm
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.TorsionNorm
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Ring.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Siegel functions as Klein forms, and their values at CM lattices

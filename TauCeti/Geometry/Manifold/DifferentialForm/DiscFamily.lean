@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.DiscMollification.Submersion
-public import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
-public import TauCeti.Geometry.Manifold.Flow.SpanningFamily
+import TauCeti.Analysis.Calculus.DifferentialForm.DiscMollification.Submersion
+import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+import TauCeti.Geometry.Manifold.Flow.SpanningFamily
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
@@ -18,6 +18,14 @@ import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.Prod.Integral
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Topology.Discrete
+public import TauCeti.Geometry.Manifold.Flow.Ordered
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import Mathlib.Analysis.Distribution.TestFunction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Pairings of two-forms with a submersive family of discs in a manifold

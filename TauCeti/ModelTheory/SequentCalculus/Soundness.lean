@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Semantics
 public import TauCeti.ModelTheory.SequentCalculus.Derivation
 public import TauCeti.ModelTheory.SequentCalculus.Valid
 

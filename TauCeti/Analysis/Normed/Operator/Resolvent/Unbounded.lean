@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectralMapping
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectralMapping
 import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Neumann perturbations of an unbounded operator's resolvent

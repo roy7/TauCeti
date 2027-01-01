@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Symmetrized
-public import TauCeti.Algebra.Star.SelfAdjoint.LinearMap
+import TauCeti.Algebra.Star.SelfAdjoint.LinearMap
 import TauCeti.Algebra.Ring.Invertible
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Self-adjoint squares and symmetrized multiplication

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Probability.PointProcess.Finite.Poisson.Density
+import TauCeti.Probability.PointProcess.Finite.Poisson.Density
 
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+public import TauCeti.Probability.PointProcess.Finite.Poisson.ConfigLaw
 
 /-!
 # The likelihood ratio of two Poisson laws on a window

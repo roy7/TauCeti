@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family
-public import TauCeti.Geometry.Manifold.Morse.Bott.Lemma
+import TauCeti.Geometry.Manifold.Morse.Bott.Lemma
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Existence of Morse–Bott charts

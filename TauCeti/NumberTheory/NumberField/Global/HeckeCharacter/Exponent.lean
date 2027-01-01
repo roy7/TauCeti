@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Ideal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The ideal exponent of an algebraic Hecke character

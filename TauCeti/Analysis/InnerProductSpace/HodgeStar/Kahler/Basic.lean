@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
-public import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 -- Private: orthonormal coordinates and the `4 × 4` determinant are used only in proofs.
 import TauCeti.Analysis.InnerProductSpace.Orientation
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
@@ -16,6 +16,10 @@ import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Square
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinFour
+import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kähler two-vector of an orthogonal complex structure

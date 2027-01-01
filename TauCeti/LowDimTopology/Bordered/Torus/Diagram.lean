@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.Grading.EmbeddedIndex
+import TauCeti.LowDimTopology.Bordered.Grading.EmbeddedIndex
 public import TauCeti.LowDimTopology.Bordered.Grading.TypeDCoefficient
 public import TauCeti.LowDimTopology.Bordered.PointedMatchedCircle
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Summand
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Summand
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Maslov
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Bordered Heegaard diagrams of a solid torus

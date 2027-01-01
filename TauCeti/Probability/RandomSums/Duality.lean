@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm
-public import TauCeti.Probability.Independence.Biorthogonal
+import TauCeti.Probability.RandomSums.Norm
+import TauCeti.Probability.Independence.Biorthogonal
 public import TauCeti.Probability.RandomSums.CoefficientLaw
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Data.Fintype.Pi
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Pairing finite random sums

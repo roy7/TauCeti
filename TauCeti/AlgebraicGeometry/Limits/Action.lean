@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Action.Basic
-public import TauCeti.AlgebraicGeometry.Limits.Descent
-public import TauCeti.CategoryTheory.Filtered.Basic
+import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.CategoryTheory.Filtered.Basic
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Spreading out finite monoid actions

@@ -10,6 +10,7 @@ import TauCeti.NumberTheory.QuadraticForm.Global.HigherRank
 import TauCeti.NumberTheory.QuadraticForm.Global.LowRank
 import TauCeti.NumberTheory.QuadraticForm.Global.Quaternary
 import TauCeti.NumberTheory.QuadraticForm.Global.Ternary.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The Hasse–Minkowski theorem for isotropy

@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Orientation
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealRealization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Orientation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealRealization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Real.Congr
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Decomposition
+public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Section
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+public import TauCeti.Analysis.Normed.Lp.WithLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The abelian deformation operator on Sobolev spaces

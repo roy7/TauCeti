@@ -15,6 +15,9 @@ import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Matrix
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.Distribution.TestFunction.Gradient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pairing planar fields with curls of test functions

@@ -22,6 +22,7 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
 import TauCeti.Topology.ContinuousMap.Bounded.Normed
 import TauCeti.Topology.Maps.IsOpenMap
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Analysis.Fredholm.Criteria
 
 /-!
 # Charts of the moduli space of Floer planes

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Radius
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Radial
+import TauCeti.Topology.VectorBundle.Radius
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Radial
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Smooth disc neighbourhoods in Riemannian vector bundles

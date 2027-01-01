@@ -12,6 +12,7 @@ import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.AnalyticBound
 import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.Value
+import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.Auxiliary
 
 /-!
 # The Gelfond–Schneider theorem for complex numbers

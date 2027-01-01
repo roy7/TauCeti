@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.Quotient
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
+public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
 
 /-!
 # Inertia images via the tame inertia character

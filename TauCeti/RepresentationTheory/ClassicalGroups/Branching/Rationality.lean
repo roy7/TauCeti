@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.BlockSucc
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.BlockSucc
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
 
 /-!
 # Rational representations under the block inclusion

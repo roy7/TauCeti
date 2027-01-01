@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.SquaredLength
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.SquaredLength
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Squared root lengths in the rational root systems of small type

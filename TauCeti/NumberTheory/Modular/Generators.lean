@@ -7,9 +7,10 @@ module
 
 public import TauCeti.GroupTheory.TriangleGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
-public import TauCeti.NumberTheory.Modular.Relations
+import TauCeti.NumberTheory.Modular.Relations
 import TauCeti.Algebra.Group.Conj
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # Pinned generators of the modular triangle group

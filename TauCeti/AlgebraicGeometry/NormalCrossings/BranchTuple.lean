@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.DistinctFiberProduct
-public import TauCeti.AlgebraicGeometry.IdealSheaf.WidePullback
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
-public import TauCeti.AlgebraicGeometry.NormalCrossings.Strict
+import TauCeti.AlgebraicGeometry.IdealSheaf.WidePullback
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
+import TauCeti.AlgebraicGeometry.NormalCrossings.Strict
 public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.StrictNormalCrossings
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Ordered distinct branch tuples for strict normal crossings divisors

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Module.ZLattice.GaugeBasis
+import TauCeti.Algebra.Module.ZLattice.GaugeBasis
 
 /-!
 # Successive minima need not be attained by a basis

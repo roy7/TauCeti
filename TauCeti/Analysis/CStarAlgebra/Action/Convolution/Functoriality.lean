@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Map
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Normed
-public import TauCeti.Analysis.Normed.Ring.Completion
-public import TauCeti.Analysis.CStarAlgebra.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.CStarAlgebra.Completion
 public import Mathlib.Topology.Algebra.LinearMapCompletion
+public import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contractive functoriality of twisted convolution

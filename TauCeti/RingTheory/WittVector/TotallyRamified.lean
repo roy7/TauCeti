@@ -16,6 +16,8 @@ import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.FiniteField
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Discrete valuation rings of mixed characteristic over the Witt vectors

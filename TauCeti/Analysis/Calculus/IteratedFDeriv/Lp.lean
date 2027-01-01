@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
-public import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+import TauCeti.MeasureTheory.Function.Lp.Dilation
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
@@ -21,6 +21,10 @@ import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Iterated derivative seminorms: linear changes of variables and the Euclidean Hessian

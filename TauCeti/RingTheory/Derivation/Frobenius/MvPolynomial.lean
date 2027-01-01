@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Expand
 public import Mathlib.RingTheory.Kaehler.Polynomial
-public import TauCeti.RingTheory.Derivation.Frobenius.Basic
+import TauCeti.RingTheory.Derivation.Frobenius.Basic
 import Mathlib.Algebra.CharP.Invertible
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.RingTheory.MvPolynomial.Expand
 import TauCeti.Algebra.MvPolynomial.PDeriv
+public import TauCeti.Algebra.CharP.Frobenius.Image
 
 /-!
 # Closed functions on affine space in characteristic `p`

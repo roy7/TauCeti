@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Calculus.Morse.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Critical points of functions on a circle

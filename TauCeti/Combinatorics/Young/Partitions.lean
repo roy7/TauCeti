@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 public import TauCeti.Combinatorics.Enumerative.Partition.Basic
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
 import TauCeti.Algebra.Order.BigOperators.Antitone
 import TauCeti.Data.List.GetD
 import TauCeti.Data.Multiset.Sort

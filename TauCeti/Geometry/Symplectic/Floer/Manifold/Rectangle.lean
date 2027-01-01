@@ -11,6 +11,7 @@ import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # The energy identity over a rectangle of a change of coordinates

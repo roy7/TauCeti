@@ -7,9 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.CategoryTheory.Adjunction.Representable
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Base change of the degree-zero Picard functor

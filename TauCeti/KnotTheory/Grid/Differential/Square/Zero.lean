@@ -7,10 +7,13 @@ module
 
 import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.LinearAlgebra.LinearMap.Ker
-public import TauCeti.KnotTheory.Grid.Differential.Square.Annulus
-public import TauCeti.KnotTheory.Grid.Differential.Square.DoubleTransposition
+import TauCeti.KnotTheory.Grid.Differential.Square.Annulus
+import TauCeti.KnotTheory.Grid.Differential.Square.DoubleTransposition
 public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
 public import TauCeti.KnotTheory.Grid.SimplyBlocked.Basic
+public import TauCeti.KnotTheory.Grid.Differential.Square.Count
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The grid differentials square to zero

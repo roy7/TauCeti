@@ -9,6 +9,10 @@ public import Mathlib.Algebra.Order.Group.End
 public import TauCeti.ModelTheory.AutGroup
 public import TauCeti.ModelTheory.Infinitary.EM.TermModel
 public import TauCeti.ModelTheory.ModelExistence.AElementary
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Stretching indiscernibles: size and functoriality of Ehrenfeucht–Mostowski models

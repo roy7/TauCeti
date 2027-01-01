@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.AdjoinRoot.Basic
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Basic
 import TauCeti.RingTheory.AdicCompletion.InitialTopology
 import TauCeti.Topology.Discrete
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Limits along the powers of a polynomial are adic completions

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Trace
-public import TauCeti.Examples.LinearAlgebra.Trace.Projective
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Trace
+import TauCeti.Examples.LinearAlgebra.Trace.Projective
 
 /-!
 # Categorical traces of finite projective modules: examples

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.LocallyConvex.Barrelled
 public import Mathlib.Analysis.Normed.Operator.Basic
 public import TauCeti.RepresentationTheory.Continuous.Subrepresentation
-public import TauCeti.Topology.Algebra.Equicontinuity
+import TauCeti.Topology.Algebra.Equicontinuity
 
 /-!
 # `G`-bounded vectors of a continuous representation

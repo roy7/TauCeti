@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Mixed
 import TauCeti.NumberTheory.Modular.Orbits
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Stokes
 import TauCeti.NumberTheory.ModularForms.STransform
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Petersson detection of period cocycles

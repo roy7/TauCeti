@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Concatenation
-public import TauCeti.CategoryTheory.Bicategory.Path.Strict
+import TauCeti.CategoryTheory.Bicategory.Path.Strict
+public import TauCeti.CategoryTheory.Bicategory.Path.Eval
 
 /-!
 # Evaluation of represented horizontal paths

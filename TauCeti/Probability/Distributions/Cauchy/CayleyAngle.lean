@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Fourier.AddCircle
 public import Mathlib.Probability.Distributions.Cauchy
-public import TauCeti.MeasureTheory.Measure.CayleyAngle
+import TauCeti.MeasureTheory.Measure.CayleyAngle
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cayley angle of a standard Cauchy variable is uniform

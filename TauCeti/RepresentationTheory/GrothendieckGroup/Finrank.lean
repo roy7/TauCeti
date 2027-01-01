@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Algebra
 public import Mathlib.Algebra.Category.ModuleCat.Free
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.RestrictScalars
 public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The dimension homomorphism on the Grothendieck group of finite-length modules

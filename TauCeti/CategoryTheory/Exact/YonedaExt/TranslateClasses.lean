@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.YonedaExt.AuslanderReitenDuality
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 public import Mathlib.CategoryTheory.Skeletal
 import TauCeti.CategoryTheory.Functor.LocalEnd
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Quotient
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Auslander–Reiten translate on isomorphism classes

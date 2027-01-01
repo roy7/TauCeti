@@ -8,7 +8,7 @@ module
 public import TauCeti.GroupTheory.TitsSystem.RankOne
 public import TauCeti.GroupTheory.TitsSystem.Split
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.RootAction
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.Basic
 import TauCeti.GroupTheory.Subgroup.CyclicExtension
 import TauCeti.LinearAlgebra.Projectivization.Action
 

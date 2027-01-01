@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Order
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Primitive
-public import TauCeti.GroupTheory.Subgroup.NormalGeneration
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Primitive
+import TauCeti.GroupTheory.Subgroup.NormalGeneration
 import TauCeti.Algebra.Group.Subgroup.Closure
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Basic
 
 /-!
 # Simplicity of the Held permutation model

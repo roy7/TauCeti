@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Laurent.Basic
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Fin
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Fin
 import Mathlib.LinearAlgebra.Matrix.Reindex
+public import TauCeti.Logic.Equiv.Fin.ProdFin
 
 /-!
 # Reindexing finite Laurent matrix products

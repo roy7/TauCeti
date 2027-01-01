@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.PlaneCurve.ConstantField
+import TauCeti.FieldTheory.FunctionField.PlaneCurve.ConstantField
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.FieldTheory.AlgebraicClosure
+public import Mathlib.Algebra.Polynomial.Bivariate
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Exact constants and absolute irreducibility of plane equations

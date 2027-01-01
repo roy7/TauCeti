@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
 
 import TauCeti.AlgebraicGeometry.Cohomology.Affine
 import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Quasi-coherent sheaves form a weak Serre subcategory

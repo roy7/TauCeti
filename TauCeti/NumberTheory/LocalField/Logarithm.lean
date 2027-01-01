@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.Padics.PadicVal.Nat
 import TauCeti.RingTheory.Valuation.PowSubPow
 import TauCeti.Topology.Algebra.ValuativeRel.HasSum
 import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The logarithm on the principal units of a finite extension of `ℚ_[p]`

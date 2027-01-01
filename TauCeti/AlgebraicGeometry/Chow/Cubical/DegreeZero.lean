@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.Cubical.Complex
-public import TauCeti.AlgebraicGeometry.Chow.ProperPushforward
+import TauCeti.AlgebraicGeometry.Chow.ProperPushforward
 public import TauCeti.AlgebraicTopology.CubicalModule.HomologyZero
 import TauCeti.AlgebraicGeometry.AffineSpace.ProjectiveLine
 import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.Compactification
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
 
 /-!
 # The cubical higher Chow group in degree zero

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.MovingVortex
+import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.MovingVortex
 public import TauCeti.Analysis.PDE.SeibergWitten.RescaledNorm
-public import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+public import TauCeti.Analysis.PDE.Vortex.Divisor.JointSmooth
+public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Expansion
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Moving families of plane vortices at the physical scale

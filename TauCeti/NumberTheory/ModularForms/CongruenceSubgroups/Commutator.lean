@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Modular.Abelianization
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.Modular.Abelianization
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.NumberTheory.Modular.FiniteImage
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Characters of `SL(2, ℤ)` are congruence characters

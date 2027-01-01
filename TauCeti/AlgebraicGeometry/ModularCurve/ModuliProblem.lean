@@ -10,6 +10,9 @@ public import Mathlib.CategoryTheory.MorphismProperty.Descent
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell
 import Mathlib.CategoryTheory.RepresentedBy
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Moduli problems over `Ell/B`

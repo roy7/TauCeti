@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve
-public import TauCeti.Analysis.Convex.Cone.EndpointVariation
+import TauCeti.Analysis.Convex.Cone.EndpointVariation
 public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
+public import Mathlib.Geometry.Convex.Cone.Basic
 
 /-!
 # Variations with a prescribed moving endpoint

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.KloostermanSum.Basic
-public import TauCeti.NumberTheory.AddCharacter.Binary
+import TauCeti.NumberTheory.AddCharacter.Binary
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 import TauCeti.AlgebraicGeometry.EllipticCurve.HasseBound
 import TauCeti.NumberTheory.MulChar.Basic
+public import TauCeti.NumberTheory.AddCharacter.FiniteField
 
 /-!
 # Binary Kloosterman sums and elliptic curves

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
 public import TauCeti.AlgebraicTopology.Singular.Sphere
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 
 /-!
 # Self-maps of spheres of every degree

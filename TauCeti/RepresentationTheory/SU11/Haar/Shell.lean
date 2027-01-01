@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.SU11.Borel
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 
 /-!
 # A two-sided Haar measure on `SU(1,1)` from ambient Lebesgue measure

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Discretization
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.EulerCharacteristic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.EulerCharacteristic
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Extension
+public import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
 
 /-!
 # The cohomology of finite-wild quotients of the discretized Weil group

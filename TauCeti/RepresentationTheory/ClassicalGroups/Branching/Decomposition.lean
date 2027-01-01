@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rational
-public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rationality
-public import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rational
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rationality
+import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Character
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count
+public import TauCeti.Combinatorics.Young.Interlacing
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The branching rule from `GL (n + 1) ℂ` to `GL n ℂ`

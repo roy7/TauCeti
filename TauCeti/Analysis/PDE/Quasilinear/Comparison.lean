@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
+import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
 import TauCeti.Analysis.Sobolev.Poincare.W1p0
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparison and uniqueness for quasilinear divergence-form equations

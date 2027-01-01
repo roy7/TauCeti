@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.PrescribedAction
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Plane.Rigid.Family
+import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Rigid Floer planes are finite in number, by index

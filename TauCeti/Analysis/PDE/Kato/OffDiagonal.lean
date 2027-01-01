@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Analysis.Calculus.Gradient.Exp
+import TauCeti.Analysis.Calculus.Gradient.Exp
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
-public import TauCeti.Analysis.InnerProductSpace.ReInner
+import TauCeti.Analysis.InnerProductSpace.ReInner
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Auxiliary inequalities and weighted energy estimate for Davies–Gaffney bounds

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.GroupFunctor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.FiberFunctor
 public import TauCeti.CategoryTheory.Tannaka.TensorAutFunctor
+import TauCeti.CategoryTheory.Monoidal.Whiskering
 
 /-!
 # Tensor automorphisms of the fibre functor of finite comodules

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 public import Mathlib.Analysis.CStarAlgebra.Module.Constructions
-public import TauCeti.Analysis.CStarAlgebra.Module.AdjointPair
+import TauCeti.Analysis.CStarAlgebra.Module.AdjointPair
+public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 
 /-!
 # A C⋆-algebra as a right Hilbert module over itself

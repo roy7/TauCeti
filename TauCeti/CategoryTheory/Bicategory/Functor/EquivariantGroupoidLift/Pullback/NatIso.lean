@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.MapActions
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Pullback.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.EquivariantTransport
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.LocallyDiscrete
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.LocallyDiscrete
 
 /-!
 # Pulling back an equivariant lift along isomorphic functors

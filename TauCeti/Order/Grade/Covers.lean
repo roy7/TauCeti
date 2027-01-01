@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade
+import TauCeti.Order.Grade
 
 import Mathlib.Order.Atoms
+public import Mathlib.Order.Grade
 
 /-!
 # Monotonicity along covers in a graded order

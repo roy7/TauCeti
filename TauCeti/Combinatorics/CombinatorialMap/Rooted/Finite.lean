@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.MeasurableSpace.Defs
 public import Mathlib.Topology.Order
 public import TauCeti.Combinatorics.CombinatorialMap.Rooted.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite rooted maps

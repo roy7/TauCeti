@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Boundaries
-public import TauCeti.Algebra.Homology.Ext.Presentation
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
 public import TauCeti.Algebra.Homology.Kronecker
 public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.Algebra.Exact.Split
+import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The universal coefficient sequence for cohomology

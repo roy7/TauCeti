@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Counting.Scattered.SentenceSplits
-public import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Spectrum
+import TauCeti.ModelTheory.Counting.Scattered.SentenceSplits
+import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Spectrum
 import TauCeti.ModelTheory.Counting.Scattered.AnalyticSplits
 import TauCeti.ModelTheory.Counting.Scattered.Thin
+public import TauCeti.ModelTheory.Counting.Scattered.Concentration
+public import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Sentence spectra, single-sentence splits, and scatteredness

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
-public import TauCeti.Analysis.Normed.Group.LocallyBounded
+import TauCeti.Analysis.Normed.Group.LocallyBounded
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity

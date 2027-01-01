@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Bipartite
-public import TauCeti.Probability.Distributions.Gaussian.Wick
+import TauCeti.Combinatorics.Enumerative.PerfectMatching.Bipartite
+import TauCeti.Probability.Distributions.Gaussian.Wick
+public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The complex Wick formula for circular Gaussian observables

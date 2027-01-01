@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
-public import TauCeti.MeasureTheory.Group.QuotientMeasure.Proper
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.QuotientMeasure.Proper
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Group.OrbitCutoff.ModularCharacter
 import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.MeasureTheory.Group.QuotientMeasure.Basic
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Weil's quotient measure on `H \ G`

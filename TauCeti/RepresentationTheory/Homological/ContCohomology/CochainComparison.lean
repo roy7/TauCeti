@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFu
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Homogeneous
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Inhomogeneous coordinates on continuous homogeneous cochains

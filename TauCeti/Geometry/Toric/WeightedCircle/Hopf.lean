@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Geometry.Toric.WeightedCircle.Slice.Basic
 public import TauCeti.Geometry.Toric.WeightedCircle.Sphere
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Hopf
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.Hopf
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Hopf
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.Hopf
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.Area
+public import TauCeti.Geometry.Symplectic.Manifold.Sphere
+public import TauCeti.Geometry.Manifold.Instances.Sphere.Hopf
+public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
+public import TauCeti.Geometry.Contact.Sphere
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The weighted ellipsoid quotient with weights one is Hopf reduction

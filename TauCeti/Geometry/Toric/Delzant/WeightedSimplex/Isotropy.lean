@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Isotropy
+import TauCeti.Geometry.Toric.Delzant.Isotropy
 public import TauCeti.Geometry.Toric.Delzant.WeightedSimplex.Basic
+public import TauCeti.Geometry.Toric.Delzant.Level
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weighted projective space `ℙ(1, w₁, …, wₙ)` from the weighted simplex

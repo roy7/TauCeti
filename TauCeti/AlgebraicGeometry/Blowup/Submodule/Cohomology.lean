@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Blowup.Submodule.Projective
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Finite
 import TauCeti.AlgebraicGeometry.Cohomology.Torsion
 import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
 
 /-!
 # Cohomology of a submodule blowup over a ring of definition

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Prod
 public import TauCeti.Analysis.Fredholm.Spectral.Flow
-public import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
+import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 import TauCeti.Topology.Algebra.Indicator
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # The spectral flow of a direct sum

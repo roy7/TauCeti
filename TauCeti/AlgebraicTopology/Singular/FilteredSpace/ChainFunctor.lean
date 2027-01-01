@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.TopColumn
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.TopColumn
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 public import TauCeti.Topology.Category.TopPair
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat

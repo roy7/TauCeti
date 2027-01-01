@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.E
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.TransformationGroup
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.SectionTopology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stabilizers of Sobolev connections in the Sobolev gauge group

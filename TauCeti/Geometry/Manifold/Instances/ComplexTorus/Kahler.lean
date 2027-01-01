@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Kahler.LocalDiffeomorph
+import TauCeti.Geometry.Symplectic.Manifold.Kahler.LocalDiffeomorph
 public import TauCeti.Geometry.Symplectic.Manifold.Quotient.Lattice
 import TauCeti.Geometry.Symplectic.ExistsCompatible
+public import TauCeti.Geometry.Symplectic.Manifold.Kahler
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The flat Kähler forms of a complex torus

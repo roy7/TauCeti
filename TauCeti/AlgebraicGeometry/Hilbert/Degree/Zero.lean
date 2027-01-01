@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Degree-zero Hilbert families

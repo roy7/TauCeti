@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.LinearAlgebra.BilinearForm.AlternatingFourForm
+import TauCeti.LinearAlgebra.BilinearForm.AlternatingFourForm
 
 import TauCeti.LinearAlgebra.Alternating.Basic
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Fourfold cup pairings of degree-one classes

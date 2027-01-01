@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdicCompletion.Algebra
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # When the canonical map to an adic completion is a homeomorphism

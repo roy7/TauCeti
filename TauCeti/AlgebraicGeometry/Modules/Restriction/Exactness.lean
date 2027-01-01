@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.Homology.Additive
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
-public import TauCeti.Topology.Sheaves.Exact
+import TauCeti.Topology.Sheaves.Exact
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.Topology.Sets.Opens
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # Exactness of module sheaves on an open basis

@@ -11,6 +11,7 @@ import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.RingTheory.Ideal.Cotangent.ExtendScalars
 import TauCeti.RingTheory.FittingIdeal.Semilinear
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fitting ideals of cotangent modules

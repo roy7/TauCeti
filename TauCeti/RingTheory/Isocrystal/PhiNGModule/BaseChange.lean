@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.Centralizer.BaseChange
+import TauCeti.LinearAlgebra.End.Centralizer.BaseChange
 public import TauCeti.RingTheory.Isocrystal.PhiNGModule
-public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Endomorphisms and automorphisms of a `(φ, N, G)`-module over an algebra

@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.B
 
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.RepresentationTheory.HeckeOperator.Norm
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 
 /-!
 # Hecke polynomials at split places have no small roots on bounded vectors

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
 public import TauCeti.Algebra.Homology.GradedModuleCat.Minimal
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+public import Mathlib.CategoryTheory.Abelian.Projective.Ext
+public import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 
 /-!
 # Ext and uniqueness of minimal graded resolutions

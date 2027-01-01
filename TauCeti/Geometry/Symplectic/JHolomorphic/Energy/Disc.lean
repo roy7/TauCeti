@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Rigidity
-public import TauCeti.Geometry.Symplectic.Liouville.Radial.Action
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Rigidity
+import TauCeti.Geometry.Symplectic.Liouville.Radial.Action
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
 import TauCeti.Geometry.Symplectic.Duality
 import TauCeti.Geometry.Symplectic.TameMetric
+public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
 
 /-!
 # Boundary periods of holomorphic discs and exact Lagrangians

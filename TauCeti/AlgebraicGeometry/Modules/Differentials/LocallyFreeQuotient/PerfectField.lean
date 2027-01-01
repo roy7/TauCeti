@@ -7,13 +7,18 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.Frobenius.KaehlerSurjection
+import TauCeti.RingTheory.Frobenius.KaehlerSurjection
 public import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.RingTheory.RegularLocalRing.Kunz
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.StalkDifferentials
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
+public import TauCeti.RingTheory.RingHom.Free
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The differential smoothness criterion for normal schemes over perfect fields

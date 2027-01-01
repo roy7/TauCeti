@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.Ideal.Operations
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import Mathlib.RingTheory.Nilpotent.Exp
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite exponentials and ideals

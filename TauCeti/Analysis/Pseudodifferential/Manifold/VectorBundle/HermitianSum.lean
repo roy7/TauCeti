@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DirectSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Projections and inclusions of orthogonal direct sums of Hermitian bundles

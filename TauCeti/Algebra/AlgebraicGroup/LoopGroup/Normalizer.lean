@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Translation
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.DiagonalizableGroup
-public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
+import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Centralizer
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Loops in the normalizer of a torus modulo integral points

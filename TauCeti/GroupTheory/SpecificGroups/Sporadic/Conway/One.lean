@@ -9,6 +9,11 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ModTwo
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 import Mathlib.Algebra.Group.Action.Hom
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Isometry
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The lattice Conway quotient and its faithful actions

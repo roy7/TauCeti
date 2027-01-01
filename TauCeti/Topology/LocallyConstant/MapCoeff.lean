@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Topology.LocallyConstant.Algebra
 
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 import TauCeti.Topology.LocallyConstant.Free
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # Change of coefficients for homomorphisms into locally constant functions

@@ -7,13 +7,15 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Chebyshev
 public import TauCeti.Combinatorics.SimpleGraph.AttachPath
-public import TauCeti.Combinatorics.SimpleGraph.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Charpoly
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Copy
 import TauCeti.Combinatorics.SimpleGraph.Charpoly.SpanningSubgraph
 import TauCeti.Combinatorics.SimpleGraph.Charpoly.Sum
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Charpoly
 import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
+import TauCeti.Combinatorics.SimpleGraph.Sum
 
 /-!
 # Pendant paths: characteristic polynomials and grafting

@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Framed
 public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
 import TauCeti.Data.Fin.Crossing
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+public import TauCeti.AlgebraicGeometry.BaseChangeSection
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Beilinson–Drinfeld Grassmannians of the general linear group

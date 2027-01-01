@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Naive
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Diamond operators on generators of a cyclic subgroup

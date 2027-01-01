@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet problem with boundary values as traces

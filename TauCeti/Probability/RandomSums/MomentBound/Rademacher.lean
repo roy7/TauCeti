@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.MomentBound.Basic
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.Distributions.Rademacher.Realization
 public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Moment comparison for the real Rademacher law

@@ -15,6 +15,8 @@ import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.CauchyRiemann
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.VaryingStructure
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Topology.Compactness.Normed
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The semi-Fredholm estimate of the formal adjoint of the linearized Floer operator

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.HaagerupProperty.Basic
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
-public import TauCeti.Analysis.PositiveDefinite.Function.Finset
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.Analysis.PositiveDefinite.Function.Finset
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Amenable discrete groups have the Haagerup property

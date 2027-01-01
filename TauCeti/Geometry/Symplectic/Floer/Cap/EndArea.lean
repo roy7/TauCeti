@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.FreeHomotopy
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Symplectic.Floer.Cap.FreeHomotopy
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
 public import TauCeti.Topology.Homotopy.AsymptoticCylinder
 import TauCeti.Topology.Homotopy.RealProd
 import TauCeti.Algebra.Order.Floor.Ring
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
 import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.NearbyLoops
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Transport
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 /-!
 # The area of a cap lifted along an asymptotic end

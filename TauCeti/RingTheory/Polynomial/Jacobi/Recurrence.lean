@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Jacobi.Derivative
+import TauCeti.RingTheory.Polynomial.Jacobi.Derivative
 
 import Mathlib.Algebra.Module.Rat
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.Data.Nat.Factorial.Field
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # Contiguous relations and the three-term recurrence of the Jacobi polynomials

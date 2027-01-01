@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 public import TauCeti.LinearAlgebra.BilinearForm.LeftAdjoint
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+public import Mathlib.LinearAlgebra.BilinearForm.Isometry
 
 /-!
 # Extending isometries of a nondegenerate subspace by the identity

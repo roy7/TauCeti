@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
-public import TauCeti.Analysis.Matrix.Eigenvalues.KyFan
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.KyFan
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 import TauCeti.Analysis.Matrix.Eigenvalues.Smooth
 import TauCeti.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Data.Fin.Tuple.Sort
 
 /-!
 # Spectral functions of Hermitian matrices: values and Lewis's derivative theorem

@@ -7,6 +7,8 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Sha
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Functoriality of Tate–Shafarevich groups of Galois modules

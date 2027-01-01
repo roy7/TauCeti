@@ -10,9 +10,9 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Limits.Lattice
 public import Mathlib.Topology.Sheaves.Presheaf
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
-public import TauCeti.CategoryTheory.Thin
+import TauCeti.CategoryTheory.Thin
 import Mathlib.CategoryTheory.Limits.Shapes.ConcreteCategory
 import Mathlib.Tactic.LinearCombination
 

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SingularValues.RowDistance
+import TauCeti.Analysis.Matrix.SingularValues.RowDistance
 public import TauCeti.Analysis.Matrix.SpectralMeasure.SingularValues
-public import TauCeti.Probability.RandomMatrix.ColumnDistance.Truncation
+import TauCeti.Probability.RandomMatrix.ColumnDistance.Truncation
 public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
 import TauCeti.Analysis.Matrix.SpectralMeasure.LogarithmicTail
 import TauCeti.Analysis.SpecialFunctions.Choose
@@ -20,6 +20,13 @@ import TauCeti.Probability.Moments.Variance
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Probability.HasLaw
+import Mathlib.Analysis.Convex.Integral
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Almost-sure row distances of shifted matrices with i.i.d. entries

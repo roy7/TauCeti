@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Ideal
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 
 /-!
 # Unipotent points under base change

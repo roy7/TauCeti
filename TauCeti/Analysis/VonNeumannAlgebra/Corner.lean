@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Representation.Compression
+import TauCeti.Analysis.CStarAlgebra.Representation.Compression
 public import TauCeti.Analysis.InnerProductSpace.Projection.ExtendByZero
-public import TauCeti.Analysis.VonNeumannAlgebra.Kaplansky
+import TauCeti.Analysis.VonNeumannAlgebra.Kaplansky
 public import TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport
 import Mathlib.Analysis.CStarAlgebra.Hom
 import TauCeti.Analysis.CStarAlgebra.Ideal
 import TauCeti.Analysis.VonNeumannAlgebra.Ideal
+import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Corners and induced von Neumann algebras

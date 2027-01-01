@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.LocalCoefficient
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.Algebra.Module.GradedModule.Trivial
-public import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Algebra.Module.GradedModule.Trivial
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Classical local systems as DG local systems in degree zero

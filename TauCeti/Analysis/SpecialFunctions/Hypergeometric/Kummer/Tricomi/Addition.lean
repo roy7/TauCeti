@@ -10,6 +10,7 @@ import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Complex.Taylor.EulerTower
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Deriv
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Contiguous
+import TauCeti.Analysis.Complex.Taylor.Basic
 
 /-!
 # Addition theorems for Tricomi's function

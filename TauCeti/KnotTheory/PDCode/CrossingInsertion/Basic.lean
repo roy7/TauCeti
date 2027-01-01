@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Kauffman
 import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Crossing insertion and the skein relation of the Kauffman bracket

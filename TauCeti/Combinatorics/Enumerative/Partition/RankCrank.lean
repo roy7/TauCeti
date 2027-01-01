@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 
 /-!
 # The rank and the crank of a partition

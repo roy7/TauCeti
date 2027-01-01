@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Hopf
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Lefschetz
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Perturbation
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Hopf
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Lefschetz
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Perturbation
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 import TauCeti.Geometry.Manifold.EuclideanNeighborhoodRetract
 import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Zeta
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit zeta function of a nondegenerate perturbation and the fixed-point index

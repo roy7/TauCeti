@@ -5,11 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Regular
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Regular
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.ClosureOrder
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedOrbit
 import TauCeti.RingTheory.KrullDimension.FiniteType
+public import TauCeti.Algebra.Lie.AdjointAction.Regular
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Centralizers along the boundary of an adjoint orbit

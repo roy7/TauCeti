@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.SaturatedReduction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Saturated modules of classes with divisible coefficients, cut out by relations

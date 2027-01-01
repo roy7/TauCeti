@@ -10,6 +10,7 @@ public import TauCeti.Probability.Process.Debut
 import TauCeti.Probability.Process.HittingTime.Basic
 import TauCeti.Probability.Process.HittingTime.Countable
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.MeasureTheory.MeasurableSpace.Projection
 
 /-!
 # Hitting times of progressive processes

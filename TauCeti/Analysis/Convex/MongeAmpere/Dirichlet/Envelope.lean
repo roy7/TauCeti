@@ -16,6 +16,9 @@ import TauCeti.Analysis.Convex.StrictConvexSpace
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Analysis.Convex.MongeAmpere.Comparison
+import TauCeti.Analysis.Convex.Function.Topology
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # The Monge–Ampère subsolution envelope

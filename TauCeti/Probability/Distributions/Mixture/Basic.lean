@@ -11,8 +11,8 @@ public import Mathlib.Probability.Moments.Basic
 public import Mathlib.Probability.Moments.IntegrableExpMul
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-public import TauCeti.MeasureTheory.Integral.Bind
-public import TauCeti.MeasureTheory.Measure.Mixture.Basic
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.MeasureTheory.Measure.Mixture.Basic
 public import TauCeti.Probability.Distributions.Categorical.Basic
 public import Mathlib.Probability.HasLaw
 

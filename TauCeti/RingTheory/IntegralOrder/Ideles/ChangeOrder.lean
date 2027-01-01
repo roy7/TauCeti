@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.IntegralOrder.Ideles.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
+public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Changing the reference order of the idele group

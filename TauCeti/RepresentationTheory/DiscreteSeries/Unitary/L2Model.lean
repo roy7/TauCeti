@@ -13,6 +13,11 @@ public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Function.L1Space.Star
+public import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
+public import TauCeti.Topology.MetricSpace.Polish.Matrix
+public import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Square integrable models of the right regular representation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Vector.Basic
-public import TauCeti.SetTheory.Descriptive.BorelColoring
+import TauCeti.SetTheory.Descriptive.BorelColoring
 public import TauCeti.SetTheory.Descriptive.HJGraph
 import Mathlib.Data.Fintype.Vector
 import Mathlib.Data.Set.Finite.List

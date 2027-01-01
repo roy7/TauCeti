@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Chebyshev.SiegelWalfisz
 public import TauCeti.NumberTheory.CircleMethod.AdditiveCharacter
-public import TauCeti.NumberTheory.CircleMethod.RamanujanSum
+import TauCeti.NumberTheory.CircleMethod.RamanujanSum
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Data.ZMod.Count
 import TauCeti.NumberTheory.PrimeFactors.Bounds

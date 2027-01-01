@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.PrimitiveSpace
+import TauCeti.Geometry.Manifold.DeRham.PrimitiveSpace
 public import Mathlib.Algebra.Module.ZLattice.Basic
 public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 import TauCeti.Topology.Homotopy.Covering
+public import TauCeti.Geometry.Manifold.DeRham.Period
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.Covering.Clopen
+import Mathlib.Analysis.Convex.Contractible
 
 /-!
 # Developing maps of closed `1`-forms and their period lattices

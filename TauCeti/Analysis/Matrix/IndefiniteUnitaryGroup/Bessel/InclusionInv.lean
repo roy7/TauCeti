@@ -6,17 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.Measure
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
 -- Public so that importers find `μ.IsInvInvariant` for a Haar measure `μ` on `U(κ)`: a finite
 -- left-invariant measure is inversion-invariant (an instance), and `U(κ)` is second countable.
-public import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 -- Proof-only: the general linear group is a topological group, so inversion is measurable.
 import Mathlib.Topology.Algebra.Group.Units
 -- Proof-only: images of inversion-invariant measures under homomorphisms.
 import TauCeti.MeasureTheory.Group.Measure
 -- Proof-only: the fixer `H` is closed.
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The image of Haar measure of `U(X₀)` in the split unitary group

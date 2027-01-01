@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Vortex.Dilation.Sobolev
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.FieldTopology
 public import TauCeti.Analysis.Sobolev.BesselPotential.Dilation
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dilations in the coordinates of the affine Sobolev field space

@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.PosLog
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Integral.HaarToSphere.Complex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The logarithmic kernel is subharmonic

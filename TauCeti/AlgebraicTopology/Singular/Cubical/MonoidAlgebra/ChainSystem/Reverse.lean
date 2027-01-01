@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Transpose
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ContinuationChainSystem
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Reverse
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Reverse
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Reverse
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Reversed chain systems and transposed cocycles

@@ -6,14 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra
-public import TauCeti.RingTheory.Dagger.NoetherNormalization
+import TauCeti.RingTheory.Dagger.NoetherNormalization
 public import Mathlib.RingTheory.KrullDimension.Basic
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 import TauCeti.RingTheory.Dagger.Preparation
 import TauCeti.RingTheory.KrullDimension.Basic
-public import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Dagger.Weierstrass
+import TauCeti.RingTheory.Dagger.Distinguished
+public import Mathlib.RingTheory.Ideal.Height
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Krull dimension of overconvergent algebras

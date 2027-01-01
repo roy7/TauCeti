@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.ClosedSimplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.Geometry.Manifold.SmoothTriangulation.ClosedSimplex
 import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 import TauCeti.Analysis.Convex.StdSimplex.Directions
 import TauCeti.Data.Finsupp.MapDomain
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.InformationTheory.Coding.Elementary.SingleParityCheck
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 
 /-!
 # Simplicial maps between triangulated manifolds

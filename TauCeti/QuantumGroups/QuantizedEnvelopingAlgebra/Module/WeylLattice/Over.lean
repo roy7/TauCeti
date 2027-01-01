@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.Algebra.Module.Submodule.RestrictScalars
 import TauCeti.LinearAlgebra.Span.Semilinear
 import TauCeti.Order.CompactlyGenerated
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 /-!
 # The lattices `V_R(λ)` over a ring between `ℤ[v, v⁻¹]` and the field

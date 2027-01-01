@@ -7,10 +7,16 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Bessel
 public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.HilbertBasis
-public import TauCeti.RepresentationTheory.MotionGroup.Translation
+import TauCeti.RepresentationTheory.MotionGroup.Translation
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.SpecialFunctions.Bessel.PlaneWave
 import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Complex
+public import TauCeti.RepresentationTheory.MotionGroup.Realization
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Circle
+public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Polar
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrix elements of the circle model

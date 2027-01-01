@@ -14,6 +14,7 @@ import TauCeti.Analysis.LaplaceTransform.GammaKernel
 import TauCeti.Analysis.LaplaceTransform.Window.IntegrableWeight
 import TauCeti.Analysis.Meromorphic.WindowPoleComparison
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Windowed Landau theorem with absolute convergence

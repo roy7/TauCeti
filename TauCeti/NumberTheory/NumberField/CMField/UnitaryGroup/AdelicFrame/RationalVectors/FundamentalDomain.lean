@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Op
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Determinant
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar.Prod
 import TauCeti.NumberTheory.NumberField.Global.Adeles.SelfDualHaar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # A fundamental domain for the rational vectors

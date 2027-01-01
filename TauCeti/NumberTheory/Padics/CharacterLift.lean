@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Data.ZMod.Torsion
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Lifting characters of `ℤ_p^ι × ℤ_p ⧸ (q)` from `𝔽_p` to `ℤ/p²`

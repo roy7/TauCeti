@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.ProjectiveRepresentation.KleinFour.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
+import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
 -- Non-public: `Matrix.GeneralLinearGroup.coe_mul_scalar` is used only in proofs.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.Algebra.Ring.Units
+public import Mathlib.GroupTheory.SpecificGroups.Quaternion
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Klein-four subgroup of `PGL₂` has no linear lift, but its pullback to `Q₈` has one

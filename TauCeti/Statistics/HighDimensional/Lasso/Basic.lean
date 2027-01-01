@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Sparsity
 import TauCeti.Analysis.InnerProductSpace.PenalizedLeastSquares
 import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Basic.Real.Sign
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lasso: existence and optimality

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BranchingRandomWalk.ManyToOne
+import TauCeti.Probability.BranchingRandomWalk.ManyToOne
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.MeasureTheory.Constructions.Pi.PartialProd
+public import TauCeti.Probability.BranchingRandomWalk.Intensity
 
 /-!
 # The many-to-one formula sees the whole ancestral path

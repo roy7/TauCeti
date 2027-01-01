@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.AddCircle
-public import TauCeti.Analysis.Approximation.HaarSpace.Uniqueness
+import TauCeti.Analysis.Approximation.HaarSpace.Uniqueness
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.TrigPoly
 
 import TauCeti.Analysis.Complex.Polynomial.Circle
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.LinearAlgebra.Span.Basic
+public import TauCeti.Analysis.Approximation.HaarSpace.Basic
 
 /-!
 # Trigonometric polynomials on the circle form a Haar space

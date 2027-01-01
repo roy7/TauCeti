@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Wave.Duhamel.Basic
-public import TauCeti.Analysis.PDE.Wave.Sobolev.Data
-public import TauCeti.Analysis.PDE.Wave.Sobolev.DyadicForcing
+import TauCeti.Analysis.PDE.Wave.Sobolev.Data
+import TauCeti.Analysis.PDE.Wave.Sobolev.DyadicForcing
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
 
 /-!
 # The Cauchy problem for the wave equation with `\dot H^γ` data and square-summable forcing

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Transfer of `W^{1,p}` between the cylinder and a planar domain along a conformal band chart

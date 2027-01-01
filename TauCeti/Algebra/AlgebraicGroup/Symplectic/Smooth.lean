@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lift
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lift
 import TauCeti.Algebra.Bialgebra.FaithfullyFlat
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of the symplectic group

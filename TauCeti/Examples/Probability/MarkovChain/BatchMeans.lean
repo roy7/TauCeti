@@ -7,6 +7,10 @@ module
 
 import TauCeti.Probability.MarkovChain.BatchMeans
 import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: the batch-means estimator

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.DbarKernel
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.Complex.Module
 
 /-!
 # `∂bar` on functions over the square torus

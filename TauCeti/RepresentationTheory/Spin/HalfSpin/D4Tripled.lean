@@ -9,7 +9,15 @@ public import TauCeti.Algebra.Lie.D4.Tripled.Basic
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Rational
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.D4SpinIndex
 public import TauCeti.RepresentationTheory.Spin.HalfSpin.Weight
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBasis
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBasis
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
+import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The exterior half-spin basis in the tripled type-D4 representation

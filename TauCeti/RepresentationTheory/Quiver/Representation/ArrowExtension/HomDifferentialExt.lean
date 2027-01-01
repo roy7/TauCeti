@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.Classification
-public import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.Classification
+import TauCeti.Algebra.Homology.Ext.Realization
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 
 /-!
 # Arrow families and extension classes of quiver representations

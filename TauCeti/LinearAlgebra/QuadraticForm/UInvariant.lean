@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ENat.Lattice
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import TauCeti.LinearAlgebra.QuadraticForm.Representation
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
 import Mathlib.Data.ENat.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.Complex
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.SquareClass
 import TauCeti.LinearAlgebra.QuadraticForm.FiniteField
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The `u`-invariant of a field

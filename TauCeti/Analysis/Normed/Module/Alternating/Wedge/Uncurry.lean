@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
-public import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
 public import TauCeti.Analysis.Normed.Module.Alternating.Basic
 import TauCeti.Analysis.Normed.Operator.Mul
 import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin
+import TauCeti.Data.Fin.SuccAbove
 
 /-!
 # Alternatization of wedges with a linear family of forms

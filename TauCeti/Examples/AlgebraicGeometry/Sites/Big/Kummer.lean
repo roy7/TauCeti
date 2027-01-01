@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Big.Kummer
+import TauCeti.CategoryTheory.Sites.ShortExact
 
 /-!
 # Examples: the Kummer sequence for `n = 1`

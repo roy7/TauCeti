@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Cover.Directed
-public import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.Cover.Open
 public import TauCeti.AlgebraicGeometry.Grassmannian.Points
 
 /-!

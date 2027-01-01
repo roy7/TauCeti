@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.UniversalEnveloping
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
+import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 public import TauCeti.RingTheory.Semisimple.CentralCharacter
 
 /-!

@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NormalForm
 import TauCeti.FieldTheory.Quadratic
 import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GL2.CharacterValues
 
 /-!
 # The character table of `GL₂(𝔽₂)`

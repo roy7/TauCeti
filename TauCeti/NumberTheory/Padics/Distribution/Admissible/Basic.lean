@@ -7,6 +7,13 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Psi
 import TauCeti.NumberTheory.Padics.Distribution.Amice.Derivative
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Algebra.CharP.Algebra
 
 /-!
 # Admissible distributions: growth of finite order

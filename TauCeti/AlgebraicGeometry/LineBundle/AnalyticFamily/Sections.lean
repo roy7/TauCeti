@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.Trivialization
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Coefficient
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Local
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Values of sections in a holomorphic trivialization of a line bundle

@@ -10,6 +10,11 @@ public import TauCeti.Algebra.Bialgebra.NatAntidiagonal
 public import TauCeti.RingTheory.NoncommSymmetricFunction.Basic
 import Mathlib.LinearAlgebra.Multilinear.Basic
 import TauCeti.RingTheory.TensorProduct.Basic
+public import Mathlib.Data.Finsupp.Antidiagonal
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The bialgebra of noncommutative symmetric functions

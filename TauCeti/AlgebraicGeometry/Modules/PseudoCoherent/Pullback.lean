@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Basic
+import TauCeti.Algebra.Homology.Single.Cokernel
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-!
 # Flat pullback of pseudo-coherent sheaves

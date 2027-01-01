@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Coinvariants
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.AffineQuotient
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Coinvariants
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Connected
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.AffineQuotient
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Candidate
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Complement
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unipotent radical of a dynamic parabolic

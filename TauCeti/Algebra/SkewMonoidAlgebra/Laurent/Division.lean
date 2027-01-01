@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Basic
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Support
+import TauCeti.Algebra.SkewMonoidAlgebra.Basic
 
 /-!
 # Right division of skew Laurent operators

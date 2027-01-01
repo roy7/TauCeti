@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HomogeneousSpace
-public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
-public import TauCeti.Topology.Algebra.ConstMulAction
-public import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.Algebra.Group.Cocompact
 import TauCeti.Topology.Algebra.GroupAction.Cocompact.Basic
 import TauCeti.Topology.Algebra.ProperAction.Slice
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
 
 /-!
 # Discrete subgroups of `PU(1, q)` act properly discontinuously on the ball

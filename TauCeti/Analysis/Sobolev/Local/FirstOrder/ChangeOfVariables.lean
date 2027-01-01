@@ -10,6 +10,7 @@ import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Complex.RealDeriv
 import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
 import TauCeti.MeasureTheory.Function.MemLpLoc.ChangeOfVariables
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Change of variables in first-order local Sobolev classes

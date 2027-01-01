@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Exact.ExactStructure
 public import Mathlib.CategoryTheory.ObjectProperty.Opposite
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Opposite exact structures

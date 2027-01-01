@@ -19,6 +19,11 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.RingTheory.TensorProduct.FractionRing
 import TauCeti.RingTheory.Valuation.Root.Monic
+import TauCeti.FieldTheory.Galois.SemilinearDescent
+import TauCeti.FieldTheory.AlgebraicClosure
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quadratic twists of function fields

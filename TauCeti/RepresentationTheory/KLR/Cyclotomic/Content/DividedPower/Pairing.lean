@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Induction
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Induction
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Induction
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cyclotomic divided powers on projective classes

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SetTheory.Cardinal
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.SetTheory.ZFC.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Examples: non-absoluteness of power set and countability

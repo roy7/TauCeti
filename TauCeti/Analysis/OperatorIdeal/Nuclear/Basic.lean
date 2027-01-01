@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
 public import Mathlib.Topology.Semicontinuity.Basic
 import TauCeti.Analysis.InnerProductSpace.RankOne
-import TauCeti.Analysis.Normed.Operator.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The nuclear gauge of a bounded operator

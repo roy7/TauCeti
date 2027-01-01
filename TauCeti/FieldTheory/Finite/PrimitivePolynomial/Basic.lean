@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.FieldTheory.Finite.Irreducible
-public import TauCeti.FieldTheory.Finite.Minpoly.Orbit
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.FieldTheory.Finite.Irreducible
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 
 import TauCeti.Data.Nat.Totient.LowerBound

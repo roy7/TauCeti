@@ -9,8 +9,9 @@ public import Mathlib.CategoryTheory.Limits.Types.Filtered
 public import Mathlib.Topology.Category.TopCat.Limits.Basic
 public import Mathlib.Topology.Category.TopCat.Limits.Products
 public import Mathlib.Topology.Coherent
-public import TauCeti.Topology.Coherent
-public import TauCeti.Topology.Homeomorph.Sigma
+import TauCeti.Topology.Coherent
+import TauCeti.Topology.Homeomorph.Sigma
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Basic facts about colimits in `TopCat`

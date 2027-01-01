@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Matrix.Basic
+import TauCeti.Analysis.Polynomial.Matrix.Basic
 public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet
 public import Mathlib.Topology.Algebra.Group.Basic
 public import Mathlib.Algebra.Group.AddChar
 import TauCeti.Analysis.Polynomial.Recurrence
 import Mathlib.Topology.Algebra.MvPolynomial
+public import TauCeti.Analysis.Polynomial.Path
 
 /-!
 # Polynomial recurrence gives algebraic symmetries

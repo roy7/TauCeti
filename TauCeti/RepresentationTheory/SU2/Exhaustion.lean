@@ -8,12 +8,17 @@ module
 -- The home of `Complex.isAlgClosed`: the scalar half of Schur's lemma, which the first
 -- orthogonality relation below runs on, needs `IsAlgClosed ℂ`.
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.RepresentationTheory.Compact.Character.Basic
-public import TauCeti.RepresentationTheory.Continuous.Schur
-public import TauCeti.RepresentationTheory.SU2.Borel
+import TauCeti.RepresentationTheory.Compact.Character.Basic
+import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.SU2.Borel
 public import TauCeti.RepresentationTheory.SU2.Completeness
-public import TauCeti.RepresentationTheory.SU2.Irreducible
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.RepresentationTheory.SU2.Irreducible
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.RepresentationTheory.SU2.Weight
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import TauCeti.RepresentationTheory.Continuous.Character
+public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The symmetric powers exhaust the irreducibles of `SU(2)`

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Percolation.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.SimpleGraph
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Translation invariance of bond percolation

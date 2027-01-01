@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Vanishing
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Nilpotent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Vanishing
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Nilpotent
 import TauCeti.Algebra.AlgebraicGroup.Hopf.Commutator
 import TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.GroupTheory.Nilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Connected nilpotent groups have a positive-dimensional centre

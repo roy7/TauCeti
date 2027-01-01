@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.LieGroup
+import TauCeti.Geometry.Lie.Subgroup.LieGroup
 public import Mathlib.Geometry.Manifold.ImmersionDiff
 public import Mathlib.Geometry.Manifold.MFDeriv.Tangent
+public import TauCeti.Geometry.Lie.Subgroup.ChartedSpace
 
 /-!
 # The differential of a slice-chart subgroup inclusion

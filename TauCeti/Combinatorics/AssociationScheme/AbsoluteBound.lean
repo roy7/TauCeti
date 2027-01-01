@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Matrix.Rank
 public import TauCeti.Combinatorics.AssociationScheme.Krein
 import TauCeti.LinearAlgebra.Matrix.Rank.Hadamard
 import TauCeti.LinearAlgebra.Trace.Idempotent
+import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The absolute bound for association schemes

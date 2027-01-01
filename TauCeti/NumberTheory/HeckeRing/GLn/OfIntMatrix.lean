@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.Basic
 public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
 -- `Matrix.map_mul_intCast`: the entrywise integer cast is multiplicative on matrices.
 public import Mathlib.LinearAlgebra.Matrix.Integer
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral matrices as rational invertible matrices

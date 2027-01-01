@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.RootDatum
+import TauCeti.Algebra.Lie.E7.Minuscule.RootDatum
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Closure
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE7.Index
+public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exceptional family `E₇(q)` on the minuscule carrier

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Basic
 import TauCeti.LinearAlgebra.RootSystem.Base.CartanMatrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cartan data and based root data

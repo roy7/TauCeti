@@ -7,7 +7,14 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Basic
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Permutation
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Permutation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Polynomial coordinates for the symmetric coinvariant ideal

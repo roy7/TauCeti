@@ -5,8 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.SelfCentralizing
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.SelfCentralizing
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Stabilizer
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler characteristic and simple connectivity of the full flag manifold

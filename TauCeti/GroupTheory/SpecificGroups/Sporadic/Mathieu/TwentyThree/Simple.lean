@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.IsPerfect
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.IsPerfect
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Mathieu.TwentyThree.Basic
-public import TauCeti.GroupTheory.Subgroup.NormalGeneration
+import TauCeti.GroupTheory.Subgroup.NormalGeneration
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness and simplicity of the permutation model of `M₂₃`

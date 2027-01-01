@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
+import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
 public import TauCeti.RingTheory.Huber.Completion.Basic
-public import TauCeti.RingTheory.Localization.Completion
+import TauCeti.RingTheory.Localization.Completion
 public import TauCeti.Topology.Algebra.UniformRing
 
 import Mathlib.Topology.Algebra.Algebra
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Basic
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # The completion `A⟨T/s⟩`

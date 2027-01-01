@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Complete
+import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Complete
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Topology
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Complete
 

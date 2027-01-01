@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+public import TauCeti.Probability.StochasticOrder.HazardRate
 
 /-!
 # Stochastic comparison of Gaussian laws

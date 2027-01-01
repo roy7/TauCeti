@@ -5,12 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Preservation
-public import TauCeti.CategoryTheory.Comma.Over
-public import TauCeti.AlgebraicGeometry.Group.Cartier
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Preservation
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.AlgebraicGeometry.Group.Cartier
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.AlgebraicGeometry.Morphisms.Finite
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # Geometry of scheme-theoretic stabilizers

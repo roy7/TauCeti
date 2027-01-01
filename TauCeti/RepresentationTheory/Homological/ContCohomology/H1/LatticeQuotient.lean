@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.GroupTheory.Divisible.MaxDivisible
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicalShortExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicalShortExact
 public import TauCeti.Topology.Algebra.Group.Generation.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.NumberTheory.Padics.ProperSpace
@@ -20,6 +20,8 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.PadicDivisible
 import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicallyFinitelyGenerated
 import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
 import TauCeti.Topology.Algebra.Module.DiscreteQuotient
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # `H¹` of the quotient of a `p`-adic representation by a lattice

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.GrowthBound
-public import TauCeti.Analysis.Semigroups.Generator.Basic
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Semigroups.GrowthBound
+import TauCeti.Analysis.Semigroups.Generator.Basic
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
 public import TauCeti.Topology.ContinuousMap.Bounded.Real
 
 public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
 import TauCeti.Analysis.Normed.Operator.Mul
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The multiplication semigroup on bounded continuous functions

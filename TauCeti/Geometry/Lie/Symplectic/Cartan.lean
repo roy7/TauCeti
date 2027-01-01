@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.Symplectic.Cartan.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+import TauCeti.Geometry.Lie.Adjoint.Units.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Cartan
 public import TauCeti.Analysis.Matrix.Normed
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # Smoothness and differential of the symplectic involution

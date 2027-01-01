@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
+public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exceptional spheres satisfying adjunction meet curves positively; bad classes have count zero

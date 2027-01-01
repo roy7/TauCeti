@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Localization
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Presheaf
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Localization
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Presheaf
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Localization
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Affine comparison for exterior powers

@@ -17,6 +17,7 @@ import TauCeti.AlgebraicGeometry.LineBundle.Limit.Picard
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
 import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.CategoryTheory.Limits.Shapes.Equalizers
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
 
 /-!
 # Relative Picard sections over limits

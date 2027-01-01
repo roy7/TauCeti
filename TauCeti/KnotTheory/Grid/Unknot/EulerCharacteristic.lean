@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Series.EulerCharacteristic
+import TauCeti.KnotTheory.Grid.Homology.Series.EulerCharacteristic
 public import TauCeti.KnotTheory.Grid.Move.Unknot
 import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Invariance
 import TauCeti.KnotTheory.Grid.SmallGrid.SimplyBlocked.Series
+public import TauCeti.KnotTheory.Grid.Homology.EulerCharacteristic
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Euler characteristics of the grid homologies of the unknot

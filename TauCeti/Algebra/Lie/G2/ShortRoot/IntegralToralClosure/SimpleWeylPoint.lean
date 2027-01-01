@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Pinned rank-one words in the integral short-root G₂ carrier

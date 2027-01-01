@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Seminorm
+import TauCeti.Analysis.CStarAlgebra.Seminorm
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import TauCeti.Analysis.CStarAlgebra.Representation.Compression
 import TauCeti.Analysis.CStarAlgebra.Representation.GNS

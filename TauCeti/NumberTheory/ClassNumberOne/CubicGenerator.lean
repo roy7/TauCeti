@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassNumberOne.HeegnerQuartic
-public import TauCeti.NumberTheory.ClassNumberOne.SingularValue
+import TauCeti.NumberTheory.ClassNumberOne.HeegnerQuartic
+import TauCeti.NumberTheory.ClassNumberOne.SingularValue
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.GammaTwo.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.MaximalRealSubfield
+import TauCeti.NumberTheory.NumberField.Quadratic.MaximalRealSubfield
 import TauCeti.Algebra.Polynomial.Cubic.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+public import TauCeti.RingTheory.Polynomial.Tschirnhaus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Real cubic generators over an imaginary quadratic field

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
 import TauCeti.Analysis.Fredholm.Regularity
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The equivariant index on a dense space of regular vectors

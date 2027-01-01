@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Geometry.Diffeomorphism.Inversion
 public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Closed pointwise fixing subgroups of diffeomorphisms

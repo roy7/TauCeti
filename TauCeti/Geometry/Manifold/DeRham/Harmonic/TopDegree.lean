@@ -9,6 +9,12 @@ public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Green
 import TauCeti.Geometry.Manifold.DeRham.Harmonic.DegreeZero
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+import TauCeti.LinearAlgebra.LinearMap.GreenOperator
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The harmonic projection, Green operator and primitive selector in the top degree

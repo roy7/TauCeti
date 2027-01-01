@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenspace
-public import TauCeti.GroupTheory.Coxeter.Parabolic.Product
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenspace
+import TauCeti.GroupTheory.Coxeter.Parabolic.Product
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The parabolic shuffle identity for Garnir relations

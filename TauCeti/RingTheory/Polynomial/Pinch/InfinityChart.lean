@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Polynomial.Reverse
 public import TauCeti.RingTheory.AdjoinRoot.Localization
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The chart at infinity of the quadratic pinching cubic

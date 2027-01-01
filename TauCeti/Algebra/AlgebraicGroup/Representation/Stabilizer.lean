@@ -8,13 +8,18 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Submodule
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Submodule
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.Algebra.HopfAlgebra.Antipode
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The stabilizer of a subspace of a representation

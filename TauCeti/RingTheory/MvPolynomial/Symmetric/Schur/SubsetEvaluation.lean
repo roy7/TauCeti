@@ -5,12 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
-public import TauCeti.Combinatorics.Young.Rect.Partitions
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.Combinatorics.Young.Rect.Partitions
 public import Mathlib.Order.Hom.PowersetCard
 import TauCeti.LinearAlgebra.Matrix.Compound
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+public import TauCeti.Combinatorics.Young.Rect.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 
 /-!
 # Schur polynomials evaluated on subsets of independent variables

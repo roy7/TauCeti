@@ -14,6 +14,7 @@ import TauCeti.RepresentationTheory.GaloisDescent.Injective
 import TauCeti.RepresentationTheory.GaloisDescent.Range
 import TauCeti.RepresentationTheory.GaloisDescent.Span
 import TauCeti.RepresentationTheory.Quotient
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Semilinear Galois descent for infinite Galois extensions

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Free
 
 /-!
 # Exterior powers of free sheaves of modules

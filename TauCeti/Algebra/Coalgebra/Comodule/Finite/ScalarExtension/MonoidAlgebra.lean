@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.WeightSupport
 import Mathlib.LinearAlgebra.TensorProduct.Projective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Scalar extension of finite comodules over a monoid algebra

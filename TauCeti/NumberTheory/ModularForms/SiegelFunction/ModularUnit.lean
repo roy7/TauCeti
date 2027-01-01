@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Meromorphic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Basic
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Asymptotics
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Congruence
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Asymptotics
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Congruence
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Data.Finsupp.Single
 import TauCeti.Data.Int.Cast.Divisibility
@@ -16,6 +16,10 @@ import TauCeti.Data.Nat.GCD
 import TauCeti.LinearAlgebra.Matrix.Divisibility
 import TauCeti.LinearAlgebra.Matrix.RationalVector
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Transform
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Siegel modular units on `X(N)`

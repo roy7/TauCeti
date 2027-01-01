@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Polynomial
+import TauCeti.Analysis.Complex.RiemannSurface.Polynomial
+public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The power maps of the Riemann sphere

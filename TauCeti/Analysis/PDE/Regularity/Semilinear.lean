@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.ContDiffForcing
 import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Smoothness of weak solutions of semilinear equations

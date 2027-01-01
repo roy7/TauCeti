@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
 public import TauCeti.RepresentationTheory.RepresentationRing.Induction
 import TauCeti.RepresentationTheory.GrothendieckGroup.Artinian
 import TauCeti.RepresentationTheory.RepresentationRing.Exact
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # The Green ring maps onto the group-algebra Grothendieck ring

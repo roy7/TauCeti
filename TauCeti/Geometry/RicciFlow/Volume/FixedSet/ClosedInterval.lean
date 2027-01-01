@@ -5,10 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Volume.FixedSet
-public import TauCeti.Geometry.RicciFlow.Scalar.Continuity
+import TauCeti.Geometry.RicciFlow.Volume.FixedSet
+import TauCeti.Geometry.RicciFlow.Scalar.Continuity
 import TauCeti.Analysis.Calculus.ContDiff.ClosedInterval
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import TauCeti.Geometry.RicciFlow.Equation
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Fixed-set volume evolution on closed Ricci-flow intervals

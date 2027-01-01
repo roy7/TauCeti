@@ -7,12 +7,13 @@ module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import Mathlib.NumberTheory.RamificationInertia.Galois
-public import TauCeti.Data.Rat.SquarefreePart
+import TauCeti.Data.Rat.SquarefreePart
 public import TauCeti.NumberTheory.HilbertSymbol.Conic
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Data.ZMod.Two
 import TauCeti.RingTheory.RamificationInertia.Bijective
+import TauCeti.Algebra.Squarefree
 
 /-!
 # The Rédei value

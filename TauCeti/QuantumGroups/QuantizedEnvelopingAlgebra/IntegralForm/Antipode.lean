@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Chevalley
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Hopf
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The antipode of the specialized integral form is bijective

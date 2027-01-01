@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ScalarTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The topology of complexified bundle sections

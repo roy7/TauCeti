@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Lifting
-public import TauCeti.AlgebraicGeometry.LineBundle.Epimorphism
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Lifting
+import TauCeti.AlgebraicGeometry.LineBundle.Epimorphism
+public import TauCeti.AlgebraicGeometry.Modules.ScalarQuotient
+public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Trivializations of line bundles modulo a nilpotent function

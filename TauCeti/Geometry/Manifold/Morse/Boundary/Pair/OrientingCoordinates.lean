@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
 import TauCeti.Analysis.Normed.Module.Orientation.KernelLine
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.TangentCone.Curve
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orienting coordinates on the one-dimensional intersections of a Morse–Smale pair

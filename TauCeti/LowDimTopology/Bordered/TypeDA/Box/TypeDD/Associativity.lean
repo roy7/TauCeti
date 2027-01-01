@@ -10,6 +10,8 @@ public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.TypeDD
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.LinearAlgebra.Multilinear.TensorProduct
 import TauCeti.RingTheory.Idempotents.Corner.Peirce
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the box tensor product with a type `DD` structure

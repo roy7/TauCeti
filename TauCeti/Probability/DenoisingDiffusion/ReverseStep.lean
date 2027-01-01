@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.DenoisingDiffusion.ForwardChain
 public import TauCeti.Probability.ScoreBasedDiffusion.TwoTimeLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The exact reverse step of the forward chain

@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
 import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Characters are trivial on the derived subgroup

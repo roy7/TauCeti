@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.PropertyT.KazhdanPair
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Permutation
+import TauCeti.RepresentationTheory.Continuous.Unitary.Permutation
 import TauCeti.Algebra.BigOperators.Finset.SquaredDeviation
+import TauCeti.RepresentationTheory.Continuous.Invariants
 
 /-!
 # Kazhdan pairs and permutation actions on finite sets

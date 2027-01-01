@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Volume
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The rows of the unipotent Bessel group `U`

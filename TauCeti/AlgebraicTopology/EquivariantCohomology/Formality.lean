@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.Topology.Algebra.GroupAction.SubMulAction
+import TauCeti.Topology.Algebra.GroupAction.SubMulAction
 import TauCeti.Algebra.Order.BigOperators.NatAntidiagonal
 import TauCeti.AlgebraicTopology.Cohomology.TorusBorel.BettiNumber
 import TauCeti.AlgebraicTopology.EquivariantCohomology.BettiNumber
@@ -15,6 +15,15 @@ import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 import TauCeti.Topology.FiberBundle.Associated.Action
 import TauCeti.Topology.FiberBundle.Proper
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Topology.FiberBundle.Associated.Homotopy
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+import TauCeti.Topology.CWComplex.Classical.Product
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Tactic.Measurability.Init
+public import TauCeti.GroupTheory.GroupAction.SubMulAction
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Equivariant formality from the total Betti number of the fixed locus

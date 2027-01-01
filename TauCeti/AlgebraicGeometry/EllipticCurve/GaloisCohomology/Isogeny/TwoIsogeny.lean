@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.TwoDescent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TwoIsogeny
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The kernel of the descent map of a two-isogeny

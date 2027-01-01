@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.OfAssociative
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Representation
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 
 /-!
 # Kostant's module: the Clifford algebra of the Killing form, left-regularly

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.RealCharacter
+import TauCeti.Geometry.Lie.Subgroup.RealCharacter
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Basic
 public import TauCeti.Topology.Algebra.Group.PositiveCharacterKernel
 import TauCeti.Analysis.Matrix.Frobenius
@@ -13,6 +13,10 @@ import TauCeti.Analysis.Matrix.Hermitian.SpectralCharacter
 import TauCeti.LinearAlgebra.BilinearForm.Coroot
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Submonoid.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The split component of a self-adjoint linear group

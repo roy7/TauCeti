@@ -5,18 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.RestrictScalars
-public import TauCeti.Algebra.Module.LinearMap.Iterate
+import TauCeti.Algebra.Category.FrobeniusModuleCat.RestrictScalars
+import TauCeti.Algebra.Module.LinearMap.Iterate
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.StableSubmodule
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Analysis.Meromorphic.RatFunc
-public import TauCeti.LinearAlgebra.End.OrbitSpan
+import TauCeti.LinearAlgebra.End.OrbitSpan
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import Mathlib.LinearAlgebra.Basis.Submodule
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 import TauCeti.Analysis.Meromorphic.DifferenceEquation.Basic
 import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # Locally finite Laurent-polynomial models of q-difference modules

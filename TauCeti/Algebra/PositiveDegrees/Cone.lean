@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.PositiveDegrees.FinitelyGenerated
-public import TauCeti.Geometry.Convex.Cone.Saturation
-public import TauCeti.Geometry.Toric.Algebraic.Cone.Finiteness
+import TauCeti.Algebra.PositiveDegrees.FinitelyGenerated
+import TauCeti.Geometry.Convex.Cone.Saturation
+import TauCeti.Geometry.Toric.Algebraic.Cone.Finiteness
+public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+public import TauCeti.Algebra.PositiveDegrees.Basic
 
 /-!
 # Positive degrees on lattice points of rational cones

@@ -11,6 +11,7 @@ import Mathlib.Topology.Compactness.SigmaCompact
 import TauCeti.MeasureTheory.Measure.BooleanPartition
 import TauCeti.MeasureTheory.Measure.PointMeasure.Restrict
 import TauCeti.MeasureTheory.Measure.PointMeasure.Tuple
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 
 /-!
 # Factorial powers of point measures

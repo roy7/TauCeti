@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Splits
+import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Splits
 public import Mathlib.Algebra.Order.Monoid.WithTop
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 import Mathlib.Order.MinMax
+public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Basic
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Additive reading of the Gauss valuation

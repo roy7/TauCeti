@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
 public import TauCeti.KnotTheory.Grid.SignAssignment.Basic
 public import TauCeti.LinearAlgebra.Finsupp.SignReversal
+import TauCeti.KnotTheory.Grid.Differential.Square.DoubleTransposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Count
+import TauCeti.KnotTheory.Grid.Differential.Square.Annulus
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The signed unblocked grid complex

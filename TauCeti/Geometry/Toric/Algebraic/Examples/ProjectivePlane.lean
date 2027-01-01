@@ -13,6 +13,8 @@ import Mathlib.Tactic.FinCases
 import TauCeti.Data.ZMod.FinEquiv
 import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The ray cycle of the projective plane

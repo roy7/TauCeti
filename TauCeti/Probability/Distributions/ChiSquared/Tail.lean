@@ -10,6 +10,7 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Distributions.Dirac
 
 /-!
 # Chi-squared tail bounds

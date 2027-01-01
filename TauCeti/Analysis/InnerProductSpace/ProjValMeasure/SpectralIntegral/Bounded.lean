@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.ClosedGraph
+import TauCeti.Analysis.Normed.Operator.LinearPMap.ClosedGraph
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Bounds on the original spectral-integral domain

@@ -10,10 +10,12 @@ public import Mathlib.CategoryTheory.Abelian.Transfer
 public import TauCeti.Analysis.Meromorphic.ConstantSystem
 public import TauCeti.Analysis.Meromorphic.RegularSingular.Category
 public import TauCeti.Algebra.Category.ConstantDifferenceSystem
-public import TauCeti.Analysis.Meromorphic.RegularSingular.Constant.Reduction
+import TauCeti.Analysis.Meromorphic.RegularSingular.Constant.Reduction
 -- Fullness uses the algebraic closure of ℂ for Laurent coefficient reconstruction.
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Normed.Ring.Finite
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Equivalence of constant and regular singular q-difference systems

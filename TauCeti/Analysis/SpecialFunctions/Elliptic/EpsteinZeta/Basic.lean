@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Module.ZLattice.Covolume
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import Mathlib.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The real Epstein zeta function of a lattice

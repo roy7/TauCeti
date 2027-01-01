@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.StarSubalgebra
-public import TauCeti.RepresentationTheory.Compact.ApproximateIdentity
-public import TauCeti.RepresentationTheory.Compact.EigenspaceRepresentation
+import TauCeti.RepresentationTheory.Compact.ApproximateIdentity
+import TauCeti.RepresentationTheory.Compact.EigenspaceRepresentation
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Continuous.Representative
+public import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The representative ring is dense in `C(G)`: the analytic core of Peter-Weyl

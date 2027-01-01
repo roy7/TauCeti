@@ -8,9 +8,9 @@ module
 public import Mathlib.AlgebraicTopology.Quasicategory.Nerve
 public import Mathlib.AlgebraicTopology.SimplicialSet.Coskeletal
 public import Mathlib.CategoryTheory.Groupoid
-public import TauCeti.AlgebraicTopology.Quasicategory.Core
-public import TauCeti.AlgebraicTopology.SimplicialSet.Coskeletal
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.Core
+import TauCeti.AlgebraicTopology.SimplicialSet.Coskeletal
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
 import TauCeti.CategoryTheory.ComposableArrows.Basic
 

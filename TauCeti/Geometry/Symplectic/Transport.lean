@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Equiv.Basic
 public import TauCeti.Geometry.Symplectic.AlmostComplex
-public import TauCeti.LinearAlgebra.Complex.LinearPart
+import TauCeti.LinearAlgebra.Complex.LinearPart
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!

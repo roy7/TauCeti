@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Permutation
 public import TauCeti.Topology.Covering.Quotient
+public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
 
 /-!
 # The sign representation of a double cover and its sign local system

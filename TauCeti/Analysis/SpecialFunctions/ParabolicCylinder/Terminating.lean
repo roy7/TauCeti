@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.LargeArgument
+import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.LargeArgument
 import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Hermite
+public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Functions
 
 /-!
 # Terminating expansions of Weber's functions

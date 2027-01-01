@@ -21,6 +21,17 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Presentation
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation.Volume
 import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Isogeny
 import TauCeti.Topology.Algebra.GroupAction.Effective
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
+public import TauCeti.Topology.CategoryTheory.InducedCategory
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman density over locally free values

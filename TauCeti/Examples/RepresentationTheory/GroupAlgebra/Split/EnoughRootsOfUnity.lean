@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split.EnoughRootsOfUnity
+import TauCeti.RepresentationTheory.GroupAlgebra.Split.EnoughRootsOfUnity
+public import Mathlib.RepresentationTheory.FDRep
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # Examples: fields with enough roots of unity split finite groups

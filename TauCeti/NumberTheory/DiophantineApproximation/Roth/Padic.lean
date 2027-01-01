@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import TauCeti.Data.Nat.Prime.Basic
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.Rational
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.Rational
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.NumberField
 import TauCeti.NumberTheory.Padics.AbsoluteValue
+public import TauCeti.Analysis.AbsoluteValue.OnePoint
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Ridout's theorem with `p`-adic algebraic targets

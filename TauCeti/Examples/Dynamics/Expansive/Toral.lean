@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.Expansive.Toral
+import TauCeti.Dynamics.Expansive.Toral
 import Mathlib.NumberTheory.Real.GoldenRatio
 import TauCeti.Analysis.Normed.Group.AddCircle.Basic
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+public import TauCeti.Dynamics.Expansive
 
 /-!
 # Worked examples: `!![2, 0; 0, 2]` and the cat map `!![2, 1; 1, 1]`

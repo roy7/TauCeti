@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Trace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Trace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Trace
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Weighted graded traces and perfect corner pairings

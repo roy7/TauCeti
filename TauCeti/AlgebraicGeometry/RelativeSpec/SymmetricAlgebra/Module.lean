@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GlobalSectionsSmul
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GlobalSectionsSmul
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Contraction
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Group
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.SMulVAddDistrib

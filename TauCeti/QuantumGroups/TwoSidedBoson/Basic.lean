@@ -10,6 +10,11 @@ public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.Module.LinearMap.LoweringString
 import TauCeti.QuantumGroups.QuantumInteger.SkewCommute
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Algebra.NoZeroSMulDivisors.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Two-sided operators of the rank-one quantum boson algebra

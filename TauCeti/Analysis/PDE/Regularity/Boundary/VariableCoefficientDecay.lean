@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.FrozenCoefficient
-public import TauCeti.Analysis.PDE.Regularity.Boundary.ConstantCoefficientDecay
+import TauCeti.Analysis.PDE.Regularity.FrozenCoefficient
+import TauCeti.Analysis.PDE.Regularity.Boundary.ConstantCoefficientDecay
 import TauCeti.Analysis.Sobolev.W1p.Extension
 import TauCeti.Analysis.SpecificLimits.CampanatoIteration
 import TauCeti.MeasureTheory.Function.Campanato
@@ -17,6 +17,11 @@ import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.InterBall
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Decay estimates at a flat boundary for Hölder coefficients

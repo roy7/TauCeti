@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic
-public import TauCeti.Analysis.BoundedVariation.MinkowskiContent
+import TauCeti.Analysis.BoundedVariation.MinkowskiContent
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Real
 
 /-!
 # Steiner symmetrization, parallel sets and perimeter

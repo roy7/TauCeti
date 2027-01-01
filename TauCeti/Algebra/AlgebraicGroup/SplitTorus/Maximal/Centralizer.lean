@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # Split maximal tori that are their own centralizers

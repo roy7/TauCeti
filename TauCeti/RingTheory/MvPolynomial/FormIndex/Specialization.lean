@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Division
+import TauCeti.Algebra.MvPolynomial.Division
 public import TauCeti.RingTheory.MvPolynomial.FormIndex.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Basic.ENNReal.Inv
 
 /-!
 # Variable elimination for the index along linear forms

@@ -9,11 +9,13 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Character
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Character
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Artin
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.InfinityType
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.InfinityType
 public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
 
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.IdentityComponent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Finite-order Hecke characters and complex Galois characters

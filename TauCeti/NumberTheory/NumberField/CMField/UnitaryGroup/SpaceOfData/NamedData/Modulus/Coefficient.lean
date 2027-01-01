@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteRestriction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteRestriction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.PointMass
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.PointMass
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar.Residue
+import TauCeti.InformationTheory.Coding.CharacterSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Coefficients of data modulo an ideal

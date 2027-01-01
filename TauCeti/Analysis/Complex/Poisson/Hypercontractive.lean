@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Dissipation
-public import TauCeti.Analysis.Complex.Poisson.PositivePolynomial
+import TauCeti.Analysis.Complex.Poisson.Dissipation
+import TauCeti.Analysis.Complex.Poisson.PositivePolynomial
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Complex.Poisson.Generator
 import TauCeti.Analysis.Complex.Poisson.Regularity
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Fourier.AddCircle.LogSobolev.Extension
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.Complex.Poisson.NormDerivative
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
+import TauCeti.Analysis.Complex.Poisson.Fourier
+public import TauCeti.Analysis.Complex.Poisson.Dilation
 
 /-!
 # Gross's theorem for Poisson dilation on the circle

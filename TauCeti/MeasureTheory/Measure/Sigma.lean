@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 public import Mathlib.MeasureTheory.Measure.Comap
-public import TauCeti.MeasureTheory.MeasurableSpace.Sigma
+import TauCeti.MeasureTheory.MeasurableSpace.Sigma
 import TauCeti.MeasureTheory.Measure.Restrict.Partition
 
 /-!

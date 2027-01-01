@@ -9,7 +9,7 @@ public import Mathlib.Geometry.RingedSpace.OpenImmersion
 public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
 public import TauCeti.Topology.Category.TopCat.Opens
 
-import TauCeti.CategoryTheory.Thin
+public import TauCeti.CategoryTheory.Thin
 
 /-!
 # Inclusions between restrictions of a presheafed space to nested opens

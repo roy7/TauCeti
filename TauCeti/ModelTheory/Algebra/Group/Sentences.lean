@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Algebra.Group.Basic
+import TauCeti.ModelTheory.Algebra.Group.Basic
 public import TauCeti.ModelTheory.Algebra.Group.ExistentialUniversal
 public import TauCeti.GroupTheory.MalcevEquation
 public import Mathlib.ModelTheory.Complexity

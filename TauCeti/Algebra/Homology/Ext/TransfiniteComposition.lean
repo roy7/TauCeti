@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 
 import Mathlib.CategoryTheory.SmallObject.TransfiniteCompositionLifting
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 /-!
 # Eklof's lemma: `Ext` vanishing along transfinite compositions

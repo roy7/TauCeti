@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.Combinatorics.SimpleGraph.Kneser
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Free
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore
+public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Uniqueness of the pentagon and the Petersen graph

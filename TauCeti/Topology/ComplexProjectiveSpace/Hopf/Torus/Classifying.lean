@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
-public import TauCeti.Topology.FiberBundle.Principal.Connectivity
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
+import TauCeti.Topology.FiberBundle.Principal.Connectivity
 public import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.Bundle
-public import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.FiniteCoordinates
+import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.FiniteCoordinates
 import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.WeakContractibility
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The finite torus models in Milnor's classifying space

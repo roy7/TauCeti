@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.ZeroLocus
 
 /-!
 # Faces of affine arrangements

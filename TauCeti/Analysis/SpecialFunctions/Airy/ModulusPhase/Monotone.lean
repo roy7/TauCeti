@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.Airy.LargeArgument.Real
 import TauCeti.Analysis.SpecialFunctions.Airy.ModulusPhase.Identities
 import TauCeti.Analysis.SpecialFunctions.Airy.Product.Integral
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Monotonicity of the modulus functions of the Airy functions

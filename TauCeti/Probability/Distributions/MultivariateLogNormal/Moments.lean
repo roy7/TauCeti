@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.MultivariateLogNormal.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Transforms
+import TauCeti.Probability.Distributions.Gaussian.Transforms
 
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import TauCeti.Probability.Moments.Covariance.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mixed real-power moments of multivariate log-normal laws

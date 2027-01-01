@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Characters which are torsion on the stabilizers of an action

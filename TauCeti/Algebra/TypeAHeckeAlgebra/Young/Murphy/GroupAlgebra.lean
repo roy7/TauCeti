@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Seminormal
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Seminormal
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Polytabloid
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Seminormal
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Transpose
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Seminormal
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Transpose
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
+public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Murphy's Specht modules at `q = 1` and `q = -1`

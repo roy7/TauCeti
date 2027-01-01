@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Lie.Completion
 public import TauCeti.Algebra.Lie.Graded.Truncation
 public import TauCeti.Algebra.PositiveDegrees.Completion
 public import Mathlib.Algebra.Lie.TransferInstance
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The convolution Lie algebra of homogeneous products

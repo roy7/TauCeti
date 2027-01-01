@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Chow.Basic
 public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
-import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
-import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FunctionField
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
 
 /-!
 # The closure of a rational equivalence

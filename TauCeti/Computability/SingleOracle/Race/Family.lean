@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Staged.Race.Family
-public import TauCeti.Computability.SingleOracle.Stage.Relative
+import TauCeti.Computability.SingleOracle.Stage.Relative
 import TauCeti.Computability.SingleOracle.Relative
+public import TauCeti.Computability.SingleOracle.Stage
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Racing a finite family of fixed-oracle programs

@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.FisherSnedecor.Gaussian
+import TauCeti.Probability.Distributions.FisherSnedecor.Gaussian
 public import TauCeti.Probability.Quantile
 import TauCeti.Analysis.InnerProductSpace.Projection.DualNorm
 import TauCeti.Probability.Distributions.FisherSnedecor.Quantile
+public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
+import TauCeti.Probability.Distributions.Gaussian.Isotropic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Scheffé's simultaneous confidence intervals

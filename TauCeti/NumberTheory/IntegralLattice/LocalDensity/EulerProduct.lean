@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.EulerProduct
+import TauCeti.NumberTheory.DirichletCharacter.EulerProduct
 public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Basic
 public import TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
 
 /-!
 # The product of the local densities over the good primes

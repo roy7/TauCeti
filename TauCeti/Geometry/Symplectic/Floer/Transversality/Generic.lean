@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Cover
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Cover
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Generic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.Topology.UniformSpace.Equicontinuity.Prod
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Parametric
+import Mathlib.MeasureTheory.Measure.SeparableMeasure
+public import Mathlib.Analysis.Convex.Uniform.Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generic regularity of Floer cylinders near a compact set

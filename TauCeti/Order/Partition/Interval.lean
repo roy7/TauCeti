@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Partition.Setoid
+import TauCeti.Order.Partition.Setoid
 
 import TauCeti.Data.Setoid.Basic
 import TauCeti.Data.Setoid.Comap
+public import TauCeti.Order.Partition.Finpartition
 
 /-!
 # Lower and upper intervals of the partition lattice

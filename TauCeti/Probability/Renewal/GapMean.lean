@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.ConditionalProbability
 public import Mathlib.MeasureTheory.Function.Floor
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+public import Mathlib.Probability.ConditionalProbability
 
 /-!
 # The mean positive lattice gap

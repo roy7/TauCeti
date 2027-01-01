@@ -8,7 +8,10 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Multiplier
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Disintegration
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Functoriality
-public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The multiplier universal property of full crossed products

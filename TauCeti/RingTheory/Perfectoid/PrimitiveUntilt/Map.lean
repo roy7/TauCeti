@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Uniform
+import TauCeti.RingTheory.Huber.Uniform
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Basic
 
 import Mathlib.Algebra.CharP.Subring
 import TauCeti.RingTheory.Huber.Pair.Complete
-import TauCeti.RingTheory.WittVector.MapEquiv
+public import TauCeti.RingTheory.WittVector.MapEquiv
+import TauCeti.RingTheory.Huber.Pair.Uniform
+import TauCeti.Topology.Algebra.Ring.Subring
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functoriality and `p`-recovery of untilts

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Divisors
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Cofinal
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Cofinal
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 public import TauCeti.RingTheory.Polynomial.AdicCompletion
-public import TauCeti.RingTheory.Polynomial.FamilyLimit.AdicCompletion
+import TauCeti.RingTheory.Polynomial.FamilyLimit.AdicCompletion
 import TauCeti.Algebra.Group.Pow
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.FiniteSubset
+public import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # The full cyclotomic completion as a limit of adic completions

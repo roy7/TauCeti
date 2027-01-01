@@ -7,10 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle
-public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.HopfLine
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.FirstChernClass
 import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.FirstChernClass
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Principal
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Topology.VectorBundle.Associated.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The transition class of a circle bundle is its first Chern class up to one universal sign

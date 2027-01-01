@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Charts
-public import TauCeti.Geometry.Manifold.Boundary.LinearAlgebra
-public import TauCeti.Geometry.Manifold.Boundary.TransitionNormal
+import TauCeti.Geometry.Manifold.Boundary.LinearAlgebra
+import TauCeti.Geometry.Manifold.Boundary.TransitionNormal
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tangent maps of boundary charts

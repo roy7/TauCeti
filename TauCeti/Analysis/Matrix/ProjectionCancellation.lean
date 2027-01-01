@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.MurrayVonNeumann
+import TauCeti.Analysis.Matrix.MurrayVonNeumann
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Cancellation
 import TauCeti.LinearAlgebra.Matrix.Rank.Block
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Projection cancellation over `ℝ` and `ℂ`

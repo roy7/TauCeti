@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Coproduct
+import TauCeti.Algebra.Homology.Curved.Module.Right.Coproduct
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Resolution.Right
 
 import TauCeti.Algebra.Homology.Curved.Module.Right.Sequential
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Acyclic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Direct-sum totalizations of right resolutions of curved right modules

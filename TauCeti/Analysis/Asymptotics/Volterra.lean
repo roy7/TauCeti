@@ -18,6 +18,8 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Asymptotics
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Analysis.Normed.MulAction
 
 /-!
 # Volterra integral equations with separable kernel bounds

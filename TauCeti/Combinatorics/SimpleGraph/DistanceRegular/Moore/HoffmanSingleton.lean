@@ -8,6 +8,11 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.MooreBound
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Moore.DiamTwo
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.HoffmanSingleton
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Possible degrees of Moore graphs of diameter two

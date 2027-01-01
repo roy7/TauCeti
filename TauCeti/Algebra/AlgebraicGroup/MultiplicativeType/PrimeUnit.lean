@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.PrimeWeilPoint
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.PrimeWeilPoint
 public import TauCeti.Algebra.AlgebraicGroup.PrimeUnit
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.AlgebraicClosure
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
@@ -18,6 +18,10 @@ import TauCeti.GroupTheory.GroupAction.Period
 import TauCeti.NumberTheory.NumberField.SUnits.Rat.Structure
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.AlgebraicInteger
 import TauCeti.NumberTheory.WeilNumber.ComplexConj
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PrimeWeilPoint
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 
 /-!
 # Prime-units of groups of multiplicative type

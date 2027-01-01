@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Steinhaus.Comparison
+import TauCeti.Probability.Distributions.Steinhaus.Comparison
 import TauCeti.Probability.RandomSums.Bochner
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
+public import TauCeti.Probability.Distributions.Steinhaus.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Random norms of Bochner functions with phase coefficients

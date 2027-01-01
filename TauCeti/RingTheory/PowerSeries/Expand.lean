@@ -10,8 +10,9 @@ public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import Mathlib.RingTheory.MvPowerSeries.Equiv
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import TauCeti.Data.Finset.Finsupp
-public import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.RingTheory.PowerSeries.PiTopology
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # Substitution and products of expanded power series

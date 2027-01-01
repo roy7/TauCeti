@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.HahnSeries.Map
+public import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Base change of bounded Laurent lattices

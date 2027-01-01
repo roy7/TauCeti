@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GlobalSections
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GlobalSections
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The structure sheaf of an elliptic curve pushes forward to the structure sheaf of the base

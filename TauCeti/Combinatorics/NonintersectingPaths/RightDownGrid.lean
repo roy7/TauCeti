@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.LatticePath.RightDownGrid
 public import TauCeti.Combinatorics.NonintersectingPaths.Basic
 import TauCeti.Combinatorics.NonintersectingPaths.Avoiding
 import TauCeti.Combinatorics.NonintersectingPaths.LindstromGesselViennot
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Stanley's determinant for paths with right and down steps

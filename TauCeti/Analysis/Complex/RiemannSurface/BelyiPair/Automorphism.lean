@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.D
 public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Iso
 
 import TauCeti.GroupTheory.GroupAction.Free
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Conjugation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Automorphism groups of analytic Belyi pairs

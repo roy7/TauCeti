@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Maps into `PSL(2, ℝ)`

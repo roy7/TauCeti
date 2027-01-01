@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Pi
 public import TauCeti.Algebra.WeakBialgebra.Basic
+public import TauCeti.RingTheory.TensorProduct.Pi
 
 /-!
 # Finite products of weak bialgebras

@@ -10,6 +10,8 @@ import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Prod.Ideal
 import TauCeti.Geometry.Lie.Prod
 import TauCeti.Geometry.Lie.Subgroup.Immersed.Prod
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Almost-simple factors of a product of Lie groups

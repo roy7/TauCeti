@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Spectral.Limits.Basic
 public import Mathlib.CategoryTheory.Filtered.Basic
 import Mathlib.Topology.WithTopology
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.SpectralMap
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # Maps into limits of spectral spaces

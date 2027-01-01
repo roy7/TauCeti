@@ -11,10 +11,12 @@ public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 public import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Reduction
+import TauCeti.RepresentationTheory.Continuous.IntegralModel.Reduction
 public import TauCeti.RepresentationTheory.Continuous.Reduction
-public import TauCeti.Topology.Algebra.Ring.Compact
+import TauCeti.Topology.Algebra.Ring.Compact
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Examples for the raw reduction of a continuous representation

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Surjective
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
 
 /-!
 # Hamiltonian variations make the linearized operator of the pair of pants capped at `1` onto

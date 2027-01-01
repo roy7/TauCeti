@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
+import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
 public import TauCeti.Geometry.Manifold.DeRham.PrescribedPeriods
-public import TauCeti.GroupTheory.FiniteAbelian.IntegralDual
+import TauCeti.GroupTheory.FiniteAbelian.IntegralDual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The integral lattice in the first de Rham cohomology

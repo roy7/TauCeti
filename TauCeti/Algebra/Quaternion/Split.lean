@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.SquareSplit
+import TauCeti.Algebra.Quaternion.SquareSplit
 import Mathlib.Tactic.FinCases
+public import Mathlib.Algebra.QuaternionBasis
+public import Mathlib.LinearAlgebra.Matrix.Notation
 
 /-!
 # Split quaternion algebras

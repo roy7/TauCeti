@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.BoundedAtCusp
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.GaussSum
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.BoundedAtCusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.GaussSum
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
 import TauCeti.Algebra.Module.ZLattice.Milgram
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.PositiveOdd.Slash
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.CosetSplitting
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.DiscriminantGroup
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
 
 /-!
 # Coset theta series as principal-congruence modular forms

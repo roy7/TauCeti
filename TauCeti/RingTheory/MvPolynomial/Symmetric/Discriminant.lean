@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Prime
+import TauCeti.RingTheory.MvPolynomial.Prime
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The squared Vandermonde product is prime among symmetric polynomials

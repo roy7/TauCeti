@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.NatMatrixCount
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.Algebra.MvPolynomial.Monomial
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The complete homogeneous symmetric polynomials in the monomial basis

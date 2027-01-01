@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.WeilRegularity
+import TauCeti.AlgebraicGeometry.Modules.Differentials.WeilRegularity
 public import TauCeti.AlgebraicGeometry.LineBundle.SerreDuality
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
+import TauCeti.FieldTheory.FunctionField.Differential.Independence
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+import TauCeti.AlgebraicGeometry.LineBundle.Germ
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The differential line bundle and canonical divisors

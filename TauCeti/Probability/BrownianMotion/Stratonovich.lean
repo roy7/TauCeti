@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
-public import TauCeti.Probability.Process.Stratonovich
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.Process.Stratonovich
 import TauCeti.Analysis.Calculus.Taylor.Trapezoidal
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RiemannSums
@@ -14,6 +14,7 @@ import TauCeti.Probability.BrownianMotion.Filtered
 import TauCeti.Probability.BrownianMotion.Version
 import TauCeti.Probability.BrownianMotion.WeightedQuadraticVariation.Limit
 import TauCeti.Topology.Instances.NNReal.UniformGrid
+public import Mathlib.Probability.BrownianMotion.Basic
 
 /-!
 # Brownian Stratonovich sums

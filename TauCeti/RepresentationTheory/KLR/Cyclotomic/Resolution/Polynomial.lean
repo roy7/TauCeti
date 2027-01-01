@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Differential
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.ReverseMap
 import TauCeti.LinearAlgebra.End.Aeval
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Polynomial scalars on the cyclotomic induction resolution

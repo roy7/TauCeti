@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.DiscreteValuationRing
+import TauCeti.RingTheory.AdicCompletion.DiscreteValuationRing
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.RingTheory.DiscreteValuationRing.ValuedFractionField
+import TauCeti.RingTheory.DiscreteValuationRing.ValuedFractionField
 
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.DiscreteValuationRing.MinimalPrime
 import TauCeti.RingTheory.DiscreteValuationRing.Valuation
 import TauCeti.RingTheory.Valuation.AdicSeparated
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+public import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The completed generic field of an affine lift

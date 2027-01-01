@@ -5,10 +5,14 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
 import TauCeti.Algebra.Polynomial.Eval.Infinity
 import TauCeti.Algebra.Polynomial.LinearFactor.Basic
 import TauCeti.Algebra.Polynomial.RealClosed.Quadratic
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-! # Polynomial intermediate values over an abstract real closed field
 

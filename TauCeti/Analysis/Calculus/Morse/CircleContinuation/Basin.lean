@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.CircleContinuation.Basic
-public import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
+import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
+import TauCeti.Analysis.ODE.Gluing
 
 /-!
 # The index-preserving trajectories of the circle continuation, by basins

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
+import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
+import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of labelled tree maps

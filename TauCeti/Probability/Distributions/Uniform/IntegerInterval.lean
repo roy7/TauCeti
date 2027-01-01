@@ -8,13 +8,15 @@ module
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.Cdf
-public import TauCeti.Probability.Distributions.Uniform.Finite.Moments
+import TauCeti.Probability.Cdf
+import TauCeti.Probability.Distributions.Uniform.Finite.Moments
 public import TauCeti.Probability.GeneratingFunction
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Quantile.Discrete
 import Mathlib.Algebra.Field.GeomSum
 import Mathlib.Order.Interval.Finset.Nat
 import TauCeti.Algebra.BigOperators.Field
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # The uniform distribution on an integer interval

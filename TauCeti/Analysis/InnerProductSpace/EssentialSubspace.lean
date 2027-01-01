@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Star.Subalgebra
 public import TauCeti.Algebra.Star.NonUnitalSubalgebra
 public import TauCeti.Analysis.InnerProductSpace.Projection.ExtendByZero
 public import Mathlib.Topology.Algebra.NonUnitalStarAlgebra
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Essential subspaces of nonunital star subalgebras of operators

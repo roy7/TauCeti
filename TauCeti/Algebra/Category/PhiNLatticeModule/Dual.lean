@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Monoidal.Rigid.OfEquivalence
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Dual
 public import TauCeti.Algebra.Category.PhiNLatticeModule.Monoidal
 public import TauCeti.LinearAlgebra.Dual.BaseChange
-public import TauCeti.LinearAlgebra.Dual.Lattice
+import TauCeti.LinearAlgebra.Dual.Lattice
 
 /-!
 # The dual of a `(φ, N)`-module with a lattice

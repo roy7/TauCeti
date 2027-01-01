@@ -12,6 +12,8 @@ import Mathlib.Algebra.CharP.Two
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Degrees of factors modulo a prime

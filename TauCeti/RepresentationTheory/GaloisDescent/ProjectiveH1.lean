@@ -12,6 +12,7 @@ import Mathlib.FieldTheory.Fixed
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.CrossedProduct.Noncommutative.Module.Classification
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Center
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Injectivity of the connecting map `H¹(G, PGL(V)) → H²(G, Lˣ)`

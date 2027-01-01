@@ -14,6 +14,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Dynamics.Flow.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The infinitesimal generator of a real flow

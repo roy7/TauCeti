@@ -7,8 +7,12 @@ module
 
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reductive affine group schemes

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Relative
 public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relatively semiample line-bundle classes

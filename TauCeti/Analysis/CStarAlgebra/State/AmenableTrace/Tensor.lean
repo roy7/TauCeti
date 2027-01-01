@@ -10,6 +10,8 @@ public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.AsymptoticDomain
 import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Net
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Tensor products of amenable traces

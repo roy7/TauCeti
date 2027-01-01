@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Vélu isogeny `W → W / Φ`

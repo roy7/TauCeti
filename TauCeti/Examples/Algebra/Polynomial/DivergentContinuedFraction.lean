@@ -13,6 +13,8 @@ public import TauCeti.Order.Interval.Set.UnorderedInterval
 import Mathlib.FieldTheory.Separable
 import TauCeti.Algebra.ContinuedFractions.ReductionOfOrder
 import TauCeti.Algebra.Polynomial.Coeff.IntervalSignVariations
+import TauCeti.Algebra.Polynomial.Homogenize.SignVariations
+import TauCeti.Algebra.Polynomial.Coeff.SignVariations
 
 /-!
 # A divergent continued fraction in Vincent's method

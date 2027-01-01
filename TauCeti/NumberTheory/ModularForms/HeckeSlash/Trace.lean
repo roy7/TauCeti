@@ -9,6 +9,8 @@ public import Mathlib.NumberTheory.ModularForms.NormTrace
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 public import TauCeti.NumberTheory.HeckeRing.StabConjugation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Hecke slash sums as traces

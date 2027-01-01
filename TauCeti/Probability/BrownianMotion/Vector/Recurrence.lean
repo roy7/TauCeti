@@ -10,6 +10,7 @@ import Mathlib.Analysis.PSeries
 import TauCeti.Probability.BrownianMotion.Vector.Law
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Brownian motion in dimensions one and two is recurrent

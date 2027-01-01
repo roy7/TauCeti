@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Specialization
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Specialization
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Matrix
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
+import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ExtEuler
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ForgetGrading
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ForgetGrading
 public import TauCeti.RepresentationTheory.GrothendieckGroup.UnimodularCartanMatrix
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedCartanMatrix
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Projective
 import TauCeti.RepresentationTheory.Quiver.LastArrow
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.ExtEuler
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Cartan matrix of a path algebra

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.EntryFamily
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ProductLevel
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ProductLevel
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Lattice.Completion
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Coordinate
@@ -15,6 +15,9 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Topology
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import TauCeti.RepresentationTheory.Continuous.StableLattice.Basic
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
+import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 
 /-!
 # Stabilizers of lattices in the finite adelic points

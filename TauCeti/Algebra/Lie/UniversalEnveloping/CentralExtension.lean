@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.Derivation.Basic
 public import TauCeti.Algebra.Lie.Extension.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.CentralQuotient
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Enveloping algebras of central extensions by `R` at a central value

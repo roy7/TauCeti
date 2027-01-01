@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Family
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Family
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Family
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Volume
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The first variation of volume of an immersion

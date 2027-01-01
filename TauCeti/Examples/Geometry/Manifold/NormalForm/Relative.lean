@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.NormalForm.Relative
+import TauCeti.Geometry.Manifold.NormalForm.Relative
 public import TauCeti.Examples.Analysis.Calculus.NormalForm.Theorem
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Topology.Algebra.Module.Complement
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Checks of the relative normal form

@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.DerivationBundle
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Lie algebroids

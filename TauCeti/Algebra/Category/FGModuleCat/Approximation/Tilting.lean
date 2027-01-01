@@ -5,11 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Approximation.FiniteResolution
+import TauCeti.Algebra.Category.FGModuleCat.Approximation.FiniteResolution
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 import TauCeti.Algebra.Category.FGModuleCat.Approximation.AdditiveClosure
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Cogenerator
 import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.ExtOrthogonal
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Tilting modules from resolving subcategories

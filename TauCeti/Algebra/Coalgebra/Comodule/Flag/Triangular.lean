@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Extension
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Extension
 public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # Building upper-triangular bases from weight vectors

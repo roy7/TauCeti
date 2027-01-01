@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AEEqOfIntegral.Continuous
+import TauCeti.MeasureTheory.Function.AEEqOfIntegral.Continuous
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.ContinuousMap.StoneWeierstrass
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.ContinuousMap.Star
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Separating multiplicative tests on a compact space

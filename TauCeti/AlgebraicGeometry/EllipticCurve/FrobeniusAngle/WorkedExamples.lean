@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FrobeniusAngle
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.X3SubXAddOne.Basic
-import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Tactic.NormNum.Prime
 import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.X3SubXAddOne.PointCount
+import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
 
 /-!
 # Frobenius angles of `y² = x³ - x + 1` at `5` and `7`

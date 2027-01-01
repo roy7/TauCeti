@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.ConnectedComponents
 import TauCeti.AlgebraicGeometry.Morphisms.Integral.Henselian
 import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
 import TauCeti.AlgebraicGeometry.Scheme.Connected.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Projection
 
 /-!
 # The connected–étale sequence

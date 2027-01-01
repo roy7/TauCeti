@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of a character with two marked generators

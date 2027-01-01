@@ -7,11 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.Data.Matrix.Basic
-public import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.Data.Matrix.Basic
+import TauCeti.LinearAlgebra.Matrix.Module
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Matrix.Congruence
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Matrix adjugation

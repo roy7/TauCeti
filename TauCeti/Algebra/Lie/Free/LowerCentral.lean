@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Algebra.DirectSum.DegreeTail
 public import TauCeti.Algebra.Lie.Free.Grading
-public import TauCeti.Algebra.Lie.LowerCentralSeries
+import TauCeti.Algebra.Lie.LowerCentralSeries
+import TauCeti.Algebra.Lie.Presentation.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Word length and the lower central series of a free Lie algebra

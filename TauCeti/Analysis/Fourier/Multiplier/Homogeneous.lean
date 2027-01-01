@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.DeLeeuw
-public import TauCeti.Analysis.Fourier.Multiplier.TorusRestriction
+import TauCeti.Analysis.Fourier.Multiplier.DeLeeuw
+import TauCeti.Analysis.Fourier.Multiplier.TorusRestriction
 public import Mathlib.Analysis.Convex.Topology
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import Mathlib.Analysis.Convex.Integral
 import TauCeti.Analysis.Fourier.Torus.TrigonometricSeries
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # Torus transference for homogeneous symbols

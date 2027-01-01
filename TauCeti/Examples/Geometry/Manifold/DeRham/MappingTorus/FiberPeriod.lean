@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.FiberPeriod
-public import TauCeti.Geometry.Manifold.DeRham.Wedge
-public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
-public import TauCeti.Geometry.Manifold.SmoothSingular.Torus
+import TauCeti.Geometry.Manifold.DeRham.Wedge
+import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
+import TauCeti.Geometry.Manifold.SmoothSingular.Torus
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Examples: the area transgression on the torus

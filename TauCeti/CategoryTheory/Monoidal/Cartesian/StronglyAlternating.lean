@@ -7,7 +7,8 @@ module
 
 public import Mathlib.GroupTheory.Commutator.Basic
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Bilinear
-public import TauCeti.CategoryTheory.Sites.Canonical
+import TauCeti.CategoryTheory.Sites.Canonical
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Strongly alternating pairings

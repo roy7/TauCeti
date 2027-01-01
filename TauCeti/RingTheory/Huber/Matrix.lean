@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.LinearAlgebra.Matrix.Module
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.RingTheory.Huber.PowerBounded
-public import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.RingTheory.Huber.PowerBounded
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+public import TauCeti.RingTheory.Huber.Bounded
 
 /-!
 # Nakayama for a matrix with topologically nilpotent entries

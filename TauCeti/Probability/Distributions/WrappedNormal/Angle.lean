@@ -6,13 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.WrappedNormal.Density
-public import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Moments.IntegrableExpMul
 public import TauCeti.Probability.Quantile
 import TauCeti.Probability.Distributions.Gaussian.PDF
 import TauCeti.Probability.Distributions.Gaussian.Periodization
 import TauCeti.MeasureTheory.Measure.AddCircle
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Cdf
 
 /-!
 # The wrapped normal law in the fixed angle chart

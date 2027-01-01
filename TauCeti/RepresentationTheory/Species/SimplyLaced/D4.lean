@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Species.SimplyLaced.Basic
-public import TauCeti.RepresentationTheory.Quiver.D4.EulerForm
+import TauCeti.RepresentationTheory.Quiver.D4.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.D4.Basic
 
 /-!
 # The twelve branches of the inward-oriented D₄ diagram

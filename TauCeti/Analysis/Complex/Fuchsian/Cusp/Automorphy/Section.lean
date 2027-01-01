@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Automorphy.Basic
 import TauCeti.NumberTheory.ModularForms.Basic
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local sections of the automorphy sheaf at a cusp from functions of the cusp coordinate

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.GroupAction.CleanNeighbourhood
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 import Mathlib.Algebra.Module.PUnit
 import Mathlib.Topology.Instances.Real.Lemmas
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 
 /-!
 # The finite-quotient chart at a clean neighbourhood

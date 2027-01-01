@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
 import Mathlib.Algebra.Order.Group.Pointwise.Interval
 public import Mathlib.Topology.Subpath
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Total variation of paths

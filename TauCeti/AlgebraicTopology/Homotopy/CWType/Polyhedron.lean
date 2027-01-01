@@ -25,6 +25,8 @@ import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.NDRPair
 import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 import TauCeti.Geometry.Sphere.LinearIsometry
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polyhedral models of spaces

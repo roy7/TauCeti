@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.NumberTheory.GeometricSieve.PointsModPrime
 import TauCeti.NumberTheory.MvPolynomial.ZModZeroCount
 import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local density of values divisible by `p²`

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Degree.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Degree.Basic
 import TauCeti.Algebra.BigOperators.Multiset.PowSum
 import TauCeti.Algebra.Ring.QPochhammer.Order
 import TauCeti.Analysis.Real.Inequalities
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.FieldTheory.Finite.Polynomial
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed-form degree, positivity, and Plancherel bounds for `labelChar`

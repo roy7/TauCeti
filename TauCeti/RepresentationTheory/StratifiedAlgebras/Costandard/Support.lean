@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.Support
+import TauCeti.Algebra.Module.Injective.Envelope.Support
 public import TauCeti.Algebra.Module.ProjectiveCover.Support
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
 import TauCeti.CategoryTheory.Abelian.SimpleDetection
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.CompositionFactor
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import Mathlib.Algebra.Category.ModuleCat.Injective
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Support and composition factors of costandards

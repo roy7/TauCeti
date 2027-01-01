@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.RingTheory.Invariant.Galois
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.RingTheory.Invariant.Galois
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # The Galois action on rings of integers

@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalSum
 public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
 
 /-!
 # The Weil index of orthogonal sums and of the negative of a form

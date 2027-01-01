@@ -10,6 +10,8 @@ public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Compactness
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
 import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The free locus inside the compactified quotient

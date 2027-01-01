@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.LabelEntropy
-public import TauCeti.MeasureTheory.Integral.Bochner.Fintype
+import TauCeti.MeasureTheory.Integral.Bochner.Fintype
 import TauCeti.Analysis.MeanInequalities.LogSum
 import TauCeti.MeasureTheory.Measure.Real
 

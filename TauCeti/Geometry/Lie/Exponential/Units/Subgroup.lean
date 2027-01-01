@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Units.Basic
+import TauCeti.Geometry.Lie.Exponential.Units.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponentials of a commuting subspace of a Banach algebra

@@ -10,7 +10,7 @@ public import Mathlib.Topology.Instances.Real.Lemmas
 public import Mathlib.Topology.MetricSpace.Bounded
 public import Mathlib.Topology.MetricSpace.Thickening
 public import Mathlib.Topology.Order.IntermediateValue
-public import TauCeti.Topology.MapClusterPt
+import TauCeti.Topology.MapClusterPt
 import Mathlib.Dynamics.OmegaLimit
 import Mathlib.Topology.Order.Compact
 import TauCeti.Topology.Connected.TotallyDisconnected

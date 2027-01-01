@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.RealComplexification
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
 import TauCeti.LinearAlgebra.LinearMap.HodgeDecomposition
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Algebra.Module.LinearMap.Index
+public import Mathlib.Algebra.Module.LinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cokernel of a real elliptic differential operator and real elliptic complexes

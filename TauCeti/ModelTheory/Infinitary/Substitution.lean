@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.Semantics
-public import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Term.Substitution
 import TauCeti.ModelTheory.Semantics
 
 /-!

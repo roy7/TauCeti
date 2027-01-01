@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Ordinal
-public import TauCeti.ModelTheory.BackAndForth.WellOrder
+import TauCeti.ModelTheory.BackAndForth.WellOrder
 public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
-public import TauCeti.ModelTheory.RelationalConfiguration.BorelIsomorphism
+import TauCeti.ModelTheory.RelationalConfiguration.BorelIsomorphism
 public import TauCeti.ModelTheory.RelationalConfiguration.OrderClass
-public import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
 public import TauCeti.SetTheory.Descriptive.EZero
+public import TauCeti.ModelTheory.Scott.Height
+public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
+import TauCeti.ModelTheory.Order
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.SetTheory.Cardinal.AlephOne
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Borel complete isomorphism relations are not Borel

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 public import Mathlib.Probability.HasLaw
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.Probability.CDF
 
 /-!
 # The triangular distribution

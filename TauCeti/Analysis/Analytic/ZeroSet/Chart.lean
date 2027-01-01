@@ -10,6 +10,8 @@ public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Analytic.Inverse
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Analytic charts for regular zero sets of analytic submersions

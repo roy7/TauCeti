@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Finite.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
-public import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.GroupTheory.Perm.Centralizer.Basic
 import TauCeti.GroupTheory.Perm.PermCongr
 

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Examples.Absorbing
+import TauCeti.Probability.MarkovChain.Examples.Absorbing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.UnitInterval
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: visits of the absorbing two-state chain

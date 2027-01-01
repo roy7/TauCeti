@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.BaseChange
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
 
 /-!
 # Base change of algebraic Hecke characters on finite ideles

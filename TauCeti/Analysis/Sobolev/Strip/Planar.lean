@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Strip.WeakDeriv
-public import TauCeti.Analysis.Sobolev.W1p.Extension
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
-public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Sobolev.Strip.WeakDeriv
+import TauCeti.Analysis.Sobolev.W1p.Extension
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.W1p.Restriction
 public import TauCeti.Analysis.Sobolev.Local.Trace.FlatSegment
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
@@ -16,6 +16,10 @@ import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Analysis.Sobolev.Strip.W1p
+import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The strip `W^{1,p}` in planar coordinates and half-disc charts

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
+import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Basic
 
 /-!

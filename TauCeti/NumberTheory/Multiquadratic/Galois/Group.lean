@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.FieldTheory.PolynomialGaloisGroup
-public import TauCeti.NumberTheory.Multiquadratic.Degree
+import TauCeti.NumberTheory.Multiquadratic.Degree
 public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
 import TauCeti.Data.ZMod.Two
 

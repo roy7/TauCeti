@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Cylinder
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Plane
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Center
+import TauCeti.Topology.Homotopy.AsymptoticCylinder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a pair of pants capped by a plane does not depend on the neck

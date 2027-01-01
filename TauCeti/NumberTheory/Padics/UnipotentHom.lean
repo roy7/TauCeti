@@ -10,6 +10,7 @@ public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import TauCeti.RingTheory.Nilpotent.Log
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Unipotent homomorphisms from the `ℓ`-adic integers

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Strichartz.Endpoint
-public import TauCeti.MeasureTheory.Function.Lp.Const
+import TauCeti.Analysis.PDE.Strichartz.Endpoint
+import TauCeti.MeasureTheory.Function.Lp.Const
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Basic.Real.ConjExponents
+import TauCeti.Analysis.PDE.Strichartz.TTStar
+public import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The endpoint Strichartz estimate fails at the decay rate `σ = 1`

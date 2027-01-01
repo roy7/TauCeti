@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.SecondCovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.SecondCovariantDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Flat
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap.Multilinear
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Curvature of the induced connection on alternating maps

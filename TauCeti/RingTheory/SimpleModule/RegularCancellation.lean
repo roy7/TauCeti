@@ -9,9 +9,9 @@ public import Mathlib.LinearAlgebra.DirectSum.Finsupp
 public import Mathlib.RingTheory.FiniteLength
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.Span.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RingTheory.KrullSchmidt.Cancellation
+import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.KrullSchmidt.Cancellation
 
 /-!
 # Cancelling a regular summand of `S²`

@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.Coxeter.Hecke.DiagramAutomorphism
 public import TauCeti.GroupTheory.Coxeter.ReductionPolynomial
 import TauCeti.GroupTheory.Coxeter.StrongExchange
 import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The twisted cocenter of an Iwahori–Hecke algebra

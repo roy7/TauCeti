@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Component.SimpleFactor
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Product
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The affine Weyl group of a root pairing over a field, one simple factor at a time

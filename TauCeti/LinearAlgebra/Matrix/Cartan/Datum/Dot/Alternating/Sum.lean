@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.BigOperators.Finprod
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Dot.Action
 import TauCeti.Algebra.BigOperators.Finprod
-import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Functions alternating for the dot action

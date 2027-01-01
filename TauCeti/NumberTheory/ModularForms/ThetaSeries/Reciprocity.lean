@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Asymptotics
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Asymptotics
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+public import TauCeti.Algebra.Module.ZLattice.GaussSum
+public import TauCeti.Algebra.Module.ZLattice.Quotient
 
 /-!
 # The reciprocity law for Gauss sums of an even lattice

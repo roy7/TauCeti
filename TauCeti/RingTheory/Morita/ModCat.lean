@@ -7,13 +7,24 @@ module
 
 public import Mathlib.Algebra.Category.Grp.Biproducts
 public import Mathlib.RingTheory.Morita.Matrix
-public import TauCeti.CategoryTheory.Idempotents.Corner
-public import TauCeti.CategoryTheory.Idempotents.Karoubi
-public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Cover
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Morita
-public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
-public import TauCeti.RingTheory.Idempotents.Corner.Opposite
-public import TauCeti.RingTheory.Morita.Corner.Basic
+import TauCeti.CategoryTheory.Idempotents.Corner
+import TauCeti.CategoryTheory.Idempotents.Karoubi
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Cover
+import TauCeti.CategoryTheory.Preadditive.ModCat.Morita
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Opposite
+import TauCeti.RingTheory.Morita.Corner.Basic
+public import TauCeti.CategoryTheory.Linear.Karoubi
+public import TauCeti.CategoryTheory.Linear.Mat
+import TauCeti.RingTheory.TwoSidedIdeal.Full
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Endomorphism
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.LinearAlgebra.Matrix.Reindex
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morita equivalence of rings from modules over preadditive categories

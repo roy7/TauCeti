@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
 import TauCeti.LinearAlgebra.CliffordAlgebra.HalfSpinor
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.Kahler
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The Dirac operator of the canonical spinor of an almost Hermitian four-manifold

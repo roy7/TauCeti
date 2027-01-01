@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Argument.Rectangle.Divisor
+import TauCeti.Analysis.Contour.Argument.Rectangle.Divisor
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.RiemannVonMangoldt.Argument
 import TauCeti.Analysis.Contour.Curve.SymmetricRectangle
 import TauCeti.NumberTheory.LFunctions.Zeros.Divisor
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+public import TauCeti.Analysis.Contour.Curve.Rectangle
+import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Calculus.LogDeriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Riemann–von Mangoldt counting contour

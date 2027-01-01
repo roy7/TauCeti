@@ -15,6 +15,10 @@ public import TauCeti.SetTheory.Cardinal.AlephOne
 
 import TauCeti.Algebra.Category.ModuleCat.Equivalence
 import TauCeti.CategoryTheory.Preadditive.ModCat.Bass
+import TauCeti.Algebra.Category.ModuleCat.Subobject
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The descending chain condition and right modules

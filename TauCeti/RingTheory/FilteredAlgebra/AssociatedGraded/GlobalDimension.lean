@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.ShiftedFree
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Opposite
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Opposite
 public import TauCeti.RingTheory.GlobalDimension
 import Mathlib.Data.DFinsupp.Small
 import Mathlib.RingTheory.Finiteness.Cardinality
 import TauCeti.Logic.Small.Opposite
 import TauCeti.RingTheory.Morita.GlobalDimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 
 /-!
 # Global dimension of a complete filtered ring

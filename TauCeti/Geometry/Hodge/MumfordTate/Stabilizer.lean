@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Stabilizer
-public import TauCeti.Geometry.Hodge.MumfordTate.HodgeComponent
+import TauCeti.Geometry.Hodge.MumfordTate.HodgeComponent
+public import TauCeti.Geometry.Hodge.MumfordTate.Basic
 
 /-!
 # The subspaces stable under the Mumford–Tate group of a Hodge structure

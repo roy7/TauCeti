@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 public import TauCeti.RingTheory.MilnorK.Basic
-public import TauCeti.RingTheory.MilnorK.SteinbergPairing
+import TauCeti.RingTheory.MilnorK.SteinbergPairing
 
 import Mathlib.FieldTheory.RatFunc.AsPolynomial
 import Mathlib.FieldTheory.RatFunc.Degree
@@ -17,6 +17,7 @@ import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import TauCeti.RingTheory.MilnorK.Grading
 import TauCeti.RingTheory.MilnorK.RatFunc
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
 
 /-!
 # Milnor symbols of algebraically independent elements

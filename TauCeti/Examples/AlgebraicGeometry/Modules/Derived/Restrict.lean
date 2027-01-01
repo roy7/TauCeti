@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
+import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
 
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful

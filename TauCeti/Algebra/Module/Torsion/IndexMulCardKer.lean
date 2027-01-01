@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.TateModule.PadicQuotient
+import TauCeti.Algebra.Module.Torsion.TateModule.PadicQuotient
 public import TauCeti.GroupTheory.Index.IndexMulCardKer
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.GroupTheory.Index.NSmul
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import TauCeti.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # `#coker · #ker` for multiplication by `n`

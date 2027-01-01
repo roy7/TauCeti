@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Constant
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Constant
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # The comparison with local coefficients on a constant system

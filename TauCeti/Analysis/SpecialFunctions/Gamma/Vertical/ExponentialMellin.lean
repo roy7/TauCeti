@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Integrability
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # Exponential Mellin inversion

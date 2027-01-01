@@ -10,6 +10,7 @@ public import Mathlib.NumberTheory.Height.NumberField
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
 
 import TauCeti.RingTheory.MvPolynomial.Abv.Taylor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Upper and lower bounds for the value of an auxiliary polynomial at a rational point

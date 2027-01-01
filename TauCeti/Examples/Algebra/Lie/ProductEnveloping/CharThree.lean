@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Abelian
-public import TauCeti.Algebra.Lie.Sl2.Associative
+import TauCeti.Algebra.Lie.Abelian
+import TauCeti.Algebra.Lie.Sl2.Associative
 public import TauCeti.Algebra.Lie.Sl2.Center
-public import TauCeti.Algebra.Lie.Sl2.Embedding
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
-public import TauCeti.Algebra.Polynomial.Derivative
+import TauCeti.Algebra.Lie.Sl2.Embedding
+import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
+import TauCeti.Algebra.Polynomial.Derivative
+public import Mathlib.Algebra.Lie.Prod
 
 /-!
 # The product-centre Check in characteristic three

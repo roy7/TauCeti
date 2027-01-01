@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Coordinates.Evaluation
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Coordinates.Evaluation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Parameter
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalPoint
 import TauCeti.Analysis.Polynomial.Ultra
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
 
 /-!
 # The Weierstrass equation of the Tate coordinates

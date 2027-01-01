@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.Algebra.Group.PowMonoidHom
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import Mathlib.GroupTheory.IndexNSmul
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.Algebra.Group.Subgroup.Even
 
 /-!
 # Openness of power subgroups of a local field

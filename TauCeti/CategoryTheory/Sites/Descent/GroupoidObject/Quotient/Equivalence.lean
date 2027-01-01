@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Cocycle
-public import TauCeti.CategoryTheory.Sites.Descent.Discrete
-public import TauCeti.CategoryTheory.Sites.Descent.Pi
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Cocycle
+import TauCeti.CategoryTheory.Sites.Descent.Discrete
+import TauCeti.CategoryTheory.Sites.Descent.Pi
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
+public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 
 /-!
 # Quotient stacks which are sheaves or points

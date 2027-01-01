@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
-public import TauCeti.RepresentationTheory.RestrictScalars
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.RingTheory.TotallySplit
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+import TauCeti.Topology.Algebra.UniformMulAction
+import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Restriction of scalars for Hodge–Tate maps and jumps

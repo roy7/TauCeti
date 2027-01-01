@@ -8,10 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.Norm.Basic
-public import TauCeti.Algebra.Polynomial.LinearFactor.Basic
-public import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
 public import TauCeti.RingTheory.Polynomial.DegreeLT.MulMod
-public import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The norm on `AdjoinRoot g` is a resultant

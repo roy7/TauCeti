@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Tensor
+import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Tensor
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Matrix.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples of product traces

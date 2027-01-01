@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
-public import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Naturality
+import TauCeti.Algebra.Group.Subgroup.Ker
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # `H²(G_K, μₙ)` is the `n`-torsion of the cohomological Brauer group

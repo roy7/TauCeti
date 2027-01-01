@@ -8,7 +8,8 @@ module
 public import Mathlib.LinearAlgebra.DFinsupp
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
-public import TauCeti.LinearAlgebra.Eigenspace.Binomial
+import TauCeti.LinearAlgebra.Eigenspace.Binomial
+import TauCeti.RingTheory.Binomial
 
 /-!
 # Admissible lattices decompose into weight components

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Wavelet.Multiresolution
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.MeasureTheory.Integral.VanishingMoments
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Support and vanishing moments of the wavelet of a finite mask

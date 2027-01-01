@@ -12,6 +12,7 @@ import TauCeti.Probability.CentralLimitTheorem.Gordin.Basic
 import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Probability.Martingale.Difference.Series
 import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Moments of the martingale increments of a finite Markov chain

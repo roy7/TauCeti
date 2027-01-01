@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 public import TauCeti.Probability.RandomPolynomial.ZeroGram
-public import TauCeti.Probability.RandomPolynomial.Nonvanishing
+import TauCeti.Probability.RandomPolynomial.Nonvanishing
 import TauCeti.Probability.RandomPolynomial.EdelmanKostlan
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 /-!
 # Random trigonometric sums

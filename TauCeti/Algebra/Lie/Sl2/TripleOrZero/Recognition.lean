@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.Lie.SkewAdjoint
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
-public import TauCeti.Algebra.Lie.GeneralLinear.InnerAutomorphism
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Intertwiner
+import TauCeti.Algebra.Lie.GeneralLinear.InnerAutomorphism
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Intertwiner
 import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Isometry
 import TauCeti.Algebra.Lie.Symplectic.Automorphism.Inner
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.SymplecticGroup
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
 
 /-!
 # Recognition of zero-inclusive triples in special linear and symplectic Lie algebras

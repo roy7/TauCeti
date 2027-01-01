@@ -12,6 +12,11 @@ public import TauCeti.Algebra.Lie.LowerCentralSeries
 public import TauCeti.Algebra.Lie.Rat
 public import TauCeti.Algebra.Lie.RestrictScalars
 import TauCeti.LinearAlgebra.End.Exponential
+import TauCeti.Algebra.Lie.Free.Enveloping
+import TauCeti.Algebra.Lie.Free.LowerCentral
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
+import TauCeti.Algebra.Lie.Presentation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Baker–Campbell–Hausdorff group of a nilpotent Lie algebra

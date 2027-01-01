@@ -5,11 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.LocalBallComparison
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.GeodesicSpheres
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.LocalBallComparison
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.GeodesicSpheres
 import TauCeti.Analysis.Normed.Operator.NormBounds
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Convergence of volumes under pointed metric comparison

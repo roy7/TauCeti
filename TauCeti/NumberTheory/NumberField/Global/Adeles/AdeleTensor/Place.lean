@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # The component of `V_𝔸` at a finite place

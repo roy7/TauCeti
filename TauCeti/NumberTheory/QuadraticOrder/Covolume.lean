@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice
+import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexFractionalIdeal
 public import TauCeti.NumberTheory.QuadraticOrder.Maximal
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 
 /-!
 # Area of ideal lattices of fundamental discriminant

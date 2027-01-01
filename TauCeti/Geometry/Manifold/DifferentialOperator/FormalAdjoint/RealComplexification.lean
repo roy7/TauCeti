@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Se
 public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Formal adjoints of complexified operators for the complexified Riemannian metrics

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 public import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ImplicitFunction.Data
 

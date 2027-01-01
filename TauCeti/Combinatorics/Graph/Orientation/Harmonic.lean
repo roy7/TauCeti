@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.HarmonicCochain
-public import TauCeti.LinearAlgebra.Projection
+import TauCeti.LinearAlgebra.Projection
 
 /-!
 # Weighted harmonic and exact cochains of multigraphs

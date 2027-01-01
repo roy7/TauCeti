@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Related
+import TauCeti.Geometry.Manifold.Flow.Related
 public import TauCeti.Geometry.Manifold.Immersion.Split
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Topology.SeparatedMap
@@ -13,6 +13,9 @@ import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.Homotopy.Lifting
 import TauCeti.Analysis.Convex.PathConnected
 import TauCeti.Topology.ContinuousOn.Extension
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral curves and maximal flows on differentiable coverings

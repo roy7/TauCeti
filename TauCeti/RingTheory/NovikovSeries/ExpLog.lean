@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovSeries.Derivation
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.Functoriality
 public import TauCeti.RingTheory.NovikovSeries.PowerSeries
-public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
-public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
 import TauCeti.RingTheory.NovikovSeries.Grading
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import TauCeti.Algebra.Group.Torsion
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exponential and logarithm of Novikov series

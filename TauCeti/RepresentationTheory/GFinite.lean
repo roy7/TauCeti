@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.LinearAlgebra.Span.FiniteRange
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # `G`-finite vectors of a representation

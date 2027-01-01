@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.SubGamma
+import TauCeti.Probability.Moments.SubGamma
 public import TauCeti.Statistics.Samples.EmpiricalMean
 
 /-!

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 public import Mathlib.RingTheory.Valuation.DiscreteValuativeRel
 public import Mathlib.Topology.Algebra.Valued.ValuativeRel
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 import Mathlib.RingTheory.Valuation.Discrete.RankOne
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing

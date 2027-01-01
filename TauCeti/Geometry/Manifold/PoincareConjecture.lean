@@ -15,6 +15,7 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
 import TauCeti.AlgebraicTopology.Singular.Sphere
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.AlgebraicTopology.Sphere.Zero
 
 /-!
 # Topological properties forced by homotopy equivalence to a sphere

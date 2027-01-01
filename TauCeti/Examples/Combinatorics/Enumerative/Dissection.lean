@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.Tree.Plane.FussCatalan
 import TauCeti.Combinatorics.Tree.Plane.STree.Series
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Data.Fintype.Prod
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Worked checks for dissections of a convex polygon

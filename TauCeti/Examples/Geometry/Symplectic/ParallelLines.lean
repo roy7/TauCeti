@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Lagrangian.Mostly
 import Mathlib.Topology.Baire.CompleteMetrizable
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Slice
 import TauCeti.Topology.Order.IntermediateValue
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Accumulating parallel Lagrangians

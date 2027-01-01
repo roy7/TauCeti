@@ -8,10 +8,13 @@ module
 public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Basic
 public import TauCeti.Algebra.Polynomial.Thom.Roots
 public import Mathlib.Algebra.Ring.IsFormallyReal
-import Mathlib.Algebra.QuadraticDiscriminant
+public import Mathlib.Algebra.QuadraticDiscriminant
 import Mathlib.RingTheory.Polynomial.SmallDegreeVieta
 import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
 import TauCeti.FieldTheory.RealClosure.Hom
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Roots over a real closed field under embeddings into formally real domains
 

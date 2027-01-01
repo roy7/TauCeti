@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.EssentialImage
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Properties of objects closed under biproducts

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
 public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Product
-public import TauCeti.Algebra.Module.LocalizedModule.Sequential
+import TauCeti.Algebra.Module.LocalizedModule.Sequential
 public import TauCeti.LinearAlgebra.Pi.Telescope
 
 /-!

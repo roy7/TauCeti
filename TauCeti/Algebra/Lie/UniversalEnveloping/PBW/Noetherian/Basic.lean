@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Homogeneous
-public import TauCeti.Algebra.WordFiltration.Noetherian
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Homogeneous
+import TauCeti.Algebra.WordFiltration.Noetherian
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
 -- Non-public: the dictionary between Lie submodules and `U(L)`-submodules, used only in the proofs
 -- that finitely generated Lie modules are Noetherian.
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The enveloping algebra of a finite Lie algebra over a Noetherian ring is Noetherian

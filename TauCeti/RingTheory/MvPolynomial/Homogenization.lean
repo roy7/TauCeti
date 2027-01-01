@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Quotient
+public import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
+public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
 
 /-!
 # The homogenization of an ideal of a polynomial ring

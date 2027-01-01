@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Localization
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
 
 /-!
 # Surjectivity and non-injectivity of the universal values

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
-public import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.JointImplicitFunction
 import TauCeti.Analysis.Calculus.SecondDerivative
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # The `c`-exponential, `c`-segments and `c`-convex sets

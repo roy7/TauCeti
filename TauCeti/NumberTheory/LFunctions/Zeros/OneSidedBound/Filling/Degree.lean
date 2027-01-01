@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Log
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Log
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.Target.Parameter
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Bounds
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The degree of a family of theta-lift target parameters

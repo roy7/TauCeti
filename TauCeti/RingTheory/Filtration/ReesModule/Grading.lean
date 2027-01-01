@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Component
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.RingTheory.Filtration.ReesModule
 
 /-!

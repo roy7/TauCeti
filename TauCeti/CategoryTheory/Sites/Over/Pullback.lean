@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Comma.Over
 public import TauCeti.CategoryTheory.Comma.Over.FiberProduct
 
 /-!

@@ -12,9 +12,9 @@ public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 public import Mathlib.MeasureTheory.Function.Holder
 public import Mathlib.Topology.Algebra.PontryaginDual
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
 public import TauCeti.MeasureTheory.Function.Lp.PiLp
-public import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+import TauCeti.MeasureTheory.Function.Lp.DenseSpan
 import Mathlib.LinearAlgebra.DFinsupp
 
 import Mathlib.Analysis.Convolution

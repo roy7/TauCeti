@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.FiniteLength
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Flat modules tensored with modules of finite length

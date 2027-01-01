@@ -13,7 +13,7 @@ import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
 import TauCeti.AlgebraicGeometry.Grassmannian.Chart
 import TauCeti.AlgebraicGeometry.Grassmannian.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
 
 /-!
 # Smoothness of the Grassmannian

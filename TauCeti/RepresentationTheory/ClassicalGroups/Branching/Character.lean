@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+public import TauCeti.Combinatorics.Young.Interlacing
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Branching of Weyl-module characters on the diagonal torus

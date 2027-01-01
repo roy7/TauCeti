@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
 import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Taming forms for the normal linearization along a pseudoholomorphic curve

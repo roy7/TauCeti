@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Quadratic.Model
-public import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
-public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.Algebra.Squarefree
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.NumberTheory.QuadraticOrder.CyclicQuotient
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Explicit prime ideals of the ring of integers of `ℚ(√d)`

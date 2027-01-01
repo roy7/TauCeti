@@ -6,18 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Star.NonUnitalSubalgebra
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
-public import TauCeti.Analysis.Convex.Cone.Hereditary
-public import TauCeti.Order.Hereditary
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.Analysis.Convex.Cone.Hereditary
+import TauCeti.Order.Hereditary
 public import TauCeti.Topology.Algebra.NonUnitalStarAlgebra
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity
-import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.CStarAlgebra.SpecialFunctions.PosPart
 import TauCeti.Algebra.Star.Polarization
 import TauCeti.Analysis.Normed.Module.CohenFactorization.Bimodule
 import TauCeti.Analysis.Normed.Ring.ApproximateUnit
 import TauCeti.Topology.Algebra.Star.SelfAdjoint
+public import Mathlib.Analysis.Convex.Cone.Basic
 
 /-!
 # Hereditary C⋆-subalgebras, closed left ideals, and hereditary cones

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.AlgebraicTopology.Singular.Torus.Basic
-public import TauCeti.Geometry.Sphere.Circle
+import TauCeti.AlgebraicTopology.Singular.Torus.Basic
+import TauCeti.Geometry.Sphere.Circle
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+public import Mathlib.Topology.Category.TopCat.Sphere
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The singular homology of a torus of additive circles

@@ -7,11 +7,20 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Action
 public import TauCeti.Algebra.Group.Subgroup.Pi
-public import TauCeti.CategoryTheory.Action.TrivialOn.Extension
+import TauCeti.CategoryTheory.Action.TrivialOn.Extension
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
 import TauCeti.Logic.Function.Extend
+import TauCeti.CategoryTheory.Action.TrivialOn.Basic
+public import Mathlib.CategoryTheory.Galois.ContAction
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
+public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Trivial actions on the values of a coherent action

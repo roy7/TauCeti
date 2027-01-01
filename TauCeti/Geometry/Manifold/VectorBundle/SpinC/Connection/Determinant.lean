@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # `Spinᶜ` connections are compatible with the connection on the determinant line

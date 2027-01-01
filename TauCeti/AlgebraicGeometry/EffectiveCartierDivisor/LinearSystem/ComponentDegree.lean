@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ComponentDegree
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LinearSystem
+import TauCeti.AlgebraicGeometry.LineBundle.ComponentDegree
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LinearSystem
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dimension of a linear system with nonpositive component degrees

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.MaximalSpectrum
+import TauCeti.RingTheory.Dagger.MaximalSpectrum
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
 import TauCeti.RingTheory.Affinoid.Polyradius
@@ -13,6 +13,13 @@ import TauCeti.RingTheory.Affinoid.PowerBounded
 import TauCeti.RingTheory.Affinoid.Restricted
 import TauCeti.RingTheory.Flat.QuotientPow
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+import TauCeti.RingTheory.Dagger.NoetherNormalization
+import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Dagger.Weierstrass
+public import TauCeti.RingTheory.Dagger.GaussNorm
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Tate algebra is faithfully flat over the Monsky–Washnitzer algebra

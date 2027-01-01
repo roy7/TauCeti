@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Stable.Approximation.Basic
 public import TauCeti.Probability.Distributions.Stable.SmallJump.Remainder
-public import TauCeti.Probability.Distributions.CompoundPoisson.Intensity
+import TauCeti.Probability.Distributions.CompoundPoisson.Intensity
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Splitting compensated stable approximations at a jump cutoff

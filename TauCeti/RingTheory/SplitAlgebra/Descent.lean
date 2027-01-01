@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.LinearAlgebra.Dual.FinitePresentation
+import TauCeti.LinearAlgebra.Dual.FinitePresentation
 public import TauCeti.RingTheory.SplitAlgebra.Basic
 
 import Mathlib.RingTheory.Flat.Localization

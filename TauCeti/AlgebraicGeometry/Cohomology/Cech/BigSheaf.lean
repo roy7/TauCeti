@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.SmallEtale
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.SmallEtale
 public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Affine
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Singleton
 public import TauCeti.RingTheory.Flat.Amitsur.Indexed
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Singleton Čech complexes of the big sheaf of a quasi-coherent module

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Units.Basic
+import TauCeti.Algebra.Group.Units.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
+import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Jucys–Murphy elements in the finite Hecke tower

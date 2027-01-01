@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Degenerate
-public import TauCeti.AlgebraicTopology.SimplicialObject.TopCat
-public import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.AlgebraicTopology.SimplicialObject.TopCat
+import TauCeti.Topology.CategoryTheory.Etale
 public import TauCeti.Topology.CategoryTheory.Nerve
 public import TauCeti.Topology.Homotopy.Extension.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+public import Mathlib.Topology.IsLocalHomeomorph
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Clopen latching loci of étale nerves

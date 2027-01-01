@@ -12,6 +12,8 @@ public import TauCeti.Probability.RandomField.Excursion.Upcrossings
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Order.Interval.Set.Basic
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Analysis.Calculus.Deriv.Slope
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Components of a one-dimensional excursion set

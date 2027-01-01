@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Shuffle
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Square
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
+import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Square
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic

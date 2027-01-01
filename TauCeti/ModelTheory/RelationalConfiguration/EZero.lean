@@ -8,8 +8,12 @@ module
 public import Mathlib.Data.Finset.SymmDiff
 public import Mathlib.Logic.Equiv.Finset
 public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
-public import TauCeti.ModelTheory.RelationalConfiguration.Relabel
+import TauCeti.ModelTheory.RelationalConfiguration.Relabel
 public import TauCeti.SetTheory.Descriptive.EZero
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # `E₀` reduces to isomorphism on every Borel complete class

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.HighestWeight.Maximal
 import TauCeti.Algebra.Lie.Presentation.Serre.Killing
 import TauCeti.Algebra.Lie.ToEndPow
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.HighestWeight.Module
 
 /-!
 # The integrability relation of a highest weight module

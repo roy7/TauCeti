@@ -18,6 +18,7 @@ import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Weighted
 import TauCeti.Logic.Function.Extend
 import TauCeti.Topology.MetricSpace.DiscreteEnergy.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 
 /-!
 # The Grone–Johnson–Sá–Wolkowicz theorem

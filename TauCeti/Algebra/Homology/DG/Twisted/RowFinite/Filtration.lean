@@ -15,6 +15,7 @@ import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.Algebra.Homology.Subobject
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The cell filtration of a row-finite twisted module

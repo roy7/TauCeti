@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.RootCount
+import TauCeti.NumberTheory.LocalField.MassFormula.RootCount
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import TauCeti.NumberTheory.LocalField.InertiaDegree
 import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Fibre
@@ -14,6 +14,10 @@ import TauCeti.NumberTheory.LocalField.RootCount.Ball
 import TauCeti.RingTheory.DiscreteValuationRing.RootPartition
 import TauCeti.RingTheory.DiscreteValuationRing.Sphere
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
+public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Region
+public import TauCeti.FieldTheory.IntermediateField.RootCount
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The integral of the root count

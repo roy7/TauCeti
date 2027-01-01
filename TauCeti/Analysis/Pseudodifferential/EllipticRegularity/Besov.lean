@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.EllipticRegularity.Basic
-public import TauCeti.Analysis.Pseudodifferential.BesovSpace
-public import TauCeti.Analysis.Holder.Zygmund.Basic
+import TauCeti.Analysis.Pseudodifferential.EllipticRegularity.Basic
+import TauCeti.Analysis.Pseudodifferential.BesovSpace
+import TauCeti.Analysis.Holder.Zygmund.Basic
 import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
 import TauCeti.Analysis.Pseudodifferential.Smoothing
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
+public import TauCeti.Analysis.Holder.Iterated
 
 /-!
 # Interior elliptic regularity on Besov and Hölder–Zygmund spaces

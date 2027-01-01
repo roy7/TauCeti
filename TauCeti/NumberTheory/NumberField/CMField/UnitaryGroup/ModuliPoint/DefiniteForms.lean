@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ModuliPoint.FiniteC
 import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
 import TauCeti.RepresentationTheory.Coinduced.Invariants
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Definite forms on frames, and the trace of the Hecke ring on them

@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Module.Trace.Basic
 import TauCeti.Algebra.Category.FGModuleCat.Basic
 import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Quotient sequences in finitely generated modules

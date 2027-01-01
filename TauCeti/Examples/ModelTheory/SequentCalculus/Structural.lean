@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.SequentCalculus.Soundness
 public import TauCeti.ModelTheory.SequentCalculus.Structural
+public import Mathlib.ModelTheory.Basic
 
 /-!
 # Examples: structural lemmas of the sequent calculus `LK`

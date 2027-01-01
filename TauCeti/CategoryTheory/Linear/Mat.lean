@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Basic
-public import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 public import TauCeti.CategoryTheory.Preadditive.Mat
 public import TauCeti.CategoryTheory.Preadditive.SingleObj
 

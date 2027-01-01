@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Semisimple
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Semisimple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
@@ -17,6 +17,11 @@ import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
 import TauCeti.LinearAlgebra.JordanChevalley.TensorProduct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import TauCeti.LinearAlgebra.JordanChevalley.Prod
+import TauCeti.RingTheory.Nilpotent.Units
+import Mathlib.RingTheory.Finiteness.Nilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The multiplicative Jordan–Chevalley decomposition of invertible matrices

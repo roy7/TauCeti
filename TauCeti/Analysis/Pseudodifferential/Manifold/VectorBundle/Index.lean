@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
-public import TauCeti.Analysis.Fredholm.Criteria
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ContinuousQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ContinuousQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Algebra.Module.FinitePresentation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of an elliptic operator between vector bundles

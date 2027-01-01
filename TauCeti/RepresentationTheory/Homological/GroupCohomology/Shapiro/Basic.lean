@@ -7,13 +7,14 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro
-public import TauCeti.RepresentationTheory.Homological.Resolution
+import TauCeti.RepresentationTheory.Homological.Resolution
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
 
 public import TauCeti.RepresentationTheory.Coinduced
 import TauCeti.RepresentationTheory.Coinduced.Precomp
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 
 /-!
 # Shapiro's isomorphism is restriction followed by evaluation

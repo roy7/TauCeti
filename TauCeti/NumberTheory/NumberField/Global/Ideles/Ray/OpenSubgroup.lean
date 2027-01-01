@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 
 /-!
 # Every open subgroup of the idele class group contains a ray subgroup

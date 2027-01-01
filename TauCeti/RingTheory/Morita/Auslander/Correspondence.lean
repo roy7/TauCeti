@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import TauCeti.RingTheory.Morita.Auslander.Basic
 public import TauCeti.RingTheory.Morita.Setoid
 

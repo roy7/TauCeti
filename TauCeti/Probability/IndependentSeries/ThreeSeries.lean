@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Real.Truncation
-public import TauCeti.Probability.IndependentSeries.TwoSeries
+import TauCeti.Probability.IndependentSeries.TwoSeries
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.Probability.Independence.InfinitePi
 import TauCeti.Probability.CentralLimitTheorem.Lindeberg
 import TauCeti.Probability.Independence.BorelCantelli
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # Kolmogorov's three-series theorem

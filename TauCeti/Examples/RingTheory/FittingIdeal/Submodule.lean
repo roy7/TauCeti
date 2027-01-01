@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.ColengthDvd
+import TauCeti.RingTheory.FittingIdeal.ColengthDvd
 public import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.Ideal.Colon
 import TauCeti.RingTheory.MvPolynomial.FirstJet
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The Fitting ideal of a submodule over a polynomial ring

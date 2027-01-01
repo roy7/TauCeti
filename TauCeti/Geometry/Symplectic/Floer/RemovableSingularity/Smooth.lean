@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.RemovableSingularity
+import TauCeti.Geometry.Symplectic.Floer.RemovableSingularity
 import TauCeti.Analysis.Calculus.FDeriv.Puncture
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Puncture
 import TauCeti.LinearAlgebra.Complex.LinearPart
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Removal of finite-energy punctures of Floer solutions: regularity of the filling

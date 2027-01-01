@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TotalSpace
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TotalSpace
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Operator
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Chart
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineBundle
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Coefficients
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curves in the total space of a line bundle over a branched cover of the base

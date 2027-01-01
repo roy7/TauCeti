@@ -29,6 +29,7 @@ import TauCeti.RingTheory.AdicCompletion.Regular.Reduction
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Jacobson.TNilpotent
 import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.Algebra.Module.Submodule.Superfluous
 
 /-!
 # Lifting projective modules from a reduction

@@ -9,6 +9,7 @@ public import TauCeti.Topology.Algebra.GroupAction.Geometric
 public import TauCeti.Topology.MetricSpace.TranslationLength
 
 import Mathlib.Tactic.TypeStar
+import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # Bounded translation lengths in geometric actions

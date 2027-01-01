@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ConeDefect
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ConeDefect
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.CouplingForm
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.ComplexLineCone
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Mass control by the coupling form for the normal dilations

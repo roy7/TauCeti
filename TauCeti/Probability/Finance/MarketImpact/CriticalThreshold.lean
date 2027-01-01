@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.BlackScholes.Greeks
+import TauCeti.Probability.Finance.BlackScholes.Greeks
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import TauCeti.Probability.Finance.BlackScholes.Basic
 
 /-!
 # Critical thresholds of the call-hedging feedback denominator

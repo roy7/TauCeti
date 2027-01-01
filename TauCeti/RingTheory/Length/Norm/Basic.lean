@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Norm.Basic
-public import TauCeti.RingTheory.Length.Determinant
+import TauCeti.RingTheory.Length.Determinant
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.Algebra.GroupWithZero.Indicator
 import Mathlib.Data.ENat.BigOperators
@@ -18,6 +18,9 @@ import TauCeti.RingTheory.Localization.FiniteDimensional
 import TauCeti.RingTheory.Norm.NonZeroDivisors
 import TauCeti.RingTheory.NormTrace.BaseChange
 import TauCeti.RingTheory.OrderOfVanishing.Basic
+import TauCeti.RingTheory.Length.Endomorphism
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-!
 # The order of a norm

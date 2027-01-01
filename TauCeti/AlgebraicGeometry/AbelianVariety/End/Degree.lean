@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Pullback
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Pullback
 import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Projectivity
@@ -17,6 +17,13 @@ import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Curves.Normalization
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 import TauCeti.Data.Int.MulPred
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Basic
+import TauCeti.AlgebraicGeometry.Curves.Degree.Power
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree of multiplication on an abelian variety

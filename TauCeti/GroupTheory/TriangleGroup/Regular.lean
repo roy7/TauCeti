@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Orders.Basic
 public import TauCeti.Combinatorics.PermutationTriple.Regular
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import TauCeti.GroupTheory.TriangleGroup.PermutationRepresentation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Regular triples and normal subgroups of triangle groups

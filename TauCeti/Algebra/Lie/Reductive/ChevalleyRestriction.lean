@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
 public import TauCeti.Algebra.Lie.Reductive.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.InvariantsProd
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.InvariantsProd
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Prod
 
 /-!
 # Chevalley's restriction theorem for a reductive Lie algebra

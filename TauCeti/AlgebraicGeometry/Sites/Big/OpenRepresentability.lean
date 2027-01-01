@@ -6,11 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.Representability
-public import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import TauCeti.CategoryTheory.Sites.Over.Basic
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 import TauCeti.AlgebraicGeometry.Sites.MorphismProperty
 import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Representability from open charts on affine tests

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
 import TauCeti.Geometry.Lie.MaurerCartan.Circle
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Connections on a circle bundle differ by a real one-form

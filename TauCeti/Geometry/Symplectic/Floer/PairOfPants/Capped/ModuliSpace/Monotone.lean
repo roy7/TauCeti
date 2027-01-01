@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.ModuliSpace
 import TauCeti.Topology.Instances.Real.Periodic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped.Sphere
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The energy ceiling of the comparison family in a monotone manifold

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution.Levi
-public import TauCeti.Geometry.Manifold.Distribution.Quotient
+import TauCeti.Geometry.Manifold.Distribution.Quotient
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
 
 /-!
 # The Levi form of a distribution as a bundle map

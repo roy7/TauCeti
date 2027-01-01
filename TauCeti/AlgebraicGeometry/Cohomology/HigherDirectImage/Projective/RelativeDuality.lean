@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Transpose
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Transpose
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Pushforward
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.RelativeDuality
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Chart
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Frame
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
 
 /-!
 # Relative Serre duality for a projective bundle

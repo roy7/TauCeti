@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.MFDeriv.Variation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Along
 public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Piecewise
 import TauCeti.Analysis.Calculus.FDeriv.InitialPositivity
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.ContMDiff.Curve
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.EndpointVariation
 import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Exponential variations of a curve

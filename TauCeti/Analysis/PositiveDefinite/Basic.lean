@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Order
 public import Mathlib.Algebra.BigOperators.Fin
-public import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Positive-definite functions on an involutive additive monoid

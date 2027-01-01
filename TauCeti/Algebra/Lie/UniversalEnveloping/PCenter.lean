@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.AdjointAction.Frobenius
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.BaseChange
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Algebra.Lie.AdjointAction.Frobenius
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.BaseChange
+import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.Algebra.Lie.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+public import Mathlib.Algebra.Lie.BaseChange
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Central `p`-polynomials in a universal enveloping algebra

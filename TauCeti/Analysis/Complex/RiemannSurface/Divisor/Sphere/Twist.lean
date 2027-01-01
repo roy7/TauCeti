@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Map
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Basic
 
 /-!
 # Divisor cohomology on the Riemann sphere

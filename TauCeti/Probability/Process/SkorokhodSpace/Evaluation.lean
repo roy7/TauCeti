@@ -13,6 +13,8 @@ import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
 import TauCeti.Probability.Process.SkorokhodSpace.TimeChange
 import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Continuity of evaluations on the Skorokhod space

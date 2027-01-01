@@ -9,7 +9,7 @@ public import Mathlib.Data.Fin.Tuple.Basic
 public import Mathlib.Algebra.Group.Prod
 public import Mathlib.Algebra.Group.End
 public import Mathlib.Algebra.Group.Equiv.Basic
-public import TauCeti.Logic.Equiv.Pi
+import TauCeti.Logic.Equiv.Pi
 
 /-!
 # Multiplicative and additive equivalences of Pi types

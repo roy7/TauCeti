@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Covering.Besicovitch
 import TauCeti.MeasureTheory.Measure.Ball.Semicontinuity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Borell's characterization of log-concave measures

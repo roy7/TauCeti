@@ -26,6 +26,7 @@ import TauCeti.Analysis.Convex.Topology
 import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
 import TauCeti.MeasureTheory.Constructions.UnitInterval
 import Mathlib.Analysis.Calculus.TangentCone.Prod
+import TauCeti.Analysis.Convex.Join
 
 /-!
 # The Poincaré lemma for differential forms on star-convex sets

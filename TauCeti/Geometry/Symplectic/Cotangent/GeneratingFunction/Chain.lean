@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.PeriodicPts.Chain
+import TauCeti.Dynamics.PeriodicPts.Chain
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Correspondence
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Chains of generating functions and the cyclic discrete action

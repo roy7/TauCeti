@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 
 /-!
 # Contractions of cochain complexes and their normalization

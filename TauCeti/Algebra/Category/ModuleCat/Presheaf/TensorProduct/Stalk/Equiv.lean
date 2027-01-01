@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.TensorProduct.Stalk.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
 
 /-!
 # Tensor products commute with stalks

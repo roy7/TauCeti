@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.LinearAlgebra.Matrix.Gram.RCLike
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Blocks
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Determinant and entry bounds for the indefinite unitary group

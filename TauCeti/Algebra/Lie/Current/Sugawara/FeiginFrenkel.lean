@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Sugawara.OperCharacter
-public import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
-public import TauCeti.Algebra.Lie.Sl2.Killing
-public import TauCeti.RingTheory.JetAlgebra.Derivation
+import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
+import TauCeti.Algebra.Lie.Sl2.Killing
+import TauCeti.RingTheory.JetAlgebra.Derivation
 import TauCeti.Algebra.Lie.Killing.ArcCasimir
 import TauCeti.Algebra.Lie.SpecialLinear.ArcInvariants
+public import TauCeti.Algebra.Lie.GeneralLinear.Radical
+public import Mathlib.Algebra.Lie.CartanCriterion
+public import TauCeti.Algebra.Lie.Sl2.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Feigin--Frenkel isomorphism for `sl₂`

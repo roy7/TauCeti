@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Congruence.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.BaseChange
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
 
 /-!
 # Naturality of the transport of orthogonal group schemes along isometries

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
 public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `t`-adic filtration and Frobenius-shifted ring homomorphisms into `B_dR`

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
-public import TauCeti.AlgebraicTopology.Sphere.Contractible
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
+import TauCeti.AlgebraicTopology.Sphere.Contractible
 import TauCeti.Analysis.Convex.Contractible
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Distinguishing combinatorial balls and spheres

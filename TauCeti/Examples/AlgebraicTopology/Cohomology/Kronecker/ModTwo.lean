@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.ModTwo
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
 
 /-!
 # Mod-two classes of the real projective plane on integral classes

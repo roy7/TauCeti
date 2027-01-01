@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.FrameProduct
+import TauCeti.Analysis.Complex.AppellHumbert.FrameProduct
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.CubicSection
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Pullback
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Pullback
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.FrameMatrix
+public import TauCeti.Analysis.Complex.AppellHumbert.RiemannRelation
+public import TauCeti.Analysis.Complex.AppellHumbert.StarDotProduct
+public import TauCeti.Topology.Algebra.Module.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Pullback of CM theta sections along a tight frame

@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Hochschild
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Comm
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Restriction
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hochschild–Serre edge map on cup products

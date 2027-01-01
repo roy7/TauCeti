@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Extend
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 
 /-!
 # Transvections in principal congruence subgroups of `SLι`

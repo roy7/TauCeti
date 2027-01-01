@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
 public import Mathlib.Logic.Equiv.PartialEquiv
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semialgebraic partial equivalences

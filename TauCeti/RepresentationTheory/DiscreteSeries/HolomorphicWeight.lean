@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Analytic.Basic
 public import Mathlib.Analysis.Analytic.Constructions
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
-public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
+import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 import Mathlib.Order.Prod.Lex.Basic
 import TauCeti.Algebra.Order.BigOperators.Group.Finset

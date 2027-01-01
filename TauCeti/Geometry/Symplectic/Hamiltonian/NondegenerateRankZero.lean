@@ -17,6 +17,10 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic.Symplectomorphism
 import TauCeti.Geometry.Symplectic.Plane
 import TauCeti.LinearAlgebra.End.Prod
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import Mathlib.Algebra.Lie.CartanSubalgebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Nondegenerate rank-zero points of integrable systems

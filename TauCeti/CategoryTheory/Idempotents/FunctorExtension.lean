@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Idempotents.FunctorExtension
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Retract.Basic
 
 /-!
 # Extending fully faithful functors across the Karoubi envelope

@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.SeparabilityIdempotent
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.LinearAlgebra.PerfectPairing.Casimir
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.RingTheory.Semisimple.Trace.Form
 
 /-!
 # Separability idempotents from the regular trace form

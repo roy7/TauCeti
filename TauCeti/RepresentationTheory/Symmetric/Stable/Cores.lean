@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Abacus.Staircase
-public import TauCeti.RepresentationTheory.Symmetric.Stable.SkewCharacter
+import TauCeti.Combinatorics.Young.Abacus.Staircase
+import TauCeti.RepresentationTheory.Symmetric.Stable.SkewCharacter
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.BorderStrip
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
+public import TauCeti.Combinatorics.Young.Abacus.Basic
+public import TauCeti.Combinatorics.Young.BorderStripTableau
+public import TauCeti.Combinatorics.Young.Staircase
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Schur functions of cores in the power sums

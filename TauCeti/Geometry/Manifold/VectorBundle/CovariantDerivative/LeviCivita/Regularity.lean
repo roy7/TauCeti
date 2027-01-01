@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Regularity
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
-public import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Regularity of the Levi-Civita connection

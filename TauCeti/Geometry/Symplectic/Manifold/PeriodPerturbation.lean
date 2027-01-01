@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint.Persistence
-public import TauCeti.Geometry.Symplectic.Manifold.TranslationPerturbation
+import TauCeti.Geometry.Symplectic.Manifold.TranslationPerturbation
 import Mathlib.Dynamics.FixedPoints.Topology
 import TauCeti.Geometry.Symplectic.Manifold.Darboux
 import TauCeti.Geometry.Symplectic.Manifold.FixedPoint
 import TauCeti.Geometry.Symplectic.Manifold.HamiltonianTwist
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making the periodic points of a map of a symplectic manifold nondegenerate, period by period

@@ -8,8 +8,10 @@ module
 public import TauCeti.Combinatorics.PermutationTriple.BlockQuotient
 public import TauCeti.Combinatorics.PermutationTriple.Passport.BranchPoints
 public import TauCeti.Combinatorics.PermutationTriple.Primitivity.Basic
-public import TauCeti.Combinatorics.PermutationTriple.SmallDegrees
-public import TauCeti.GroupTheory.Perm.ComputedCycleType
+import TauCeti.Combinatorics.PermutationTriple.SmallDegrees
+import TauCeti.GroupTheory.Perm.ComputedCycleType
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The low-degree LMFDB Belyi records

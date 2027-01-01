@@ -8,9 +8,11 @@ module
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import TauCeti.GroupTheory.DoubleCoset.DeltaForm
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
-public import TauCeti.Topology.UniformSpace.UniformConvergence.LinearMap
+import TauCeti.Topology.UniformSpace.UniformConvergence.LinearMap
 
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Twisted models of equivariant forms and density of weights

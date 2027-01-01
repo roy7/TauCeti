@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
 public import TauCeti.Geometry.Manifold.Instances.Sphere.AxisRotation
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Fiber
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Vertex
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Fiber
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Vertex
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Symplectic.Manifold.Sphere
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Convex.Extreme
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The rotating two-sphere as a symplectic toric manifold

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Cone.Orbit.Face
+import TauCeti.Geometry.Toric.Analytic.Cone.Orbit.Face
 public import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Basic
+public import TauCeti.Geometry.Toric.Analytic.Cone.Orbit.Basic
 
 /-!
 # The orbit–cone correspondence on the analytic realization of a fan

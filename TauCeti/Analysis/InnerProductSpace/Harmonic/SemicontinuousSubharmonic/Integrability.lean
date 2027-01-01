@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmo
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Mollification
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Topology.Semicontinuity.Basic
 
 /-!
 # Integrability on balls and spheres, and ball means, of upper semicontinuous subharmonic functions

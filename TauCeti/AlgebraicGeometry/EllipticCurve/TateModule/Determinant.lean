@@ -11,6 +11,10 @@ public import Mathlib.LinearAlgebra.Determinant
 -- Proof-only: an isogeny scales the Weil pairing by its degree.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.WeilPairing
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinants on the Tate module of an elliptic curve

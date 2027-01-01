@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Basic
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 
 /-!
 # Local trivializations of twisting sheaves

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Distance
+import TauCeti.Analysis.Convex.Distance
 public import TauCeti.MeasureTheory.Integral.PrekopaLeindler.Basic
 
 /-!

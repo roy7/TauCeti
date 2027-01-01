@@ -8,10 +8,15 @@ module
 public import Mathlib.Data.NNRat.BigOperators
 public import Mathlib.Algebra.Polynomial.RingDivision
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.Data.Finsupp.ENNReal
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Data.Finsupp.ENNReal
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Basic.ENNReal.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weighted indices of multivariate polynomials

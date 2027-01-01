@@ -12,6 +12,7 @@ import TauCeti.Algebra.Coalgebra.Basic
 import TauCeti.Algebra.HopfAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.TensorProduct.MapLinear
+import TauCeti.Algebra.Coalgebra.MonoidAlgebra
 
 /-!
 # Smash products with monoid algebras

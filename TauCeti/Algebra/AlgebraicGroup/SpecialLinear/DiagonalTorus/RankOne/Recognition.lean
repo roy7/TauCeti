@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Coroot
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Basic
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
@@ -15,6 +15,7 @@ import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RankOne.Overgr
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RankOne.PowerComodule
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Normalizer
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Opposite
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Frobenius
 
 /-!
 # Recognizing `SL₂` by its characters and highest weights

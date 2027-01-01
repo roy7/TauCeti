@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Analysis.LocallyConvex.SeparatingDual
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The form `t φ` on `M × ℝ`

@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Positive
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RootPairing
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Standard parabolic subalgebras of a real semisimple Lie algebra

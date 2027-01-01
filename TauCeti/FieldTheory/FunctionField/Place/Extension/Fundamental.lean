@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
 -- Proof-only: the affine model `R_t`, Dedekind integral closures, finiteness of normalization
 -- without separability, and localization of integral closures.
 import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
@@ -14,6 +14,13 @@ import TauCeti.RingTheory.IntegralClosure.MvPolynomial
 import TauCeti.RingTheory.Localization.Integral
 -- Proof-only: residue separability of the local model at the centre of a place.
 import TauCeti.RingTheory.LocalRing.ResidueField.Instances
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+public import TauCeti.FieldTheory.FunctionField.AffineModel.Place
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The fundamental identity and local integral closure at an arbitrary place

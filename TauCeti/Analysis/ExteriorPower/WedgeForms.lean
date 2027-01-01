@@ -6,9 +6,9 @@ Authors: Ralf Stephan, The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
-public import TauCeti.Algebra.Order.BigOperators.Min
+import TauCeti.Algebra.Order.BigOperators.Min
 public import TauCeti.LinearAlgebra.ExteriorPower.LinearForms
-public import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 
 /-!
 # Local bounds for wedge forms

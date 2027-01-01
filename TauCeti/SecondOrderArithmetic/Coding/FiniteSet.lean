@@ -9,6 +9,7 @@ public import TauCeti.SecondOrderArithmetic.Coding.Divisibility
 public import TauCeti.SecondOrderArithmetic.Coding.Pairing
 import TauCeti.ModelTheory.Semantics
 import TauCeti.SecondOrderArithmetic.Subsystems.Induction
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Gödel's `β`-coding of finite sets in models of `RCA₀`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Deck
-public import TauCeti.Combinatorics.RibbonGraph.Classification
+import TauCeti.Combinatorics.RibbonGraph.Classification
+public import TauCeti.Combinatorics.RibbonGraph.OfPermutationTriple
 
 /-!
 # Deck groups of topological branched covers as ribbon-graph automorphisms

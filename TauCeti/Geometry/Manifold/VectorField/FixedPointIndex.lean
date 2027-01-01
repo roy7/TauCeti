@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
 import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Geometry.Manifold.Flow.ShortPeriod
 import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index sum of a vector field is the fixed-point index of the identity

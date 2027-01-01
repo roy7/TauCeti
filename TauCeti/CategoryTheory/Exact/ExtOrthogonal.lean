@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 public import Mathlib.CategoryTheory.ObjectProperty.Opposite
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.CategoryTheory.Exact.ExtensionClosed
-public import TauCeti.CategoryTheory.Exact.FullSubcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.CategoryTheory.Exact.ExtensionClosed
+import TauCeti.CategoryTheory.Exact.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 
 import TauCeti.Algebra.Homology.Ext.Opposite
+public import TauCeti.CategoryTheory.Exact.Injective
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Ext-orthogonal subcategories of an abelian category

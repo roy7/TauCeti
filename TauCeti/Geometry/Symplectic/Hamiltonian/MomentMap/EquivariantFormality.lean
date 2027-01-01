@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.IntegralHomology
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.IntegralHomology
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+public import TauCeti.Geometry.Manifold.Morse.Index
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Equivariant formality of Hamiltonian torus manifolds with isolated fixed points

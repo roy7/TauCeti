@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Conditional.Diagonal
-public import TauCeti.Probability.Distributions.Gaussian.LowDimension
+import TauCeti.Probability.Distributions.Gaussian.Conditional.Diagonal
+import TauCeti.Probability.Distributions.Gaussian.LowDimension
+public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A singular diagonal Gaussian conditioning example

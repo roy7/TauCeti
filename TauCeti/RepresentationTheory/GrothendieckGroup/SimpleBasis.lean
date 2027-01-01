@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import Mathlib.RingTheory.HopkinsLevitzki
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.CompositionFactors
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.Algebra.Category.FGModuleCat.CompositionFactors
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # Simple classes in the Grothendieck group of finite-length modules

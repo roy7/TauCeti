@@ -10,6 +10,20 @@ import TauCeti.Algebra.Category.ModuleCat.Semisimple
 import TauCeti.Algebra.Homology.Ext.DualNumbers
 import TauCeti.CategoryTheory.Abelian.Subobject.Splitting
 import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.CategoryTheory.Semisimple.Object
+import TauCeti.CategoryTheory.Abelian.Length
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Iso
+import TauCeti.CategoryTheory.Simple.Basic
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.CategoryTheory.Abelian.Injective.Basic
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+import TauCeti.CategoryTheory.Abelian.Subobject
+import TauCeti.CategoryTheory.Subobject.Limits
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.TrivSqZeroExt.Finite
 
 /-!
 # Examples of semisimple objects and modules

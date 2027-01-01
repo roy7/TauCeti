@@ -9,13 +9,14 @@ public import Mathlib.RepresentationTheory.FDRep
 public import TauCeti.RepresentationTheory.CharacterTable.Degree.Valuation
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
-public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
+import TauCeti.RepresentationTheory.Irreducible.Absolute
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.RepresentationTheory.CharacterTable.BaseChange
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Principal
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.ScalarExtension
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.PGroup
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
 
 /-!
 # Heights and defects of the characters of a block

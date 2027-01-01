@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Stalk
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.GeneratingSections
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.GeneratingSections
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Injectivity of the internal-Hom stalk comparison

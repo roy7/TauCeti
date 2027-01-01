@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Log
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Log
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Asymptotic
 
 /-!
 # Strip bounds near logarithmic Schwarz--Christoffel ends

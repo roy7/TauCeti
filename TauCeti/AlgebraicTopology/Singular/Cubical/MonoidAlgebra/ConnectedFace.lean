@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Pair
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import TauCeti.Topology.ContinuousMap.CodRestrict
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The face condition on connected components of the faces

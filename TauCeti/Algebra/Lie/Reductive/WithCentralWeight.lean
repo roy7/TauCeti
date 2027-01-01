@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Lie.OfAssociative
 public import TauCeti.Algebra.Lie.Reductive.Basic
 public import TauCeti.Algebra.Lie.Submodule.LocallyFinite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Modules over a reductive Lie algebra with a prescribed central weight

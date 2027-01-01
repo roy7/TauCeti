@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Pushforward
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExternalTensor
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Tensor
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 
 /-!
 # Transposes and supports of Schwartz kernels on manifolds

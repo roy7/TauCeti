@@ -10,6 +10,10 @@ public import Mathlib.RingTheory.Kaehler.Basic
 
 import TauCeti.RingTheory.Dagger.Noetherian
 import TauCeti.RingTheory.Derivation.Pi
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Universally finite differentials of overconvergent algebras

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Basic
 public import TauCeti.RingTheory.Valuation.CofinalIdeal.Restrict
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The restriction underlying the retraction `r_I`

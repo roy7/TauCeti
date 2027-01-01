@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lattice square sums and complex coefficients

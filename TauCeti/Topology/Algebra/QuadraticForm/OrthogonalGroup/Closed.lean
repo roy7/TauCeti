@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
-public import TauCeti.Topology.Algebra.QuadraticForm.Continuity
-public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.Topology.Algebra.Group.Subgroup
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Closedness and local compactness of the orthogonal group

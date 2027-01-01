@@ -11,6 +11,8 @@ public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Borromean.Basic
 public import TauCeti.LowDimTopology.Plumbing.Signed.Genus.Homology
 import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Borromean.Homology
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Lattice homology is not the surgery cone for a vertex of genus one

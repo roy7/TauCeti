@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
-public import TauCeti.CategoryTheory.Monoidal.Grp.Subobject
+import TauCeti.CategoryTheory.Monoidal.Grp.Subobject
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.CategoryTheory.Monoidal.Mon
 
 /-!
 # The closed-subgroup criterion

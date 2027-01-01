@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Algebra.Lie.DirectSum
 public import TauCeti.Algebra.Lie.Chevalley.HighestWeight
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.HighestWeight
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.HighestWeight
 import TauCeti.Algebra.Lie.DirectSum
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.DirectSum
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 import TauCeti.LinearAlgebra.RootSystem.IntegralDominance
 import Mathlib.LinearAlgebra.DirectSum.Finite
+public import TauCeti.Algebra.Module.IntegralOrbit
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Admissible lattices whose weights generate the character lattice

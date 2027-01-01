@@ -10,7 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Regular
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Unipotent
@@ -18,6 +18,16 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
 import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.RingTheory.OrzechProperty
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic parabolic, Levi and unipotent subgroups in a faithful representation

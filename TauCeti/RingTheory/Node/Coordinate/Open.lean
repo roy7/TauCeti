@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Node.Basic
-public import TauCeti.RingTheory.RingHom.Etale
+import TauCeti.RingTheory.RingHom.Etale
 import Mathlib.RingTheory.RingHom.StandardSmooth
 import TauCeti.RingTheory.Etale.Coordinates
+public import Mathlib.RingTheory.RingHom.Etale
 
 /-!
 # Coordinate opens of a node

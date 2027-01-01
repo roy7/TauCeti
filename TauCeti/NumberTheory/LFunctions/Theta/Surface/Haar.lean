@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Haar.MultHaar
-public import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.MeasureTheory.Measure.PiWithDensity
 public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Coordinates
 
 /-!

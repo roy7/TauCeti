@@ -7,13 +7,21 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.SphereCircle
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.NormalOrientation
-public import TauCeti.Geometry.Manifold.Morse.Bott.MappingTorus.NegativeOrientation
+import TauCeti.Geometry.Manifold.Morse.Bott.MappingTorus.NegativeOrientation
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Bott.Lemma
 import TauCeti.Geometry.Manifold.Morse.Prod
 import TauCeti.Geometry.Manifold.Morse.ScalarComposition
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.MappingTorus.Basic
+public import TauCeti.Geometry.Manifold.Morse.Bott.Family
+public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # A Morse–Bott function on an oriented mapping torus of `S² × S¹`

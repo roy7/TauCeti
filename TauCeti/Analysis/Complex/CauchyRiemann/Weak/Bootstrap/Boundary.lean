@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
-public import TauCeti.Analysis.Sobolev.Local.Basic
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange.Parametric
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange.Parametric
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.HigherOrder.Basic
@@ -22,6 +22,10 @@ import TauCeti.Analysis.Sobolev.Local.Locality
 import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Data.ENNReal.Holder
+public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic bootstrapping at a totally real boundary

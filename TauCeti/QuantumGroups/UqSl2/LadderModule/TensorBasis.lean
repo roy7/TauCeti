@@ -6,7 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
-public import TauCeti.QuantumGroups.UqSl2.TensorProduct
+import TauCeti.QuantumGroups.UqSl2.TensorProduct
 
 /-!
 # The tensor basis of signed ladder modules

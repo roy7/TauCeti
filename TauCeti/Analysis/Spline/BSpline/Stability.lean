@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Spline.BSpline.Integral
+import TauCeti.Analysis.Spline.BSpline.Integral
 import TauCeti.Analysis.Spline.BSpline.DualFunctional
 import TauCeti.MeasureTheory.Integral.Lebesgue.BiUnion
+public import TauCeti.Analysis.Spline.BSpline.Basic
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Stability of the B-spline basis

@@ -9,7 +9,7 @@ module
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 -- `Matrix.GeneralLinearGroup.diagonal` occurs in the statements, and `diagGL_mul_mul_inv_apply`
 -- computes the conjugates.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `upperUnitriangularGroup` and `adjacentHom` occur in the statements.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.AdjacentQuotient
 

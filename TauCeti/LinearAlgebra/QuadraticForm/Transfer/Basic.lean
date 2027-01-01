@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Frobenius.DivisionRing
+import TauCeti.Algebra.Algebra.Frobenius.DivisionRing
 public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 public import Mathlib.RingTheory.Trace.Basic
 import TauCeti.Algebra.Ring.Invertible
+public import TauCeti.Algebra.Algebra.Frobenius.Basic
 
 /-!
 # Scharlau transfer of quadratic forms

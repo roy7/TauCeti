@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.DotConjugation
-public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 import Mathlib.Tactic.NoncommRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Intertwiners for the cyclotomic resolution

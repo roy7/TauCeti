@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
-public import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
 import TauCeti.Analysis.InnerProductSpace.PiL2.VanishingOn
 import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stable and unstable manifolds in Morse charts near the level of the critical point

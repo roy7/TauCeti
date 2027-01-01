@@ -12,6 +12,9 @@ public import TauCeti.Topology.ConnectedComponents
 import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import TauCeti.RingTheory.Idempotents.Primitive.Central
 import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Decomposing a ring by its connected components

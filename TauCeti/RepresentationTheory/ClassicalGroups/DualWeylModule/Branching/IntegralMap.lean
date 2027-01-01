@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Vector
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.Algebra.MvPolynomial.Funext

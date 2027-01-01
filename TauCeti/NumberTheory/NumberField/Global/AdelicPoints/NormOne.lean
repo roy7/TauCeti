@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
+import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Discrete
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Discrete
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
-public import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 import TauCeti.Topology.Instances.NNReal
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The norm-one subgroup of the adelic points

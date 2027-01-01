@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 public import Mathlib.NumberTheory.PrimeCounting
-public import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
+import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
 import Mathlib.Algebra.Order.Field.GeomSum
 import Mathlib.Algebra.GCDMonoid.FinsetLemmas
 import Mathlib.Probability.Moments.Basic
@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Data.Nat.Factorization.FilterPowDvd
 import TauCeti.NumberTheory.ArithmeticFunction.RepeatedFactors
 import TauCeti.NumberTheory.ArithmeticProbability.Patterns
+public import TauCeti.Probability.Process.EmpiricalMeasure
 
 /-!
 # Repeated prime factors of a uniform positive integer

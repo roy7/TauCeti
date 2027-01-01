@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.WindowTransition
 
 import Mathlib.LinearAlgebra.Basis.Prod
 import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.RingTheory.Grassmannian.Map
 
 /-!
 # The first window transition over the dual numbers

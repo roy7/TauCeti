@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.Charpoly.Card
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.RingTheory.Polynomial.Monic.Multiplicative
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RingTheory.Polynomial.Monic.Factorization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The number of matrices with a given characteristic polynomial

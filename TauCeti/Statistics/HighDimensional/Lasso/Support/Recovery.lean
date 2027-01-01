@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Matrix.DesignCol
 public import TauCeti.Statistics.HighDimensional.Lasso.Basic
 import TauCeti.Basic.Real.Sign
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Support recovery by the primal–dual witness

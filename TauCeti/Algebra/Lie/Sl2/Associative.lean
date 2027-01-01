@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Lie.Sl2
 public import Mathlib.Algebra.Lie.UniversalEnveloping
 public import TauCeti.RingTheory.DividedPowers.Associative
 import Mathlib.Tactic.NoncommRing
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # `sl₂` commutation relations in an associative algebra

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Characterization
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Star
+import TauCeti.Geometry.Lie.Subgroup.Units
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Characterization
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Star
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Normed
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
 import TauCeti.Geometry.Lie.Adjoint.InvariantSubmodule
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The Lie algebras of the real and complex Spin groups

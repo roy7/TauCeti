@@ -8,10 +8,11 @@ module
 
 public import Mathlib.Analysis.Complex.Periodic
 public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
-public import TauCeti.Analysis.Meromorphic.LaurentSeries.Germ
+import TauCeti.Analysis.Meromorphic.LaurentSeries.Germ
 import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.RingTheory.LaurentSeries.Basic
+public import TauCeti.Analysis.Meromorphic.LaurentSeries
 
 /-!
 # Diagonal cusp transport

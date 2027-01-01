@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Topology.MetricSpace.Lipschitz
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Absolutely continuous paths

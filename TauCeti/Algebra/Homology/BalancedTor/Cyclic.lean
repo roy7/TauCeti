@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Ideal
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Cyclic
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Ideal
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Cyclic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # `Tor₁` of cyclic modules over a ring

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.ODE.Maximal
 import TauCeti.Order.Interval.Set.OrdConnected
+public import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Basic
 
 /-!
 # Material curves in domains of dependence

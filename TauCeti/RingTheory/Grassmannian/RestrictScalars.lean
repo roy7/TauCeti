@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
-public import TauCeti.Algebra.Module.LinearMap.CompHom
+import TauCeti.Algebra.Module.LinearMap.CompHom
 public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 public import TauCeti.RingTheory.Grassmannian.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Quotient

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.System
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected.UnitSection
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.System
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected.UnitSection
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
+public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's scalar equation for the canonical coefficient

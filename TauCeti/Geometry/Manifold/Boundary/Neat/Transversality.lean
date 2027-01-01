@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Boundary.Neat.Basic
 import TauCeti.Geometry.Manifold.Boundary.Orientation
 import TauCeti.Geometry.Manifold.IsManifold.Interior.Boundary
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.Boundary.TransitionNormal
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Neat embeddings are transverse to the boundary

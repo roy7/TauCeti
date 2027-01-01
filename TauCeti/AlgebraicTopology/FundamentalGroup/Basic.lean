@@ -6,7 +6,7 @@ Authors: Kim Morrison
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 public import TauCeti.Topology.Homeomorph.Cast
 
 import TauCeti.CategoryTheory.Groupoid.SingleObj

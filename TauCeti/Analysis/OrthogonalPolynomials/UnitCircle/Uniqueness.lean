@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Support
+import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Support
 import TauCeti.Algebra.Polynomial.FieldDivision
 import TauCeti.Analysis.Bochner.Herglotz
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Complex.Polynomial.Circle
 import TauCeti.MeasureTheory.Measure.Real
+public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Verblunsky coefficients determine the measure

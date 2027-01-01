@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLa
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fibrewise adjoints and the rough Laplacian

@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.SelbergSieve.UpperBound
 
 import TauCeti.NumberTheory.SelbergSieve.Bounds
 import TauCeti.NumberTheory.SelbergSieve.Error
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The absolute sum of Selberg's optimal weights for the reciprocal density

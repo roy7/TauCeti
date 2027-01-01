@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
 public import TauCeti.Analysis.CStarAlgebra.Module.Full
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology
 import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive.Partition
 import TauCeti.Analysis.CStarAlgebra.InfiniteSum
 import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Sum
+public import TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal
 
 /-!
 # Vectors of a full Hilbert C⋆-module whose inner products sum strictly to one

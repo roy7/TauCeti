@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.AccumulatedEnergy
-public import TauCeti.Probability.Process.HittingTime
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.HittingTime
+import TauCeti.Probability.Process.Stopping
+public import Mathlib.Dynamics.HittingTime
 
 /-!
 # Closed-level raw energy localizers

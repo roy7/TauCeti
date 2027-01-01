@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generating functions of the fourth kind

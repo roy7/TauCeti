@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Center
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Center
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Algebra.Subalgebra.Center.Basic
 
 /-!
 # A homogeneous basis of the center of the public zigzag algebra

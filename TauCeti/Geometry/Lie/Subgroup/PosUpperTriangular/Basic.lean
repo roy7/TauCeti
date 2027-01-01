@@ -8,8 +8,9 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Analysis.Matrix.Normed
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
 import TauCeti.Topology.Algebra.Group.Units
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
 
 /-!
 # Positive upper-triangular matrices as a real Lie group

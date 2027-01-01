@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Cylinder.Manifold
+import TauCeti.Algebra.Module.ZLattice.Cylinder.Manifold
 public import TauCeti.Geometry.Manifold.RegularValue.Component
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.Torus
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Liouville tori as open submanifolds of regular fibres

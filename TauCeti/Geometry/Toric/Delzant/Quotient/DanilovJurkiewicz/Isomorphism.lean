@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
-public import TauCeti.Geometry.Toric.Delzant.Quotient.DanilovJurkiewicz
-public import TauCeti.Geometry.Toric.Delzant.Quotient.FundamentalClass
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi.Transverse
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+import TauCeti.Geometry.Toric.Delzant.Quotient.DanilovJurkiewicz
+import TauCeti.Geometry.Toric.Delzant.Quotient.FundamentalClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi.Transverse
+import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import TauCeti.Geometry.Toric.Delzant.Quotient.Topology
 import TauCeti.Topology.Algebra.Module.Determinant
+public import TauCeti.Geometry.Toric.Delzant.Quotient.CohomologyRing
+import TauCeti.Geometry.Toric.Delzant.Quotient.Vertex
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.TopDegree
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The theorem of Danilov and Jurkiewicz for Delzant toric manifolds

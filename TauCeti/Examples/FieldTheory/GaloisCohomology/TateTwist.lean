@@ -7,6 +7,7 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.TateTwist
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Checks for the finite Tate twists

@@ -12,6 +12,9 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Poisson's equation with compactly supported data

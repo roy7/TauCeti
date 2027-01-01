@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # Metric copies of Riemannian products

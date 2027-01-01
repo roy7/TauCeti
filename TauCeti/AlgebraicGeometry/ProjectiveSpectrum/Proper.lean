@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
-public import TauCeti.RingTheory.GradedAlgebra.FiniteType
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.RingTheory.GradedAlgebra.FiniteType
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-!
 # Properness of the projective spectrum over its coefficient ring

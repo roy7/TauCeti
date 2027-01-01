@@ -7,6 +7,27 @@ module
 
 import Mathlib.Topology.Category.Profinite.Basic
 import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Colimit
+import TauCeti.RingTheory.Etale.DirectLimit
+import TauCeti.RingTheory.Etale.NoetherianDescent
+import TauCeti.RingTheory.Etale.Idempotent
+import TauCeti.RingTheory.Idempotents.BaseChange
+import TauCeti.RingTheory.Idempotents.Refinement
+import TauCeti.RingTheory.Unramified.Section.Idempotent
+import TauCeti.RingTheory.Etale.AdjoinRoot
+import TauCeti.RingTheory.AdjoinRoot.Separable
+import TauCeti.RingTheory.Unramified.AdjoinRoot
+import TauCeti.Algebra.Colimit.FinitePresentation
+import TauCeti.Algebra.Colimit.Ring.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.LinearAlgebra.FreeModule.Filtration
+import TauCeti.LinearAlgebra.DirectSum.Filtration
+import TauCeti.RingTheory.Unramified.Diagonal
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.RingTheory.TensorProduct.DirectLimit
+import TauCeti.Algebra.Colimit.DirectLimit
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 
 /-!
 # Tests for filtered colimits of rings without nonsplit finite étale covers

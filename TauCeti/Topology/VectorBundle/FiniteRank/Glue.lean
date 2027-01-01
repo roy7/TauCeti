@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Basic
 public import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Gluing two finite-rank cores along a morphism invertible near a closed set

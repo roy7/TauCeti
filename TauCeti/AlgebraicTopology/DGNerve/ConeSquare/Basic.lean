@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGNerve.Equivalence
-public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Square
+import TauCeti.AlgebraicTopology.DGNerve.Equivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Square
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Square
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
+public import TauCeti.AlgebraicTopology.DGNerve.Basic
+public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Mapping cone and mapping cocone squares in the dg nerve

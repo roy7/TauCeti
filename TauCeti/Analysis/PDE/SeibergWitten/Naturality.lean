@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.QuadraticTwoForm
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 -- Private: the intertwining of the whole Clifford algebra is used only inside proofs.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 

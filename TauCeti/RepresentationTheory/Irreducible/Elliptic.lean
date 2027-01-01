@@ -13,6 +13,7 @@ import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.LinearAlgebra.End.Idempotent
 import TauCeti.RepresentationTheory.Normalizer
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Elliptic and irreducible representations

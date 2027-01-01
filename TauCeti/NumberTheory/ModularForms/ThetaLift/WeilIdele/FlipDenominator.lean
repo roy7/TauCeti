@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.WeilIdele.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.PadicEmbedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Denominators of the flip scalar of a Weil idele

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.Analysis.Matrix.OstrowskiTaussky
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Inverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Determinant bounds for projections of Bessel frames

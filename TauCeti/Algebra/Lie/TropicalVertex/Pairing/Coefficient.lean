@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Lie.TropicalVertex.Pairing.Map
 public import TauCeti.Algebra.Lie.TropicalVertex.Action
 public import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tropical pairings and monomial coefficient algebras

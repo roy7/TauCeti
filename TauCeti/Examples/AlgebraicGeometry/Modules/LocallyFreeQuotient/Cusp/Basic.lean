@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Scheme
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.Kaehler.Basic
+import TauCeti.RingTheory.Kaehler.Basic
 public import TauCeti.Topology.PureDimension
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import TauCeti.Algebra.CharP.Two
@@ -17,6 +17,10 @@ import TauCeti.Algebra.Polynomial.Smooth
 import TauCeti.Examples.AlgebraicGeometry.Scheme.CuspidalCurveNotNormal
 import TauCeti.RingTheory.KrullDimension.PureDimension
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.KrullDimension.Quotient
+public import Mathlib.RingTheory.Kaehler.Basic
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The cusp and its differentials

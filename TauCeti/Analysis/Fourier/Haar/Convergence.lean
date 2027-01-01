@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Haar.BlockShift
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Convergence
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Convergence
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
+import TauCeti.Analysis.Normed.Group.InfiniteSum
 
 /-!
 # Unconditional convergence of Haar block shifts

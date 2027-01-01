@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
 import TauCeti.Algebra.Module.LinearMap.End
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.TwoWeylCocharacter
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The oper condition on the trivial torsor

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Airy.Basic
 import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.ODE.Wronskian
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # Generalized Airy functions: the equation, the values at the origin and the Wronskian

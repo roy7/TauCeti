@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Topology.Compactness.Compact
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth fixed-endpoint variations from localized first jets

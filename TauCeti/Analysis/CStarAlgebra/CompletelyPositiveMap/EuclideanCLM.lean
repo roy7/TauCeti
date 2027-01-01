@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 public import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
+public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 
 /-!
 # Completely positive maps into matrices as maps into operators

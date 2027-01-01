@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.BaseChange
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Relative base change of the type-E7 minuscule carrier

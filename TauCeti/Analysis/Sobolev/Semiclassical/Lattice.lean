@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.BumpFunction.LatticePartition
-public import TauCeti.Analysis.Sobolev.Semiclassical.Localization
-public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Mixed
+import TauCeti.Analysis.Sobolev.Semiclassical.Localization
+import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Mixed
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
+public import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Localizing semiclassical Sobolev norms to the boxes of a lattice

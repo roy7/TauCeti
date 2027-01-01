@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CanonicalMap
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
@@ -17,6 +17,9 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Takeuchi.Kernel
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Corestrict
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Injective
 import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Injective
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The coordinate ring is injective over a normal subgroup

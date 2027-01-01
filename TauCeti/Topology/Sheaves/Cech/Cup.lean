@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cup.Colimit
 public import TauCeti.Topology.Sheaves.Cech.Functoriality
 public import TauCeti.Topology.Sheaves.LocallyConstant.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cup products and pullback on the Čech cohomology of topological spaces

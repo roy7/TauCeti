@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration
-public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
+public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Cartesian and coCartesian lifts of equivalences

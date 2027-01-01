@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Derivation
-public import TauCeti.Algebra.LieRinehartAlgebra.EnvelopingAlgebra.Module
+import TauCeti.Algebra.LieRinehartAlgebra.EnvelopingAlgebra.Module
+public import TauCeti.Algebra.LieRinehartAlgebra.EnvelopingAlgebra.Basic
 
 /-!
 # The enveloping algebra of the derivations of a polynomial ring

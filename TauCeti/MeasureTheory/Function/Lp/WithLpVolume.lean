@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
 import TauCeti.MeasureTheory.Function.Lp.Iterated
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # `Lʳ` seminorms of tensor products on `L²` products

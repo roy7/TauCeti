@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.LFunctions.DedekindZeta.PartialZeta.Basic
 public import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Basic
 import Mathlib.NumberTheory.LSeries.Linearity
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Partial zeta functions and ray class L-series: orthogonality

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BigOperators.Group.List
-public import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
+import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 
 import Mathlib.Algebra.BigOperators.Fin
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.Algebra.Star.BigOperators
 import TauCeti.Algebra.Star.Free
 import TauCeti.LinearAlgebra.FreeAlgebra
+public import TauCeti.QuantumGroups.HalfAlgebra.Basic
 
 /-!
 # Braided reversal on Lusztig's half

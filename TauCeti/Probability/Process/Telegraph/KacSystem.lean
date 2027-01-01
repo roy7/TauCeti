@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Telegraph.FirstSwitch
+import TauCeti.Probability.Process.Telegraph.FirstSwitch
 import TauCeti.Analysis.Calculus.FDeriv.AlongCurve
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.Deriv.Basic
@@ -14,6 +14,8 @@ import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import TauCeti.Probability.Process.Telegraph.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Kac's first-order system for the telegraph process

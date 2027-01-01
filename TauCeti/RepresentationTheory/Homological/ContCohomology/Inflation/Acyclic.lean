@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.ConnectingMap
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.ConnectingMap
 import TauCeti.Algebra.Category.ModuleCat.Topology.FiveLemma
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Acyclic
+import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
 
 /-!
 # Inflation is an isomorphism for coefficients that are acyclic on the subgroup

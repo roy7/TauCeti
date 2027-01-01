@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Convex.MongeAmpere.Basic
 public import Mathlib.Probability.HasLaw
 import TauCeti.Analysis.Convex.GradientCluster
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Weighted Monge–Ampère measures of transport potentials

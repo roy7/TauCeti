@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Smooth families of forms are differentiable curves of sections

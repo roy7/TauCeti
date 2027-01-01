@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.RightMappingSpace
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # Left mapping spaces of simplicial sets

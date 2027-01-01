@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.EulerCharacteristic
-public import TauCeti.Geometry.Manifold.Morse.Bott.Inequalities
-public import TauCeti.Geometry.Manifold.Morse.Connected
-public import TauCeti.Geometry.Manifold.Morse.FundamentalGroup
+import TauCeti.Geometry.Manifold.Morse.Bott.EulerCharacteristic
+import TauCeti.Geometry.Manifold.Morse.Bott.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Connected
+import TauCeti.Geometry.Manifold.Morse.FundamentalGroup
 public import TauCeti.Geometry.Manifold.Morse.Perfect
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Isolated
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.MorseBottNormal
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Isolated
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.MorseBottNormal
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+public import TauCeti.Geometry.Manifold.Morse.Bott.Count
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Perfect moment map components

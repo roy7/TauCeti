@@ -5,9 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.BaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.BaseChange
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.ComponentBaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.ComponentBaseChange
+public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.BaseChange
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The normalized Abel–Jacobi morphism into the degree-zero Picard component

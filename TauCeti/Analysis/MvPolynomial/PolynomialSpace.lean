@@ -17,6 +17,8 @@ import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Algebra.MvPolynomial.AffineMap
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.RingTheory.MvPolynomial.Finrank
+import Mathlib.Algebra.MvPolynomial.Funext
 
 /-!
 # Bounded-degree polynomial functions on Euclidean space

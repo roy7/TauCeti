@@ -8,8 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Square
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
-public import TauCeti.Geometry.Manifold.SmoothSingular.Smoothing
+import TauCeti.Geometry.Manifold.SmoothSingular.Smoothing
 import TauCeti.MeasureTheory.Integral.FullSimplex
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integrals over spheres factor through the Hurewicz map

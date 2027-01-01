@@ -12,6 +12,9 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sheppard's formula: a random hyperplane separates two unit vectors with probability `θ / π`

@@ -8,6 +8,10 @@ module
 public import TauCeti.Combinatorics.RibbonGraph.Genus
 public import TauCeti.Combinatorics.PermutationTriple.BranchPoints
 public import Mathlib.Algebra.Group.Action.TransferInstance
+import TauCeti.Combinatorics.RibbonGraph.EulerCharacteristic
+public import TauCeti.Combinatorics.RibbonGraph.Classification
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Branch-point exchanges on bipartite ribbon graphs

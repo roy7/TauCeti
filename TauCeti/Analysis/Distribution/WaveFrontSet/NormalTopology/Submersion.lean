@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FDeriv.Basic
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.LatticeSeries
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.LatticeSeries
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Topology.Algebra.Module.Conic
+public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pullback along a surjective linear map in the normal topology

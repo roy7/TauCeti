@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Geometry.RealAlgebraic.Stack.Analytic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Analytic cells of Lazard stacks

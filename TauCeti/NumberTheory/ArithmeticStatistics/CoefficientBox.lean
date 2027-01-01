@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.Finset.Lattice.Fold
 public import Mathlib.Data.Fintype.BigOperators
-public import TauCeti.Data.Int.Interval
+import TauCeti.Data.Int.Interval
+public import Mathlib.Order.Lattice.Nat
 
 /-!
 # Inclusive integer coefficient boxes

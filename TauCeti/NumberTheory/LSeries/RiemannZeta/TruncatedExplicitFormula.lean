@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Chebyshev
-public import TauCeti.NumberTheory.LSeries.RiemannZeta.Perron
+import TauCeti.NumberTheory.LSeries.RiemannZeta.Perron
 import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Horizontal
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Increment
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.RealCutoff
 import TauCeti.NumberTheory.LSeries.RiemannZeta.ContourShift
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.Analysis.Meromorphic.Divisor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The truncated explicit formula for Chebyshev's ψ

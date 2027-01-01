@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
 public import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
 public import TauCeti.RingTheory.Grassmannian.Basic
 
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Dual.CancelBaseChange
 import TauCeti.LinearAlgebra.Dual.Rank
 import TauCeti.RingTheory.Grassmannian.Isotropic
 import TauCeti.Algebra.Module.Projective.Complement
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Duality of Grassmannians

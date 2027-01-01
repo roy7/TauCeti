@@ -5,11 +5,14 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.FirstContact.Basic
-public import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
+import TauCeti.Geometry.Euclidean.FirstContact.Basic
+import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
+public import TauCeti.Geometry.Euclidean.FirstContact.Graph
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Checks for the first-contact lemma

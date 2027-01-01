@@ -12,6 +12,9 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.Dense
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # The fundamental class of a compact manifold relative to its collared boundary

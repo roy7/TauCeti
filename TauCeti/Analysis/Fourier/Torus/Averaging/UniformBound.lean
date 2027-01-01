@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Torus.Averaging.Continuous
+import TauCeti.Analysis.Fourier.Torus.Averaging.Continuous
 public import TauCeti.Analysis.Fourier.Torus.Projection
 import TauCeti.Analysis.Normed.Lp.MeasurableSpace
 import TauCeti.MeasureTheory.Integral.Dilation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Uniform window bounds and the density criterion for periodic averaging

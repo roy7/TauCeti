@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
 import TauCeti.InformationTheory.ConditionalLabelEntropy.AtomComparison
 import TauCeti.MeasureTheory.Integral.Lebesgue.Fiberwise
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Collision entropy of a countable partition

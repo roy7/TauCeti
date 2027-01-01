@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Real.GoldenRatio
-public import TauCeti.Analysis.NeuralNetwork.Robustness.ProductBound
+import TauCeti.Analysis.NeuralNetwork.Robustness.ProductBound
 public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.ExactRadius
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Bipartite
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The product Lipschitz bound for a two-neuron ReLU network

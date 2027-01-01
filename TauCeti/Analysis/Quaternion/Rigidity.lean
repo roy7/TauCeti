@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Quaternion.QuotientDeriv
-public import TauCeti.Analysis.Quaternion.Complex.Coords
-public import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.Quaternion.Complex.Coords
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 public import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Algebra.Quaternion.Basic

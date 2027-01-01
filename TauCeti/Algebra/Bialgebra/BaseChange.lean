@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.Algebra.Algebra.Hom
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Base change of bialgebras

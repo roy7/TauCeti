@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Calculus.MeanValue

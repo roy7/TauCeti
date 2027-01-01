@@ -9,7 +9,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.DetRatio
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.BilinearForm
 
 /-!

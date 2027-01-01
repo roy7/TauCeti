@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
-public import TauCeti.Data.ZMod.Count
+import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
+import TauCeti.Data.ZMod.Count
+public import TauCeti.Probability.Process.EmpiricalMeasure
 
 /-!
 # Residues of a uniform positive integer

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
 import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
+public import TauCeti.Topology.FiberBundle.Principal.Prod
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Smoothness of products of sections induced from a fibre product

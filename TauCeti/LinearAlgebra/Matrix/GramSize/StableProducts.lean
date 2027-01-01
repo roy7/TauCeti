@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GramSize.Lengths
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.StableVectors
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Units among the stable products give short duals and bound the position

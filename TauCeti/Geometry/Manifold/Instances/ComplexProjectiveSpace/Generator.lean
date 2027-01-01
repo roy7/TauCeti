@@ -14,6 +14,11 @@ public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 import TauCeti.Algebra.Polynomial.Homogenize.Basic
 import Mathlib.Topology.Algebra.MvPolynomial
+import TauCeti.Analysis.Normed.Group.BallSphere
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Polynomial spheres in `CPⁿ` and the generator of `π₂(CPⁿ⁺¹)`

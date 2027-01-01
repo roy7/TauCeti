@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Matrix.Block
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Tensor.Product
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.Data.Fin.Cast

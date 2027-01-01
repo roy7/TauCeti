@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.EvenCells
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Associated
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.EvenCells
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Associated
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
-public import TauCeti.Topology.CWComplex.Classical.EvenCells
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.CWComplex.Classical.EvenCells
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Leray–Hirsch theorem for the finite Borel constructions of a torus space

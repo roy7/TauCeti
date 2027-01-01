@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.CrossedProduct.Noncommutative.Tensor
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Induced crossed-product actions in coset coordinates

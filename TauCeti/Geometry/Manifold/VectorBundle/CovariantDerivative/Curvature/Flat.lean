@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Analysis.ODE.Frobenius
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Coor
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Flat connections and local parallel frames

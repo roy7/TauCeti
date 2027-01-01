@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Transfer
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Maps with `Lᵖ` orthonormal jets lie in `W^{1,p}` of a PSS plane

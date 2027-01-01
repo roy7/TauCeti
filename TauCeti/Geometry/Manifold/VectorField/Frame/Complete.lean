@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complete
 import TauCeti.Geometry.Manifold.VectorField.Frame.Bound
 import TauCeti.Geometry.Manifold.VectorField.Frame.ChartJet
 import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Limits of smooth functions whose frame derivatives converge

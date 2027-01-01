@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
-public import TauCeti.Algebra.Coalgebra.Comodule.ContravariantDual
+import TauCeti.Algebra.Coalgebra.Comodule.ContravariantDual
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Character
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
 
 /-!
 # Weight spaces of duals

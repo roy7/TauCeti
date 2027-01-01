@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Polynomial
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Thom
+import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Polynomial
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Thom
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Data.Finset.Sort
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RootCount
 
 /-!
 # Ordered root regions of analytic polynomial families

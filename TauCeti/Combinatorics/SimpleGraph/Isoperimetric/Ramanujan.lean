@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Cheeger
+import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Cheeger
 public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.ExpanderFamily
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 
 /-!
 # Ramanujan graphs are expanders

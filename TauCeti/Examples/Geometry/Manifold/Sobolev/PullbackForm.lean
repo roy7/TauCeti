@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Geometry.Manifold.Sobolev.DifferentialNorm
-public import TauCeti.Geometry.Manifold.Sobolev.Map.PullbackForm
+import TauCeti.Geometry.Manifold.Sobolev.Map.PullbackForm
+public import TauCeti.Geometry.Manifold.Measure.DifferentialForm
 
 /-!
 # Examples: pullback of differential forms along Sobolev maps

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Bijective
+import TauCeti.RingTheory.AdicCompletion.Bijective
 public import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
 import TauCeti.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Reduction of algebra maps from Witt vectors modulo `factorialDvdPowIdeal`

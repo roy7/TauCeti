@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Module
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.LinearAlgebra.Matrix.Module
 
 /-!
 # Submodules and the action of matrices on tuples

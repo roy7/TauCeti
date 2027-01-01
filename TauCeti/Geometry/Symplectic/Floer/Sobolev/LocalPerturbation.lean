@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.DecayingPerturbation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.DecayingPerturbation
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Changing the Hamiltonian perturbation over a compact set

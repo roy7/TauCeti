@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BCHGroup.Abelianization
+import TauCeti.Algebra.Lie.BCHGroup.Abelianization
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Sum
+public import TauCeti.Algebra.Lie.BCHGroup
 
 /-!
 # Logarithms of wall path products

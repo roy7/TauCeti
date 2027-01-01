@@ -9,12 +9,14 @@ public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.Completed.Level
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 import Mathlib.Data.Fintype.Order
 import Mathlib.RingTheory.Ideal.Quotient.Index
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
 import TauCeti.Topology.InverseSystem
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # The completed relative homology `H₁(Γ, H; M)`

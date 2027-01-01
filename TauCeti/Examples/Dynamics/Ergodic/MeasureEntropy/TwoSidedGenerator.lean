@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.TwoSidedGenerator
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.TwoSidedGenerator
 public import TauCeti.MeasureTheory.Constructions.FullShift.Shift
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Bernoulli
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.InvertibleGenerator
 import TauCeti.InformationTheory.PartitionEntropy.ProductMeasure
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked example: the two-sided generator of the fair Bernoulli shift

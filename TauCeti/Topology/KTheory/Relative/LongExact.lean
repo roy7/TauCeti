@@ -10,6 +10,8 @@ public import TauCeti.Topology.KTheory.Relative.Cube
 
 import TauCeti.Data.Set.Function
 import TauCeti.Topology.KTheory.Relative.Excision
+import TauCeti.Topology.KTheory.Relative.Triple
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The long exact sequence of a pair in topological `K`-theory, in nonpositive degrees

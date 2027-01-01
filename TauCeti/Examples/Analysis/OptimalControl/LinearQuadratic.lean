@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import TauCeti.Analysis.OptimalControl.ValueFunction
-public import TauCeti.Analysis.OptimalControl.Verification
+import TauCeti.Analysis.OptimalControl.Verification
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.FDeriv.Pow
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # The scalar linear-quadratic problem

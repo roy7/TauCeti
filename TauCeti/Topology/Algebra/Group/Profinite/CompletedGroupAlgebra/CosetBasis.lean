@@ -11,6 +11,13 @@ public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Restrict
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Completed group algebras are free over open subgroups

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Hermite
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Hermite
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The root lattice `A₂` attains equality in Hermite's inequality

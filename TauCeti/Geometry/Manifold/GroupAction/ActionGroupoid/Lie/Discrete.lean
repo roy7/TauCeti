@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Basic
 public import TauCeti.Geometry.Manifold.Groupoid.Basic
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The action Lie groupoid of a countable discrete group

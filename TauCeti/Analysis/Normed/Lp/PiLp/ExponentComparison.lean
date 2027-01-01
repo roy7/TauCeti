@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Lp.Basic
 import Mathlib.Analysis.Normed.Lp.LpEquiv
 import TauCeti.Data.ENNReal.Inv
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Finite-product norms at two exponents

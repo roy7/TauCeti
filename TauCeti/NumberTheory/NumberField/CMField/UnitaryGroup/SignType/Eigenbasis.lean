@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
 import TauCeti.Analysis.Matrix.Hermitian.Signature.Sign
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Separable
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.EllipticSimilitude
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Similitude
+public import TauCeti.LinearAlgebra.Matrix.Charpoly.SignPolynomial
 
 /-!
 # Eigenbases of elliptic similitudes and the signs at the roots

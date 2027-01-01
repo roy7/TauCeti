@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The estimate of the formal adjoint along the capped input-exchange family pre-glued at its output

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Units.Conjugation
-public import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Algebra.Ring.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.Group.ConjAct

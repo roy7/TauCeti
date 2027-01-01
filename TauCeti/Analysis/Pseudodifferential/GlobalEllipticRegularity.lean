@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
-public import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+import TauCeti.Analysis.Pseudodifferential.UniformSobolev
 import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 
 /-!
 # Elliptic estimates and regularity on all of `ℝⁿ` for uniform symbols

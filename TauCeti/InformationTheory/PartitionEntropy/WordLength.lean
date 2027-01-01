@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Group.WordMetric.Growth
-public import TauCeti.InformationTheory.PartitionEntropy.Code
+import TauCeti.InformationTheory.PartitionEntropy.Code
 import TauCeti.Geometry.Group.WordMetric.Basic
 import TauCeti.GroupTheory.Finiteness
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Entropy of a measure on a finitely generated group and its mean word length

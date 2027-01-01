@@ -12,6 +12,7 @@ public import Mathlib.Order.LiminfLimsup
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.BallVolume
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
 import TauCeti.Topology.Instances.ENNReal
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # The upper asymptotic volume ratio

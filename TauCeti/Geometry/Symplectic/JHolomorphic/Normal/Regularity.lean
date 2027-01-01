@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity.Differentiable
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.Differentiable
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
 import Mathlib.Analysis.Complex.CauchyIntegral
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.Linear
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differentiable pseudoholomorphic curves of the linear normal model are `C¹`

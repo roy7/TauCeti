@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Curved.Algebra.Hom.Basic
-public import TauCeti.Algebra.Homology.DG.Algebra.BaseChange
+import TauCeti.Algebra.Homology.DG.Algebra.BaseChange
+public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 
 /-!
 # Base change of curved differential graded algebras

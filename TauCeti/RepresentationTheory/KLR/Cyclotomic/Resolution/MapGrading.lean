@@ -7,11 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Grading
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Differential
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Differential
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.ReverseMap
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Grading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.RepresentationTheory.KLR.Content.Concatenation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees of the cyclotomic resolution maps

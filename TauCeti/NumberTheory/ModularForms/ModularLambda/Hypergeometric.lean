@@ -15,6 +15,8 @@ import TauCeti.Analysis.SpecialFunctions.JacobiTheta.AGM
 import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
 import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.RankOne
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Jacobi's hypergeometric identity in the integral variable `x = λ / 16`

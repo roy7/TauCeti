@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SphereModel.SpectralSequence
 public import TauCeti.Geometry.Manifold.Morse.Bott.IndexFiltration
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 
 /-!
 # The index spectral sequence of the four-component sphere model

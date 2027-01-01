@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.WeightedSeesaw
+import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.WeightedSeesaw
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Lift
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Periods of real translates of transposed lifts

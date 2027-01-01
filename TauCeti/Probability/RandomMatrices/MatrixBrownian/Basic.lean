@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.BrownianMotion.Basic
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Conjugation
-public import TauCeti.Probability.Independence.Process.HasIndepIncrements
+import TauCeti.Probability.Independence.Process.HasIndepIncrements
 import Mathlib.Probability.Independence.Process.Basic
 import TauCeti.Probability.BrownianMotion.Vector.Basic
 import TauCeti.Probability.Independence.Pi

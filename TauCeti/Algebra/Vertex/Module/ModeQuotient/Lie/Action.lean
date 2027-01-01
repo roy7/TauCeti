@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Bracket
 import TauCeti.Algebra.Vertex.Module.Identities
 import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak-module actions preserve the mode bracket

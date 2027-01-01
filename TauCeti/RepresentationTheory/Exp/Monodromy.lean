@@ -8,11 +8,15 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.Topology.Algebra.Group.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import TauCeti.LinearAlgebra.End.Exp
 import TauCeti.LinearAlgebra.End.Log
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.Nilpotent.Exp
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Representations with exponential monodromy

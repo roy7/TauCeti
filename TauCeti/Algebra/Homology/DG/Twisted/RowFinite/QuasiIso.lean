@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Regular
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
 public import Mathlib.Logic.Hydra
-public import TauCeti.Order.WellFounded.Basic
+import TauCeti.Order.WellFounded.Basic
 
 /-!
 # Quasi-isomorphism invariance of row-finite twisted complexes

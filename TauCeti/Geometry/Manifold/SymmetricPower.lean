@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.ChartedSpace
-public import TauCeti.Analysis.Polynomial.SymmetricPower
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
-public import TauCeti.Topology.Sym.Family
+import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.Sym.Family
 import TauCeti.Data.Fin.Sum
+public import TauCeti.Data.Sym.Family
+public import TauCeti.RingTheory.Polynomial.SymmetricPower
+public import TauCeti.Topology.Sym.Basic
+public import TauCeti.Topology.PiCurry
+public import Mathlib.Analysis.Normed.Field.Lemmas
 
 /-!
 # A charted-space structure on a symmetric power

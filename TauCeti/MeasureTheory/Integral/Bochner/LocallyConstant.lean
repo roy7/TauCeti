@@ -8,11 +8,13 @@ module
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.Topology.Algebra.Group.Defs
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-public import TauCeti.MeasureTheory.Integral.Bochner.SimpleFunc
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.MeasureTheory.Integral.Bochner.SimpleFunc
 public import TauCeti.Topology.LocallyConstant.CompactSupport.Filtration
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Sets.CompactOpens
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Bochner integrals of locally constant functions

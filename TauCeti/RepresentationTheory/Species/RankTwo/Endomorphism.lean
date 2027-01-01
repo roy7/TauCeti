@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.RankTwo.Survival
+import TauCeti.RepresentationTheory.Species.RankTwo.Survival
 import TauCeti.Algebra.Category.FGModuleCat.End
 import TauCeti.Algebra.Category.FGModuleCat.Zero
 import TauCeti.CategoryTheory.Comma.Projection
+public import TauCeti.RepresentationTheory.Species.RankTwo.Index
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Vertex division rings from reflected indecomposables

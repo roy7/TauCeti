@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
-public import TauCeti.Analysis.Calculus.FDeriv.Antilipschitz
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
+import TauCeti.Analysis.Calculus.FDeriv.Antilipschitz
 import TauCeti.Analysis.Convex.SecantEstimate
 import TauCeti.Analysis.Convex.StdSimplex.Faces
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 
 /-!
 # Separation bounds for embedded smooth simplices

@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
-public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Isotropic
-public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.UnitLattice
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.UnitNorm
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Covolume
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Hermite
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.UnitNormSplitting
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
+import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Isotropic
+import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.UnitLattice
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.UnitNorm
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Covolume
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Hermite
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.UnitNormSplitting
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+import TauCeti.LinearAlgebra.IntegralLattice.Index
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+public import TauCeti.LinearAlgebra.IntegralLattice.Unit
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Algebra.Order.Star.Int
 
 /-!
 # Positive definite unimodular lattices of rank at most nine

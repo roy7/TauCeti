@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
-public import TauCeti.Analysis.Polynomial.HasseDerivBound
+import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
+import TauCeti.Analysis.Polynomial.HasseDerivBound
 public import TauCeti.LinearAlgebra.Matrix.ConfluentVandermonde
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Hadamard bounds for confluent Vandermonde minors

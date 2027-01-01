@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Spectrum.Prime.Point
+import TauCeti.RingTheory.Spectrum.Prime.Point
 import Mathlib.RingTheory.Spectrum.Prime.Homeomorph
 import TauCeti.RingTheory.Ideal.Quotient.Radical
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
+public import Mathlib.RingTheory.Spectrum.Prime.RingHom
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 
 /-!
 # Subintegral ring maps

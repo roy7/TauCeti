@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.RungeKutta.Implicit.Euler
+import TauCeti.Analysis.ODE.RungeKutta.Implicit.Euler
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Checks for the stiff error bound of the implicit Euler method

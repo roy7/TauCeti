@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Components
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralWitt
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.AdeleMatrix
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Block-diagonal points of an orthogonal sum modulo the integral subgroup

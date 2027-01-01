@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Analysis.SpecialFunctions.Exp.MixtureMaximum
 import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticMixture
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Interval certificates for the planar Gaussian exponential comparison

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.Valuation
-public import TauCeti.FieldTheory.RatFunc.NumDenom
+import TauCeti.FieldTheory.RatFunc.NumDenom
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 import TauCeti.FieldTheory.RatFunc.Basic

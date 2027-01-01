@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.CotorsionPair.FiniteResolution
+import TauCeti.CategoryTheory.ObjectProperty.CotorsionPair.FiniteResolution
 import TauCeti.Algebra.Category.FGModuleCat.Approximation.AdditiveClosure
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
 import TauCeti.CategoryTheory.ObjectProperty.Approximation.Orthogonal
 import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.CotorsionPair.Basic
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.OrthogonalDimension
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
 
 /-!
 # Perpendicular categories of classical tilting and cotilting modules

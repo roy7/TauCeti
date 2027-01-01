@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
+import TauCeti.Geometry.Manifold.ExtChartAt
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The submersion normal form of a scalar function at a regular point

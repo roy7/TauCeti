@@ -6,7 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Excision
+import TauCeti.AlgebraicGeometry.CartierDivisor.Excision
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Components
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+public import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Restriction of line-bundle classes on a regular model to its generic fibre

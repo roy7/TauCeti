@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Associator
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Associator
+public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Associator
+import Mathlib.CategoryTheory.Limits.Shapes.RegularMono
 
 /-!
 # Associativity of balanced DG tensor products

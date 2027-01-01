@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.FunLeft
 public import TauCeti.RepresentationTheory.SU2.SphericalHarmonic
+public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The representations of `SO(3)` on spherical harmonics

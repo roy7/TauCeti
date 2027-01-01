@@ -12,6 +12,9 @@ import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.Subgroup
 import TauCeti.GroupTheory.Divisible.FiniteCotype
 import TauCeti.GroupTheory.PGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finiteness of `H¹` over a topologically finitely generated group

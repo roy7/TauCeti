@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.AdicCompletion
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.DerivedComplete
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.DerivedComplete
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.AdicCompletion
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.AdicCompletion.Regular.Reduction
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+public import TauCeti.Algebra.Regular.SMul
 
 /-!
 # Comparisons of cohomology with completed coefficients

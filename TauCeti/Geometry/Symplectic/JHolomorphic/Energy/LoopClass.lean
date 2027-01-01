@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Disc
+import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Disc
 public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
 import TauCeti.Geometry.Manifold.DeRham.NormedSpace
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.ForcedDisc
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import Mathlib.MeasureTheory.Integral.CircleIntegral
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Period
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # The boundary loop of a holomorphic disc on an isotropic submanifold

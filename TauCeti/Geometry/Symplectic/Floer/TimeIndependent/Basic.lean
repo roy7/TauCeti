@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.FlowExistence
-public import TauCeti.Dynamics.Flow.Stable
+import TauCeti.Dynamics.Flow.Stable
 public import TauCeti.Geometry.Symplectic.Floer.Energy
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Analysis.Calculus.Deriv.Add
 
 /-!
 # Time-independent Floer solutions are gradient lines

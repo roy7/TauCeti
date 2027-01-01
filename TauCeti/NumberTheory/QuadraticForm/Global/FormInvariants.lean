@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.HasseSupport
+import TauCeti.NumberTheory.QuadraticForm.Global.HasseSupport
 public import TauCeti.NumberTheory.QuadraticForm.Global.Invariants
-public import TauCeti.NumberTheory.QuadraticForm.Global.RealHasse
+import TauCeti.NumberTheory.QuadraticForm.Global.RealHasse
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.Data.Fin.Basic
 import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+public import TauCeti.NumberTheory.QuadraticForm.Global.FiniteHasse
+import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
+public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # The system of local invariants of a global quadratic form

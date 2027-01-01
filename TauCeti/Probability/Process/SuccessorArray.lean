@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.SuccessorArray
-public import TauCeti.MeasureTheory.MeasurableSpace.Eval
+import TauCeti.MeasureTheory.MeasurableSpace.Eval
 public import TauCeti.Probability.Process.PathLaw.Basic
+public import TauCeti.Combinatorics.Enumerative.TransitionCount
 
 /-!
 # Successor arrays of paths and processes

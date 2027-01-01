@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
 public import TauCeti.Geometry.Symplectic.Orientation
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.Geometry.Symplectic.Complex.TwoDim
+import TauCeti.Geometry.Symplectic.Coadjoint.Height
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 
 /-!
 # The oriented negative spaces of heights on coadjoint orbits

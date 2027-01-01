@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.BraidedFunctor
+import TauCeti.Algebra.TemperleyLieb.Category.BraidedFunctor
 public import TauCeti.Algebra.TemperleyLieb.Category.Kauffman.Braiding
 public import TauCeti.Algebra.TemperleyLieb.Category.TwistedBraiding
 

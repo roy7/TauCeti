@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Persistence
+import TauCeti.Analysis.Calculus.Morse.Persistence
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Strong
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Topology.Sets.Compacts
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # Persistence of nondegenerate critical points on a manifold

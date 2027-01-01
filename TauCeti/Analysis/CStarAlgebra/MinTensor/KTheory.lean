@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cone.KOneSuspension
-public import TauCeti.Analysis.CStarAlgebra.Cone.MinTensor
-public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.Unitization
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Matrix.UnitFamily
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Stability
+import TauCeti.Analysis.CStarAlgebra.Cone.KOneSuspension
+import TauCeti.Analysis.CStarAlgebra.Cone.MinTensor
+import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.Unitization
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Matrix.UnitFamily
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Stability
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Split
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
+public import TauCeti.Algebra.Star.Matrix.Units
 
 /-!
 # `K`-theory of minimal tensor products

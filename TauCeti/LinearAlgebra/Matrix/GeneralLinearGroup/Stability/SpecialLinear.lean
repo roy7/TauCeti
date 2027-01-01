@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability
-public import TauCeti.RingTheory.StableRange.Commutative
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability
+import TauCeti.RingTheory.StableRange.Commutative
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+public import TauCeti.RingTheory.StableRange
 
 /-!
 # Elementary reduction over commutative rings

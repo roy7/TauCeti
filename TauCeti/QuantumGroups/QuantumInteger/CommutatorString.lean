@@ -10,6 +10,10 @@ public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.Algebra.Group.Action.SemiconjBy
 import TauCeti.LinearAlgebra.End.LocallyNilpotent.SMul
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Algebra.NoZeroSMulDivisors.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Twisted commutator strings in quantum divided powers

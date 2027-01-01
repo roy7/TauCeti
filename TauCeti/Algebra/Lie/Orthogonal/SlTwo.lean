@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.ConjTranspose
 public import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.LinearAlgebra.Matrix.Trace

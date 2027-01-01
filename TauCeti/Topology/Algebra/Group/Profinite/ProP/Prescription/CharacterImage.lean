@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.CrossedHomLinearization
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
+import TauCeti.Topology.Algebra.Group.Profinite.Free.CrossedHomLinearization
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The image of a prescribed character of a one-relator pro-`p` group

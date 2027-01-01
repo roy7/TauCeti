@@ -5,8 +5,12 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Modular.Data
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.Data
 import TauCeti.Analysis.VonNeumannAlgebra.Modular.Commutation
+public import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
+public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Data
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A commutation criterion for the modular conjugation and group

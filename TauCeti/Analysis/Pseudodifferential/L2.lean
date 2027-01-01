@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.CalderonVaillancourt
+import TauCeti.Analysis.Pseudodifferential.CalderonVaillancourt
 public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # The bounded extension of uniform symbols of order zero to `L²`

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.InternalComul
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.SelfDual
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.SelfDual
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The internal product of the symmetric functions and the Kronecker coefficients

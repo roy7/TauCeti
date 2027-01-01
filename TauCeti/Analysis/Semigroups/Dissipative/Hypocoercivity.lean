@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Hypocoercivity
-public import TauCeti.Analysis.Semigroups.Dissipative.LyapunovForm
+import TauCeti.Analysis.Semigroups.Dissipative.LyapunovForm
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+public import TauCeti.Analysis.Semigroups.GrowthBound
 
 /-!
 # The hypocoercivity theorem of Dolbeault, Mouhot and Schmeiser

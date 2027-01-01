@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Product
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Simple
 public import TauCeti.LinearAlgebra.BilinearMap.Gram.CrossDiscriminant
 public import TauCeti.RingTheory.Discriminant.Regular
@@ -16,6 +16,12 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
 import TauCeti.RingTheory.Discriminant.Peirce
 import TauCeti.RingTheory.IntegralOrder.ClassIndex.CrossDiscriminant
 import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Torsion
+import Mathlib.Tactic.Measurability.Init
+import TauCeti.Algebra.Module.Lattice
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hom cross-discriminants and the discriminant of `End (A × B)`

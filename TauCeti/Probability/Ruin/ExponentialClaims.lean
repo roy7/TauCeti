@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Ruin.Basic
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.Probability.Distributions.AsymmetricLaplace.Transforms
 import TauCeti.Probability.Distributions.Exponential.Independence
 import TauCeti.Probability.Independence.Basic
@@ -14,6 +14,8 @@ import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Ruin.Overshoot
+public import Mathlib.Probability.Distributions.Exponential
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Exact ruin probabilities for exponential claims

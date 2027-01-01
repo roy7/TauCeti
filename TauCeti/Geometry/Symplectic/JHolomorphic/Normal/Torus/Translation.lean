@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Torus
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Translations of a torus acting on the realizations of its normal operator

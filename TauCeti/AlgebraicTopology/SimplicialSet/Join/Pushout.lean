@@ -7,6 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
 public import TauCeti.AlgebraicTopology.SimplicialSet.Coslice
+import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
 
 /-!
 # Joins preserve pushouts, and slices turn pushouts of diagrams into pullbacks

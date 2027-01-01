@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Pullback
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Charts of cylindrical ends of a domain in the plane

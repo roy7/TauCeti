@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.FintypeCat
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FintypeCat
 public import TauCeti.CategoryTheory.Topos.Quasicompact
+import TauCeti.CategoryTheory.EffectiveEpi.Types
+public import Mathlib.CategoryTheory.Monoidal.Types.Basic
 
 /-!
 # Algebraic categories

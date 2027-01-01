@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
-public import TauCeti.Topology.Homotopy.Cube.Radius
-public import TauCeti.Topology.Homotopy.Extension.CWComplex
-public import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Topology.Homotopy.Extension.CWComplex
+import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!
 # Homotopy lifting over CW complexes for Serre fibrations

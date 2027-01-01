@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Grp
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.AlgebraicGeometry.Frobenius.FieldPoints
 
 /-!
 # Lang's theorem for commutative group schemes over a finite field

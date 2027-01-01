@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.Fiber
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
-public import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
-public import TauCeti.Topology.Homotopy.SerreFibration.Exact
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Group
+import TauCeti.Topology.Category.TopCat.Fiber
+import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Group
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import TauCeti.Topology.PiCurry
 
 /-!
 # The zero-face boundary map of a Serre fibration

@@ -10,9 +10,9 @@ public import TauCeti.Algebra.Lie.RestrictScalars
 public import TauCeti.Algebra.Lie.Sl2.Basic
 public import Mathlib.Algebra.Lie.Classical
 public import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Basic
-public import TauCeti.Algebra.Lie.SpecialLinear.ConjTranspose
-public import TauCeti.Examples.Algebra.Lie.CartanInvolution.Complex
-import Mathlib.Analysis.Complex.Basic
+import TauCeti.Algebra.Lie.SpecialLinear.ConjTranspose
+import TauCeti.Examples.Algebra.Lie.CartanInvolution.Complex
+public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Algebra.Lie.Sl2.Killing
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
 

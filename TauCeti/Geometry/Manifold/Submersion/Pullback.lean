@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # Vertical derivatives of pullbacks through submersions

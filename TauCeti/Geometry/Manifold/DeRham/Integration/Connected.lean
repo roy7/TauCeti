@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Localization
+import TauCeti.Geometry.Manifold.DeRham.Integration.Localization
 import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
 import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # Integration on overlapping coordinate domains and connected covers

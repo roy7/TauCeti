@@ -7,7 +7,10 @@ module
 
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.StructurePresheaf
-public import TauCeti.RingTheory.GradedAlgebra.EigenspaceRing.Away
+import TauCeti.RingTheory.GradedAlgebra.EigenspaceRing.Away
+public import TauCeti.RingTheory.GradedAlgebra.EigenspaceRing.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The homogeneous section ring of the adic Fargues–Fontaine curve

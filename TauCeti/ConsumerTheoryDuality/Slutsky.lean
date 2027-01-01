@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.ConsumerTheoryDuality.Duality
+import TauCeti.ConsumerTheoryDuality.Duality
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
 import TauCeti.ConsumerTheoryDuality.Shephard
 import TauCeti.Topology.Order.Pi
+public import TauCeti.ConsumerTheoryDuality.Expenditure
+public import TauCeti.ConsumerTheoryDuality.Marshallian
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Slutsky matrix, the Slutsky equation and the properties of the matrix

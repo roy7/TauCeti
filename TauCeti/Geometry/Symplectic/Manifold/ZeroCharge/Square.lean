@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 public import TauCeti.Topology.Circle.Degree.Square.Direction
 import TauCeti.Topology.Circle.Normalize
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Zero charges on the square

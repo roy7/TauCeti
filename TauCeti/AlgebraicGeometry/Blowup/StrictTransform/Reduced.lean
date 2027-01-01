@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Multiplicity
+import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Multiplicity
 import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
 import TauCeti.AlgebraicGeometry.Blowup.Restriction
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Restriction
+public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Strict transforms of reduced subschemes and reduced total transforms

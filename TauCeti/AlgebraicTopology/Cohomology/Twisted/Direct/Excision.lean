@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Family.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Family.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.MayerVietoris
 public import TauCeti.AlgebraicTopology.Singular.Excision
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Excision for relative cohomology with values in a local system

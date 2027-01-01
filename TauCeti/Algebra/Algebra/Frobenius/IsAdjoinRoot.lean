@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IsAdjoinRoot
-public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.DualBasis
-public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
+import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.DualBasis
+import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
+public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.Basic
+public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Basic
 
 /-!
 # Coefficient pairings for monic root presentations

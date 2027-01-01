@@ -13,6 +13,7 @@ public import Mathlib.CategoryTheory.Shift.CommShift
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 import Mathlib.CategoryTheory.Monoidal.CoherenceLemmas
 import TauCeti.CategoryTheory.Monoidal.Subcategory
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Shifts in monoidal categories

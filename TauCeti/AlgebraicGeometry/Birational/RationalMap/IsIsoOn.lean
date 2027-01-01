@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
 public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import Mathlib.AlgebraicGeometry.Birational.Dominant
+public import Mathlib.AlgebraicGeometry.Birational.Birational
 
 /-!
 # Opens on which a rational map is an isomorphism

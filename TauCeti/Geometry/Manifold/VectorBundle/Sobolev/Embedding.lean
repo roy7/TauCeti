@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Embedding
-public import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+import TauCeti.Analysis.Sobolev.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+public import TauCeti.Analysis.Sobolev.Embedding
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev embedding for Sobolev sections of a vector bundle

@@ -11,6 +11,44 @@ public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.TensorIdeal
+import TauCeti.Algebra.HopfAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.PointAction
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Augmentation
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
+import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.Algebra.Group.Subgroup.FiniteRange
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
+import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
+import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
+import TauCeti.Algebra.Module.LocalizedModule.BaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.RingTheory.TensorProduct.LiftEquiv
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Scalar automorphisms and cocharacters

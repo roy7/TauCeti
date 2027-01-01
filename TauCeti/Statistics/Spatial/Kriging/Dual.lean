@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Reproducing
+import TauCeti.Analysis.InnerProductSpace.Reproducing
 public import TauCeti.Statistics.Spatial.Kriging.Universal
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import Mathlib.Analysis.InnerProductSpace.Reproducing
 
 /-!
 # Dual kriging and minimal-norm interpolation

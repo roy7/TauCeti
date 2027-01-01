@@ -13,6 +13,11 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Center
 import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.LinearlyReductive
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Exact
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
+import Mathlib.RingTheory.Smooth.Flat
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complete reducibility for general linear groups in characteristic zero

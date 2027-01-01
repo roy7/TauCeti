@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.BigComparison
 public import TauCeti.AlgebraicGeometry.Sites.Etale.EqLocus
 
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
 
 /-!
 # The agreement locus of sections of `π_X⁻¹ F`

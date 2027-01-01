@@ -9,12 +9,14 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Dynamics.Entropy.Pressure
 public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Decomposition
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Decomposition
 import TauCeti.Dynamics.Entropy.Pressure.Perturbation
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Goodwyn
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Pressure.Basic
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Pressure.Upper
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Dynamics.Ergodic.Ergodic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The variational principle for map pressure

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Components
-public import TauCeti.KnotTheory.TemperleyLieb
+import TauCeti.KnotTheory.TemperleyLieb
 import Mathlib.Logic.Equiv.Prod
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Algebra.TemperleyLieb.JonesDelta
 
 /-!
 # The Kauffman bracket of a PD-code

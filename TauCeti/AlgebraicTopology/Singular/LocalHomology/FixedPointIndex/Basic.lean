@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 public import TauCeti.Topology.ContinuousMap.Algebra
-public import TauCeti.Topology.Sets.Opens.SubtypeVal
+import TauCeti.Topology.Sets.Opens.SubtypeVal
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Homotopy.Homotopic.Iterate
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 
 /-!
 # The fixed-point index of a map of an open subset of a vector space

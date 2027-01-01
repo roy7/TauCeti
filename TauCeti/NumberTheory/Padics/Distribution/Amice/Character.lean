@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.AddChar
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Mahler
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Mahler
 import TauCeti.NumberTheory.Padics.PowSubOne
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Basis
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Analyticity of the additive characters of `ℤ_p`

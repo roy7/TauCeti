@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
 public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Induction
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Descent
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Induction
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Descent
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
 
 /-!
 # The Stiefel–Whitney classes of an isometry class of regular forms

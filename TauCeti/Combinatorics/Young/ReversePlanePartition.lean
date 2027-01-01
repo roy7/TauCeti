@@ -7,10 +7,12 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Young.SemistandardTableau
+import TauCeti.Combinatorics.Young.SemistandardTableau
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Basic.Finite.Prod
 import TauCeti.Combinatorics.Enumerative.CombinatorialClass.Basic
+public import Mathlib.Combinatorics.Young.SemistandardTableau
+import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # Reverse plane partitions

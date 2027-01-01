@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.RingTheory.Polynomial.Ideal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Terminal
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Tate's algorithm: the local index

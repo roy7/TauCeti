@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 public import TauCeti.RingTheory.AdicCompletion.LocalRing
 public import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Completion of a discrete valuation ring

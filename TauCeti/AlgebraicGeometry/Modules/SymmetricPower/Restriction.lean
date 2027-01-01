@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Restriction
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Comparison
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Comparison
 public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Pullback.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Restriction of symmetric powers on schemes

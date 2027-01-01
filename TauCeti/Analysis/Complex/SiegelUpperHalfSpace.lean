@@ -8,12 +8,12 @@ module
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.LinearAlgebra.SymplecticGroup
-public import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Block
 public import TauCeti.Algebra.Group.AutomorphyFactor.Basic
 public import TauCeti.LinearAlgebra.Matrix.Block.FractionalLinear
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Levi
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Positive
-public import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier

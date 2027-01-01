@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.GaloisSet.Wreath
+import TauCeti.FieldTheory.Galois.GaloisSet.Wreath
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.WreathMass
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Relative
 import TauCeti.Data.ENNReal.Factorial

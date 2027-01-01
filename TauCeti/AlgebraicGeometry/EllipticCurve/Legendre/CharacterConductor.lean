@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.GoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.GoodReduction
 public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.SquareClass
 import TauCeti.Data.Int.CongrAllPrimes
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.OddPart
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Equation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Conductors of the quadratic characters of Legendre parameters

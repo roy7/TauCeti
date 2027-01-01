@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.LMFDB.BelyiRecord.Label
 public import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.GroupLabel
-public import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.Label
+import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.Label
 public import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.Primitivization
-public import TauCeti.Combinatorics.PermutationTriple.Primitivity.Examples
-public import TauCeti.Combinatorics.PermutationTriple.SmallDegrees
+import TauCeti.Combinatorics.PermutationTriple.Primitivity.Examples
+import TauCeti.Combinatorics.PermutationTriple.SmallDegrees
 import TauCeti.Combinatorics.PermutationTriple.ComputedInvariants
 import TauCeti.Combinatorics.PermutationTriple.Passport.Cyclic
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Cyclic
@@ -20,6 +20,8 @@ import all TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.GroupLab
 import all Init.Data.List.SplitOn.Basic
 import all Init.Data.ToString.Basic
 import all Init.Data.Repr
+public import TauCeti.Combinatorics.PermutationTriple.Examples
+import TauCeti.Data.Multiset.Sort
 
 /-!
 # Examples of passport records

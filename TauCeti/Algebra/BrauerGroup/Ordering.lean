@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BrauerGroup.BaseChange
-public import TauCeti.Algebra.BrauerGroup.Quaternion
-public import TauCeti.Algebra.BrauerGroup.RealClosed
+import TauCeti.Algebra.BrauerGroup.Quaternion
+import TauCeti.Algebra.BrauerGroup.RealClosed
 public import TauCeti.Algebra.CentralSimple.TraceForm
-public import TauCeti.Algebra.Order.Ring.Ordering.RealClosure
+import TauCeti.Algebra.Order.Ring.Ordering.RealClosure
 import Mathlib.FieldTheory.IsRealClosed.Real
+public import TauCeti.Algebra.Quaternion.BrauerClass
+import TauCeti.Algebra.CentralSimple.BaseChange
+public import TauCeti.Algebra.Central.Quaternion
+public import Mathlib.Basic.Real.Basic
 
 /-! # Brauer classes vanishing at an ordering
 

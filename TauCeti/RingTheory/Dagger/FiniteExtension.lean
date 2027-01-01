@@ -14,6 +14,10 @@ import TauCeti.Analysis.Normed.Algebra.ScaleRoots
 import TauCeti.RingTheory.AdjoinRoot.Finite
 import TauCeti.RingTheory.Dagger.GaussNorm
 import TauCeti.RingTheory.Dagger.Weierstrass
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite algebras over dagger algebras

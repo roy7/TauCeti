@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Relrank
-public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+import TauCeti.Algebra.Group.PowerClassGroup.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
-public import TauCeti.RingTheory.Norm.Units
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.RingTheory.Norm.Units
 
 import TauCeti.FieldTheory.Galois.FiniteIndex
 import TauCeti.FieldTheory.GaloisCohomology.Kummer.RelativeTrace

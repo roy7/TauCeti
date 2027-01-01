@@ -12,6 +12,7 @@ public import TauCeti.Analysis.Quaternion.Forms
 public import TauCeti.Analysis.Quaternion.QuotientDeriv
 import TauCeti.Analysis.Calculus.MeanValue.Constant
 import TauCeti.Analysis.Quaternion.PartialDeriv
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The left and right Fueter operators

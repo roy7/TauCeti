@@ -12,6 +12,10 @@ import Mathlib.Basic.Finite.Sum
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Transfer
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-! # The Artin–Lang homomorphism theorem
 

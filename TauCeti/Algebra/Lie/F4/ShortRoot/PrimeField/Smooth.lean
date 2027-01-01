@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Carrier
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Smoothness of the prime-field short-root F₄ carrier

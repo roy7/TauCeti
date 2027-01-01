@@ -7,9 +7,10 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.TensorFractionField
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units
 public import TauCeti.RingTheory.IntegralOrder.Ideles.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralIdeal
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Ideles of the base ring and fractional ideals

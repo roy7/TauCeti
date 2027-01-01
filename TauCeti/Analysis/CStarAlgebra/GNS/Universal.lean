@@ -10,6 +10,7 @@ public import TauCeti.Analysis.CStarAlgebra.Representation.HilbertSum
 public import TauCeti.Analysis.CStarAlgebra.State.Space
 import TauCeti.Analysis.CStarAlgebra.GNS.Nondegenerate
 import TauCeti.Analysis.CStarAlgebra.State.Separation
+import Mathlib.Analysis.CStarAlgebra.Hom
 
 /-!
 # The universal GNS representation of a C⋆-algebra

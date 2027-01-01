@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The identity operator and the Hilbert–Schmidt ideal

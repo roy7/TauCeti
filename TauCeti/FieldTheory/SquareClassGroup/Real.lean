@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Algebra.Ring.Subring.Units
-public import TauCeti.Algebra.Group.Units.Basic
+import TauCeti.Algebra.Group.Units.Basic
 public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 
 import Mathlib.FieldTheory.Finiteness

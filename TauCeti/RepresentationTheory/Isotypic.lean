@@ -8,10 +8,13 @@ module
 public import Mathlib.RepresentationTheory.Irreducible
 public import Mathlib.RingTheory.SimpleModule.Isotypic
 public import TauCeti.RepresentationTheory.Admissible
-public import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.SimpleModule.Isotypic
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Isotypic components of a representation

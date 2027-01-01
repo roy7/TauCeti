@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift
+import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift
 import TauCeti.Analysis.Matrix.EuclideanLin.BoundedMeanOscillation
 import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.ShiftedSolvability
 import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
@@ -14,6 +14,12 @@ import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
 
 /-!
 # Normalized `W^{2,p}` estimates and solvability for coefficients of vanishing mean oscillation

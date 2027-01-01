@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Background
-public import TauCeti.Analysis.PDE.Regularity.PlanarPoisson
-public import TauCeti.Analysis.PDE.Regularity.Semilinear
+import TauCeti.Analysis.PDE.Regularity.PlanarPoisson
+import TauCeti.Analysis.PDE.Regularity.Semilinear
 import Mathlib.Analysis.Complex.CauchyIntegral
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 
 /-!
 # Smoothness of weak solutions of the reduced vortex equation

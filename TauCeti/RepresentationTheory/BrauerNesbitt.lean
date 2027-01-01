@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.RepresentationTheory.BaseChange.Charpoly
+import TauCeti.RepresentationTheory.BaseChange.Charpoly
 public import TauCeti.RepresentationTheory.Semisimplification
-public import TauCeti.RingTheory.Semisimple.Charpoly
+import TauCeti.RingTheory.Semisimple.Charpoly
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.RepresentationTheory.BaseChange.Semisimple
+import TauCeti.RingTheory.CompositionSeries.Semisimplification.Charpoly
+import TauCeti.LinearAlgebra.Charpoly.Lsmul
+import TauCeti.RepresentationTheory.Charpoly
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Brauer–Nesbitt theorem for representations

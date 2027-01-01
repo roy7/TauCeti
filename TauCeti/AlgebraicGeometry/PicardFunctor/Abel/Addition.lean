@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Addition
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.CurveDifference
+import TauCeti.AlgebraicGeometry.PicardFunctor.MultiplicativeAbel
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Abel morphisms and addition of divisors

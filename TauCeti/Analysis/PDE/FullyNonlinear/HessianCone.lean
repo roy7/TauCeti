@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Symmetric
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Symmetric
 public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
 public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Hessian cones `Γ_k` are admissible cones

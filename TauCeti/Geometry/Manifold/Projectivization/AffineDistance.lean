@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Excision
-public import TauCeti.Geometry.Manifold.Morse.Cell.Band
-public import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.Geometry.Manifold.Morse.Cell.Band
+import TauCeti.Geometry.Manifold.Morse.ScalarComposition
 public import TauCeti.Geometry.Manifold.RegularValue.Polynomial
 public import TauCeti.Topology.Algebra.Projectivization.AffineDistance
-public import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
+import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
 import TauCeti.Analysis.Normed.Group.Basic
+import TauCeti.Geometry.Manifold.Complex.SquaredDistance
+public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative homology of a projective variety modulo a neighbourhood of a hyperplane section

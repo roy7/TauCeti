@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.PSL2R
-public import TauCeti.Geometry.Manifold.Complex.Ball.Quotient
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.PSL2R
+import TauCeti.Geometry.Manifold.Complex.Ball.Quotient
+public import TauCeti.Geometry.Manifold.Complex.Ball.Projective
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Examples of ball quotients

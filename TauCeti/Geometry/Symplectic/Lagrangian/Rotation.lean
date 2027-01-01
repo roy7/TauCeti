@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 import Mathlib.LinearAlgebra.Dimension.Finite
 import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 
 /-!
 # Rotating a Lagrangian subspace off another one

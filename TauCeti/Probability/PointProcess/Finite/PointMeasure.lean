@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.IntegerValued.Enumeration.Basic
+import TauCeti.MeasureTheory.Measure.IntegerValued.Enumeration.Basic
 public import TauCeti.MeasureTheory.Measure.PointMeasure.Finset
 public import TauCeti.Probability.PointProcess.Finite.Poisson.ConfigLaw
 import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 
 /-!
 # Measurability of the conversions between finite configurations and point measures

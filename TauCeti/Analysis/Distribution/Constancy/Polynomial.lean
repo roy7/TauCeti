@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
-public import TauCeti.Analysis.Distribution.Constancy.Basic
+import TauCeti.Analysis.Distribution.Constancy.Basic
 public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
 import TauCeti.Analysis.Distribution.AELeOfIntegral.Basic
 import TauCeti.Analysis.Distribution.LineDeriv
@@ -19,6 +19,7 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.Analysis.Distribution.Distribution
 
 /-!
 # Distributions with vanishing derivatives of high order are polynomials

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.SubmoduleCount
+import TauCeti.RingTheory.DiscreteValuationRing.SubmoduleCount
 public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.LinearAlgebra.Dimension.Localization
 import TauCeti.Algebra.Module.Submodule.RestrictScalars
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 import TauCeti.RingTheory.Length.Card.Quot
 import TauCeti.RingTheory.Localization.AtPrime.Quotient
 import TauCeti.RingTheory.Ideal.Quotient.ChineseRemainder
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 
 /-!
 # Counting submodules over Dedekind domains

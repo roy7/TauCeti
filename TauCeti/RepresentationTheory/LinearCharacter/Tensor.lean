@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Tensor products of one-dimensional representations

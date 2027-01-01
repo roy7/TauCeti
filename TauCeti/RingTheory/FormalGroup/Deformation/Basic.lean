@@ -10,6 +10,12 @@ public import TauCeti.RingTheory.FormalGroup.LazardRing.Basic
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.CategoryTheory.Comma.Over.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Deformations with a fixed special-fibre coordinate

@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Topology.MetricSpace.Ultra.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Charpoly
-public import TauCeti.RepresentationTheory.Semisimple.CharacterCancellation
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Charpoly
+import TauCeti.RepresentationTheory.Semisimple.CharacterCancellation
 import Mathlib.Analysis.Normed.Ring.Lemmas
 import TauCeti.RepresentationTheory.Character.Charpoly.Ultrametric
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import Mathlib.RepresentationTheory.Semisimple
 
 /-!
 # Cancellation of linear characters along the filter of most Frobenii

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Map
+import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Map
 public import TauCeti.Analysis.Normed.Interpolation.Lebesgue
 public import TauCeti.Analysis.Sobolev.JetOperator
 

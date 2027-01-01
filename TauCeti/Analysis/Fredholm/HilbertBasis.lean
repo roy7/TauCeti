@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Isometry
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Isometry
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Shift
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.Data.Nat.Set
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Fredholm shifts along Hilbert bases

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Filtration
-public import TauCeti.Algebra.Lie.Reductive.ChevalleyRestriction.Filtration
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Filtration
+import TauCeti.Algebra.Lie.Reductive.ChevalleyRestriction.Filtration
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.ChevalleyComparison
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Product
 import TauCeti.LinearAlgebra.SymmetricAlgebra.DegreeFiltration
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
+public import TauCeti.Algebra.Lie.Reductive.ChevalleyRestriction
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.LeadingTerm
 
 /-!
 # The centre of a reductive enveloping algebra and the invariant polynomials

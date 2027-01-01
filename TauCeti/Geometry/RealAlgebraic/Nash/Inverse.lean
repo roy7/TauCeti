@@ -5,9 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Inverse
-public import TauCeti.Geometry.RealAlgebraic.Nash.Graph
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.PartialEquiv
+import TauCeti.Analysis.Analytic.Inverse
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.PartialEquiv
+import TauCeti.Geometry.RealAlgebraic.Nash.OfSemialgebraic
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+import Mathlib.Topology.OpenPartialHomeomorph.IsImage
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Nash inverse function theorem

@@ -7,8 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Suspension
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sweep
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The coefficient of the Barraud–Cornea cocycle of the sphere is read off the swept trajectories

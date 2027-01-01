@@ -21,6 +21,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddHaar
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local maximum principle for non-divergence-form operators

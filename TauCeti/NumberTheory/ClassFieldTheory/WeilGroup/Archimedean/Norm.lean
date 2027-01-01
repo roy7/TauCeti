@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Artin.Map
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
 import Mathlib.Algebra.Order.Ring.Abs
 import TauCeti.RingTheory.Norm.Complex
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The positive norms of the archimedean Weil groups

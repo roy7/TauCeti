@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Basic
 public import Mathlib.Analysis.CStarAlgebra.Unitization
-public import TauCeti.Algebra.Algebra.Unitization
+import TauCeti.Algebra.Algebra.Unitization
 
 /-!
 # Approximate unitary equivalence with unitaries of the unitization

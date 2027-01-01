@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.ShortExact
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-!
 # Variation on a mapping cone

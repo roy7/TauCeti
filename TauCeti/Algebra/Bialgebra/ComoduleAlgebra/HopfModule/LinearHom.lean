@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear maps into a relative Hopf module

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Regular
+import TauCeti.AlgebraicTopology.Cellular.Regular
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
 
 /-!
 # Incidence numbers of simplicial realization cells

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.FlatChart
-public import TauCeti.Analysis.PDE.SeibergWitten.NormSqGradient
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.UniformLocalization
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.FlatChart
+import TauCeti.Analysis.PDE.SeibergWitten.NormSqGradient
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.UniformLocalization
 
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
@@ -20,6 +20,16 @@ import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.DarbouxChart
 import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.SpinorDecay
 import TauCeti.Geometry.Symplectic.Complex.AntilinearPart
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Analysis.PDE.SeibergWitten.IteratedCovariantDeriv
+public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Zero localization and decay for solutions of the large-parameter equations in a flat chart

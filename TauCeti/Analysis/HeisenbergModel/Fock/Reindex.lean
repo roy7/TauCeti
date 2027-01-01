@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
-public import TauCeti.Analysis.Matrix.SkewAdjoint
+import TauCeti.Analysis.Matrix.SkewAdjoint
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Reindex
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Reindex
+public import TauCeti.LinearAlgebra.Matrix.SkewHermitian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Renumbering the unitary group of a sign vector

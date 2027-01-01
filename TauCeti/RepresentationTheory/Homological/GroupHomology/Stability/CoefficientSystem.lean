@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Rep.Res
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
-import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
+public import TauCeti.LinearAlgebra.ExtendByZero
 public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
 public import TauCeti.RepresentationTheory.RestrictScalars
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
 
 /-!
 # Coefficient systems for the general linear groups

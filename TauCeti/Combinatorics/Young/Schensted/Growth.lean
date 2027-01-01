@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Young.Schensted.WordShape
 
 import TauCeti.Data.List.OfFn
 import TauCeti.Data.Multiset.Count.LE
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The growth diagram of a permutation

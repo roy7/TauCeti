@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.LowerBlockTriangular
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Cyclic
 
 /-!
 # The scalar holomorphic modules of `gl (m ⊕ n)`

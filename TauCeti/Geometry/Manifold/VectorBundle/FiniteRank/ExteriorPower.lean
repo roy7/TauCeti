@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.ExteriorPower
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.CoordinateFunctor
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.CoordinateFunctor
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth and holomorphic exterior powers and determinant lines

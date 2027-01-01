@@ -9,6 +9,11 @@ public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import Mathlib.Algebra.Ring.Action.Basic
 public import Mathlib.RingTheory.Ideal.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Character twists on Laurent polynomials

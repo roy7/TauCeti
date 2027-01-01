@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.BinaryQuadraticForm.Split.Classes
 public import TauCeti.NumberTheory.QuadraticOrder.Split.Lattice
 public import Mathlib.Data.ZMod.Units
 import Mathlib.Algebra.Group.TransferInstance
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Composition of split proper classes

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.Algebra.AlgebraicGroup.NormTorus.Basic
-public import TauCeti.RingTheory.Norm.CharP
+import TauCeti.RingTheory.Norm.CharP
 
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Points
 import TauCeti.Algebra.MvPolynomial.Funext
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.RingTheory.Norm.NonZeroDivisors
+import TauCeti.RingTheory.NormTrace.BaseChange
 
 /-!
 # Coordinates on the Weil restriction of the multiplicative group

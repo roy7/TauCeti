@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
-public import TauCeti.Analysis.Calculus.LogDeriv
+import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.Complex.UpperLogContinuity
 public import TauCeti.Analysis.Contour.Winding.Number.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Contour.Winding.Integer
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Log
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.Analysis.Calculus.LogDeriv
 
 /-!
 # Fundamental theorem of calculus for a logarithmic-derivative integrand

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Sigmoid
-public import TauCeti.Probability.MDP.PolicyGradient.GradientDomination
-public import TauCeti.Probability.MDP.PolicyGradient.Lojasiewicz
+import TauCeti.Probability.MDP.PolicyGradient.GradientDomination
+import TauCeti.Probability.MDP.PolicyGradient.Lojasiewicz
 import TauCeti.Probability.ProbabilityMassFunction.Finite
+public import TauCeti.Probability.MDP.PolicyGradient.Softmax
+import TauCeti.Probability.MDP.PolicyGradient.Direct
 
 /-!
 # Checks for policy gradients on small Markov decision processes

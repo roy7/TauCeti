@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.GromovProduct
-public import TauCeti.Topology.MetricSpace.Isometry.Path
+import TauCeti.Topology.MetricSpace.Isometry.Path
 public import TauCeti.Topology.MetricSpace.Length
 import Mathlib.Topology.Separation.Connected
 import TauCeti.GroupTheory.LambdaTree.MetricSpace

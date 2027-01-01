@@ -7,13 +7,14 @@ Authors: The Tau Ceti contributors
 DGAInfinity-11.1-remaining-milestones formalisation, stage 12 (12-native-quiver-dual.patch). -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Bimodule.AlgebraMonoid
+import TauCeti.Algebra.Homology.DG.Bimodule.AlgebraMonoid
 public import TauCeti.Algebra.Homology.DG.Bimodule.DegreeZero
 public import TauCeti.Algebra.Homology.DG.Bimodule.Monoid
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Coproducts
 public import TauCeti.CategoryTheory.Monoidal.TensorAlgebra.Lift
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.RingTheory.FreeRing
+public import TauCeti.Algebra.Homology.DG.Bimodule.DirectSum
 
 /-!
 # The relative tensor algebra of an ordinary bimodule

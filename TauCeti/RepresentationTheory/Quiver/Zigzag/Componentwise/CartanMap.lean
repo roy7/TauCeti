@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Coordinate
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Projective
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Grading
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cartan coordinates of componentwise vertex projectives

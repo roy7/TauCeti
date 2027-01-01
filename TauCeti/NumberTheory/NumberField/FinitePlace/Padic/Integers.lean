@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.HeightOneSpectrum.PrimesDividing
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
 import TauCeti.NumberTheory.Padics.FractionField
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.Topology.Algebra.ValuationSubring
 
 /-!
 # The completed integers at a prime above a rational prime

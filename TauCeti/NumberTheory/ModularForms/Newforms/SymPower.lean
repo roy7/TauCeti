@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.EulerProduct.SymPower
 public import TauCeti.NumberTheory.ModularForms.Newforms.Satake
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Symmetric power Euler factors of newforms

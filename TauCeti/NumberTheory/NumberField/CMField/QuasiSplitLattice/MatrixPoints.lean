@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SymplecticOLattice.Similitude
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude.BaseChange
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude.BaseChange
 public import TauCeti.NumberTheory.NumberField.CMField.QuasiSplitLattice
 public import TauCeti.NumberTheory.NumberField.CMField.Subtorus
 import TauCeti.Algebra.Algebra.Subalgebra.LinearMap

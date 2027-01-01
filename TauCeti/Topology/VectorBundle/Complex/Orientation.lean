@@ -9,10 +9,12 @@ public import TauCeti.Geometry.Symplectic.Orientation
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
 
-import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-import Mathlib.Topology.VectorBundle.FiniteDimensional
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+public import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Geometry.Symplectic.ExistsCompatible
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The complex orientation of a complex vector bundle

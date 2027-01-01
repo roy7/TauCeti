@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Reduction
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Determinant
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Reduction
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Determinant
 import TauCeti.Algebra.Ring.SquareZero
+public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
+public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.CharP.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Reduction of the quadratic orthogonal group

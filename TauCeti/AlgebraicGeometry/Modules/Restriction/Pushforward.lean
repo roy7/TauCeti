@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Restriction maps of pushforwards of module sheaves

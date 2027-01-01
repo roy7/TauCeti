@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.Pure.Basic
 
 import TauCeti.Algebra.Module.Injective.Envelope.Existence
 import TauCeti.RingTheory.MatlisDuality.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Pure embeddings from finite modules over complete local rings

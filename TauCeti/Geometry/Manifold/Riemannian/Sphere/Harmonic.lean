@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 public import TauCeti.Analysis.MvPolynomial.Sphere
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Laplacian
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Topology.Algebra.Module.FiniteDimension
@@ -17,6 +17,9 @@ import TauCeti.Analysis.MvPolynomial.Jacobian
 import TauCeti.Analysis.MvPolynomial.Laplacian
 import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spherical harmonics as eigenfunctions of the round Laplace–Beltrami operator

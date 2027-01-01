@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # Spectral integrals in an eigenbasis and anticommutation

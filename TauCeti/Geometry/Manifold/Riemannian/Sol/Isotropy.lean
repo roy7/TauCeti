@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 
 /-!
 # Dihedral isometries of Sol

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RicciFlow.Volume.Normalization
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normalization.Endpoint
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normalization.Endpoint
 import Mathlib.Analysis.Calculus.LHopital
 import TauCeti.Topology.Algebra.Order.Field
 

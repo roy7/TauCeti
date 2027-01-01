@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+public import Mathlib.GroupTheory.GroupAction.OfQuotient
 
 /-!
 # Fixed points of a distributive action as a quotient representation

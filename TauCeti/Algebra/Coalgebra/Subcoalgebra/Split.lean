@@ -7,12 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.Coalgebra.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Algebra.Coalgebra.Hom
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Saturation
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness
+public import Mathlib.RingTheory.Bialgebra.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coalgebras with enough split finite projective subcoalgebras

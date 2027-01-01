@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.NormalDilation
-public import TauCeti.Analysis.Sobolev.Semiclassical.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Semiclassical.ChangeOfVariables
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.MeanInequalities
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
@@ -15,6 +15,13 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+public import TauCeti.Analysis.Sobolev.Semiclassical.Basic
+import TauCeti.Analysis.Sobolev.Dilation
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The rescaled Hilbert norms of Taubes's gluing construction

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.GelfandFormula
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
 
 /-!
 # Simple Banach modules

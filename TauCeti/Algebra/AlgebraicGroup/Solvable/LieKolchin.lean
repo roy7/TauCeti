@@ -6,14 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Solvable
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Triangular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Triangular
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Commutator
+import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Commutator
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Trigonalizable
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Trigonalizable
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
-public import TauCeti.RepresentationTheory.Unipotent.DerivedEigenvector
+import TauCeti.RepresentationTheory.Unipotent.DerivedEigenvector
 import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.Derived.Connected
 import TauCeti.Algebra.AlgebraicGroup.Derived.PointClosure
@@ -24,6 +24,16 @@ import TauCeti.Algebra.Coalgebra.Comodule.Flag.Extension
 import TauCeti.Algebra.Coalgebra.Comodule.Transport
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Weights
+public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Normal.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Triangular
+import Mathlib.RingTheory.Smooth.Flat
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Lie--Kolchin theorem

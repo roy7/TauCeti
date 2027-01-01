@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal
 
 /-!
 # The eigenfunction expansion of the Laplacian on a closed manifold

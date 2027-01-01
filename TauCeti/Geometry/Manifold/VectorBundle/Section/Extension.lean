@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.BumpFunction
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero
+import TauCeti.Geometry.Manifold.BumpFunction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import Mathlib.Geometry.Manifold.BumpFunction
 
 /-!
 # Global sections with a prescribed value

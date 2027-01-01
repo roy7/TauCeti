@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Analysis.Convex.ClosedProperConvex
+import TauCeti.Analysis.Convex.ClosedProperConvex
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 public import TauCeti.Topology.Semicontinuity.EpiConvergence
 import TauCeti.Analysis.Convex.Subdifferential.MaximalMonotone

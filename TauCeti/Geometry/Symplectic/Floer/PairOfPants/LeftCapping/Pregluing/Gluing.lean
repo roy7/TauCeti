@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Error
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.OutputEnd.W1p
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Gluing a Floer cylinder into the recentred output end of the capped surface

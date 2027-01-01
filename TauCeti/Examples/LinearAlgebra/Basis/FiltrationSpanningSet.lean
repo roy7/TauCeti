@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.Filtration
+import TauCeti.LinearAlgebra.Basis.Filtration
 import Mathlib.Tactic.FinCases
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.StdBasis
 
 /-!
 # Adapted bases drawn from a spanning set: an example

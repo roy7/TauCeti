@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Cylinder.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Cylinder.Basic
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Reflection
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Topology.Homotopy.CylinderLoops
+import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The area of a cap class lifted along a cylinder

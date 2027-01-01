@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
 import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.E8
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Minimal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Affine E₈ numerical types

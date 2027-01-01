@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Basis
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Basis
 public import TauCeti.RepresentationTheory.GrothendieckGroup.LabelledCovers
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
 import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import TauCeti.Data.Finsupp.Multiset
 
 /-!
 # Standard classes in the Grothendieck group

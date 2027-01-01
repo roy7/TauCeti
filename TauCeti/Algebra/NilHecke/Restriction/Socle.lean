@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Restriction.Basic
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Coinvariant
+import TauCeti.RingTheory.MvPolynomial.Demazure.Coinvariant
+public import TauCeti.RingTheory.SimpleModule.Socle
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Simple socle and head of parabolic nilHecke restrictions

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.SpinWeight
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The graph automorphism of the pinned type `Dₙ` root datum

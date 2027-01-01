@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
@@ -17,6 +17,8 @@ import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators between bundles on a compact manifold as operators in `L²`

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.PBW
+import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.PBW
 public import TauCeti.RingTheory.FilteredAlgebra.ExtendedIdeal
 
 import TauCeti.RingTheory.AdicCompletion.Finite
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.Filtration
 
 /-!
 # Integral adic completion of a universal enveloping algebra

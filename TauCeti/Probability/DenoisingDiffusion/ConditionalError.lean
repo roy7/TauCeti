@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DenoisingDiffusion.Tweedie
+import TauCeti.Probability.DenoisingDiffusion.Tweedie
 
 import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
 import TauCeti.MeasureTheory.Function.RankOne
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditional squared error in Gaussian denoising

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Reindex
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Simplicial reindexing of locally finite twisted chains

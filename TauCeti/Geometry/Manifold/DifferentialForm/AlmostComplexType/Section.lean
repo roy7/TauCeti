@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Symplectic.Transport
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
 
 /-!
 # The almost complex structure of one-forms on smooth sections

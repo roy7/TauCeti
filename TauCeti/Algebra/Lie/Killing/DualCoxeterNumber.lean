@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Casimir
-public import TauCeti.Algebra.Lie.Killing.InvariantForm
-public import TauCeti.Algebra.Lie.Weights.InvariantForm
+import TauCeti.Algebra.Lie.Killing.InvariantForm
+import TauCeti.Algebra.Lie.Weights.InvariantForm
 public import TauCeti.Algebra.Lie.Weights.IsSimple
 public import TauCeti.LinearAlgebra.RootSystem.DualCoxeterNumber
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Killing form and the dual Coxeter number

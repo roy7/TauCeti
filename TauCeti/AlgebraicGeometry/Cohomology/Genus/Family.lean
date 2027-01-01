@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Universal
 public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.StructureSheaf
@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Proper.StructureSh
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.FirstCohomology
 import TauCeti.AlgebraicGeometry.Descent.QuasiCompact
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The genus of a morphism

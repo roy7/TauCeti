@@ -10,6 +10,9 @@ import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling.Exhaustion
 import TauCeti.MeasureTheory.Integral.Lebesgue.ReProdIm
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.CountablyGenerated
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of translates of Floer necks

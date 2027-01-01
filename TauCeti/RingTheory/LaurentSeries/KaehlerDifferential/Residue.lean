@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.CoefficientDuality
+import TauCeti.RingTheory.LaurentSeries.CoefficientDuality
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Map
-public import TauCeti.RingTheory.LaurentSeries.Primitive
+import TauCeti.RingTheory.LaurentSeries.Primitive
 public import TauCeti.RingTheory.LaurentSeries.ResiduePairing
 
 import TauCeti.RingTheory.LaurentSeries.LogDeriv

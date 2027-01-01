@@ -15,6 +15,9 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Cutoff
 import TauCeti.MeasureTheory.Integral.Bochner.SymmDiff
 import TauCeti.NumericalAnalysis.BoundaryElement.DoubleLayer.Integrable
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Gauss's integral: the double-layer potential of the constant density

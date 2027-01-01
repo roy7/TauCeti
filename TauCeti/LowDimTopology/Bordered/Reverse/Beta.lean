@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.Periodic
-public import TauCeti.LowDimTopology.Heegaard.Reverse.Beta
+import TauCeti.LowDimTopology.Heegaard.Reverse.Beta
 
 /-!
 # Reversing the orientations of the `β`-circles of a bordered diagram

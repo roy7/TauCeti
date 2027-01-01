@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Filter
+import TauCeti.Algebra.BigOperators.Finset.Filter
 public import TauCeti.Algebra.Polynomial.Eval.OneSided
 public import TauCeti.Algebra.Polynomial.Sturm.Tarski
 import TauCeti.Data.SignType.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Sturm–Tarski with one-sided endpoints
 

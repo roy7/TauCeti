@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Multiplicity
+import TauCeti.Algebra.Lie.HighestWeight.Multiplicity
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
-public import TauCeti.Algebra.Lie.HighestWeight.Weight.Support
+import TauCeti.Algebra.Lie.HighestWeight.Weight.Support
 -- Non-public: these supply the inputs of the proofs, never the vocabulary of a statement.
 import TauCeti.Algebra.Lie.HighestWeight.Existence
 import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 import TauCeti.Algebra.Lie.HighestWeight.Trivial
 import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite-dimensionality of dominant irreducible highest weight modules

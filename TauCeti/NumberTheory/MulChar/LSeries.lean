@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.NumberTheory.MulChar.Basic
 public import Mathlib.RingTheory.Radical.Basic
 public import TauCeti.NumberTheory.LSeries.MonicPolynomial
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
 import TauCeti.FieldTheory.Finite.Irreducible
 import TauCeti.NumberTheory.MulChar.PolynomialPower
 import TauCeti.NumberTheory.MulChar.Resultant
@@ -17,6 +17,9 @@ import TauCeti.NumberTheory.MulChar.LiftNorm
 import TauCeti.RingTheory.AdjoinRoot.Minpoly
 import TauCeti.RingTheory.Polynomial.Factors
 import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Residues
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Norm.Defs
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The L-polynomial of a multiplicative character sum

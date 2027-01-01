@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Hankel.Atomic
+import TauCeti.LinearAlgebra.Matrix.Hankel.Atomic
 import Mathlib.Algebra.Order.Star.Real
+public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
 
 /-!
 # The truncated Hamburger moment problem

@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
 public import TauCeti.GroupTheory.GroupAlgGeom.Basic
-public import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.HNNExtension.Basic
 public import TauCeti.GroupTheory.NoncommPiCoprod.Basic
-public import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.PushoutI.Reduced
 public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.GroupTheory.PushoutI
 public import Mathlib.GroupTheory.Finiteness
+public import Mathlib.GroupTheory.HNNExtension
+public import TauCeti.Algebra.Group.ProperPower
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Extensions of centralizers

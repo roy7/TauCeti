@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Finset
-public import TauCeti.LinearAlgebra.End.Basic
-public import TauCeti.RingTheory.SimpleModule.Isotypic
-public import TauCeti.RingTheory.CompositionSeries.Additivity
-public import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Finset
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RingTheory.Semisimple.Schur
 public import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The multiplicity of a simple module, as the dimension of a hom space

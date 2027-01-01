@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Ideal.Order.Basic
-public import TauCeti.RingTheory.Regular.AssociatedGraded
+import TauCeti.RingTheory.Regular.AssociatedGraded
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Ideal order at a regular centre

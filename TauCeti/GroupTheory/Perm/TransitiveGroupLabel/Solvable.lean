@@ -16,6 +16,8 @@ import TauCeti.GroupTheory.Perm.Imprimitivity
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Cyclic
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Primitive
+import TauCeti.GroupTheory.Solvable.Basic
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Solvable transitive subgroups of the symmetric groups of degree at most seven

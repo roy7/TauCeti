@@ -11,6 +11,8 @@ public import Mathlib.CategoryTheory.Triangulated.Orthogonal
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
 import TauCeti.CategoryTheory.Triangulated.HomExact
 import TauCeti.CategoryTheory.Triangulated.Triangle.Map
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Orthogonality of outer vertices of triangles

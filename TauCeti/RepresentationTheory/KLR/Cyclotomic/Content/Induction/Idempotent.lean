@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Basic
 public import TauCeti.RepresentationTheory.KLR.Serre.Basic
+public import TauCeti.RingTheory.Idempotents.Splitting
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic induction through an idempotent of the final block

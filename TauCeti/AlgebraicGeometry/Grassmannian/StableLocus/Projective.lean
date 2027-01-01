@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.VaryingRank
-public import TauCeti.AlgebraicGeometry.Grassmannian.Projective
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Coproduct
+import TauCeti.AlgebraicGeometry.Grassmannian.Projective
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Coproduct
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 
 /-!
 # Projectivity of finite coproducts of stable Grassmannians

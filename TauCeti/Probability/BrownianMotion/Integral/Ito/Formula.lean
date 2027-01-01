@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.Local
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Local
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Probability.BrownianMotion.Integral.Ito.RiemannSum
 import TauCeti.Probability.BrownianMotion.Taylor.Basic
 import TauCeti.Probability.BrownianMotion.WeightedQuadraticVariation.Limit
 import TauCeti.Probability.Process.ContinuousAE
+public import TauCeti.Probability.BrownianMotion.Integral.Ito.Basic
 
 /-!
 # Itô's formula for Brownian motion

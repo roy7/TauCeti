@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Hall
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.PrimeIndex
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Hall
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.PrimeIndex
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The Schur multiplier of a group with an odd-order subgroup of index two

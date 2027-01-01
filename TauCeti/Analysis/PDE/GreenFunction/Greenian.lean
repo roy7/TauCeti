@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.GreenFunction.Rescaled
 public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.EReal
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.RemovableSingularity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Greenian sets and the Green function

@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Basic
 public import Mathlib.CategoryTheory.Category.Cat
 public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
-import TauCeti.CategoryTheory.Category.Cat
+public import TauCeti.CategoryTheory.Category.Cat
 
 /-!
 # The tight and loose-arrow 2-functors

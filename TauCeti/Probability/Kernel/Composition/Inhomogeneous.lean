@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
+public import Mathlib.Probability.Kernel.Composition.Comp
 
 /-!
 # Products of time-dependent transition kernels

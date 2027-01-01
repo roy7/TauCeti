@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Count
+import TauCeti.Probability.Determinantal.Count
 public import TauCeti.RingTheory.Polynomial.Laguerre.Basic
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
-public import TauCeti.Probability.Determinantal.PolynomialEnsemble
+import TauCeti.Probability.Determinantal.PolynomialEnsemble
 public import TauCeti.Analysis.OrthogonalPolynomials.ChristoffelDarboux
 public import TauCeti.Analysis.SpecialFunctions.Laguerre.Measure
 import TauCeti.Analysis.OrthogonalPolynomials.Laguerre
 import TauCeti.Analysis.SpecialFunctions.Laguerre.HilbertBasis
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Probability.Determinantal.Ensemble
 
 /-!
 # The kernel of the Laguerre unitary ensemble

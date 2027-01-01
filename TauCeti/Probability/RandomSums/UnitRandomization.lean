@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 public import TauCeti.Probability.RandomSums.Norm
 public import TauCeti.Probability.RandomSums.Symmetry
 

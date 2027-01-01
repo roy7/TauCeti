@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Complex.Circle
 public import TauCeti.Analysis.Complex.AngularProfile
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Algebra.Ring.Int.Units
 
 /-!
 # Angular maxima of complex sign sums

@@ -9,10 +9,10 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Normal
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.AlgebraicGeometry.Geometrically.Connected
+import TauCeti.AlgebraicGeometry.Geometrically.Connected
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.OpenSubgroup
-public import TauCeti.AlgebraicGeometry.RationalPoint.Dense
+import TauCeti.AlgebraicGeometry.RationalPoint.Dense
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import TauCeti.AlgebraicGeometry.GroupScheme.Translation
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
@@ -21,6 +21,9 @@ import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
 import TauCeti.GroupTheory.Divisible.Basic
+public import TauCeti.AlgebraicGeometry.RationalPoint.Over
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The identity component of a group scheme

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Group.Generators
-public import TauCeti.Algebra.Group.Primary.Decomposition
-public import TauCeti.GroupTheory.Rank
+import TauCeti.Algebra.Group.Generators
+import TauCeti.Algebra.Group.Primary.Decomposition
+import TauCeti.GroupTheory.Rank
 import TauCeti.Algebra.Group.Primary.Basic
 import TauCeti.Algebra.Group.Primary.Card
+public import Mathlib.GroupTheory.FiniteAbelian.Basic
 
 /-!
 # The generator number of a finite abelian group

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Edge
-public import TauCeti.Geometry.Toric.Delzant.Face.Basic
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.Vertex
-public import TauCeti.Geometry.Toric.Delzant.TangentCone
+import TauCeti.Geometry.Toric.Delzant.Edge
+import TauCeti.Geometry.Toric.Delzant.Face.Basic
+import TauCeti.Geometry.Toric.Delzant.FacetRing.Vertex
+import TauCeti.Geometry.Toric.Delzant.TangentCone
 import TauCeti.Algebra.MvPolynomial.ConstantCoeff
 import TauCeti.Algebra.MvPolynomial.Division
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.Basic
+public import TauCeti.Algebra.MvPolynomial.Supported
 
 /-!
 # The Stanley–Reisner and facet rings of a Delzant polytope are free

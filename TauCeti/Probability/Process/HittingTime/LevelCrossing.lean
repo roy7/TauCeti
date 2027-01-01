@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.Probability.Process.HittingTime.Progressive
+import TauCeti.Probability.Process.HittingTime.Progressive
 import TauCeti.MeasureTheory.Integral.Bochner.ExceptionalSet
 import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.Progressive
 import TauCeti.Probability.Process.Stopping
+public import Mathlib.Probability.Martingale.BorelCantelli
 
 /-!
 # Localization of càdlàg processes at level crossings

@@ -12,6 +12,9 @@ import Mathlib.Data.Fin.Tuple.Reflection
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.MvPolynomial.Fin.Two.Specialization
 import TauCeti.Algebra.MvPolynomial.Funext
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rational functions of two variables and their shifts

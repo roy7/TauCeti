@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Section
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Section
 public import TauCeti.Probability.Quantile
 -- Proof-only: almost every point of a convex set is interior, derivatives of quotients and
 -- of local inverses, integrals of inner products, and integrability under conditioning.
@@ -15,6 +15,10 @@ import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import TauCeti.Probability.Cdf
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The height quantile of a convex set

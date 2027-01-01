@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.NoncommCoprod
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
 
 /-!
 # Scalar multiples of determinant-one matrices and `SL` versus `GL` conjugacy

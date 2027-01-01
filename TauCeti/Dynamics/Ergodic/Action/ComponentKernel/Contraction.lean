@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Equivariance
+import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Equivariance
 public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
 public import TauCeti.MeasureTheory.Group.TranslationStabilizer
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
@@ -14,6 +14,8 @@ import TauCeti.Dynamics.Ergodic.Action.Map
 import TauCeti.MeasureTheory.MeasurableSpace.Projection
 import TauCeti.Probability.Kernel.Stabilizer
 import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Contracting symmetries of component measures

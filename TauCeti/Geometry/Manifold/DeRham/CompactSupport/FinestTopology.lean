@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.FinalTopology
+import TauCeti.Analysis.LocallyConvex.FinalTopology
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Topology
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Hausdorff

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.Topology.Algebra.Valued.NormedValued
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The tilt of a perfectoid field

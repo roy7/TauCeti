@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Enumerative.DyckWord.Zeta
 public import TauCeti.Combinatorics.Enumerative.Macdonald.ParkingPolynomial
 import TauCeti.Logic.Equiv.Pi
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Diagonal reading and the zeta map for parking functions

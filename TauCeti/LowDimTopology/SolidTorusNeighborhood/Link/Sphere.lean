@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Link.Basic
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Orientation
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.Sphere
 
 /-!
 # Disjoint solid-torus neighbourhoods of links in the three-sphere

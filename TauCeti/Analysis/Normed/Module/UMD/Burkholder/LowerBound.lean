@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
-public import TauCeti.Analysis.Normed.Module.UMD.Duality
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
+import TauCeti.Analysis.Normed.Module.UMD.Duality
 import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.LowerBound
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # The sharp universal lower bound for UMD constants

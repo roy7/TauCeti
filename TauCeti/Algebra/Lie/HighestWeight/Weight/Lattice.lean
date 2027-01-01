@@ -9,7 +9,7 @@ public import Mathlib.Algebra.CharP.Invertible
 public import TauCeti.Algebra.Lie.HighestWeight.Basic
 public import TauCeti.Algebra.Lie.Weights.WeightLattice
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 
 /-!
 # The Weyl vector and dominance through the coroot pairings

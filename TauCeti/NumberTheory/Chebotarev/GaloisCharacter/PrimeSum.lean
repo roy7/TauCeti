@@ -8,8 +8,12 @@ module
 public import Mathlib.NumberTheory.NumberField.DirichletDensity
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.PrimeSum
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
-public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Orthogonality
+import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Orthogonality
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
+public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Weight
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+public import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Prime sums of Galois characters

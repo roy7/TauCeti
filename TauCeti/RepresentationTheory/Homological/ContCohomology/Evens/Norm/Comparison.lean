@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.CharTwo
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.IndexTwo
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.IndexTwo
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TrivialF2
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
 import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Resolution
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.IndexTwoNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Comparison of the two characteristic-two Evens norms

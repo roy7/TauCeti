@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Band-preserving transformations on isomorphisms and automorphisms

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.DehnFilling.Diagram
-public import TauCeti.LowDimTopology.Heegaard.SecondHomology
+import TauCeti.LowDimTopology.Heegaard.SecondHomology
 
 /-!
 # The second homology of a filling of the unknot from its drawn diagram

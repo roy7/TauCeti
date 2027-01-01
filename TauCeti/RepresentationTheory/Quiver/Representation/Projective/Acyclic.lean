@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
+import TauCeti.Combinatorics.Quiver.TotalPath
 
 /-!
 # The projectives at a vertex of an acyclic quiver

@@ -14,6 +14,9 @@ import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Complex.LeviForm
 import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Linear algebra of osculating holomorphic coordinates

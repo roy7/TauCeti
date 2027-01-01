@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.StableSets.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimesAbove
 import TauCeti.NumberTheory.Chebotarev.Density.PrimesAbove
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Stability of Chebotarev sets

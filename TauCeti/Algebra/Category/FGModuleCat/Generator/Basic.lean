@@ -11,13 +11,14 @@ public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 public import Mathlib.RingTheory.Artinian.Module
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.Algebra.Module.Generator
-public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
+import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
 -- Private: the comparison of separators with generators in `ModuleCat R`, and the regular module
 -- as a projective object of `FGModuleCat R`, and finite intersections in Artinian modules.
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Category.FGModuleCat.Projective
 import TauCeti.Algebra.Category.ModuleCat.Generator
 import TauCeti.RingTheory.Artinian.Module
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 
 /-!
 # Separators of finitely generated modules

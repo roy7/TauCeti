@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
-public import TauCeti.Algebra.Category.ModuleCat.Ext.ExtendScalars
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
-public import TauCeti.Algebra.Homology.LocalCohomology.FlatTensor
-public import TauCeti.Algebra.Homology.LocalCohomology.RightDerived
+import TauCeti.Algebra.Category.ModuleCat.Ext.ExtendScalars
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
+import TauCeti.Algebra.Homology.LocalCohomology.FlatTensor
+import TauCeti.Algebra.Homology.LocalCohomology.RightDerived
+public import TauCeti.Algebra.Homology.LocalCohomology.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Local cohomology and flat base change

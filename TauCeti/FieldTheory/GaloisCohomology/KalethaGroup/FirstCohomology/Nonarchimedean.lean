@@ -7,11 +7,12 @@ module
 
 public import Mathlib.NumberTheory.LocalField.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.FirstCohomology.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.Existence
 import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The first cohomology of Kaletha's group over a nonarchimedean local field

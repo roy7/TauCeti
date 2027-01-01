@@ -11,6 +11,7 @@ import TauCeti.FieldTheory.GaloisGroups.Symmetric.Realization
 import TauCeti.GroupTheory.AlmostConjugate.GassmannPair
 import TauCeti.NumberTheory.NumberField.ArithmeticEquivalence.Basic
 import TauCeti.NumberTheory.NumberField.SplittingField
+import TauCeti.Algebra.Group.Subgroup.Conjugates
 
 /-!
 # Nonisomorphic arithmetically equivalent number fields

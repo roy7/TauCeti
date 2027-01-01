@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Rademacher
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Analysis.Calculus.Rademacher
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.Topology.EMetricSpace.Lipschitz
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Rademacher's theorem on Riemannian manifolds

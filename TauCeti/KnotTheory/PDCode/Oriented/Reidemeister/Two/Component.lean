@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Circles
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Component transport for circle-involving second Reidemeister moves

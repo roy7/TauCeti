@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Average
 public import Mathlib.Topology.Instances.EReal.Lemmas
-public import TauCeti.Topology.Semicontinuity.Basic
+import TauCeti.Topology.Semicontinuity.Basic
 import Mathlib.Topology.TietzeExtension
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Data.EReal.Operations
@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.CompactlySupported
 import TauCeti.Topology.Instances.EReal
 import TauCeti.Topology.Instances.EReal.Affine
 import TauCeti.Topology.Semicontinuity.Approximation
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Ball means by continuous minorants

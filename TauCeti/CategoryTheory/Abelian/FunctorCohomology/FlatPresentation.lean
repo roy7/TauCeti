@@ -12,6 +12,7 @@ import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 import TauCeti.Algebra.Category.Grp.FunctorTensor.FreeProd
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+public import Mathlib.Algebra.Category.Grp.Colimits
 
 /-!
 # Flat-valued projective presentations of functors to abelian groups

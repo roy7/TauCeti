@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
 public import Mathlib.GroupTheory.Index
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Ray quotients of CM norm-one ideles

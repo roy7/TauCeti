@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Projection
-public import TauCeti.AlgebraicGeometry.Normalization.Normal
+import TauCeti.AlgebraicGeometry.Normalization.Normal
 import Mathlib.RingTheory.Polynomial.IsIntegral
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
 # Normalization of the diagonal modular equation

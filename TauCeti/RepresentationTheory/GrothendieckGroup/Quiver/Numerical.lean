@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Numerical
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ExtEuler
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.Multiplicity
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The numerical Grothendieck groups of a finite acyclic quiver

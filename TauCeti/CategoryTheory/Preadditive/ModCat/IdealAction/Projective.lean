@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Nakayama
+import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Nakayama
 
 import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.FiniteFree
 import TauCeti.CategoryTheory.Preadditive.ModCat.Projective.Basic
 import TauCeti.CategoryTheory.Preadditive.Radical.Functor
+public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import TauCeti.Order.Superfluous
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The radical of a projective module over a preadditive category

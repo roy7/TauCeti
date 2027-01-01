@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Normal.Closure
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.IsCM
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.IsCM
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.FieldTheory.IsAlgClosed.AlgebraicEmbedding
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
+public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
 
 /-!
 # The reflexive closure of a CM field

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Connected
-public import TauCeti.Topology.Circle.Arc
+import TauCeti.Topology.Circle.Arc
 public import TauCeti.Topology.JordanCurve.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A proper subcontinuum of a Jordan curve is an arc

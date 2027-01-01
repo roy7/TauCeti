@@ -7,10 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.LinearAlgebra.Charpoly.Dual
-public import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Charpoly.Dual
+import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Universal coefficients over a field

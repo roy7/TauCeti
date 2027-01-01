@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.MvPowerSeries.RelativeCotangent
+import TauCeti.RingTheory.MvPowerSeries.RelativeCotangent
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.RingTheory.MvPowerSeries.Surjective
+public import TauCeti.RingTheory.Ideal.Cotangent.Relative
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Minimal relative presentations of complete local algebras

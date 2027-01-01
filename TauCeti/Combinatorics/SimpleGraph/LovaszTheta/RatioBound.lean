@@ -17,6 +17,7 @@ import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.ThreeForms
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.AssociationScheme
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # Equality in the ratio bound for the Lovász theta function

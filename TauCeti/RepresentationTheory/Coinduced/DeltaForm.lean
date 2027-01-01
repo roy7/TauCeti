@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.DoubleCoset.DeltaForm
 public import TauCeti.RepresentationTheory.Coinduced.ClassSum
+import TauCeti.RepresentationTheory.Coinduced.Level
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Delta forms in coinduced character levels

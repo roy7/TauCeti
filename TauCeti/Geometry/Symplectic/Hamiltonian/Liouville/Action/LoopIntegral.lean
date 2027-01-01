@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Action variables as loop integrals of a primitive

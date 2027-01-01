@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantumPlane.WeylComparison
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The generators of the integral form on the monomial lattice

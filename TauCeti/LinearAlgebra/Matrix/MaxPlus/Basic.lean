@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Order.Monoid.WithTop
 public import Mathlib.Data.Fintype.Basic
 public import Mathlib.LinearAlgebra.Matrix.Defs
-public import TauCeti.Algebra.Order.Group.Finset
+import TauCeti.Algebra.Order.Group.Finset
+public import Mathlib.Data.Finset.Lattice.Fold
 
 /-!
 # Max-plus matrices: product, identity, powers and action on vectors

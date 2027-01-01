@@ -13,6 +13,8 @@ import Mathlib.Combinatorics.Enumerative.Catalan.Tree
 import Mathlib.Data.List.NodupEquivFin
 import TauCeti.Data.List.Range
 import TauCeti.GroupTheory.Perm.List
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # `231`-avoiding permutations

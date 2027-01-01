@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FrobeniusOrbit
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FrobeniusOrbit
 import TauCeti.GroupTheory.OrderOfElement.MarkedFibers
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.OfInt
+public import Mathlib.NumberTheory.Cyclotomic.Gal
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Weight balance at conjugate marked places

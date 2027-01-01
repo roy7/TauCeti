@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Euclidean
-public import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.DeRham.Euclidean
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
-public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Kernel
-public import TauCeti.Topology.FilledHull
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Kernel
+import TauCeti.Topology.FilledHull
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Velocity
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Eulerian
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # `Ham_c = Symp_(c,0)` when `H¹_c(M) = 0`

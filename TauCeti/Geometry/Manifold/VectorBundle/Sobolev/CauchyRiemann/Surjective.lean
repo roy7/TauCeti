@@ -11,6 +11,15 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Existen
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Cokernel
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Surjectivity of a real Cauchy–Riemann operator on a line bundle of large degree

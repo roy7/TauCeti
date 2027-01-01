@@ -7,10 +7,13 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.Combinatorics.Young.SkewTableau.Reverse
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MvPowerSeries
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
 import TauCeti.Data.Finsupp.Fin
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The symmetry of skew Kostka numbers

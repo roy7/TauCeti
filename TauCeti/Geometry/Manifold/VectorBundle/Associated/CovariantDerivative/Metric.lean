@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
-public import TauCeti.Topology.VectorBundle.Associated.BilinMap
+import TauCeti.Topology.VectorBundle.Associated.BilinMap
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Induced connections are metric for invariant fibre metrics

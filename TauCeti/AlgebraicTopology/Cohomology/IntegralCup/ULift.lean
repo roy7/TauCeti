@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integral classes with values in `ULift ℤ`

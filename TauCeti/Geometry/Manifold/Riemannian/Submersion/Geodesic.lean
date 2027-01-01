@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.AlongCurve
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.AlongCurve
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Uniqueness
 import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Hom
 import TauCeti.Analysis.ODE.Gronwall
+public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Smoothness
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Tangent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Horizontal geodesics and horizontal lifting under Riemannian submersions

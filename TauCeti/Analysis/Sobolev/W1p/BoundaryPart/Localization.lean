@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Membership in `W^{1,p}_Γ(Ω)` is a local property

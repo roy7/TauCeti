@@ -8,10 +8,16 @@ module
 public import Mathlib.Order.Lattice.Nat
 public import Mathlib.Data.Nat.ModEq
 public import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
-public import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.ProperPower
 import TauCeti.Data.List.Commutation
 import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+public import TauCeti.Algebra.Group.ProperPower
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Periods and stable occurrences of powers in free groups

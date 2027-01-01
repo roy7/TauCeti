@@ -11,6 +11,11 @@ public import TauCeti.Analysis.Normed.Ring.StableSequence
 import TauCeti.Analysis.InnerProductSpace.ConditionNumber
 import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Approximation
+import TauCeti.Analysis.InnerProductSpace.Coercive
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The overlapping two-level Schwarz method for Lagrange elements

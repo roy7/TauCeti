@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.Cover
 public import Mathlib.Order.Setoid.Partition
-public import TauCeti.Data.Setoid.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Covers of equivalence relations

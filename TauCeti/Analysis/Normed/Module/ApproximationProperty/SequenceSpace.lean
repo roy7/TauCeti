@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Basis
-public import TauCeti.Analysis.Normed.Module.Bases.Approximation
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basis
+import TauCeti.Analysis.Normed.Lp.Basis
+import TauCeti.Analysis.Normed.Module.Bases.Approximation
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basis
+public import TauCeti.Analysis.Normed.Module.ApproximationProperty.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Metric approximation of sequence spaces

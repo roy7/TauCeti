@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Semi
 public import Mathlib.CategoryTheory.GradedObject
-public import TauCeti.Algebra.Coalgebra.Comodule.Cat
+import TauCeti.Algebra.Coalgebra.Comodule.Cat
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
 public import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.DirectSum.HomogeneousExtend

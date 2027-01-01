@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.LinearAlgebra.BilinearForm.LinearIndependent
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Symplectic normal families and frames of a map

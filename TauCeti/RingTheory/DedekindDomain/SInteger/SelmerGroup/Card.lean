@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.NSmul
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.GroupTheory.Index.NSmul
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The order of the Selmer group

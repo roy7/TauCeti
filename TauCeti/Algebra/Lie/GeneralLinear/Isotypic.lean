@@ -12,6 +12,10 @@ public import TauCeti.Algebra.Lie.Multiplicity
 import TauCeti.Algebra.Lie.GeneralLinear.Existence
 import TauCeti.Algebra.Lie.UniversalEnveloping.Multiplicity
 import TauCeti.Algebra.Lie.Submodule.Decomposition
+import TauCeti.Algebra.Lie.GeneralLinear.Uniqueness
+import TauCeti.Algebra.Lie.Submodule.DirectSum
+import TauCeti.Algebra.Lie.DirectSum
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The single-weight isotypy criterion for `gl_n`

@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.HermitianLine.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.SkewCMLine
 import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
-import TauCeti.RingTheory.FractionalIdeal.Projective
+public import TauCeti.RingTheory.FractionalIdeal.Projective
 import TauCeti.RingTheory.PicardGroup.ClassGroup
 import TauCeti.RingTheory.PicardGroup.Contraction
 

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeBinomial.Zero.Truncated
-public import TauCeti.Probability.Distributions.Zero.Hurdle
+import TauCeti.Probability.Distributions.NegativeBinomial.Zero.Truncated
+import TauCeti.Probability.Distributions.Zero.Hurdle
+import TauCeti.Probability.Distributions.NegativeBinomial.Cdf
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # The negative-binomial hurdle distribution

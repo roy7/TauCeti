@@ -10,6 +10,23 @@ import Mathlib.Tactic.NormNum.RealSqrt
 import TauCeti.NumberTheory.NumberField.Quadratic.EmbeddingBound
 import TauCeti.NumberTheory.QuadraticOrder.CoordinateReduction
 import TauCeti.NumberTheory.QuadraticOrder.Reduction
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.Algebra.QuadraticAlgebra.CoordinateSet
+import TauCeti.Algebra.QuadraticAlgebra.Ideal
+import TauCeti.Algebra.CharP.Interval
+import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.GroupTheory.Index.Indicator
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.Index.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Boundary cases for reduction and embeddings of quadratic orders

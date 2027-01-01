@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Analysis.Normed.Group.Finsupp
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Analysis.Normed.Group.Finsupp
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The `ℓ¹`-norm of simplicial chains and the `ℓ¹`-seminorm on homology

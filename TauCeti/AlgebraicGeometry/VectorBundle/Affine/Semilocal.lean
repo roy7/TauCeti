@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
-public import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
 import TauCeti.Algebra.Module.Projective.Semilocal
-import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Pullback
+public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Vector bundles on semilocal affine schemes are free

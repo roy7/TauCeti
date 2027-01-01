@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.LaurentCover.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.LaurentCover.Basic
 
 import TauCeti.RingTheory.Huber.OpenMapping
 import Mathlib.Topology.Baire.CompleteMetrizable
+public import TauCeti.RingTheory.Huber.StronglyNoetherian
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
 
 /-!
 # Topological exactness of the Laurent cover

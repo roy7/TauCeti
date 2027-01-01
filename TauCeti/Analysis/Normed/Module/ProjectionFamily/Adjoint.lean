@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Duality
+import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
+import TauCeti.Analysis.Normed.Module.RademacherSum.Duality
 import Mathlib.Analysis.Normed.Module.DoubleDual
+public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Adjoint randomized tests for projection decompositions

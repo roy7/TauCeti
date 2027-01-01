@@ -13,6 +13,10 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTer
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Conductor
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Splitting.Twist
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.RealZeroTerm
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant.Weight
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real points of the target group under the real target zero term

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.LinearRecurrence.ClosedForm
-public import TauCeti.NumberTheory.UnitEquation.ExponentialSum
+import TauCeti.Algebra.LinearRecurrence.ClosedForm
+import TauCeti.NumberTheory.UnitEquation.ExponentialSum
 import Mathlib.Algebra.GroupWithZero.Units.Equiv
+public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
+public import Mathlib.Algebra.LinearRecurrence
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Zeros of simple linear recurrences as unit-equation solutions

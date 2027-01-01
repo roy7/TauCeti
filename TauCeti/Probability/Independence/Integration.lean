@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 public import Mathlib.Probability.Independence.Integration
 public import Mathlib.Probability.IdentDistrib
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
@@ -21,6 +21,7 @@ import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Integral.PiSystem
 import TauCeti.MeasureTheory.MeasurableSpace.Sup
 import TauCeti.MeasureTheory.Measure.Prod.NullMeasurable
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Integrability and expectations of products and quadratic forms under independence

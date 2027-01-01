@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Noetherian
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Noetherian
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 import Mathlib.Algebra.Module.SpanRankOperations
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Cotangent
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Dimension
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
+public import Mathlib.Geometry.Manifold.Sheaf.Smooth
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Holomorphic stalks are regular local rings

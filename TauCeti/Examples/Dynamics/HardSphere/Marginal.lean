@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.Marginal
+import TauCeti.Dynamics.HardSphere.Marginal
 public import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus
-public import TauCeti.Examples.Dynamics.HardSphere.Scattering
+import TauCeti.Examples.Dynamics.HardSphere.Scattering
 import TauCeti.Dynamics.HardSphere.Configurations.Contact.Invariants
 import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+public import TauCeti.Examples.Dynamics.HardSphere.Contact.Scatter
+public import TauCeti.Examples.Dynamics.HardSphere.Contact.Basic
+public import TauCeti.MeasureTheory.Integral.FinMarginal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: marginals of two hard spheres

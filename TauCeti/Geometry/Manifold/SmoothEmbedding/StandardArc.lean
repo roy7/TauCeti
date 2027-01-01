@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Deriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.SmoothIsotopy.Arc
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Moving an arc of a concordance onto a straight line

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 public import TauCeti.LowDimTopology.Heegaard.Splitting
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Heegaard surface of a splitting

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.Algebra.Polynomial.Taylor
 import TauCeti.RingTheory.RootsOfUnity.Orthogonality
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Algebra.Order.Field.Power
 
 /-!
 # Root averaging of integral polynomials

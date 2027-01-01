@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
 import TauCeti.Geometry.Manifold.ContMDiff.Defs
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Laplace–Beltrami operator of a product metric

@@ -8,8 +8,8 @@ module
 public import Mathlib.CategoryTheory.Abelian.LeftDerived
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
-public import TauCeti.CategoryTheory.Abelian.Projective.Resolution.Sigma
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.CategoryTheory.Abelian.Projective.Resolution.Sigma
 
 /-!
 # Left derived functors commute with coproducts

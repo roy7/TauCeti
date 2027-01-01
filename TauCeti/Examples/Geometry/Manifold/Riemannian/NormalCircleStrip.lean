@@ -12,6 +12,8 @@ import Mathlib.Analysis.Calculus.Deriv.Abs
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Rotation
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Parallel circles in the Euclidean plane

@@ -7,19 +7,25 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
 public import Mathlib.Algebra.Module.LocalizedModule.Submodule
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Localization
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 
 import Mathlib.Algebra.Module.LocalizedModule.Away
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
+public import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
 import TauCeti.AlgebraicGeometry.Modules.Epi
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.RingTheory.Flat.IsBaseChange
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Submodule
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import TauCeti.AlgebraicGeometry.Modules.Sections
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-coherent submodules from submodules of sections over affine opens

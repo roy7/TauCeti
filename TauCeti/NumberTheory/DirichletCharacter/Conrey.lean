@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
-public import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
-public import TauCeti.Data.ZMod.ChineseRemainder
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+import TauCeti.Data.ZMod.ChineseRemainder
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.RingTheory.ZMod.UnitsTwoPow
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The Conrey labelling of Dirichlet characters

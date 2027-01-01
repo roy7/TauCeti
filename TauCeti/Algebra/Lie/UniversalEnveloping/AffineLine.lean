@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.AffineLine
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PCenter
+import TauCeti.Algebra.Lie.UniversalEnveloping.PCenter
 import Mathlib.Data.ZMod.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Central `p`-polynomials for the two-dimensional nonabelian Lie algebra

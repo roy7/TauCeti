@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Analysis.Real.Cardinality
-public import TauCeti.ModelTheory.RelationalConfiguration.AnalyticPC
+import TauCeti.ModelTheory.RelationalConfiguration.AnalyticPC
 import TauCeti.ModelTheory.RelationalConfiguration.Countability
+public import TauCeti.ModelTheory.RelationalConfiguration.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples: an invariant analytic class that is not a projective class

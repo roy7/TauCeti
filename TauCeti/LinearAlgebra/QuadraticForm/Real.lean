@@ -11,11 +11,14 @@ import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Standard
-public import TauCeti.Data.SignType.Cardinality
-public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Data.SignType.Cardinality
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.LinearAlgebra.QuadraticForm.UInvariant
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Classification of real quadratic forms by their signature

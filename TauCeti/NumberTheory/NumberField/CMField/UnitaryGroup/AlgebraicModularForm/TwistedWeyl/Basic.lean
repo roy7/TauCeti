@@ -6,18 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarTwist
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarTwist
 public import TauCeti.NumberTheory.NumberField.CMType.WeightJumps
-public import TauCeti.NumberTheory.NumberField.GeneralLinearGroup.Determinant
+import TauCeti.NumberTheory.NumberField.GeneralLinearGroup.Determinant
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.InnerProduct
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
-public import TauCeti.RepresentationTheory.Intertwining.Transport
-public import TauCeti.RepresentationTheory.OfGL
+import TauCeti.RepresentationTheory.Intertwining.Transport
+import TauCeti.RepresentationTheory.OfGL
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.MonicCoeff
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Enumeration
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.RepresentationTheory.Character.OfGL
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylCharacter.Basic
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Twisted Weyl representations and their characters

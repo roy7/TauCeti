@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.Endomorphism
-public import TauCeti.RepresentationTheory.BrauerCharacter.FiniteFieldSplitting
+import TauCeti.RepresentationTheory.BaseChange.Endomorphism
+import TauCeti.RepresentationTheory.BrauerCharacter.FiniteFieldSplitting
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Schurian simple modules under scalar extension

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.Calculus.GraphFlattening.Volume
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.PDE.Ellipticity.Perturbation
@@ -20,6 +20,10 @@ import TauCeti.Analysis.Sobolev.W1p.Localization
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The `W^{1,p}` estimate and regularity up to a differentiable graph

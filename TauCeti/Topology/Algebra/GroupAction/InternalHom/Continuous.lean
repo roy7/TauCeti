@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.CompactOpen
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.CompactOpen
 public import TauCeti.Topology.Algebra.ConstMulAction.Discrete
 public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Pointwise
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous homomorphisms with the conjugation action

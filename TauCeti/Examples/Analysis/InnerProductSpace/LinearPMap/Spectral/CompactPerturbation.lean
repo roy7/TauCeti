@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.CompactPerturbation
-public import TauCeti.Examples.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.CompactPerturbation
+import TauCeti.Examples.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Fredholm.Zero
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.OrthogonalProjection
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.EssentialSpectrum
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weyl's theorem on `ℓ²`: compact and noncompact perturbations of zero

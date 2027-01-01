@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.RingTheory.Localization.Pullback
+public import Mathlib.AlgebraicGeometry.Restrict
 
 /-!
 # Open immersions from cartesian squares of rings

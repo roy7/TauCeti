@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
 public import Mathlib.RingTheory.Regular.RegularSequence
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
@@ -13,6 +13,8 @@ import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.Regular.Pair
+public import Mathlib.RingTheory.Depth.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Constructing regular sequences

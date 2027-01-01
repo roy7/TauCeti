@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
 
 /-!
 # Continuation cylinders in a weakly exact symplectic manifold

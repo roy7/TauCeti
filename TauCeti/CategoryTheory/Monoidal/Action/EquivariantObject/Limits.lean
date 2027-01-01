@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Creates
 public import Mathlib.CategoryTheory.Limits.Preserves.Finite
-public import TauCeti.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.Basic
 public import TauCeti.CategoryTheory.Monoidal.Action.EquivariantObject.Basic
 
 /-!

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
-public import TauCeti.Combinatorics.Graph.EdgeEnds
+import TauCeti.Combinatorics.Graph.EdgeEnds
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Whitney's inequality for multigraphs

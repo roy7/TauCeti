@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.FieldTheory.IsAlgClosed.OddDegreeRoot
 import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Real closed fields and their algebraically closed quadratic extensions
 

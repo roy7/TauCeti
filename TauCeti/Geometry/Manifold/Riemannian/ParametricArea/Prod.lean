@@ -9,6 +9,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Prod
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Rademacher
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parametric area of maps into Riemannian products

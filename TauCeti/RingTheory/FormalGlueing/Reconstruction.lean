@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Cokernel
-public import TauCeti.RingTheory.FormalGlueing.Finiteness
-public import TauCeti.RingTheory.FormalGlueing.Injectivity
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.FormalGlueing.Cokernel
+import TauCeti.RingTheory.FormalGlueing.Finiteness
+import TauCeti.RingTheory.FormalGlueing.Injectivity
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.Algebra.Module.LocalizedModule.Pullback
 import TauCeti.RingTheory.Flat.IsBaseChange
+public import Mathlib.RingTheory.Localization.Module
+public import Mathlib.GroupTheory.MonoidLocalization.Away
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Reconstructing a module by formal glueing

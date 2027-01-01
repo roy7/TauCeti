@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Neuromanifold.MLP.Composition
+import TauCeti.Geometry.Neuromanifold.MLP.Composition
 public import TauCeti.Topology.Algebra.Module.Matrix
 public import TauCeti.Topology.PL.Map
+public import TauCeti.Geometry.Neuromanifold.Activation
+public import TauCeti.Geometry.Neuromanifold.Dense
+public import TauCeti.Geometry.Neuromanifold.MLP.Basic
 
 /-!
 # Piecewise-affine multilayer perceptrons

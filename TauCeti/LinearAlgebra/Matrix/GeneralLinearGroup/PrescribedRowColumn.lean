@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import Mathlib.Tactic.LinearCombination
-import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+public import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 
 /-!
 # Invertible matrices with a prescribed row and column

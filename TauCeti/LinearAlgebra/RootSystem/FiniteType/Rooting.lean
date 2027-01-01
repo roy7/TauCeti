@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.TwoDoubleEdges
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Rooting the diagram of a finite-type matrix

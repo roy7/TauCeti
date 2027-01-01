@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.SumOfUnits
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.SumOfUnits
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Trivial
 import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Dual
+public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
+import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Left resolutions of representations and restriction to a normal subgroup

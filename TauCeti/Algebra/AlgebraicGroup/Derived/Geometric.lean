@@ -5,12 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Derived.FreeBaseChange
+import TauCeti.Algebra.AlgebraicGroup.Derived.Connected
+import TauCeti.Algebra.AlgebraicGroup.Derived.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Derived.FreeBaseChange
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.BaseChange
 import Mathlib.Algebra.Field.ULift
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # Geometric properties of the derived subgroup

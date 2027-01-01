@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Generator.Basic
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Successive generators in the p-adic cyclotomic tower

@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import Mathlib.CategoryTheory.Sites.Canonical
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Points
-public import TauCeti.CategoryTheory.Preadditive.BalancedHom.Projective
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.Transpose
+import TauCeti.CategoryTheory.Preadditive.BalancedHom.Projective
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.Transpose
 import Mathlib.Algebra.Category.Grp.Limits
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+public import TauCeti.CategoryTheory.Preadditive.BalancedHom.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual
 
 /-!
 # The Serre tensor construction for commutative group objects

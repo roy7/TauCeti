@@ -5,10 +5,14 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
 public import TauCeti.Analysis.InnerProductSpace.ConjOperator
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Analysis.VonNeumannAlgebra.SelfAdjointOrbit
+public import Mathlib.Analysis.InnerProductSpace.StandardSubspace
+public import TauCeti.Analysis.VonNeumannAlgebra.Cyclic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The commutant equality from the transported inclusion

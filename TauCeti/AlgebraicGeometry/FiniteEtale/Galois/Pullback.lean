@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
 
 /-!
 # Base change of finite étale schemes to a nonempty scheme over a connected base

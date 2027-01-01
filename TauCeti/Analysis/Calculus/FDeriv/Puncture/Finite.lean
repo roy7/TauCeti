@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Puncture
+import TauCeti.Analysis.Calculus.FDeriv.Puncture
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Making a derivative vanish at finitely many points

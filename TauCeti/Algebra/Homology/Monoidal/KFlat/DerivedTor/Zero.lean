@@ -9,10 +9,12 @@ public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.LocalizedSingle
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Single
-public import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.CategoryTheory.ObjectProperty.Homology
 import TauCeti.Algebra.Homology.Single.Cokernel
 import TauCeti.CategoryTheory.Abelian.Exact
 import TauCeti.CategoryTheory.Limits.Preserves.NatTrans
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Triangulated
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
 
 /-!
 # Flat resolutions and `Tor₀`

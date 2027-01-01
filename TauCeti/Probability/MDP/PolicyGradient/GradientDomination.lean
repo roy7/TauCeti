@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MDP.PolicyGradient.Direct
+import TauCeti.Probability.MDP.PolicyGradient.Direct
+public import TauCeti.Probability.MDP.PolicyGradient.Value
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Gradient domination for the direct parametrization

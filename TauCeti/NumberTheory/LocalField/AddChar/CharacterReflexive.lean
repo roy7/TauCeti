@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
-public import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
+import TauCeti.NumberTheory.LocalField.Lattice
 public import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Lattices are character-reflexive

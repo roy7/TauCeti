@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
 public import TauCeti.AlgebraicGeometry.Stack.OfSheaf
-public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Basic
 
 /-!
 # Morphisms representable by algebraic spaces

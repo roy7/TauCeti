@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Group.Equiv.TypeTags
 public import Mathlib.Algebra.MonoidAlgebra.Grading
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
-public import TauCeti.Algebra.MonoidAlgebra.Twisted.NoZeroDivisors
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Algebra.MonoidAlgebra.Twisted.NoZeroDivisors
 public import TauCeti.RingTheory.GradedAlgebra.Degree.Width
+public import TauCeti.Algebra.MonoidAlgebra.Twisted.Basic
 
 /-!
 # Weight gradings on twisted monoid algebras

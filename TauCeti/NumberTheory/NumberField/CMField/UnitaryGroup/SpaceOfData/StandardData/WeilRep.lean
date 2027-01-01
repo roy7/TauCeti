@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.StandardData
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.PadicNorm
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.PadicNorm
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Stability of standard data under the finite Weil representation

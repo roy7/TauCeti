@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Basic
-public import TauCeti.Analysis.Normed.Module.UMD.Duality
+import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Basic
+import TauCeti.Analysis.Normed.Module.UMD.Duality
 import TauCeti.Analysis.Normed.Module.UMD.FiniteRepresentability
 import TauCeti.Probability.Martingale.Transform.Maximal.PredictableJumps
 import TauCeti.Probability.Martingale.Transform.Maximal.ConjugateFactor
 import TauCeti.Probability.Independence.FairBits
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # Binary comparison of UMD constants at different exponents

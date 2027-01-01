@@ -6,6 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Linear reductivity and injective coalgebra morphisms

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.ExponentialBounds
-public import TauCeti.NumberTheory.Chebyshev.Mertens.Basic
-public import TauCeti.NumberTheory.Chebyshev.PrimeTail
-public import TauCeti.NumberTheory.Chebyshev.RoundedLog
+import TauCeti.NumberTheory.Chebyshev.Mertens.Basic
+import TauCeti.NumberTheory.Chebyshev.PrimeTail
+import TauCeti.NumberTheory.Chebyshev.RoundedLog
 import TauCeti.NumberTheory.Chebyshev.FinitePrimeSums
+public import Mathlib.NumberTheory.PrimeCounting
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Summing local losses in theta-lift chains

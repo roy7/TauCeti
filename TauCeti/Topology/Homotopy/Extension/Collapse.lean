@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.Extension.Basic
-public import TauCeti.Topology.Homotopy.Quotient
+import TauCeti.Topology.Homotopy.Quotient
 public import Mathlib.Topology.Homotopy.Contractible
 
 /-!

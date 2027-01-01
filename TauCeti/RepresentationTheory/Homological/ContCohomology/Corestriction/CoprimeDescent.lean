@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Exponent
+import TauCeti.Algebra.Group.Exponent
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiveTerm
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Restriction
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent along a normal subgroup of index prime to the coefficients

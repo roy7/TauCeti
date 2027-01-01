@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.HSpaces
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 public import TauCeti.Topology.PathSpace.Prepend
 
 /-!

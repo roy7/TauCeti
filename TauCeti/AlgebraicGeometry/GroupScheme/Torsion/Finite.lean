@@ -6,7 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Finite
+import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Finite
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Finite torsion of group schemes

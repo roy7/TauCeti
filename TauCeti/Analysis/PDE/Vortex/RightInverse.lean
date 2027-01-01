@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.TestFunction
-public import TauCeti.Analysis.PDE.Vortex.SpectralGap
-public import TauCeti.Analysis.InnerProductSpace.WeakSolution
-public import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.PDE.Vortex.SpectralGap
+import TauCeti.Analysis.InnerProductSpace.WeakSolution
+import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Calculus.FDeriv.Truncation
 import TauCeti.Analysis.Distribution.TestFunction.Lp
 import TauCeti.Analysis.Normed.Group.Basic
@@ -20,6 +20,13 @@ import TauCeti.MeasureTheory.Function.Lp.Adjoint
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Exp
+import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weak right inverse of the gauge-fixed operator at a plane vortex

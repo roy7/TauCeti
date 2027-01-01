@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
-public import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodStrip
@@ -14,6 +14,8 @@ public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Topology.Instances.Matrix
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Logarithmic cusp expansions

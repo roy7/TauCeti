@@ -6,9 +6,10 @@ Authors: Claude
 module
 
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.Analysis.PDE.Ellipticity.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+public import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
 
 /-!
 # Newtonian stress and its contractions

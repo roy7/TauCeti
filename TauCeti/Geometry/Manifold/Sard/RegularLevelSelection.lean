@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.Geometry.Manifold.Sard.Basic
+import TauCeti.Geometry.Manifold.Sard.Basic
 import TauCeti.Geometry.Manifold.Measure.Differentiable
 import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Selection of transverse regular levels

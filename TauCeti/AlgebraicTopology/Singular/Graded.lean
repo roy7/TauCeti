@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.HomologyPretheory
+import TauCeti.AlgebraicTopology.Singular.HomologyPretheory
 public import TauCeti.CategoryTheory.GradedObject
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular homology as a graded object

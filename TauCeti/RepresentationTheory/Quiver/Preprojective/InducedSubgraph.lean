@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Finite
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
 import TauCeti.Combinatorics.SimpleGraph.Maps
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
 
 /-!
 # Signless preprojective algebras of induced subgraphs

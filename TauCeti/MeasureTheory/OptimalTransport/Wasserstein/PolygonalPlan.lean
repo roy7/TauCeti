@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.CurveAction.Polygonal
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.OptimalTransport.Chain
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # Polygonal laws on paths through an absolutely continuous curve of laws

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
-public import TauCeti.NumberTheory.Cyclotomic.Irreducible
-public import TauCeti.NumberTheory.RamificationInertia.NumberField
+import TauCeti.NumberTheory.Cyclotomic.Irreducible
+import TauCeti.NumberTheory.RamificationInertia.NumberField
 import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.RamificationInertia.Tower
 
 /-!
 # Unramifiedness makes the cyclotomic polynomial irreducible over a number field

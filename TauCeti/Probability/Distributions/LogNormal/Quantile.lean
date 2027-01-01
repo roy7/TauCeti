@@ -9,6 +9,8 @@ public import TauCeti.Probability.Distributions.LogNormal.Basic
 public import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Probability.Distributions.Gaussian.Quantile
 import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of log-normal laws

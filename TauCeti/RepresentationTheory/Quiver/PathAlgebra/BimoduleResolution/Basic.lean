@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
 public import TauCeti.Algebra.CentralSimple.Bimodule
-public import TauCeti.RingTheory.Idempotents.Projective
-public import TauCeti.RingTheory.Idempotents.TensorProduct
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.TensorProduct
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Algebra.Exact.Basic
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # The standard bimodule resolution of a path algebra

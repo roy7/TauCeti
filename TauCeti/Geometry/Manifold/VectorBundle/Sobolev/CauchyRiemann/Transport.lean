@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Complex.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.BundleMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Complex.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.BundleMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Invariance of the index under bundle isomorphisms

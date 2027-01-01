@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Localization.Defs
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.ValuationClass
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Cyclotomic completion does not commute with localizing the coefficients

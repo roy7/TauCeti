@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Defs
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Grading
 
 /-!

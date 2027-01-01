@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.SingleStep
 import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Classified
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.Topology.LocallyConstant.Fiber
 
 /-!
 # Smoothness of flag bundles and forgetful morphisms

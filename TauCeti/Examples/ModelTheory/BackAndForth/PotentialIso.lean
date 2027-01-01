@@ -7,6 +7,8 @@ module
 
 import TauCeti.ModelTheory.BackAndForth.Presentation
 import Mathlib.ModelTheory.Order
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Regression examples for potential isomorphism

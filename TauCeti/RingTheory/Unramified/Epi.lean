@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.EssentialFiniteness
 public import Mathlib.RingTheory.Unramified.Basic
-public import TauCeti.Algebra.Algebra.Epi
+import TauCeti.Algebra.Algebra.Epi
 import Mathlib.RingTheory.Kaehler.Basic
 import Mathlib.RingTheory.Noetherian.Nilpotent
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import Mathlib.Algebra.Algebra.Epi
 
 /-!
 # Epi algebras and formally unramified algebras

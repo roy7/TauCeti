@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
-public import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
+import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ramification of quadratic extensions from the quadratic defect

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.Fiber
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
-public import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Descent
+import TauCeti.AlgebraicGeometry.Curves.Node.Fiber
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Descent
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
 
 /-!
 # Nodal relative curves satisfy fpqc descent

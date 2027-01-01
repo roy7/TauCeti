@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contraction.TensorTrick.Perturbation.Basic
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Perturbation.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
 import TauCeti.LinearAlgebra.TensorProduct.PerturbedCoLeibniz
+public import TauCeti.Algebra.Homology.Contraction.Perturbation
+public import TauCeti.Algebra.Homology.Contraction.TensorTrick
 
 /-!
 # The perturbed tensor-trick homotopy

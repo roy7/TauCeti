@@ -19,6 +19,7 @@ import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Dynamics.FixedPoints.Attracting
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 
 /-!
 # Koenigs linearization

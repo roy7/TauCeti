@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.AbsoluteValue.Inertia
-public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
+import TauCeti.Analysis.AbsoluteValue.ValuationSubring
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 
@@ -17,6 +17,8 @@ import TauCeti.Analysis.AbsoluteValue.Inertia.SimpleRoot
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
 import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
+public import Mathlib.Topology.Algebra.Valued.NormedValued
 
 /-!
 # Inertia of an isometric action on a nonarchimedean normed field

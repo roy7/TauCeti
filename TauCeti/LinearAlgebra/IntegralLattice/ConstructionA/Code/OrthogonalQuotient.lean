@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Quadratic
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.OrthogonalQuotient.Bilinear
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.OrthogonalQuotient.Quadratic
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Quadratic
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.OrthogonalQuotient.Bilinear
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.OrthogonalQuotient.Quadratic
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
+public import TauCeti.InformationTheory.Coding.Discriminant
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Quotient
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The discriminant module of a Construction A lattice is `C⊥ / C`

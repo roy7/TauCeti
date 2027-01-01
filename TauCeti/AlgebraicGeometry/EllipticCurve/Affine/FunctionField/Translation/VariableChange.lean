@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Changes of variables carry translations to translations

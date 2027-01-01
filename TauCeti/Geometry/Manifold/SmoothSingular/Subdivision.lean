@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Subcomplex
 public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Barycentric subdivision of smooth singular chains

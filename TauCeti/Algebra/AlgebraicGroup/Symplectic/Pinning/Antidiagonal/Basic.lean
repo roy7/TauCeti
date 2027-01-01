@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Congruence
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Antidiagonal.Congr
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The symplectic group of the antidiagonal form

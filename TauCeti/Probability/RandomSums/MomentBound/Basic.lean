@@ -13,6 +13,7 @@ import Mathlib.Analysis.Normed.Module.RCLike.Basic
 import Mathlib.Analysis.RCLike.Lemmas
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.Probability.RandomSums.Norm
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Moment multipliers for random sums

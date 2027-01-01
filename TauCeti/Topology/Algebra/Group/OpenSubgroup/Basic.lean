@@ -11,6 +11,7 @@ import Mathlib.Topology.Compactness.LocallyCompact
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Topology of open subgroups and their coset spaces

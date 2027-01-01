@@ -10,6 +10,8 @@ public import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.GroupTheory.Presentation.PowerConjugate.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Group
+import Mathlib.GroupTheory.Commutator.Basic
+import Mathlib.Data.Nat.Cast.Order.Ring
 
 /-!
 # The subgroup `5^{1+4}` in the presented group of `Ly`

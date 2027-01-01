@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.PositiveRootLift.Algebraicity
-public import TauCeti.NumberTheory.Nahm.Clearing
+import TauCeti.Analysis.SpecialFunctions.Pow.PositiveRootLift.Algebraicity
+import TauCeti.NumberTheory.Nahm.Clearing
 public import TauCeti.NumberTheory.NahmSeries.Equations
 import TauCeti.LinearAlgebra.Matrix.Integer
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 
 /-!
 # Algebraicity of a given solution of the Nahm equations of a rational matrix

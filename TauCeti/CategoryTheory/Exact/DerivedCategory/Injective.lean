@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Plus
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Basic
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Resolution
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Basic
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Resolution
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+public import TauCeti.CategoryTheory.Exact.Injective
+public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
 
 /-!
 # The bounded below derived category via injectives

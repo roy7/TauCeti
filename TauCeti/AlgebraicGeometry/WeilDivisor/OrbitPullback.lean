@@ -13,6 +13,7 @@ public import Mathlib.GroupTheory.GroupAction.Defs
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.Algebra.Order.Archimedean.Basic
 import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Divisors on an orbit set and invariant divisors

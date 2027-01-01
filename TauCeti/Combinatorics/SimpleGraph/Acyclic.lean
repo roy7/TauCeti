@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Maps
 public import TauCeti.Data.List.OneDegenerateOrder
 import Mathlib.GroupTheory.Perm.List
 import TauCeti.Combinatorics.SimpleGraph.SpanningForest
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Paths and degrees in acyclic simple graphs

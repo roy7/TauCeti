@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Diagram
-public import TauCeti.Combinatorics.Young.Kostka
+import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Kostka
 public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
 public import Mathlib.Data.Fintype.Fin
+public import TauCeti.Combinatorics.Young.SemistandardTableau
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Gelfand-Tsetlin patterns are semistandard Young tableaux

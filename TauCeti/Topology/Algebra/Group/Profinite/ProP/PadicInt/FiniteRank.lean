@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Product
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Free
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Product
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Free
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Closed subgroups of finite products of p-adic integers

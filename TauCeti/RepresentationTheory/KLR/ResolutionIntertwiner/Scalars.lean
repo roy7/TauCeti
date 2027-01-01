@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Scalars
+import TauCeti.RepresentationTheory.KLR.Scalars
+public import TauCeti.RepresentationTheory.KLR.Presentation
+import TauCeti.Algebra.Polynomial.Center
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Central polynomials for the cyclotomic resolution

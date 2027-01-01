@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Continuation.Basic
-public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Distribution
-public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Inversion
+import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Distribution
+import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Inversion
 import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.Complex.Conformal.Continuation.Log
@@ -15,6 +15,9 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Log.Basic
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Abel
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Boundary
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Reflection
+public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Basic
+public import Mathlib.NumberTheory.BernoulliPolynomials
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Polylogarithm identities on coherent branches

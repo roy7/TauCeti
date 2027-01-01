@@ -11,6 +11,8 @@ import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
 import TauCeti.Combinatorics.ElectricalNetwork.Complete
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.CommuteTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Escape probabilities on a path, a triangle, an edge with a loop and complete graphs

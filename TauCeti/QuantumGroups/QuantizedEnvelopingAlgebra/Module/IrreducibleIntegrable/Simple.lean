@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Vector
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Vector
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.Span.Singleton
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Casimir.HighestWeight
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
 
 /-!
 # The modules `V(λ)` are simple

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
 
 import Mathlib.Data.FunLike.Fintype
+import TauCeti.Topology.Algebra.GroupAction.InternalHom.DoubleDual
+import TauCeti.Algebra.Module.ZMod.Dual
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Degree-one evaluation duality and Euler characteristic for groups of order two

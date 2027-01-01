@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.FreeModule.Basic
 public import TauCeti.GroupTheory.Coxeter.Hecke.Basic
 public import TauCeti.GroupTheory.Coxeter.Hecke.Operator
+import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The basis theorem for the Iwahori–Hecke algebra of a Coxeter system

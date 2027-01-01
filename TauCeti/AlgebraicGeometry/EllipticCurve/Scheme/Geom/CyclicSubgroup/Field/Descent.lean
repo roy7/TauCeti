@@ -14,6 +14,13 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Locus
 import TauCeti.AlgebraicGeometry.IdealSheaf.FaithfullyFlat
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.RationalPoint.ResidueField
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of cyclic subgroups along field extensions

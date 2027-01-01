@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.DividedPowers.Nilpotent
 public import TauCeti.RingTheory.DividedPowers.Padic.Basic
 
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divided power filtrations and PD-nilpotence on `ℤ_[p]` and `ZMod (p ^ e)`

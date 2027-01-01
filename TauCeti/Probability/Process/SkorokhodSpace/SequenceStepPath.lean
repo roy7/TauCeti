@@ -11,6 +11,7 @@ public import TauCeti.Topology.Order.Cadlag.Modulus
 import TauCeti.Probability.Process.SkorokhodSpace.Continuous
 import TauCeti.Topology.Algebra.Order.Floor
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # The step path of a sequence

@@ -5,15 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Geometrically.Reduced
+import TauCeti.AlgebraicGeometry.Geometrically.Reduced
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Translation
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Translation
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Closure.Basic
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Smooth orbit schemes

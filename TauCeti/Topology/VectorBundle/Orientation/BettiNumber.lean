@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.EulerCharacteristic
-public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Trivialization
-public import TauCeti.Topology.VectorBundle.Orientation.TwistedHomology.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.EulerCharacteristic
+import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Trivialization
+import TauCeti.Topology.VectorBundle.Orientation.TwistedHomology.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Betti numbers with coefficients in the orientation local system

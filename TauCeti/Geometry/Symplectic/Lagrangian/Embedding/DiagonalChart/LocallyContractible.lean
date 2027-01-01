@@ -7,13 +7,21 @@ module
 
 public import Mathlib.Topology.Homotopy.LocallyContractible
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.CompactSupport
-public import TauCeti.Geometry.Diffeomorphism.Group
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.WeakWhitney
 import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.InductiveLimit
 import TauCeti.Geometry.Manifold.VectorBundle.FiberScaling
 import TauCeti.Topology.Algebra.Group.Basic
 import TauCeti.Topology.Algebra.Group.LocallyContractible
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Neighborhood
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local contractibility of the symplectomorphism group

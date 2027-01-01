@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Polynomial
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.Topology.Algebra.MvPolynomial.LinearSubst
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matrix coefficients of the symmetric powers of the standard representation

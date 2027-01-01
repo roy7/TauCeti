@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Relation
+import TauCeti.Logic.Relation
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Seminormal
 import TauCeti.Data.List.FoldlOption
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination

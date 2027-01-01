@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
 public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Specified adjunctions along locally fully faithful pseudofunctors

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Flat
+import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Flat
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
 import TauCeti.Algebra.Polynomial.AlgHom
+import Mathlib.Basic.ENNReal.Real
+public import Mathlib.RingTheory.PolynomialAlgebra
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The induced weight filtration on a polynomial subalgebra

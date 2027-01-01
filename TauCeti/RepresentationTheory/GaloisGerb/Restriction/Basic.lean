@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GaloisGerb.Basic
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.Algebra.Category.EquivariantModuleCat.Induction
 

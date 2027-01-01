@@ -9,6 +9,12 @@ public import TauCeti.RingTheory.Perfectoid.UniformTilt.Equiv
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.CharP
 public import TauCeti.RingTheory.Perfectoid.Padic
 public import TauCeti.NumberTheory.Padics.Complex.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Analysis.Normed.Field.Instances
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for isomorphisms of tilts

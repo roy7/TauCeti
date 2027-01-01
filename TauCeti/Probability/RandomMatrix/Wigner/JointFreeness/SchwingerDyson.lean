@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Probability.Independence.Integration
 import TauCeti.Algebra.BigOperators.Finset.Pairs.Diagonal
@@ -19,6 +19,7 @@ import TauCeti.MeasureTheory.Function.SpecialFunctions.Complex
 import TauCeti.Probability.Concentration.EfronStein
 import TauCeti.Probability.Independence.Update
 import TauCeti.Probability.RandomMatrix.Wigner.Coordinates
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The approximate Schwinger–Dyson equation of Wigner matrices and deterministic matrices

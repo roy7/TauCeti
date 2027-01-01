@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.CohomologyPresheaves
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.CohomologyPresheaves
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Colimit
+public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
 
 /-!
 # Mapping cones and Čech hypercohomology

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
 import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Derivation
+import TauCeti.Geometry.Manifold.DifferentialForm.Tensoriality
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Witten's frame formula for the Hessian term in every degree

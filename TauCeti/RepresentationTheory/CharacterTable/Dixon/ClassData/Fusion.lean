@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.PowerMap
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphism and subgroup class-fusion maps on numbered conjugacy classes

@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Configuration
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PoincareDual
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Configuration
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PoincareDual
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
 
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Count
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Taubes's count of embedded curves in the cross classes of a symplectic suspension

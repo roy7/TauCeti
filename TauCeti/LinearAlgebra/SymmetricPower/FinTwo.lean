@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Sym.Basic
+import TauCeti.Data.Sym.Basic
 public import TauCeti.LinearAlgebra.End.JordanChain.Shift
 public import TauCeti.LinearAlgebra.SymmetricPower.Derivation
 

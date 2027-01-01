@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Intersection.Basic
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Intersection.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Local intersection multiplicities on a regular surface

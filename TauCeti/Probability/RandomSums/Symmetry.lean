@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.Probability.IdentDistribIndep
-public import TauCeti.Probability.Independence.Randomization
+import TauCeti.Probability.Independence.Randomization
 import TauCeti.Probability.IdentDistrib.Basic
 
 /-!

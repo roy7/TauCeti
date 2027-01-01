@@ -8,7 +8,11 @@ module
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.CategoryTheory.Sites.Pullback
+import TauCeti.CategoryTheory.Sites.Pullback
+public import Mathlib.CategoryTheory.Sites.Pullback
+public import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Extension from a localized site

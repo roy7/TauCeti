@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
+import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
 import TauCeti.Analysis.Polynomial.Monic.RootBound
 import TauCeti.Data.Multiset.Rel
 import TauCeti.Topology.Algebra.Polynomial.Basic
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Analysis.Normed.Field.Lemmas
+public import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Root graphs of families of monic polynomials

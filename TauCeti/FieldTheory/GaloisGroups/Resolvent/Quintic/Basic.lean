@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Spec
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 
 /-!
 # The quintic `F₂₀` resolvent specification and the resolvent sextic

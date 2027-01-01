@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 public import TauCeti.LowDimTopology.Heegaard.CoherentSigns
 public import TauCeti.LowDimTopology.Heegaard.Flavor.ExactSequence
 import TauCeti.LinearAlgebra.Finsupp.BaseChange
+import TauCeti.Algebra.CharP.Two
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The signed minus, infinity and plus differentials of a Heegaard diagram

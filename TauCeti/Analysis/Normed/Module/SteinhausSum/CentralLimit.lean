@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
+import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 import Mathlib.Probability.CentralLimitTheorem
 import TauCeti.Analysis.Normed.Module.Basic
@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import TauCeti.Probability.Distributions.Steinhaus.Moment
 import TauCeti.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Circular Gaussian sums as limits of phase block sums

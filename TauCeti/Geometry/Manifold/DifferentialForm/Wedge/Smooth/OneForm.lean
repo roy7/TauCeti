@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Bundle
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Bundle
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The wedge of one-forms as a smooth bilinear bundle map

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
-public import TauCeti.Combinatorics.NoncrossingPartition.Norm
-public import TauCeti.Probability.FreeProbability.Cumulant.Bounds
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Combinatorics.NoncrossingPartition.Norm
+import TauCeti.Probability.FreeProbability.Cumulant.Bounds
 public import TauCeti.Probability.FreeProbability.Cumulant.Series
+import TauCeti.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Exponential growth of free cumulants

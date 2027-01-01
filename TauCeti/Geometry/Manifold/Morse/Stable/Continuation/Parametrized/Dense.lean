@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Homotopy
+import TauCeti.Geometry.Manifold.Morse.Gluing.Homotopy
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Face
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Dense
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Corner
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unbroken configurations along a homotopy are dense

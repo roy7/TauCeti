@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TorusCharacter
-public import TauCeti.RepresentationTheory.Smooth.Iwahori.MonomialTranslate
+import TauCeti.RepresentationTheory.Smooth.Iwahori.MonomialTranslate
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Dominant
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Single-coordinate uniformizer shifts on parahoric-fixed vectors for Iwahori exponents

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Comma.Arrow
 public import TauCeti.Topology.Category.BasedTopologicalSpace.ReducedSuspension
-public import TauCeti.Topology.Convenient.CompactlyGenerated
-public import TauCeti.Topology.Homotopy.MappingCylinder
+import TauCeti.Topology.Convenient.CompactlyGenerated
+import TauCeti.Topology.Homotopy.MappingCylinder
+public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
+import TauCeti.Topology.Category.TopPair
 
 /-!
 # The reduced mapping cone of a based map

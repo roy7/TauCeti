@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Conjugation
-public import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Lie.Tangent.Differential
+public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 
 /-!
 # The Lie algebra of the conjugation-action copy of a Lie group

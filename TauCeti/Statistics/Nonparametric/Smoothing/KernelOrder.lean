@@ -10,10 +10,12 @@ public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.RingTheory.Polynomial.ShiftedLegendre
 public import TauCeti.Analysis.OrthogonalPolynomials.ChristoffelDarboux
-public import TauCeti.Analysis.OrthogonalPolynomials.Jacobi
+import TauCeti.Analysis.OrthogonalPolynomials.Jacobi
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.SpecialFunctions.Jacobi.Legendre
 import TauCeti.Analysis.SpecialFunctions.Legendre.Orthogonality
+public import TauCeti.Analysis.SpecialFunctions.Jacobi.Measure
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # Kernels of order `ℓ` and the Legendre kernels

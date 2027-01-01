@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import Mathlib.Analysis.Normed.Ring.Ultra
 import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
 import TauCeti.Analysis.Matrix.Ultra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Ultrametric bounds for Gram determinants

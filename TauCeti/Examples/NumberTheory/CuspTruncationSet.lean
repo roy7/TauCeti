@@ -7,6 +7,12 @@ module
 
 import TauCeti.NumberTheory.CuspTruncationSet.PTypicalIndex
 import Mathlib.Data.Nat.Factorization.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Checks for the cusp counting function

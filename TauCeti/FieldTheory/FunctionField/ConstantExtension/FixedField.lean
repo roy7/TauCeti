@@ -11,6 +11,11 @@ import TauCeti.FieldTheory.FunctionField.Automorphism.FixedField
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fixed fields after extending constants

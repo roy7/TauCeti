@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
 public import TauCeti.Geometry.Symplectic.Floer.Cylinder.End
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.PathOfLoops
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.PathOfLoops
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Periodic
@@ -19,6 +19,7 @@ import TauCeti.Topology.Instances.AddCircle.Coe
 import TauCeti.Topology.Instances.AddCircle.Coe.Uniform
 import TauCeti.Topology.Order.AtTopInterior
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The index of the linearized Floer operator along a cylinder in a symplectic manifold

@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Radial
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Radial Schwartz bumps and continuous Calderón wavelets

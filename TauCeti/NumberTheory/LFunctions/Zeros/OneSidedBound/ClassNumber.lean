@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.RootDiscr
+import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.RootDiscr
 import TauCeti.NumberTheory.NumberField.ClassNumber.RingEquiv
+public import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Class numbers at the theta-lift scale

@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.LaurentLine.Basic
-public import TauCeti.Algebra.MonoidAlgebra.LaurentGluing
+import TauCeti.Algebra.MonoidAlgebra.LaurentGluing
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Products
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 import TauCeti.CategoryTheory.Limits.Types.Products
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The gluing map of the Laurent line as an `Ext`-equivalence

@@ -13,8 +13,8 @@ public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Tactic.Abel
 public import Mathlib.Tactic.LinearCombination
 public import Mathlib.Tactic.Ring
-public import TauCeti.Algebra.Ring.Prod
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Algebra.Ring.Prod
+import TauCeti.Data.ZMod.Two
 
 /-!
 # The group algebra of the cyclic group of order two

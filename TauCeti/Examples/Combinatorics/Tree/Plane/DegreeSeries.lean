@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.DegreeSeries
+import TauCeti.Combinatorics.Tree.Plane.DegreeSeries
 import TauCeti.Combinatorics.Tree.Plane.Enumeration
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Examples of plane trees with prescribed numbers of children

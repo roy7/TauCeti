@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Pluricanonical
-public import TauCeti.FieldTheory.FunctionField.Consequences.LinearSystem.Separation
-public import TauCeti.FieldTheory.FunctionField.Automorphism.Rigidity
-public import TauCeti.LinearAlgebra.Projectivization.Action
+import TauCeti.FieldTheory.FunctionField.Consequences.LinearSystem.Separation
+import TauCeti.FieldTheory.FunctionField.Automorphism.Rigidity
+import TauCeti.LinearAlgebra.Projectivization.Action
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+public import Mathlib.LinearAlgebra.Projectivization.Action
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Faithfulness of the tricanonical projective action

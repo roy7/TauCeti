@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SkewLaurent
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Subcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Equivalence
+import TauCeti.CategoryTheory.ObjectProperty.Equivalence
 
 /-!
 # Finite projective difference modules and integer actions

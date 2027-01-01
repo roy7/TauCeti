@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restricting moment maps to subgroups and along homomorphisms

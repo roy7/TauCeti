@@ -8,13 +8,18 @@ module
 public import Mathlib.Probability.CondVar
 public import Mathlib.Probability.Process.Filtration
 public import TauCeti.Combinatorics.SimpleGraph.Exploration.History
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
-public import TauCeti.Probability.Distributions.Binomial.Basic
-public import TauCeti.Probability.Process.Filtration.Measurable
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Process.Filtration.Measurable
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.MeasurableSpace.Comap
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Combinatorics.SimpleGraph.Maps
+import Mathlib.Data.Finset.Slice
 
 /-!
 # The exploration of a binomial random graph reveals its edges adaptively

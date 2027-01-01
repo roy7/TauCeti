@@ -5,7 +5,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Universal
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Universal
 public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem
 public import TauCeti.AlgebraicGeometry.LineBundle.Degree
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
@@ -16,6 +16,12 @@ import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Pullback
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.ZeroLocus
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.UniversalFamily
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The universal relative divisor of a complete linear system

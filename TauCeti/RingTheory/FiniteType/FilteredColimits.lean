@@ -5,10 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.DirectLimit
+import TauCeti.Algebra.Category.Ring.DirectLimit
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.TensorProduct.IsIntegral
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.IsIntegral
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Limits.HasLimits
+import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # Finiteness at a finite stage

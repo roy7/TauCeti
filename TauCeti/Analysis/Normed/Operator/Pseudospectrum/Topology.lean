@@ -13,6 +13,8 @@ import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.Finite
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The shape of pseudospectra

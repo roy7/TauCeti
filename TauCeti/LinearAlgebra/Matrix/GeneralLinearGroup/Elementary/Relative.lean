@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 import TauCeti.Algebra.Group.Prod
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Data.Matrix.Basis
 
 /-!
 # Relative elementary subgroups of `GL n R`

@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Endomorphism
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.CategoryTheory.Comma.Over
 

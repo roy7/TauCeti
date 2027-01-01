@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.PointsHom
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Centralizer
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
 
 /-!
 # The central Newton morphism of the `σ`-centralizer

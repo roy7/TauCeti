@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
-public import TauCeti.GroupTheory.Perm.Subgroup
+import TauCeti.GroupTheory.Perm.Subgroup
 public import Mathlib.GroupTheory.RegularWreathProduct
+public import Mathlib.GroupTheory.Perm.Subgroup
 
 /-!
 # Regular wreath products as permutation wreath products

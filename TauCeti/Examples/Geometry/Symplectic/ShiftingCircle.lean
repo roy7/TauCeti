@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
-public import TauCeti.Geometry.Manifold.Algebra.TypeTags
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
+import TauCeti.Geometry.Manifold.Algebra.TypeTags
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Shifting
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Smooth
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Smooth
+import TauCeti.Geometry.Symplectic.Standard.Compatible
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the sign of the shifting construction for the circle on `ℂⁿ`

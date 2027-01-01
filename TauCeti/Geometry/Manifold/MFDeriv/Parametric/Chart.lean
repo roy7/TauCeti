@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Comp
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Families of maps read in a chart of the maximal atlas

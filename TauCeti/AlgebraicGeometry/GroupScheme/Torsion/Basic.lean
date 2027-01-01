@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.KilledByRank
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.KilledByRank
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.CategoryTheory.Linear.CoprimeKernels
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.Zpow
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
 import TauCeti.CategoryTheory.Preadditive.NSMul
+public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
 
 /-!
 # Torsion of commutative group schemes, transitions, and the coprime splitting

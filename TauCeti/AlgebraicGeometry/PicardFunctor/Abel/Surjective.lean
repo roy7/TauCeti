@@ -13,6 +13,13 @@ import TauCeti.AlgebraicGeometry.FunctorOfPoints.GeometricPoints
 import TauCeti.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.AlgebraicGeometry.LineBundle.Effective
 import TauCeti.AlgebraicGeometry.Pullback.FieldValued
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Surjectivity of the Abel maps

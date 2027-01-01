@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Isometry.AmbientApproximation
-public import TauCeti.Topology.MetricSpace.Isometry.CompactLimit
+import TauCeti.Topology.MetricSpace.Isometry.AmbientApproximation
+import TauCeti.Topology.MetricSpace.Isometry.CompactLimit
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Topology.MetricSpace.PartialEquiv
+import TauCeti.Topology.MetricSpace.PartialEquiv
+public import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Chart limits in pointed Hausdorff approximations

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFive.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.TotallyOrthogonal
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFive.Basic
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.TotallyOrthogonal
+public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
 
 /-!
 # The alternating group `A₅` is totally orthogonal

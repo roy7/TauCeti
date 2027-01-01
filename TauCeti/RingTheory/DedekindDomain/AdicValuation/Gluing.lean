@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Approximation
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Gluing submodules from prescribed completions

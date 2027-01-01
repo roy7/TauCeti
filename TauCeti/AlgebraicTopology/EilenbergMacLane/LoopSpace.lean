@@ -7,9 +7,20 @@ module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
 public import TauCeti.Topology.Homotopy.MappingPath.Fiber
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
-public import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
 import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
+public import TauCeti.Topology.PathSpace.Moore
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The loop space of a `K(G, n + 2)` space is a `K(G, n + 1)` space

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.STFT.Covariance
+import TauCeti.Analysis.Fourier.STFT.Covariance
 public import TauCeti.Analysis.Fourier.STFT.Feichtinger
+public import TauCeti.MeasureTheory.Function.Lp.Star
 
 /-!
 # Time-frequency shifts, parity, conjugation and the Fourier transform on Feichtinger's algebra

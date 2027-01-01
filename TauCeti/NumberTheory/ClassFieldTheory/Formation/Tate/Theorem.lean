@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeZero
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TateTheorem
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeZero
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TateTheorem
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Cup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate's theorem for a finite normal layer

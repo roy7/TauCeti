@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Prism
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.DeformationRetract
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
@@ -18,6 +18,10 @@ import TauCeti.CategoryTheory.Subfunctor.Pushout
 import TauCeti.Order.SupClosed
 import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
 import TauCeti.CategoryTheory.Idempotents.FiniteFamily
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.PushoutProduct
 
 /-!
 # Extending families of cones

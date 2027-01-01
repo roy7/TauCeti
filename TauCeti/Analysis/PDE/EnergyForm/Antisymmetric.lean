@@ -31,6 +31,9 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The antisymmetric part of a principal coefficient is a drift

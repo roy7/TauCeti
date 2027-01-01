@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.LoopVariation
+import TauCeti.Geometry.Symplectic.Hamiltonian.LoopVariation
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The first variation of the action functional and its critical loops

@@ -8,6 +8,8 @@ module
 import Mathlib.RingTheory.Ideal.Int
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 import TauCeti.Algebra.QuadraticAlgebra.Etale
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tests for the discriminant criterion on quadratic algebras

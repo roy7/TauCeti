@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.SpecialOrthogonal
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Reflection
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Split.Reflection
 import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
 import TauCeti.LinearAlgebra.QuadraticForm.FppfNormalForm
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.ZModTwo
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The quotient `O(q) / SO(q)` is `ℤ/2ℤ`

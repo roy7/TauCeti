@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.LogMajorization
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Determinants of compressions and Horn's product inequality

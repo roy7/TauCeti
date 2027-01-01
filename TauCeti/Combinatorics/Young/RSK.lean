@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Partitions
-public import TauCeti.Combinatorics.Young.Schensted.Shape
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Schensted.Shape
 public import TauCeti.Combinatorics.Young.StandardTableau.LatticeWord
 public import TauCeti.Combinatorics.Young.StandardTableau.Rows
-public import TauCeti.GroupTheory.Perm.List
+import TauCeti.GroupTheory.Perm.List
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Robinson--Schensted correspondence for permutations

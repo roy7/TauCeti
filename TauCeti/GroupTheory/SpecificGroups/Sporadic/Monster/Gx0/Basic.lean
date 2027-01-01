@@ -14,6 +14,12 @@ import TauCeti.GroupTheory.Index.Exact
 import TauCeti.GroupTheory.NormalSubgroup.Extraspecial.Basic
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Irreducible
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Simple
+import TauCeti.RepresentationTheory.AsGroupHom
+import TauCeti.InformationTheory.Coding.Binary.Golay.ParkerLoop
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Conway's group `G_{x0}` of shape `2^{1+24}.Co₁`

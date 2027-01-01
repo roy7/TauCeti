@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Composition.Iterate
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Composition.Iterate
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Cremona
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Composition.Degree
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Morphism

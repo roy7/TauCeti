@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 public import TauCeti.LowDimTopology.Plumbing.Filtration.Colimit
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The lattice-homology weight filtration

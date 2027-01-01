@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.Reduced
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.Reduced
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Hyperplane
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.NormalForm
 
 /-!
 # The coordinate critical quotient of a holomorphic node family

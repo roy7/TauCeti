@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.DirectSum
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # The relative spectrum of the symmetric algebra of a direct sum

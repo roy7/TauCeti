@@ -16,6 +16,12 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
 import TauCeti.Geometry.RealAlgebraic.HermitianProjectorEmbedding
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Riemann sphere as the round sphere of `ℝ³`

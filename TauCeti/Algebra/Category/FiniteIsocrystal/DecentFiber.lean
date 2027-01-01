@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
-public import TauCeti.RingTheory.Isocrystal.DecentBasis.Period
+import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
+import TauCeti.RingTheory.Isocrystal.DecentBasis.Period
 import Mathlib.LinearAlgebra.Dimension.Localization
 import TauCeti.CategoryTheory.Linear.FullSubcategory
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
+public import TauCeti.RingTheory.Isocrystal.DecentBasis.BlockSlopes
+public import TauCeti.RingTheory.Isocrystal.DecentBasis.Fiber
 
 /-!
 # The decent fibre functor on finite isocrystals

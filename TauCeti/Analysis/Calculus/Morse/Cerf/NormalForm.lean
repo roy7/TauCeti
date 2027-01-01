@@ -10,6 +10,9 @@ import Mathlib.Analysis.Calculus.ImplicitContDiff
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.Hadamard.Basic
 import TauCeti.Analysis.Calculus.Morse.Cerf.CriticalValue
+import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Cerf's normal form of a birth

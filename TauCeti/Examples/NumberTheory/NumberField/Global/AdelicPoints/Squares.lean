@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 
 /-!
 # The squaring map on the ideles of `ℚ`

@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Exp.NhdsGTZero
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
 
 /-!
 # The heat flow of data of Gaussian growth on the line

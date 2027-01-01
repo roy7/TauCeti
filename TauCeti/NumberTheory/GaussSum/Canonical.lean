@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.AddCharacter.FiniteField
-public import TauCeti.NumberTheory.GaussSum.Basic
+import TauCeti.NumberTheory.GaussSum.Basic
+public import Mathlib.NumberTheory.GaussSum
 
 /-!
 # The canonical Gauss sum of a finite field

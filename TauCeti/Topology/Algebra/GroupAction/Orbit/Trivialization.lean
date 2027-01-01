@@ -9,11 +9,12 @@ public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import Mathlib.Topology.FiberBundle.Trivialization
-public import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # Trivializations of orbit projections from equivariant maps

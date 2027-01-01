@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.BaseChange.Algebra
-public import TauCeti.Algebra.CrossedProduct.BaseChange.Restriction
-public import TauCeti.Algebra.CrossedProduct.GaloisCocycle.Refinement
+import TauCeti.Algebra.CrossedProduct.BaseChange.Algebra
+import TauCeti.Algebra.CrossedProduct.BaseChange.Restriction
+import TauCeti.Algebra.CrossedProduct.GaloisCocycle.Refinement
 public import TauCeti.Algebra.BrauerGroup.TwoTorsionBaseChange
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+public import TauCeti.FieldTheory.GaloisCohomology.Restriction
+public import TauCeti.FieldTheory.GaloisCohomology.Units.Restriction
 
 /-!
 # Naturality of the Brauer–cohomology comparison

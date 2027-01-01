@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.Effective
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections of a descended quasi-coherent sheaf

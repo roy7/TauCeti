@@ -8,6 +8,8 @@ module
 public import Mathlib.Probability.Independence.InfinitePi
 public import TauCeti.MeasureTheory.Measure.Dirac
 public import TauCeti.Probability.Bandit.Policy
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # Policies that ignore the history, and the one-armed bandit

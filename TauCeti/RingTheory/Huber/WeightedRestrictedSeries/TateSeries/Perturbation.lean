@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
 import TauCeti.RingTheory.Huber.UnitGroup
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.Huber.Henselian.Basic
 
 /-!
 # Perturbing systems of restricted series

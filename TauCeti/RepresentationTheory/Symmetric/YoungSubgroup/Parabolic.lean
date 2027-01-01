@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
+import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
 public import TauCeti.GroupTheory.Perm.Parabolic
-public import TauCeti.GroupTheory.Perm.Poincare
+import TauCeti.GroupTheory.Perm.Poincare
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
-public import TauCeti.RepresentationTheory.Symmetric.Relabel
+import TauCeti.RepresentationTheory.Symmetric.Relabel
 public import TauCeti.Combinatorics.Young.Partitions
-public import TauCeti.Combinatorics.Young.StandardTableau.Order
+import TauCeti.Combinatorics.Young.StandardTableau.Order
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy
+public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Basic.Rel
 
 /-!
 # Young subgroups as standard parabolic subgroups of `Sₙ`

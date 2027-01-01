@@ -7,9 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Schematic images of closed subschemes and restriction to opens

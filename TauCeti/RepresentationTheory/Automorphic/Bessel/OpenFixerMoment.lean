@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
 
 import Mathlib.Analysis.Normed.Lp.PiLp
 import TauCeti.Analysis.Normed.Group.Basic
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Second moments on open frame fixers

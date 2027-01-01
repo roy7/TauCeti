@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
-public import TauCeti.Analysis.HeisenbergModel.OrthogonalSum
-public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
-public import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
+import TauCeti.Analysis.HeisenbergModel.OrthogonalSum
+import TauCeti.Analysis.HeisenbergModel.Fock.Basic
+import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The finite restriction and tensor factorization of a datum

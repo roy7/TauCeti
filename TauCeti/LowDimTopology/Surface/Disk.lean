@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Interior
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Interior
 public import TauCeti.LowDimTopology.Surface.Basic
+public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
 
 /-!
 # The closed disk as a surface

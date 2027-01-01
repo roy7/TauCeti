@@ -8,6 +8,11 @@ module
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Basic
 public import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.Topology.Algebra.Ring.Subring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of the integral Monsky–Washnitzer algebra

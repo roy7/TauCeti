@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
 import Mathlib.Topology.Algebra.Order.LiminfLimsup
+public import TauCeti.NumberTheory.DiophantineApproximation.Exponent
+import TauCeti.Algebra.ContinuedFractions.Approximations
+public import Mathlib.Algebra.ContinuedFractions.Computation.Basic
 
 /-!
 # Partial quotients and the irrationality exponent

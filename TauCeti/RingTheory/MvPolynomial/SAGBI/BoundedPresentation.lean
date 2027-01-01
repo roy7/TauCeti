@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Initial.Degeneration
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Weight
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Weight
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Rees
+public import TauCeti.RingTheory.MvPolynomial.Subalgebra.WeightFiltration
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Flat weight presentations under bounded relation certificates

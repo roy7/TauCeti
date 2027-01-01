@@ -7,8 +7,12 @@ module
 
 public import TauCeti.RingTheory.LaurentSeries.Level.Topology
 public import TauCeti.RingTheory.LaurentSeries.Level.Transition
-public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Residue
+import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Residue
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.KaehlerDifferential.Basic
+import TauCeti.Data.PNat.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Pullback of continuous one-forms between ramified levels

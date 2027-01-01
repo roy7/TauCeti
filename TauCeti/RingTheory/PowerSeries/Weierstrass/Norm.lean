@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 public import Mathlib.RingTheory.Norm.Defs
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 
 import Mathlib.NumberTheory.Multiplicity
 import Mathlib.RingTheory.Norm.Basic
@@ -19,6 +19,7 @@ import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Norm.Cokernel
 import TauCeti.RingTheory.Polynomial.Distinguished
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
 
 /-!
 # Multiplication by a series on a Weierstrass quotient

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum
 public import TauCeti.Analysis.Normed.Algebra.Unitization.Basic
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Unitization
+public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Holomorphic functional calculus for nonunital Banach algebras

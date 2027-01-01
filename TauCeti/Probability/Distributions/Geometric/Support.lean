@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.MeasureTheory.Measure.Support
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Probability.Distributions.Geometric.Basic
+public import Mathlib.Probability.Distributions.Geometric
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Support of the geometric distribution

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Cap.MayerVietoris.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
 
 import Mathlib.Algebra.FiveLemma
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The duality map and the Mayer–Vietoris sequences of open subsets

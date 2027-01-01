@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
 
 import Mathlib.NumberTheory.EulerProduct.ExpLog
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The Euler product over the primes of a number field, in exponential form

@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.HopfRinow
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Transitivity on Riemannian symmetric spaces

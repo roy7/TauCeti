@@ -5,13 +5,15 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Condensed.Light.NullSequence.Discrete.Basic
+import TauCeti.Condensed.Light.NullSequence.Discrete.Basic
 public import TauCeti.Condensed.Light.NullSequence.Family
 public import Mathlib.Condensed.Light.Monoidal
 public import TauCeti.Data.Finsupp.Difference
 
 import TauCeti.Condensed.Light.InternalHom.Discrete
 import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
+public import TauCeti.Condensed.Light.LocallyConstant
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 /-!
 # Discrete null-sequence families

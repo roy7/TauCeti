@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Bicategory
 import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 import TauCeti.CategoryTheory.Iso.HEq
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 
 /-!
 # Naturality of singleton inclusion

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Basic
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.SquareArgument
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # The normalized Bessel function

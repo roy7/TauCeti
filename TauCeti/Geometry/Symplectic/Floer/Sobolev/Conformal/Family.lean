@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Parameter
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import Mathlib.Analysis.Calculus.LineDeriv.Basic

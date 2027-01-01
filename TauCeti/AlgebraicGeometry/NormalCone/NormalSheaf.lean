@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Surjective
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Surjective
 public import TauCeti.AlgebraicGeometry.NormalCone.Basic
-public import TauCeti.AlgebraicGeometry.RelativeSpec.ClosedImmersion
+import TauCeti.AlgebraicGeometry.RelativeSpec.ClosedImmersion
 public import TauCeti.AlgebraicGeometry.VectorBundle.LinearScheme
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Adjunction
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.DirectSum
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The normal sheaf and the closed embedding of the normal cone

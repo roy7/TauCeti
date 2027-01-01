@@ -10,14 +10,20 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.DivisionField
 public import TauCeti.FieldTheory.Hilbertian.Basic
-public import TauCeti.FieldTheory.RatFunc.Specialization
-public import TauCeti.LinearAlgebra.Basis.SpecialLinearGroup
+import TauCeti.FieldTheory.RatFunc.Specialization
+import TauCeti.LinearAlgebra.Basis.SpecialLinearGroup
 import Mathlib.FieldTheory.PrimitiveElement
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Reduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.RatFunc
 import TauCeti.LinearAlgebra.SpecialLinearGroup
 import TauCeti.FieldTheory.Hilbertian.FullGroup
 import TauCeti.FieldTheory.Normal.Closure
+import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Specializing the mod `n` Galois image of an elliptic curve over `K(T)`

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Contour.Curve.Rectangle
 import Mathlib.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.Rectangle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrating along the boundary of a symmetric rectangle

@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Adjoint
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.Adjoint
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The formal adjoint along a PSS plane pre-glued to a Floer cylinder

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Basic
-public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
+import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 
 import TauCeti.RingTheory.AdicCompletion.DivisibilityDescent
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.Units
+public import Mathlib.RingTheory.Perfection
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Prime elements, adic completeness and radicals in `A_inf`

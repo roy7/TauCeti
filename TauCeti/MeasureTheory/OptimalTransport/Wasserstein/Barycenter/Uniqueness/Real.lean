@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.FrechetMean.CATZero
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Isometry
+import TauCeti.MeasureTheory.Measure.FrechetMean.CATZero
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Isometry
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Borel
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PopulationBarycenter
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Uniqueness of quadratic barycenters on the line

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Characters.Height
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Height
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Characters.Height
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Height
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height.Conjectures
 import TauCeti.GroupTheory.Perm.FinThree.Subgroup
 import TauCeti.RepresentationTheory.CharacterTable.BaseChange
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.PGroup
 import TauCeti.RepresentationTheory.GroupAlgebra.Split.RootsOfUnity
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Ordinary
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Checks of the height zero property and the Alperin-McKay property

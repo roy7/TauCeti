@@ -9,6 +9,12 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 public import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Algebra.Polynomial.Derivation
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Evaluation
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Velocities of polynomial curves through the identity

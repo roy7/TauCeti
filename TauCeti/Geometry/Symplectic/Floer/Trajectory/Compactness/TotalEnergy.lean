@@ -17,6 +17,11 @@ import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Tree
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Contractible
 import TauCeti.Order.Filter.AtTopBot.Cluster
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The total energy of a broken Floer trajectory

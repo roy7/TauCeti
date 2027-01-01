@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SacksSplitting.Low
+import TauCeti.Computability.SacksSplitting.Low
 public import TauCeti.Computability.Join
 public import Mathlib.Order.Comparable
 import TauCeti.Computability.Split
+public import TauCeti.Computability.SacksSplitting.Basic
+public import TauCeti.Computability.Jump.Low
 
 /-!
 # Consequences of Sacks splitting for c.e. degrees

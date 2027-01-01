@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.FreeAlgebra
 public import Mathlib.Algebra.RingQuot
 public import Mathlib.RingTheory.Adjoin.Basic
-public import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Matsumoto
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.GroupTheory.Coxeter.Liftable
+public import Mathlib.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Iwahori–Hecke algebra of a Coxeter matrix

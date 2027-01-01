@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Quotient.OneVariable
+import TauCeti.RingTheory.MvPolynomial.Quotient.OneVariable
 public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Monogenic
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import TauCeti.Algebra.MvPolynomial.Equiv
 
 /-!
 # Point multiplicities in one variable

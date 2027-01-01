@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion.HilbertSchmidt
 public import TauCeti.Geometry.Manifold.Quasiregular.OuterDistortion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert–Schmidt distortion of a map

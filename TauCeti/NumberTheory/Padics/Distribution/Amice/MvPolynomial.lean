@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Polynomial
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Polynomial
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage.LocallyAnalytic.Topology
 public import TauCeti.Topology.ContinuousMap.MvPolynomial
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density of polynomial functions among locally analytic functions on `ℤ_pⁿ`

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Category
-public import TauCeti.RingTheory.GradedAlgebra.Trivial
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.RingTheory.GradedAlgebra.Trivial
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.CategoryTheory.Equivalence.Trans
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Ordinary modules as DG modules concentrated in degree zero

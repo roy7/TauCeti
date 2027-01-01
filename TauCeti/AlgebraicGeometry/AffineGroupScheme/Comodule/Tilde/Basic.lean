@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Points
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullbackTilde
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullbackTilde
 public import TauCeti.CategoryTheory.Sites.Descent.AutomorphismGroup
 import TauCeti.CategoryTheory.Aut.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Hom
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
 
 /-!
 # The action of an affine group scheme on the quasi-coherent module of a comodule

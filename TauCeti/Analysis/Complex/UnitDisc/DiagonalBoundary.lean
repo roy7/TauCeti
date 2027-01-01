@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DiffContOnCl
+import TauCeti.Analysis.Calculus.DiffContOnCl
 public import TauCeti.Analysis.Complex.UnitDisc.AdjointBoundary
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Pi
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Pi
+public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The disc problem with a diagonal boundary condition in higher rank

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.DegreeZero
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.DegreeZero
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.TopDegree
+import TauCeti.LinearAlgebra.LinearMap.GreenOperator
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The harmonic projection and the Green operator of functions

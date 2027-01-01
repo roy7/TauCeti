@@ -5,8 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Injective
+import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Injective
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Scheme
+public import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Picard scheme of the projective line

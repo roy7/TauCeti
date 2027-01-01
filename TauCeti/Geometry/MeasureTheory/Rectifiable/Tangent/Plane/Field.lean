@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
 public import TauCeti.Topology.Grassmannian.StarProjection.Basic
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Measurable
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Uniqueness
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Tangent plane fields of rectifiable sets without local finiteness

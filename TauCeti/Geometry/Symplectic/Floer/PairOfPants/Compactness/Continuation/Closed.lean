@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Continuation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Compactness of the pair-of-pants continuation family in a closed manifold

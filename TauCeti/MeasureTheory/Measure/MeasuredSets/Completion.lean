@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.MeasuredSets
 public import Mathlib.MeasureTheory.Measure.NullMeasurable
-public import TauCeti.Topology.EMetricSpace.SeparationQuotient
+import TauCeti.Topology.EMetricSpace.SeparationQuotient
 
 /-!
 # Measurable sets modulo null sets and completion

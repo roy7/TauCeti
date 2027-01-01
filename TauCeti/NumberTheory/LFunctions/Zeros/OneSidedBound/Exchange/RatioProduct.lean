@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.MainPair
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.LValueProd
 
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RankBounds
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # `Γ_j` of a twist as a squared product of ratios

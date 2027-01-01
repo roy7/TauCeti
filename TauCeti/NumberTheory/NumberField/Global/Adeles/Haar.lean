@@ -7,11 +7,19 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Haar
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Haar
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
 import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
 import TauCeti.Topology.Homeomorph.Pi
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # Change of variables over the adeles

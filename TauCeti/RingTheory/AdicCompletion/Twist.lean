@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Algebra
 public import TauCeti.RingTheory.TensorProduct.Twist
 
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.RingTheory.Smooth.AdicCompletion
 import TauCeti.RingTheory.Unramified.AdicCompletion
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Completed twists of algebras

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
-public import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
+import TauCeti.Analysis.CStarAlgebra.Hom
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
 public import TauCeti.Algebra.Star.Projection.Scalar
 

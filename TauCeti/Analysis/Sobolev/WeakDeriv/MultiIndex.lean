@@ -13,6 +13,7 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Limit
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Families of iterated weak partial derivatives

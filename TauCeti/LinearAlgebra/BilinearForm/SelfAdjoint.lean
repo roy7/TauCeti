@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Symmetric
+import TauCeti.LinearAlgebra.BilinearForm.Symmetric
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Self-adjoint endomorphisms of a symmetric bilinear form

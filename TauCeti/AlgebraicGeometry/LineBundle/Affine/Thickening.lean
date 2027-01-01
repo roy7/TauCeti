@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
+import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 import TauCeti.RingTheory.PicardGroup.AdicComplete
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 
 /-!
 # Lifting line bundles on affine thickenings

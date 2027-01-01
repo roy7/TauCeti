@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Exact.Resolution.OfConflations
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Resolution.OfConflations
+public import TauCeti.CategoryTheory.Exact.Resolution.ChainComplex
 
 /-!
 # Finite resolutions from bounded exact complexes

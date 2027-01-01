@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
 public import TauCeti.Analysis.PDE.Incompressible.PressureOperator
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.Analysis.PDE.Incompressible.HelmholtzWeyl
 import TauCeti.Analysis.Normed.Module.Annihilator
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
@@ -16,6 +16,8 @@ import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Dual
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Leray projection on `Lᵖ`

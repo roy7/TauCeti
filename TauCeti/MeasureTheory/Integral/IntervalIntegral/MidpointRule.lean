@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.PeanoKernel
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.PeanoKernel
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.Analysis.Convex.Topology
@@ -13,6 +13,8 @@ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Algebra.Order.Interval.Set.Ring
 import TauCeti.Analysis.Calculus.IteratedDeriv.Within
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The composite midpoint rule

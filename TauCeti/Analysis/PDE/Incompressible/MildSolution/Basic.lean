@@ -9,11 +9,13 @@ public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.MeasureTheory.Function.Holder
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Analysis.PDE.HeatKernel.OffDiagonal
-public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 public import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Convolution
 public import TauCeti.Analysis.PDE.Incompressible.Tensor
 import TauCeti.Analysis.ODE.WeaklySingular.Lp
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mild solutions of the Navier–Stokes equations

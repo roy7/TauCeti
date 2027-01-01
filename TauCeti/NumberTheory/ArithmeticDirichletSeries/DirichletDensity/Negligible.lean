@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ZetaSumPartition
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
+public import TauCeti.NumberTheory.NumberField.DirichletDensityBounds
+public import TauCeti.NumberTheory.NumberField.ResidueDegree
 
 /-!
 # Sets of primes of Dirichlet density zero

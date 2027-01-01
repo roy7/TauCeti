@@ -14,6 +14,7 @@ import TauCeti.Analysis.Normed.Ring.PowerRecursion
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Robba.Basic
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Teichmüller series attached to the Lubin–Tate universal cover

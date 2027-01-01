@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Weights
+import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Weights
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
 public import Mathlib.GroupTheory.Solvable
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ClosedSubgroup
+import TauCeti.Algebra.AlgebraicGroup.Representation.ClosedSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
 import TauCeti.RingTheory.FiniteType.FiniteRange
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Scalar action of connected normal solvable subgroups

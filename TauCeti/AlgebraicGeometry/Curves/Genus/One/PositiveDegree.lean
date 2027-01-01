@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Relative
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Relative
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.AlgebraicGeometry.Curves.GlobalGeneration.Family
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Family
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line bundles of positive degree on genus-one curves and families

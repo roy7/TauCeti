@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The affine abelianization

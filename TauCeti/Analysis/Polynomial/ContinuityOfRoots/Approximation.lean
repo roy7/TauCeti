@@ -11,6 +11,7 @@ import Mathlib.Analysis.Normed.Field.Lemmas
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Analysis.Polynomial.RootLocation
 import TauCeti.Topology.Algebra.Polynomial.Root.Multiplicity
+import TauCeti.Topology.Algebra.Polynomial.Basic
 
 /-!
 # Approximation of finite roots across degree drops

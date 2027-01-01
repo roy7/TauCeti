@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.NumberField.Quadratic.ComplexEmbedding
 
 import TauCeti.Algebra.QuadraticAlgebra.Basic
 import TauCeti.Algebra.QuadraticAlgebra.Star
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The two complex algebra maps of `ℚ[√r]` and the coordinate bound

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Constructions
 import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dividing forms that vanish near a positive point twist

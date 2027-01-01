@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.BasedChart.Opposite
+import TauCeti.Algebra.Cluster.BasedChart.Opposite
 public import TauCeti.Algebra.Cluster.ExchangeData.Opposite
 public import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 
 import Mathlib.Algebra.BigOperators.Intervals
+public import TauCeti.Algebra.Cluster.Seed.Mutation
+public import Mathlib.Algebra.Algebra.Subalgebra.MulOpposite
 
 /-!
 # Opposite seeds and mutation

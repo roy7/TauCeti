@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.LeftInvariant
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.LeftInvariant
 public import TauCeti.Topology.Algebra.Group.Generation.Flows
 import TauCeti.Dynamics.Ergodic.Conservative
-public import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet.Return
+import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet.Return
 import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet
 import TauCeti.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Compactness.Lindelof
+import TauCeti.MeasureTheory.Constructions.BorelSpace.LocallyClosed
+public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
+public import TauCeti.MeasureTheory.Measure.Support.Projected
+public import TauCeti.Analysis.Polynomial.Path
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Group.Action
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Measure.Regular
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The right symmetries of a minimal support

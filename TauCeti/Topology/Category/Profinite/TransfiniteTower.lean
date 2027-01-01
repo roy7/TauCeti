@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.Profinite.Basic
-public import TauCeti.CategoryTheory.MorphismProperty.SplitTransfinite
+import TauCeti.CategoryTheory.MorphismProperty.SplitTransfinite
+public import Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition
 
 /-!
 # Transfinite towers of profinite sets split

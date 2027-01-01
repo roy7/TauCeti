@@ -9,9 +9,10 @@ import Mathlib.GroupTheory.FiniteAbelian.Basic
 import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 import TauCeti.Algebra.MonoidAlgebra.Frobenius
-public import TauCeti.Algebra.MonoidAlgebra.NotReduced
+import TauCeti.Algebra.MonoidAlgebra.NotReduced
 import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Torsion in a character group

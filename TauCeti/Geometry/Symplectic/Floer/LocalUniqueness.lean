@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Geometry.Symplectic.Floer.Splicing
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.Rectangle
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Local uniqueness of regular Floer solutions

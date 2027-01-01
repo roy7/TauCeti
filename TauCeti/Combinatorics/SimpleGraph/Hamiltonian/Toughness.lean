@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
-public import TauCeti.Combinatorics.SimpleGraph.Walk.Labels
+import TauCeti.Combinatorics.SimpleGraph.Walk.Labels
 
 /-!
 # Component bounds after vertex deletion

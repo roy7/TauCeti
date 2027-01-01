@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Aspherical
+import TauCeti.AlgebraicTopology.DGLocalSystem.Aspherical
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration comparison of the DG Morse complex over an aspherical space

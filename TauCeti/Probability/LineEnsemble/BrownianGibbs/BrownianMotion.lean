@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Bridge.Interval
+import TauCeti.Probability.BrownianMotion.Bridge.Interval
 public import TauCeti.Probability.LineEnsemble.BrownianGibbs.Basic
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.Probability.Independence.CondExp

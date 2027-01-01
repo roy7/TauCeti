@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Bilinear
 public import TauCeti.LinearAlgebra.BilinearForm.Polarization
 public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Topology of the Heisenberg extension of a bilinear map

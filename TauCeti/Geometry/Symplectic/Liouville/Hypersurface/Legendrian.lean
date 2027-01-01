@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.PartialDiffeomorph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Slice
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Domain
 import TauCeti.Geometry.Symplectic.Liouville.Hypersurface.Contactization
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Liouville hypersurface of a Legendrian

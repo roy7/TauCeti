@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Complexification.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth complexification of real Hom bundles

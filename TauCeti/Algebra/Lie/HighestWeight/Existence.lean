@@ -8,8 +8,9 @@ module
 public import TauCeti.Algebra.Lie.HighestWeight.Basic
 import TauCeti.Algebra.Lie.HighestWeight.Module
 import TauCeti.Algebra.Lie.Submodule.Atom
-public import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
 import TauCeti.LinearAlgebra.RootSystem.Dominance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence and uniqueness of highest weights

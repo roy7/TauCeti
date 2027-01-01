@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
 public import TauCeti.RepresentationTheory.Quiver.TitsRootSystem
 public import TauCeti.RepresentationTheory.Species.SimplyLaced.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Counting simply laced branches

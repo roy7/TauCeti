@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Iterated
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.PDE.YangMills.GaugeComponent
 import TauCeti.Analysis.Sobolev.GraphStep.Local
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Sobolev maps into a closed subgroup of `U(n)`

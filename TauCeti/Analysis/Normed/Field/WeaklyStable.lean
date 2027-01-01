@@ -5,7 +5,7 @@ Authors: William Coram, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Trace
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Trace
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 
@@ -16,6 +16,8 @@ import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.PurelyInseparable
 import TauCeti.FieldTheory.Normal.FixedField
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+public import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 
 /-!
 # Weakly stable fields

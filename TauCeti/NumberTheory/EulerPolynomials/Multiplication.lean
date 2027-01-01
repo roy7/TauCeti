@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.EulerPolynomials.Difference
+import TauCeti.NumberTheory.EulerPolynomials.Difference
 import Mathlib.RingTheory.Polynomial.Tower
 import TauCeti.Algebra.Polynomial.Taylor
+public import TauCeti.NumberTheory.EulerPolynomials.Basic
 
 /-!
 # Alternating power sums, odd multiplication and the product formula for Euler polynomials

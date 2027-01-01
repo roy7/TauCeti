@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.IdentDistrib
-public import TauCeti.Probability.RandomSums.Coordinates
+import TauCeti.Probability.RandomSums.Coordinates
 import TauCeti.Analysis.Normed.Group.InfiniteSum
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.Probability.IndependentSeries.LevyEquivalence
 import TauCeti.Probability.IndependentSeries.MomentConvergence
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unconditional expansions with independent centered coordinates

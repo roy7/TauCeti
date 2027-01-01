@@ -7,10 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.LaurentExpansion.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Expansion
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
 import TauCeti.FieldTheory.Separable.SimpleRoot
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Laurent expansions of Kähler differentials on Weierstrass curves

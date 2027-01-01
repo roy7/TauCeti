@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Category.Biproduct
-public import TauCeti.Analysis.CStarAlgebra.Category.Karoubi
-public import TauCeti.Analysis.CStarAlgebra.Category.Mat
+import TauCeti.Analysis.CStarAlgebra.Category.Biproduct
+import TauCeti.Analysis.CStarAlgebra.Category.Karoubi
+import TauCeti.Analysis.CStarAlgebra.Category.Mat
 public import TauCeti.CategoryTheory.Dagger.Completion
+public import TauCeti.Analysis.CStarAlgebra.Category.Basic
 
 /-!
 # Finite unitary Cauchy completion of C*-categories

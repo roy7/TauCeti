@@ -5,20 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.ElementaryDivisors
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.StructureTheorem
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.ElementaryDivisors
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.StructureTheorem
 public import TauCeti.Topology.Algebra.Group.Profinite.Rank
-public import TauCeti.Topology.Algebra.Group.Torsion
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.ClosedSubmodule
+import TauCeti.Topology.Algebra.Group.Torsion
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ClosedSubmodule
 import Mathlib.Topology.Separation.Connected
 import Mathlib.Algebra.Module.Projective
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
-import TauCeti.Topology.Algebra.Module.AutomaticContinuity
+public import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
 import TauCeti.Algebra.Module.DiscreteValuationRing.Basic
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import TauCeti.Topology.Separation.TypeTags
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+public import TauCeti.NumberTheory.Padics.Module
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The torsion subgroup of a topologically finitely generated abelian pro-`p` group

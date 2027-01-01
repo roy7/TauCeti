@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Differential
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Topology.Maps.Proper.Basic
 public import TauCeti.Topology.Homotopy.Isotopy.Track
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth tracks and their split differentials

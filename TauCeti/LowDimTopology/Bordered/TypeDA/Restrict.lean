@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Equivalence
 import TauCeti.Data.Matrix.Mul
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restricting homomorphisms and homotopies of type `DA` bimodules

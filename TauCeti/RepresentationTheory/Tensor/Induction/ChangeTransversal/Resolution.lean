@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.ChangeTransversal.Discrete
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Changing the transversal in the tensor-induced resolution

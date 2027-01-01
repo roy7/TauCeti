@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 public import Mathlib.Analysis.Normed.Operator.BanachSteinhaus
-public import TauCeti.Analysis.Normed.Module.Seminorm.Basic
+import TauCeti.Analysis.Normed.Module.Seminorm.Basic
 
 /-!
 # Weak boundedness and norm boundedness

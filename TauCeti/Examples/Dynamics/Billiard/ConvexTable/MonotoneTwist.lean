@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
 public import TauCeti.Dynamics.Billiard.ConvexTable.Exit
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The billiard map is a monotone twist map: checks

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
-public import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
+import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.StrictUnit
 import TauCeti.Data.Fin.Cast
 import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Identity.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `A` module with a type `DA` bimodule over the idempotents

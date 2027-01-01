@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.ConjugatePlace
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 
 /-!
 # Tests of conjugate and self-conjugate places

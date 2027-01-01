@@ -11,6 +11,8 @@ import TauCeti.Analysis.Contour.VerticalLineShift
 import TauCeti.Analysis.SpecialFunctions.Gamma.Conjugation
 import TauCeti.Analysis.SpecialFunctions.Gamma.Digamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv.Bound
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
 
 /-!
 # The archimedean weight of Weil's explicit formula

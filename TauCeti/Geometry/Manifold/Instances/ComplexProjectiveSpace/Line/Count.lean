@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Submanifold
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Transverse
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Transverse
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.HyperplaneClass
 import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Linearization
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex.LineSum
+public import TauCeti.Topology.Grassmannian.Plucker
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Counting the lines through two points that meet a hyperplane

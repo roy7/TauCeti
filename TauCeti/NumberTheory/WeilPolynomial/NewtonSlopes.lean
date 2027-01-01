@@ -7,8 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 public import TauCeti.NumberTheory.Padics.LogGauge
-public import TauCeti.NumberTheory.WeilPolynomial.Symmetric
-public import TauCeti.NumberTheory.WeilPolynomial.Basic
+import TauCeti.NumberTheory.WeilPolynomial.Symmetric
+import TauCeti.NumberTheory.WeilPolynomial.Basic
 public import TauCeti.NumberTheory.WeilPolynomial.Supersingular
 import TauCeti.NumberTheory.NewtonPolygon.Roots
 import TauCeti.NumberTheory.WeilPolynomial.Reciprocal
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.WeilPolynomial.SquareRoot
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.NormNormalization
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.RingTheory.Valuation.AddValuation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Newton slopes of Weil polynomials

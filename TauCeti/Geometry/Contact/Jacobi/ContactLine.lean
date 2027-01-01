@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.Lie.TransferInstance
 public import TauCeti.Geometry.Contact.Jacobi.LieAlgebra
 public import TauCeti.Geometry.Contact.VectorField.ContactLine
-public import TauCeti.Geometry.Manifold.Distribution.Quotient
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
+import TauCeti.Geometry.Manifold.Distribution.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
+import TauCeti.Geometry.Contact.VectorField
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Jacobi Lie algebra of a contact structure

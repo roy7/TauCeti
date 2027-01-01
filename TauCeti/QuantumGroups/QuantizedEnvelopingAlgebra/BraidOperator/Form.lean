@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Transport
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Transport
 import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Kernel
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator
 
 /-!
 # Lusztig's form is invariant under the braid operators

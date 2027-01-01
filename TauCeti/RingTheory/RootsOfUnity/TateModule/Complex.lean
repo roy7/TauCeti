@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
 public import TauCeti.RingTheory.RootsOfUnity.TateModule
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The standard compatible system of complex roots of unity

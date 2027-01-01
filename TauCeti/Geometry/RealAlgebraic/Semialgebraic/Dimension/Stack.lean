@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Basic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Fiber
+import TauCeti.Geometry.RealAlgebraic.Stack.Fiber
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dimensions and fibers of cylindrical cells

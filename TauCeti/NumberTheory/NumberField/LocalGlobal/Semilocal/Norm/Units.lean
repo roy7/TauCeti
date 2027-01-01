@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Places.Semilocal
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
-public import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.NumberField.Global.Places.Semilocal
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.DecompositionGroup
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Ramification
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-public import TauCeti.RingTheory.NormTrace.BaseChange
-public import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.RingTheory.Ideal.PrimesOver
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # Norm equations in the local étale algebras

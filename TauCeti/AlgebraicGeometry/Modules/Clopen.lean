@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.Modules.DisjointGlue
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Pushforward
 import TauCeti.CategoryTheory.Discrete.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Modules on a disjoint open cover

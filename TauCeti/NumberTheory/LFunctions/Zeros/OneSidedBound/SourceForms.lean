@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FreeLevel
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FreeLevel
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Source
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.FreeLevel
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.FreeLevel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Weight
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RowLevel
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.RepresentationTheory.Coinduced
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The source forms of an admissible datum

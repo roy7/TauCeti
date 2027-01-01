@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 public import TauCeti.RepresentationTheory.FrobeniusGroup.Basic
+public import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite affine groups as Frobenius groups

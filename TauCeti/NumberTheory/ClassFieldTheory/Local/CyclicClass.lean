@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Kummer.Cyclic
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.CyclicClass
+import TauCeti.FieldTheory.Kummer.Cyclic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.CyclicClass
 import TauCeti.RingTheory.Norm.Complex
 import TauCeti.RingTheory.Norm.Equiv
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
 
 /-!
 # Cup products of Kummer classes and norms

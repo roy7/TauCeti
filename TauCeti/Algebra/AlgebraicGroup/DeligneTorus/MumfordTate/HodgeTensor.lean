@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Fixed
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.TensorAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Kernel
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Fixed
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.TensorAlgebra
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Stabilizer
-public import TauCeti.Algebra.AlgebraicGroup.Representation.MixedTensorStabilizer
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.TensorAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer.ComoduleAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Representation.MixedTensorStabilizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.TensorAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer.ComoduleAlgebra
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.BaseChange
+public import TauCeti.LinearAlgebra.TensorAlgebra.Grading
+public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Mumford–Tate group as the fixer of Hodge tensors

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.FrozenChart
-public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.FrozenChart
+import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
 import Mathlib.Analysis.Convex.Measure
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Polish
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.MeasureTheory.Integral.FiberCardinality
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
 
 /-!
 # The Riemannian area formula

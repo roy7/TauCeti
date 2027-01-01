@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.FrameTrivialization
+import TauCeti.Analysis.ODE.FrameTrivialization
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index of a capped orbit through its trivialized loop

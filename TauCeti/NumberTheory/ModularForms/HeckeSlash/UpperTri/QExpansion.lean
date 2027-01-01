@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Periodic.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Holomorphic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Infty
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Periodic
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Holomorphic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Infty
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Periodic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The `q`-expansion of the upper-triangular Hecke sum

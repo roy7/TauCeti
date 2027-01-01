@@ -11,6 +11,9 @@ import TauCeti.NumberTheory.LocalField.FiniteExtension.SquareClass
 import TauCeti.NumberTheory.Multiquadratic.SquareClass.Basic
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.NumberTheory.LocalField.MultiplicativeGroup
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Unit square classes of `ℚ₂(√5)`

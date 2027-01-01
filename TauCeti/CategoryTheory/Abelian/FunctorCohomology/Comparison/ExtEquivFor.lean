@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.Relative.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoints
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.Relative.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoints
 import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
-import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 
 /-!
 # Comparisons along equivalences, and a Čech step

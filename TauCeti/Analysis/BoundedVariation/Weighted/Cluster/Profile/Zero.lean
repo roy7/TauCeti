@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Existence
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.ZeroPerimeter
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Existence
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.ZeroPerimeter
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Profile
 
 /-!
 # Zero values of the weighted cluster profile

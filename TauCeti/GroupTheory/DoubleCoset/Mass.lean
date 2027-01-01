@@ -11,6 +11,8 @@ public import Mathlib.Algebra.Order.Field.Rat
 public import TauCeti.GroupTheory.DoubleCoset.WeightedPairing
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 import TauCeti.GroupTheory.GroupAction.CardCommute
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The mass of an orbit space and of a class set

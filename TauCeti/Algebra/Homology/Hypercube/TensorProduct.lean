@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Hypercube.Hom
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.TensorPi
+import TauCeti.LinearAlgebra.TensorProduct.Pi.TensorPi
 public import Mathlib.Algebra.CharP.Two
 public import Mathlib.Data.Finset.Sum
 
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.Pi.Map
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Tensor products of hypercubes of chain complexes

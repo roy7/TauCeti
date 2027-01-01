@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Semigroup
 public import TauCeti.Analysis.Semigroups.Generator.Basic
 import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential.Integral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Laplacian as the heat generator in the supremum norm

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.LowDegree
-public import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.CategoryTheory.Abelian.LeftDerived
 public import TauCeti.RepresentationTheory.Homological.Augmentation.Basic
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Algebra.MonoidAlgebra.Eigenvector

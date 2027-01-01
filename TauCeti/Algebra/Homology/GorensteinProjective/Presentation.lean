@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.Algebra.Homology.GorensteinProjective.Basic
+import TauCeti.Algebra.Homology.GorensteinProjective.Basic
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Presentations from complete resolutions

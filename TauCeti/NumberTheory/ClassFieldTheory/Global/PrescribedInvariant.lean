@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.CharacterCarry
+import TauCeti.NumberTheory.ClassFieldTheory.Global.CharacterCarry
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LayerInvariant
 import TauCeti.Algebra.Group.Pow
 import TauCeti.FieldTheory.Normal.Embeddings
@@ -21,6 +21,16 @@ import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CharacterFormula
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.Frobenius.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.Algebra.Module.CharacterModule
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Idele classes with prescribed local invariants

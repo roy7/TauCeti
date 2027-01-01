@@ -5,18 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Perfect
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Perfect
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.SpecialIsogeny
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
-public import TauCeti.LinearAlgebra.RootSystem.RootLength
+import TauCeti.LinearAlgebra.RootSystem.RootLength
 public import TauCeti.LinearAlgebra.RootSystem.SpecialNodePermutations
 import Mathlib.Algebra.Algebra.ZMod
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Restriction
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Comparison
 import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.CharacterMap
 import TauCeti.Algebra.Lie.G2.ShortRoot.Realization
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exceptional isogeny of the Chevalley group of type `G₂` in characteristic three

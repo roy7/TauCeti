@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 
 /-!
 # The Euler characteristic of a sphere

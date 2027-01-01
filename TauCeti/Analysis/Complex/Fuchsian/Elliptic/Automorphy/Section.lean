@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Automorphy.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Linearizing
 import TauCeti.Analysis.Complex.RootsOfUnity.TwistedDescent
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Local sections of the automorphy sheaf from functions of the quotient coordinate

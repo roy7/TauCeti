@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 public import TauCeti.GroupTheory.GroupExtension.Cohomology
-public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
+import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
 public import TauCeti.RepresentationTheory.Rep.OfMulDistribMulAction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree

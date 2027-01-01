@@ -9,6 +9,12 @@ public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Shift
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Continuation
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Basic
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Almost complex structures along the pair-of-pants continuation family on a manifold

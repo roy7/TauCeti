@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.ClosedImmersion
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Empty and rank-one root-product charts

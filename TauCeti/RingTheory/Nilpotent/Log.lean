@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Nilpotent.Exp
 public import Mathlib.RingTheory.PowerSeries.Log
-public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Substitution
 import Mathlib.RingTheory.Adjoin.Singleton
 import TauCeti.RingTheory.PowerSeries.Trunc
 public import TauCeti.RingTheory.Nilpotent.Exp.Basic

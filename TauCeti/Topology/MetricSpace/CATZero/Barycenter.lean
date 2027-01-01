@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.CATZero
-public import TauCeti.Topology.MetricSpace.Length.Minimizer
+import TauCeti.Topology.MetricSpace.Length.Minimizer
+public import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
 
 /-!
 # Weighted barycenters of finite families in CAT(0) spaces

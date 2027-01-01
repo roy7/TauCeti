@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Complex.LinearPart
+import TauCeti.LinearAlgebra.Complex.LinearPart
 public import TauCeti.Topology.VectorBundle.Complex.Clutching
-public import TauCeti.Topology.VectorBundle.Complex.Structure
+import TauCeti.Topology.VectorBundle.Complex.Structure
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Comparing two complex structures on a real vector bundle

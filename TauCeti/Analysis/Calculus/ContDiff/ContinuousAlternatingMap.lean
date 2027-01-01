@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.Basic
-public import TauCeti.Data.Nat.Factorial.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousMultilinearMap
-public import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
-public import TauCeti.Analysis.Normed.Operator.LinearIsometry
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Data.Nat.Factorial.Basic
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousMultilinearMap
+import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
+import TauCeti.Analysis.Normed.Operator.LinearIsometry
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Smooth pullback of continuous alternating maps

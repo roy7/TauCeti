@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.FGContinuous
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.FGContinuous
 public import TauCeti.GroupTheory.CrossedCocycle.WildCutoff
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+public import Mathlib.RingTheory.Jacobson.Radical
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Finite wild ramification of crossed cocycles with values in an affine group

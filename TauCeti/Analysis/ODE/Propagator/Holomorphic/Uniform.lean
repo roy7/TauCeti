@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
+import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
 public import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.Analysis.Complex.WeaklyHolomorphic
 import TauCeti.Analysis.ODE.Propagator.ParameterContinuity
+public import TauCeti.Analysis.ODE.Propagator
 
 /-!
 # Holomorphy of the propagator uniformly in time

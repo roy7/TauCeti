@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Center
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 
 /-!
 # The scalar subgroup of the general linear group

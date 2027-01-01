@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Neck.Basic
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
 import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
 import TauCeti.Geometry.Symplectic.Floer.Energy
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift

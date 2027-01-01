@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.FractionalIdeal
-public import TauCeti.NumberTheory.NumberField.CMType.Basic
+import TauCeti.NumberTheory.NumberField.CMField.FractionalIdeal
+import TauCeti.NumberTheory.NumberField.CMType.Basic
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.RingTheory.Norm.Transitivity
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
@@ -22,6 +22,11 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
+import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import TauCeti.RingTheory.IntegralClosure.Subfield
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import Mathlib.RingTheory.FractionalIdeal.Extended
 
 /-!
 # Sign prescription in a CM field

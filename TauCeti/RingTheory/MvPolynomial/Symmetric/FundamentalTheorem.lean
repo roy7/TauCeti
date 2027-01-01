@@ -14,6 +14,10 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import Mathlib.Algebra.MvPolynomial.Funext
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Properties of elementary-symmetric coordinates in the fundamental theorem

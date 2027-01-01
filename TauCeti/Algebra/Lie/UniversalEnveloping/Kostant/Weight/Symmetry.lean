@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.InvariantRestrict
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cartan symmetries and integral weight components

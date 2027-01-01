@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 public import Mathlib.Algebra.Group.TransferInstance
 public import Mathlib.Topology.ContinuousMap.Algebra
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Basic
+public import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Descent of vector-bundle maps from coordinates

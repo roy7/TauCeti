@@ -5,12 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
 public import Mathlib.GroupTheory.Divisible
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.CoprimeDescent
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Vanishing for divisible discrete coefficients

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Cube.Dual.Complex
-public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
+import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 public import TauCeti.KnotTheory.Khovanov.Complex
-public import TauCeti.KnotTheory.Khovanov.Resolution.Mirror
+import TauCeti.KnotTheory.Khovanov.Resolution.Mirror
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Khovanov complex of the mirror diagram is the dual complex

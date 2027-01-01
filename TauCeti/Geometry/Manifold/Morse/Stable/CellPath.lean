@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Compactification
+import TauCeti.Geometry.Manifold.Morse.Gluing.Compactification
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
-public import TauCeti.Geometry.Manifold.Morse.Stable.LevelPath
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelPath
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Moore paths of the Latour cells

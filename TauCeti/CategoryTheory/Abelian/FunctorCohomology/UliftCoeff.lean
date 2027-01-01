@@ -12,7 +12,7 @@ public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-public import TauCeti.Algebra.Category.Grp.Adjunctions
+import TauCeti.Algebra.Category.Grp.Adjunctions
 public import TauCeti.Algebra.Category.ModuleCat.Basic
 public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
 public import TauCeti.CategoryTheory.Subfunctor.RelativeFree

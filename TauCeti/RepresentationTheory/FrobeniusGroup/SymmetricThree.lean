@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Perm.FinThree.Basic
 public import TauCeti.RepresentationTheory.FrobeniusGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Frobenius group: `S₃` with complement a point stabilizer

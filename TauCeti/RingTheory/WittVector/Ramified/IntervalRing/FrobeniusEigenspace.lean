@@ -11,6 +11,7 @@ import TauCeti.Algebra.Order.Archimedean.Basic
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Boundary
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Glue
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Injective
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Eigenspaces of the Frobenius on relative period annuli

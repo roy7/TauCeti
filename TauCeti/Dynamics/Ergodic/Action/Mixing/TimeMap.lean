@@ -8,6 +8,8 @@ module
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
 import TauCeti.Dynamics.Ergodic.Action.Koopman
 import TauCeti.Topology.UniformSpace.ArithmeticProgression
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Mixing of a real flow and of its time maps

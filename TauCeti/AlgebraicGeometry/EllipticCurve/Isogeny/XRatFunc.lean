@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.AdjoinTower
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.AdjoinTower
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 public import Mathlib.FieldTheory.RatFunc.IntermediateField
 -- Proof-only: `x ∘ φ` has a pole at the point at infinity.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.DegreeOneReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `x`-coordinate of an isogeny is a rational function of `x`

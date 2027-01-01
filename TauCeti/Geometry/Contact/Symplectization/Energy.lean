@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-public import TauCeti.Geometry.Contact.StableHamiltonian
+import TauCeti.Geometry.Contact.StableHamiltonian
 public import TauCeti.Geometry.Contact.Symplectization.Cylindrical
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 
 /-!
 # The ω-energy and the end energy of maps into a cylinder `ℝ × V`

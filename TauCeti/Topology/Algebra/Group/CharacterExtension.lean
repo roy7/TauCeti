@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.Duality
+import TauCeti.GroupTheory.FiniteAbelian.Duality
 public import Mathlib.GroupTheory.Divisible
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 import TauCeti.GroupTheory.Divisible.Extension
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # Extending characters from a subgroup

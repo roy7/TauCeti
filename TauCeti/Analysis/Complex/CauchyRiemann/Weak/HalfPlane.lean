@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 public import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Sobolev.Local.HalfPlane
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical solutions of the Cauchy–Riemann equation up to the real axis

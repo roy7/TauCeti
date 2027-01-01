@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.PadicEmbedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `p`-adic embeddings of a CM field and complex conjugation

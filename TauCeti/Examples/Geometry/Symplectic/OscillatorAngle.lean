@@ -9,7 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.PolarCoord
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 public import TauCeti.Geometry.Symplectic.Hamiltonian.DarbouxChart
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.ActionAngle
-public import TauCeti.Geometry.Symplectic.Manifold.Plane
+import TauCeti.Geometry.Symplectic.Manifold.Plane
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Analysis.Real.Sqrt
 

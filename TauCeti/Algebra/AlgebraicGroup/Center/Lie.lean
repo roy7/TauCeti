@@ -5,9 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Center.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Fixed
+import TauCeti.Algebra.AlgebraicGroup.Center.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Fixed
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Lie algebra of the center in characteristic zero

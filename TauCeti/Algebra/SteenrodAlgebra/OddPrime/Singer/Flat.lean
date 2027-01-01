@@ -12,6 +12,7 @@ import TauCeti.Algebra.Algebra.Subalgebra.Span
 import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Singer.FiniteSubalgebra
 import TauCeti.Algebra.SteenrodAlgebra.Singer.Flat
 import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flatness of the odd-primary Singer construction

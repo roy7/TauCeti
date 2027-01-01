@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.CylinderHomotopy
-public import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Analysis.Convex.Segment.Basic
 public import TauCeti.Analysis.Distribution.Mass.Normal
-public import TauCeti.Analysis.Distribution.TestFunction.Pullback
+import TauCeti.Analysis.Distribution.TestFunction.Pullback
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 
 /-!

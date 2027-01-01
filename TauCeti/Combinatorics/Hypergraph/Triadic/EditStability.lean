@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Colored.Stability
-public import TauCeti.Combinatorics.Hypergraph.Polyad.EditStability
+import TauCeti.Combinatorics.Hypergraph.Colored.Stability
+import TauCeti.Combinatorics.Hypergraph.Polyad.EditStability
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Exceptional polyad mass after recoloring

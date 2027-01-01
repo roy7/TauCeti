@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Constructions
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Constructions
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
 
 /-!

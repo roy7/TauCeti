@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.Hom
+import TauCeti.RingTheory.Huber.WeightedEval.Hom
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Evaluation and functoriality for `tateSeries`

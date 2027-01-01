@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Length
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.RingTheory.FittingIdeal.Determinant
 public import Mathlib.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.RingTheory.Length.Determinant
+import TauCeti.RingTheory.Length.Determinant
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.Algebra.Module.DiscreteValuationRing.ElementaryDivisors
 import TauCeti.RingTheory.FittingIdeal.ExteriorPower
 import TauCeti.RingTheory.FittingIdeal.PruferDomain
 import TauCeti.RingTheory.FittingIdeal.Span
+import TauCeti.RingTheory.Length.Endomorphism
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.KrullDimension.Basic
 
 /-!
 # Fitting ideals and module lengths

@@ -8,7 +8,9 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Averaging.Basic
 public import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 public import TauCeti.MeasureTheory.Group.Arithmetic
-public import TauCeti.RepresentationTheory.Compact.Finite
+import TauCeti.RepresentationTheory.Compact.Finite
+import TauCeti.Topology.Algebra.Module.Equiv.AutomorphismGroup
+public import TauCeti.RepresentationTheory.Compact.Haar
 
 /-!
 # Checks for averaging symbols over a compact group

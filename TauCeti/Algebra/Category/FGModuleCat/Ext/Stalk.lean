@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Ext.Comparison
+import TauCeti.Algebra.Category.FGModuleCat.Ext.Comparison
 public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.Algebra.Homology.DerivedCategory.Ext.Stalk
+import TauCeti.Algebra.Homology.DerivedCategory.Ext.Stalk
 
 /-!
 # Orthogonality of stalks of finitely generated modules

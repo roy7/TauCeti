@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.OrbitTwistSobolev
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicOrientation
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.OrbitTwistSobolev
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicOrientation
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicSobolev
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Antiperiodic
+import TauCeti.Analysis.ODE.Periodic
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
+public import TauCeti.Topology.Instances.AddCircle.Cover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-torus operators on covers along the orbit

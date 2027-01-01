@@ -15,6 +15,8 @@ import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
 import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation
 import TauCeti.MeasureTheory.Function.L2Space.InnerSL
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Finite cokernels of the linearized operator

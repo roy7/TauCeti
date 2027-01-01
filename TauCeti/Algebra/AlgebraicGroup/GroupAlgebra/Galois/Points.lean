@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Map
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.HomEquiv
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.SplitPoints
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Points of a descended group algebra

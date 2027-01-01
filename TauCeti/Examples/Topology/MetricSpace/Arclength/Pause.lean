@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import Mathlib.Analysis.ConstantSpeed
 
 /-!
 # Checks for the arclength factorization: a curve with a pause

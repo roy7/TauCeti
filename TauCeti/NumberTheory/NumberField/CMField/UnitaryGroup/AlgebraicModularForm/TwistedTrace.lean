@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Coinduced.Twist
-public import TauCeti.RepresentationTheory.HeckeOperator.Coinduced
-public import TauCeti.RepresentationTheory.HeckeOperator.TwistedTrace
+import TauCeti.RepresentationTheory.HeckeOperator.Coinduced
+import TauCeti.RepresentationTheory.HeckeOperator.TwistedTrace
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+public import TauCeti.Combinatorics.Enumerative.WeightedSampleTotal
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Twisted traces on algebraic modular forms

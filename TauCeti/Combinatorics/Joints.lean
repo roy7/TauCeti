@@ -12,6 +12,7 @@ import Mathlib.Algebra.CharP.Frobenius
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.RingTheory.MvPolynomial.VanishingOnFinset
+import TauCeti.Algebra.MvPolynomial.PDeriv
 
 /-!
 # Joints of lines over arbitrary fields

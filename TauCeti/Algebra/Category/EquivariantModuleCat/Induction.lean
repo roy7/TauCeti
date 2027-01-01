@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.EquivariantModuleCat.Basic
 public import TauCeti.Algebra.Category.ModuleCat.BalancedExtension
-import TauCeti.Algebra.Algebra.SMulDistribClass
+public import TauCeti.Algebra.Algebra.SMulDistribClass
 public import Mathlib.GroupTheory.Index
+import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 
 /-!
 # Induction and restriction of equivariant modules

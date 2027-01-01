@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Haar
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Analysis.MellinTransform
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gamma integral of the archimedean Gaussian

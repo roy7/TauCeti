@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Pointed.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Differential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quotients of pointed elliptic curves by finite subgroups

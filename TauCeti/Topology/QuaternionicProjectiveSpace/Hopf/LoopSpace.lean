@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalMonoid
+import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalMonoid
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 public import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Hopf.Exact
 import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Analysis.Quaternion.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 /-!
 # The loop space of `HPⁿ` splits as `S³ × ΩS⁴ⁿ⁺³`

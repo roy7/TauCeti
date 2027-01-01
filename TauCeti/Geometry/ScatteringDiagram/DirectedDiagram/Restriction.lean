@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Basic
 import TauCeti.Geometry.ScatteringDiagram.Path.Restriction.Consistency
+import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Restricting directed scattering diagrams

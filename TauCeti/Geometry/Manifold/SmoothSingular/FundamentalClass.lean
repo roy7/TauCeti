@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
-public import TauCeti.Geometry.Manifold.Degree.Collapse
-public import TauCeti.Geometry.Manifold.Degree.Homological
-public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.Degree.Collapse
+import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
 import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Components
@@ -21,6 +21,13 @@ import TauCeti.Geometry.Manifold.SmoothSingular.Cross.Loop
 import TauCeti.Geometry.Manifold.SmoothSingular.Loop
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integration against the fundamental class of a closed oriented manifold

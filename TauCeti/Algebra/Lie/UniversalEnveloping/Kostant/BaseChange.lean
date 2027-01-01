@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HopfAlgebra
-public import TauCeti.Algebra.Coalgebra.BaseChange
-public import TauCeti.Algebra.HopfAlgebra.BaseChange
-public import TauCeti.RingTheory.Subring.RationalBaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.HopfAlgebra.BaseChange
+import TauCeti.RingTheory.Subring.RationalBaseChange
 
 /-!
 # The Kostant form is an integral Hopf form of the enveloping algebra

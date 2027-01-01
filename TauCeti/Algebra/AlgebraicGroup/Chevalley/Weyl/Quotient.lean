@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Borel
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Borel
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Lift
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Root
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Root
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Word
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Weyl quotient of Chevalley data

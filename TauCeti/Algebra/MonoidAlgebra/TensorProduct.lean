@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
 public import Mathlib.RingTheory.TensorProduct.Quotient
-public import TauCeti.Algebra.MonoidAlgebra.Ideal
-public import TauCeti.Algebra.MonoidAlgebra.Prod
+import TauCeti.Algebra.MonoidAlgebra.Ideal
+import TauCeti.Algebra.MonoidAlgebra.Prod
+public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 
 /-!
 # Tensor products with monoid algebras

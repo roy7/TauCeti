@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Algebra.Homology.Homotopy
 public import TauCeti.RepresentationTheory.Continuous.TopRep.Coinduced
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Evaluation
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
 import TauCeti.Topology.Algebra.Group.Quotient.Section
+public import Mathlib.Algebra.Homology.QuasiIso
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Shapiro's lemma for continuous coinduction on locally compact groups

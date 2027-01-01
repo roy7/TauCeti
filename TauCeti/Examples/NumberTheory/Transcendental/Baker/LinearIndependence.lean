@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Baker.LinearIndependence
+import TauCeti.NumberTheory.Transcendental.Baker.LinearIndependence
 
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import TauCeti.Analysis.Real.Sqrt.Algebraic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.MultiplicativeRank
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Checks for Baker's theorem

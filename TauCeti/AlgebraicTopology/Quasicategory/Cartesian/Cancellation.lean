@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # Cancellation of Cartesian edges

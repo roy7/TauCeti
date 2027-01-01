@@ -7,6 +7,50 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
+import TauCeti.Analysis.InnerProductSpace.Density
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousMultilinearMap
+import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
+import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge
+import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfCoordinates
+import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+import TauCeti.MeasureTheory.Measure.Glue
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Analysis.Normed.Operator.LinearIsometry
+import TauCeti.Topology.Algebra.SeparationQuotient.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Topology.Homeomorph.Semiconj
+import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Topology.PartialHomeomorph.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Analysis.Calculus.FDeriv.Submodule
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Data.Fin.SuccAbove
+import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import TauCeti.Data.Nat.Factorial.Basic
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Checks for the Riemannian density

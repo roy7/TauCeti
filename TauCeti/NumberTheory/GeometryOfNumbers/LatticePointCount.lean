@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Algebra.Module.ZLattice.Basic
-public import TauCeti.MeasureTheory.Group.Measure
-public import TauCeti.NumberTheory.GeometryOfNumbers.BoundaryCount
-public import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.NumberTheory.GeometryOfNumbers.BoundaryCount
+import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Frontier
+public import TauCeti.Topology.MetricSpace.Lipschitz.Parametrizable
 
 /-!
 # Counting the lattice points of a dilated body, with a boundary-order error

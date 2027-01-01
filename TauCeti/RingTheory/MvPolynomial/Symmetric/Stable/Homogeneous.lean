@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Homogeneous symmetric functions and their specializations

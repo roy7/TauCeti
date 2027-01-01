@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Descent
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Descent
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Lifts
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quotients of finite étale moduli problems by finite groups

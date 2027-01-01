@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.RationalResidue
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.RationalResidue
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Primary
 import Mathlib.RingTheory.Prime
 import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.CubicReciprocity
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
 
 /-!
 # Eisenstein’s supplement to cubic reciprocity

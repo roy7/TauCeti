@@ -11,6 +11,7 @@ public import Mathlib.Topology.Maps.OpenQuotient
 import Mathlib.Topology.Algebra.ConstMulAction
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The space of gauge orbits of smooth Seiberg–Witten configurations

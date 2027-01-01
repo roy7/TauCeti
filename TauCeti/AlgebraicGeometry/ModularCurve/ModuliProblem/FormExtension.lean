@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.EquationDifferential
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.WeaklyHolomorphicForm
 import TauCeti.AlgebraicGeometry.ModularCurve.Ell.DifferentialGluing
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extending modular forms from a covering family of elliptic curves

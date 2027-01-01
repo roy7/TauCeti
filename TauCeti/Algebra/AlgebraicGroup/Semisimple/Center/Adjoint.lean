@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.RepresentableQuotient
 public import TauCeti.Algebra.AlgebraicGroup.Adjoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.FiniteCenter
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Finite
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The adjoint center quotient in characteristic zero

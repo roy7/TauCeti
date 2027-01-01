@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Basic
 public import TauCeti.Combinatorics.VectorPartition.Defs
-public import TauCeti.LinearAlgebra.Matrix.NonnegSolution
+import TauCeti.LinearAlgebra.Matrix.NonnegSolution
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.Data.List.TFAE
@@ -19,6 +19,7 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.TFAE
 import Mathlib.Topology.Order.Compact
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
 
 /-!
 # Vector partition functions

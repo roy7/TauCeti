@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Cone
-public import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Gradient
+import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Gradient
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.Real
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 
 /-!
 # Gradient energy on a Riemannian cone

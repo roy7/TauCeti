@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
 import TauCeti.Geometry.Manifold.DifferentialForm.LieDeriv.ExtDeriv
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The time derivative of a family of closed forms

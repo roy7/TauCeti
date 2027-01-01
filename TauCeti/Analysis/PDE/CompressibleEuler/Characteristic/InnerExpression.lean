@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.CompressibleEuler.Characteristic.NullCovector
 public import TauCeti.Analysis.PDE.CompressibleEuler.Residual
 import TauCeti.Algebra.GroupWithZero.Action.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.SMulRight
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inner expression of the compressible Euler equations

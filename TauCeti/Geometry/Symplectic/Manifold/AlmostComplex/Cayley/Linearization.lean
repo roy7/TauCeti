@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 import TauCeti.Analysis.Calculus.FDeriv.CayleyRelation
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Endomorphism
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # First-order change of an almost complex structure in the Cayley chart

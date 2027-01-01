@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Index
+import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Index
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.DetLine
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Kernel
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation
 
 /-!
 # The determinant line along a PSS plane glued to a continuation cylinder

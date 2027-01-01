@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
-public import TauCeti.Probability.GeneratingFunction
+import TauCeti.Probability.GeneratingFunction
 import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!

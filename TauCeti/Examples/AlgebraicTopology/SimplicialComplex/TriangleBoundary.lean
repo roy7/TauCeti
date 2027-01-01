@@ -9,6 +9,7 @@ import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cone
 import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.SimplexBoundary
 import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.BoundarySphere
 import TauCeti.AlgebraicTopology.Sphere.Contractible
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The triangle and its boundary under simplicial collapse

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Constant
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Tangent
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Constant
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Sum
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
+public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!
 # Global generation of `𝒪(k)`, `k ≥ 0`, and of the tangent bundle of `ℂPᵐ⁺¹` along lines

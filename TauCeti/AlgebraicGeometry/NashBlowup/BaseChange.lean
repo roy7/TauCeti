@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim.BaseChange
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Etale
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Etale
 public import TauCeti.AlgebraicGeometry.NashBlowup.Basic
-public import TauCeti.AlgebraicGeometry.NashModification.BaseChange
-public import TauCeti.AlgebraicGeometry.NashModification.Congr
+import TauCeti.AlgebraicGeometry.NashModification.BaseChange
+import TauCeti.AlgebraicGeometry.NashModification.Congr
 
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+public import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Étale localization and base change of the Nash blowup

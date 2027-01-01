@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Telescoping
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Telescoping
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.SpecialFunctions.Log.Floor
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.Order.Filter.AtTopBot.IntSequence
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The second mean is bounded by the `K`-method norm

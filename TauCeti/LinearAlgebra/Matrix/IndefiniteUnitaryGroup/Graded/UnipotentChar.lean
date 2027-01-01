@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.AddChar
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unipotent character of a graded hermitian form

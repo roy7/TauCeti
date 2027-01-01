@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 public import TauCeti.RingTheory.WittVector.RadiusRing
-public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
 public import TauCeti.RingTheory.Huber.StronglyNoetherian
+import TauCeti.Analysis.Normed.Ring.Completion
+public import TauCeti.Topology.MetricSpace.Ultra.Completion
+public import Mathlib.RingTheory.MvPowerSeries.Restricted
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restricted power series over the radius rings `A^r` are noetherian

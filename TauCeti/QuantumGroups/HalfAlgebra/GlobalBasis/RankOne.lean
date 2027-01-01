@@ -11,6 +11,7 @@ import TauCeti.FieldTheory.RatFunc.BalancedTriple.Semilinear
 import TauCeti.QuantumGroups.HalfAlgebra.RankOne
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.RatFunc
 import TauCeti.QuantumGroups.QuantumInteger.Span
+import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 
 /-!
 # The global basis of the half quantum algebra in rank one

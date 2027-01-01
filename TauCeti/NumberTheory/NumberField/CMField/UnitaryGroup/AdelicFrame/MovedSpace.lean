@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Frame coordinates and rational vectors of a moved space

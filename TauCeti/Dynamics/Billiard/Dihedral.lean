@@ -10,6 +10,8 @@ public import TauCeti.Dynamics.Billiard.ReflectionGroup
 public import TauCeti.Dynamics.Billiard.Wedge
 import TauCeti.Analysis.Complex.RootsOfUnity.Circle
 import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The dihedral group of the wedge of angle `π/n`

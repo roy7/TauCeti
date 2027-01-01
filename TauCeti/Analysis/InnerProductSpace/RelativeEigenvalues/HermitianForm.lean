@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Basic
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The trace of a real (1,1)-form relative to a Hermitian inner product

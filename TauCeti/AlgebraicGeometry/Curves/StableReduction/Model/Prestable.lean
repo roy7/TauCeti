@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Prestable
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Fiber
 
 /-!
 # Nodal and prestable models are detected on two fibres

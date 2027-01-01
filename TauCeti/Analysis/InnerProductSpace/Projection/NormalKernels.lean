@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
+import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
 
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.LinearAlgebra.LinearMap.Ker
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Orthogonal projection and semilinear transport of joint kernels

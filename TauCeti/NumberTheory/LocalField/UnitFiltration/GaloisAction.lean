@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.GaloisAction
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.LocalField.GaloisAction
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.PadicModule
 public import Mathlib.RepresentationTheory.Continuous.Basic
 public import Mathlib.RepresentationTheory.Rep.Basic
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
-import TauCeti.NumberTheory.Padics.Module
+public import TauCeti.NumberTheory.Padics.Module
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 
 /-!
 # The Galois action on the unit filtration

@@ -10,6 +10,8 @@ public import TauCeti.Topology.CategoryTheory.FullSubcategory
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.Topology.CategoryTheory.Prod
 public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Restrictions, products and action examples of topological groupoids

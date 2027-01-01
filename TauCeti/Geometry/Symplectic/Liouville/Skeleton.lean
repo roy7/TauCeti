@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Flow.Related
 import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
 import TauCeti.Topology.Order.Compact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The skeleton of a Liouville manifold

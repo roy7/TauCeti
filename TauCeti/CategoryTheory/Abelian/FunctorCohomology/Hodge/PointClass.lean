@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.RationalPoint
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.Raised
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.MayerVietoris
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.MayerVietoris
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.OpenSubfunctor
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Excision
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The classes of rational points in Hodge cohomology

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PopulationSampling.Map
-public import TauCeti.Probability.PopulationSampling.OnePair
+import TauCeti.Probability.PopulationSampling.Map
+import TauCeti.Probability.PopulationSampling.OnePair
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.Logic.Function.Update
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.Probability.PopulationSampling.Discrepancy
+import TauCeti.Probability.PopulationSampling.Distinct
+public import TauCeti.Probability.PopulationSampling.Finite
+import TauCeti.Probability.UniformSampling
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Sampling discrepancy for populations with a repeated value

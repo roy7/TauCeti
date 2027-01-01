@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
-public import TauCeti.Probability.Independence.CondExp
+import TauCeti.Probability.Independence.CondExp
 public import TauCeti.Probability.Independence.DisjointBlocks
 import Mathlib.Analysis.Normed.Module.Completion
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp

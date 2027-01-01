@@ -9,6 +9,7 @@ public import TauCeti.Analysis.LaplaceTransform.Basic
 public import Mathlib.Analysis.Calculus.DSlope
 import TauCeti.Analysis.Complex.Taylor.RapidDecay
 import TauCeti.Analysis.LaplaceTransform.PostWidder
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # A quantitative Tauberian theorem for Laplace transforms

@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.ElementaryDivisors
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
-public import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.ElementaryDivisors
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
+import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
 import Mathlib.Data.Nat.Prime.Int
 import TauCeti.Data.ZMod.Units
 import TauCeti.GroupTheory.DoubleCoset.Identity
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Coprime products of the double cosets `Γ₁(N) · diag(1, n) · Γ₁(N)`

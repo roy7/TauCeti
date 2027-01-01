@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Volume
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity and integrability of the outward boundary flux

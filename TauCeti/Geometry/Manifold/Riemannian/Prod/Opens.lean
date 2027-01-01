@@ -5,10 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Convex
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Convex
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
 public import TauCeti.Geometry.Manifold.Diffeomorph.Interval
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Products with an open second factor

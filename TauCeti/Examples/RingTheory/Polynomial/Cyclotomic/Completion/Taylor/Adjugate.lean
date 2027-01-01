@@ -8,6 +8,9 @@ module
 public import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Matrix
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Adjugate
 import TauCeti.Algebra.Regular.NatCast
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The image of the joint Taylor map: reference values

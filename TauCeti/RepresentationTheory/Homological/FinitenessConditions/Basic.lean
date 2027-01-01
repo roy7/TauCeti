@@ -8,13 +8,16 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RepresentationTheory.Rep.Iso
 public import TauCeti.Algebra.Module.FiniteFreeResolution.Basic
-public import TauCeti.Algebra.Module.PseudoCoherent.ProjectiveResolution
+import TauCeti.Algebra.Module.PseudoCoherent.ProjectiveResolution
 import Mathlib.RepresentationTheory.Homological.Resolution
 import TauCeti.Algebra.MonoidAlgebra.Eigenvector
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.GroupAlgebra.Average
 import TauCeti.RepresentationTheory.Homological.Augmentation.Basic
+public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The finiteness types `FP_n`, `FP` and `FL` of a group

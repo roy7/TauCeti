@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Flat scalar extension of fixed Lie subalgebras

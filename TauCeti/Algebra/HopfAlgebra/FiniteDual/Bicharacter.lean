@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.Bicharacter
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Functoriality
 
 import Mathlib.LinearAlgebra.TensorProduct.Projective
@@ -14,6 +14,8 @@ import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.LinearAlgebra.Coevaluation
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 /-!
 # Bicharacters and the finite dual

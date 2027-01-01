@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Order.Lattice
-public import TauCeti.Analysis.Matrix.Normed
+import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Analysis.Normed.Ring.StableSequence
-public import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Skeel's condition numbers

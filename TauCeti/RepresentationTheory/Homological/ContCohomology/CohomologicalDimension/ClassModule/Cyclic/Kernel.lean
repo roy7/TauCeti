@@ -9,6 +9,10 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cohomologi
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.MaximalProP
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cyclic-quotient kernel in the pro-p class module

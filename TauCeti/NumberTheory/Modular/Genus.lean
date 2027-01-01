@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Genus
-public import TauCeti.NumberTheory.Modular.CuspOrbits
-public import TauCeti.NumberTheory.Modular.EllipticOrbits
+import TauCeti.NumberTheory.Modular.CuspOrbits
+import TauCeti.NumberTheory.Modular.EllipticOrbits
+public import TauCeti.NumberTheory.Modular.CosetTriple
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The genus of the modular triple is the genus of the modular curve

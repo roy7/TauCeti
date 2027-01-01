@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.RadialIntegrand
 import TauCeti.MeasureTheory.Function.DeLaValleePoussin
 import TauCeti.MeasureTheory.Measure.Interval
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Continuity of integer-weight polylogarithms

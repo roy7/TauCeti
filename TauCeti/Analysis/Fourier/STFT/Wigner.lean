@@ -10,9 +10,10 @@ public import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 public import TauCeti.MeasureTheory.Group.Inversion
 public import TauCeti.MeasureTheory.Function.Lp.Dilation
-public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Function.Lp.Star
 import Mathlib.Tactic.Module
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cross-Wigner distribution

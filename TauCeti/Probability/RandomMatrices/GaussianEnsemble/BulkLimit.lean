@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Determinantal.JointCountLaw
-public import TauCeti.Probability.Determinantal.Kernel.Fredholm
+import TauCeti.Probability.Determinantal.Kernel.Fredholm
 public import TauCeti.Probability.Determinantal.SineKernel
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LocalScaling
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LocalScaling
 import TauCeti.Algebra.Order.Ring.Abs
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Bulk
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Oscillator
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosSinCombination
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Determinantal
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 
 /-!
 # The bulk scaling limit of the GUE

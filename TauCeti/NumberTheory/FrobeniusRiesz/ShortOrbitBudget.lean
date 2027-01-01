@@ -8,10 +8,13 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.ShortOrbit
+import TauCeti.NumberTheory.NumberField.Cyclotomic.ShortOrbit
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.Harmonic.Progressions
 import Mathlib.Data.Nat.Log
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.Real.Subfield
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Uniform transfer for the short Frobenius orbit budget

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Discriminant.Opposite
+import TauCeti.RingTheory.Discriminant.Opposite
 public import TauCeti.RingTheory.IntegralOrder.Basic
 import TauCeti.RingTheory.Semisimple.Trace.Isotypic
+public import TauCeti.RingTheory.Discriminant.Regular
 
 /-!
 # Regular discriminants of orders

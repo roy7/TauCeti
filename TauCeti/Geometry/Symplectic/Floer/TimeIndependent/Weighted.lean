@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
+import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weighted linearized operator along a time-independent cylinder

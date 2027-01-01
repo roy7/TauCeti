@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 public import TauCeti.RingTheory.WittVector.FiniteField
 public import TauCeti.RingTheory.WittVector.HomEquiv
+public import Mathlib.FieldTheory.Finite.GaloisField
 
 /-!
 # The Galois group of `W(k)[1/p]` over `ℚ_p`, for a finite field `k`

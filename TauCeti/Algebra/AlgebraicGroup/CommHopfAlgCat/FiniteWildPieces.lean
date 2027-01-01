@@ -11,7 +11,7 @@ public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.AffineClopenF
 public import TauCeti.GroupTheory.CrossedCocycle.WildCutoff
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 public import TauCeti.Topology.Algebra.Group.RelOpenNormalSubgroup
-import TauCeti.Data.Nat.Cast.IsUnit
+public import TauCeti.Data.Nat.Cast.IsUnit
 
 /-!
 # The finite-wild pieces of the scheme of crossed cocycles

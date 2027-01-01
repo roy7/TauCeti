@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.Analytic.Constructions
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.Ring.CayleyChart
+import TauCeti.Topology.Algebra.Ring.CayleyChart
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Analysis.Normed.Ring.Units
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.Ring.CayleyChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cayley chart on square roots of `-1` in a Banach algebra

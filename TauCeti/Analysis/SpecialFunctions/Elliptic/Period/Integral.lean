@@ -23,6 +23,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Discriminant
 import Mathlib.Analysis.Calculus.Darboux
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.MeasureTheory.Function.JacobianOneDim
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Conjugation
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The real period as an integral over the real points

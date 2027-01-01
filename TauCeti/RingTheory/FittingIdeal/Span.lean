@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.FittingIdeal.Basic
 import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.RingTheory.Ideal.Colon
 
 /-!
 # Minors ideals and generating families

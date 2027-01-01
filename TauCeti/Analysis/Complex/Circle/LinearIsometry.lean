@@ -9,6 +9,9 @@ public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Geometry.Sphere.LinearIsometry
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The action of linear isometries of the plane on the circle

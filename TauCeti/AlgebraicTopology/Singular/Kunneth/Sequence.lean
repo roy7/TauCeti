@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Basic
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
 import Mathlib.Algebra.Category.ModuleCat.Projective
@@ -19,6 +19,9 @@ import TauCeti.AlgebraicTopology.Singular.Point
 import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.CategoryTheory.GradedObject
 import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Künneth short exact sequence for singular homology

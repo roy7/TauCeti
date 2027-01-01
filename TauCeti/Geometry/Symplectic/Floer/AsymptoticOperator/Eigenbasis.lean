@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Frame
-import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Frame
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+public import TauCeti.Geometry.Symplectic.AlmostComplex.Frame
 
 /-!
 # The eigenbasis of the asymptotic operator for a loop of compatible structures

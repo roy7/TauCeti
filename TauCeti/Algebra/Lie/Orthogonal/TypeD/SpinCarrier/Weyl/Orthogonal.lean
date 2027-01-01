@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.ChevalleyRelations
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.ChevalleyRelations
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Basic
 
 /-!
 # Orthogonal Weyl words in the type-D spin carrier

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Relation
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.AGM.SecondKind
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Relation
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.AGM.SecondKind
+public import Mathlib.Analysis.SpecialFunctions.ArithmeticGeometricMean
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Gauss–Brent–Salamin formula for `π`

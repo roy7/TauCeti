@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit
-public import TauCeti.LinearAlgebra.Matrix.Signature
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit
+import TauCeti.LinearAlgebra.Matrix.Signature
 import TauCeti.Algebra.Lie.Symplectic.Basic
 import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.Geometry.Lie.Subgroup.Symplectic
 import TauCeti.Geometry.Symplectic.ConleyZehnder
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # The Conley–Zehnder index of the constant orbits of a small Hamiltonian

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Octonion.Automorphism
-public import TauCeti.RepresentationTheory.Intertwining.Cancellation
+import TauCeti.RepresentationTheory.Intertwining.Cancellation
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The octonion representation splits off a trivial line

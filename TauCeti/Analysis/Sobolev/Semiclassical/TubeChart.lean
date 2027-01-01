@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Changes of tube chart in the mixed semiclassical Sobolev norms

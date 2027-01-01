@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalHomeomorph
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Transport
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Transport
 
 /-!
 # Local orientations along local homeomorphisms

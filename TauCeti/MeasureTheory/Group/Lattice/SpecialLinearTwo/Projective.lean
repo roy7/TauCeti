@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.FundamentalDomain.QuotientGroup
-public import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Covolume
+import TauCeti.MeasureTheory.Group.FundamentalDomain.QuotientGroup
+import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Covolume
 public import TauCeti.MeasureTheory.Measure.Haar.Matrix.ProjectiveSpecialLinearTwo
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Basic
+import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+public import TauCeti.MeasureTheory.Group.Lattice
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.MeasureTheory.Group.QuotientGroup
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 
 /-!
 # The covolume of `PSL(2, ℤ)` in `PSL(2, ℝ)`

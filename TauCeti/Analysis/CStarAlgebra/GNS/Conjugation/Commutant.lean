@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.GNS.Conjugation.Basic
 public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
 public import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # Conjugating the GNS von Neumann algebra by the modular conjugation

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.CompactSupport
-public import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Analysis.Sobolev.CompactSupport
+import TauCeti.Analysis.Sobolev.W1p.Density
 public import TauCeti.Analysis.Sobolev.W1p.Extension
-public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactly supported Sobolev functions have zero boundary values

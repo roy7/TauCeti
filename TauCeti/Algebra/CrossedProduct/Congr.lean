@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.RingCongr
+import TauCeti.Algebra.CrossedProduct.RingCongr
+public import TauCeti.Algebra.CrossedProduct.Basic
 
 /-!
 # Transport of crossed products along an algebra equivalence

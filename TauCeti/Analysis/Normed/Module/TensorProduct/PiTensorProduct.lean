@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.PiTensorProduct.Projective.Normed
+import TauCeti.Analysis.Normed.Module.PiTensorProduct.Projective.Normed
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
+public import TauCeti.Analysis.Normed.Module.PiTensorProduct.Projective.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
 
 /-!
 # Binary and finite-family projective tensor products

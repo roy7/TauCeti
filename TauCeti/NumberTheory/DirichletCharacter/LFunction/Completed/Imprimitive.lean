@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 public import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.DirichletCharacter.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # The functional equation of an imprimitive Dirichlet L-function

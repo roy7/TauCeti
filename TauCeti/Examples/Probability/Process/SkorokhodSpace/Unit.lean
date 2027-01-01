@@ -10,6 +10,7 @@ import TauCeti.Examples.Probability.Process.SkorokhodSpace.FiniteDimensional
 import TauCeti.Probability.Process.SkorokhodSpace.Map.Basic
 import TauCeti.Topology.Order.Cadlag
 import TauCeti.Topology.UnitInterval.NNReal
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: càdlàg paths on the unit interval and restrictions

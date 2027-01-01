@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
 public import Mathlib.GroupTheory.Complement
+public import TauCeti.GroupTheory.GraphOfGroups.Path
+public import TauCeti.Combinatorics.Graph.Serre.SpanningTree
 
 /-!
 # The normal form theorem for paths in a graph of groups

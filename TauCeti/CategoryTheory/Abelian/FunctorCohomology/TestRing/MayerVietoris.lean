@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.TestRing
-public import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
+import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
 import Mathlib.CategoryTheory.Abelian.CommSq
 import TauCeti.Algebra.Homology.Ext.MayerVietoris
+import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 
 /-!
 # Mayer–Vietoris for the cohomology of functors on rings

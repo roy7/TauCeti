@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Isomorphisms
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
+public import TauCeti.Geometry.Symplectic.AlmostComplex
 
 /-!
 # Almost complex structures on quotient spaces

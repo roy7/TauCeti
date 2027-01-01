@@ -8,17 +8,20 @@ module
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import Mathlib.Topology.Instances.Rat
 public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
-public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.FiniteField
+import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.FiniteField
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.Algebra.BigOperators.Field
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Data.Nat.Choose.Basic
-import TauCeti.Data.ZMod.MulCastHom
+public import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.LinearAlgebra.Matrix.Defs
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The local density of a `ℤ_p`-lattice

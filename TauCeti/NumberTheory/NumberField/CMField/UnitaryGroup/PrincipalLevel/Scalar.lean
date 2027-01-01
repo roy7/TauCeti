@@ -9,10 +9,11 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.ResidueReduction
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Units
 import TauCeti.NumberTheory.NumberField.CMField.Split.Idele
 import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 
 /-!
 # Scalar matrices at principal unitary levels

@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
 import TauCeti.RingTheory.Splinter.Descent
+import TauCeti.RingTheory.RegularLocalRing.Basic
 
 /-!
 # The direct summand theorem in dimension at most two

@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Biprod
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
-public import TauCeti.AlgebraicGeometry.Modules.Sections
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import Mathlib.CategoryTheory.ExtremalEpi
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite-type quasi-coherent submodules

@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Corner.Atlas
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Orientation
-public import TauCeti.Geometry.Manifold.Orientation.Glue
+import TauCeti.Geometry.Manifold.Boundary.Collar.Orientation
+import TauCeti.Geometry.Manifold.Orientation.Glue
 public import TauCeti.Geometry.Manifold.Orientation.Prod
-public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.Boundary.Corner.Smooth
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orienting the rounded product

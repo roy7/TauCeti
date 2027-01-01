@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.PartitionDescent
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
-public import TauCeti.RingTheory.TestRing
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.PartitionDescent
+import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
+import TauCeti.RingTheory.TestRing
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Zariski descent for the generic rings of `p`-adic tests

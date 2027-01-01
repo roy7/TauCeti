@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Remainder
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Remainder
 import Mathlib.Analysis.Complex.PhragmenLindelof
 import TauCeti.Analysis.Complex.AbsMax
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.NearZero
 import TauCeti.Analysis.SpecialFunctions.Gamma.ModulusProduct
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Sector
+public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Basic
+import TauCeti.Analysis.Complex.SlitPlane
+import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 /-!
 # Positivity of the real part of the Stirling remainder

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import TauCeti.Algebra.Homology.ModuleCat.PseudoCoherent
-public import TauCeti.Algebra.Homology.ModuleCat.TorAmplitude
+import TauCeti.Algebra.Homology.ModuleCat.TorAmplitude
 import Mathlib.RingTheory.Flat.CategoryTheory
 import TauCeti.Algebra.Homology.Embedding.TruncLE
 import TauCeti.Algebra.Homology.ModuleCat.FiberVanishing
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # Finite projective models from residue-field bounds

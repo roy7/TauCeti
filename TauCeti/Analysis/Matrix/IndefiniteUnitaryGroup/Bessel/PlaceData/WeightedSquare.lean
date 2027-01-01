@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.DepthWeight
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.PairingKernel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Depth-weighted square sums over Bessel floors

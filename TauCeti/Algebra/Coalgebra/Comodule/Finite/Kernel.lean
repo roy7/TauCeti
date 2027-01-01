@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
 import TauCeti.Algebra.Coalgebra.Comodule.OfSubmodule
 import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
+public import TauCeti.Algebra.Coalgebra.Comodule.Limits
 
 /-!
 # Kernels of morphisms of finitely generated comodules

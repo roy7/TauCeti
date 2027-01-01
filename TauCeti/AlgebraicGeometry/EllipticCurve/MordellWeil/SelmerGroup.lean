@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.LocalCondition
-public import TauCeti.GroupTheory.Index.NSmul
+import TauCeti.GroupTheory.Index.NSmul
 
 /-!
 # The 2-Selmer group, and the Mordell–Weil rank bound it gives

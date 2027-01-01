@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Localization
+import TauCeti.Analysis.PDE.Regularity.Hessian.Localization
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Matrix.Contraction.LpNorm
 import TauCeti.Analysis.SpecificLimits.Absorption
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The interior Calderón–Zygmund estimate on balls

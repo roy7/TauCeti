@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.WeakKernels
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.CategoryTheory.Idempotents.Basic
 
 /-!
 # Projective objects and projective dimension in `mod C`

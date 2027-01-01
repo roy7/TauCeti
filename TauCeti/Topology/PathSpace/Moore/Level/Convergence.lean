@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Monoid.Defs
-public import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.CompactOpen
 public import TauCeti.Topology.PathSpace.Moore.Level
 import TauCeti.Topology.Order.IntermediateValue
 

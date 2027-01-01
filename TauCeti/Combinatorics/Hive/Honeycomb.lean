@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Group.Pi.FinThree
+import TauCeti.Algebra.Order.Group.Pi.FinThree
 public import TauCeti.Combinatorics.Hive.SimplicialInterpolation
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FinCases

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.CartanChart
+import TauCeti.Geometry.Lie.Subgroup.CartanChart
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # The identity slice chart of a closed subgroup

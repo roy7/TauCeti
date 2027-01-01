@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Rotation
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Duals and split simple families

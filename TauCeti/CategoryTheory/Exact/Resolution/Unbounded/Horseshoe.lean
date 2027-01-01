@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.Splitting
+import TauCeti.Algebra.Homology.ShortComplex.Splitting
 public import TauCeti.CategoryTheory.Exact.Resolution.Unbounded.Basic
-public import TauCeti.CategoryTheory.Exact.Resolution.ConflationRow
+import TauCeti.CategoryTheory.Exact.Resolution.ConflationRow
+public import Mathlib.Algebra.Order.Group.Nat
 
 /-!
 # The unbounded projective horseshoe lemma

@@ -12,9 +12,9 @@ public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Algebra.Module.Cardinality
 public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 public import Mathlib.Topology.Perfect
-public import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Analysis.Normed.Ring.Units
 public import TauCeti.RingTheory.ProfiniteRing
-public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 import Mathlib.Algebra.AlgebraicCard
 import Mathlib.Analysis.Normed.Group.Ultra
 import Mathlib.RingTheory.Filtration
@@ -28,6 +28,8 @@ import TauCeti.LinearAlgebra.Quotient.Pi.SpanSingleton
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.Topology.Perfect
+import TauCeti.Topology.Algebra.IsOpenUnits
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-adic integers: units, norms and local-global statements

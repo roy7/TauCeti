@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.SplitMultiplicative
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.SplitMultiplicative
 public import TauCeti.NumberTheory.GaloisRepresentation.Protected
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Continuous
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Split multiplicative reduction gives protected places

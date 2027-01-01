@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
-public import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Finite projective dimension and the graded Cartan map

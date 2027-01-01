@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.Basic
-import Mathlib.LinearAlgebra.Isomorphisms
+public import Mathlib.LinearAlgebra.Isomorphisms
 
 /-!
 # Pseudo-inverses of linear maps of semisimple modules

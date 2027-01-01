@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
-public import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Delete
 
 /-!
 # The bridge forest of a multigraph

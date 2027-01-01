@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
-public import TauCeti.Topology.Algebra.WeightedProjectiveSpace
+import TauCeti.Topology.Algebra.WeightedProjectiveSpace
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
-import TauCeti.Topology.Algebra.WeightedProjectiveSpace.WeightedSphere
+public import TauCeti.Topology.Algebra.WeightedProjectiveSpace.WeightedSphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Delzant quotients of simplices are weighted projective spaces

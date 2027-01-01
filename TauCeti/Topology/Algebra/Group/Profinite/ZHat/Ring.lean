@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Topology.Algebra.Ring.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The ring of profinite integers

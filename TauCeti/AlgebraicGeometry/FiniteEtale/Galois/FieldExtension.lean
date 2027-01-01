@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Homomorphism
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Homomorphism
 public import TauCeti.AlgebraicGeometry.Geometrically.BaseChange
 import TauCeti.AlgebraicGeometry.FiniteEtale.FieldExtension
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Clopen
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Étale fundamental groups under algebraic extensions of the ground field

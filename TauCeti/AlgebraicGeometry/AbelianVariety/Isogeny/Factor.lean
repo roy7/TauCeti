@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.AbelianVariety.Image
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Coefficient
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
 
 /-!
 # Isogeny factors of abelian varieties

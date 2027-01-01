@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.LoopChain
+public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The fibration theorem for the height function of the circle

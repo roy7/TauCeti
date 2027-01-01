@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Smoothness
-public import TauCeti.NumberTheory.MaassForms.Laplacian
+import TauCeti.NumberTheory.MaassForms.Laplacian
 public import TauCeti.NumberTheory.MaassForms.Petersson
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Maass forms and Maass cusp forms of level `N` with nebentypus

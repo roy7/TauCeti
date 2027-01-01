@@ -12,6 +12,8 @@ public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Idempotent
 import TauCeti.Analysis.CStarAlgebra.Unitary.Polar
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Projections and projective modules over a unital C⋆-algebra

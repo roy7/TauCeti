@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
-public import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
+import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
 
 /-!
 # Duality of determinant lines

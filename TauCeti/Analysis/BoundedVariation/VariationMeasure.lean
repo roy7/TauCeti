@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.TotalVariation
-public import TauCeti.MeasureTheory.Measure.ContentOfOpens
+import TauCeti.MeasureTheory.Measure.ContentOfOpens
 import TauCeti.Topology.Sets.Opens
 
 /-!

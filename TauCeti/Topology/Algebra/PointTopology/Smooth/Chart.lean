@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 public import Mathlib.Topology.IsLocalHomeomorph
-public import TauCeti.RingTheory.Extension.Presentation.Submersive
+import TauCeti.RingTheory.Extension.Presentation.Submersive
 public import TauCeti.Topology.Algebra.PointTopology.AnalyticChart
-public import TauCeti.Topology.Algebra.PointTopology.Presentation
+import TauCeti.Topology.Algebra.PointTopology.Presentation
 import TauCeti.Analysis.MvPolynomial.Implicit
 import TauCeti.LinearAlgebra.Matrix.MaximalMinor
 import TauCeti.RingTheory.MvPolynomial.TrivSqZeroExt
@@ -18,6 +18,9 @@ import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.RingTheory.Kaehler.Section
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Localization
+public import TauCeti.RingTheory.Extension.Presentation.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Local charts on the points of smooth algebras

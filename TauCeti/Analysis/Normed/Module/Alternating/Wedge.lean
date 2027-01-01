@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
-public import TauCeti.Analysis.Normed.Module.Alternating.Curry
-public import TauCeti.Data.Fin.Basic
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Data.Fin.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+public import Mathlib.Analysis.Normed.Module.Alternating.Curry
 
 /-!
 # Norm estimates and interior products of paired wedges

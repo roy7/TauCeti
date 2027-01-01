@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Basic
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.RingTheory.AlgebraTower
 import Mathlib.RingTheory.Finiteness.Projective
@@ -16,6 +16,7 @@ import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.LinearAlgebra.Basis.OfSMulTower
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Bases of monoid algebras from right representatives

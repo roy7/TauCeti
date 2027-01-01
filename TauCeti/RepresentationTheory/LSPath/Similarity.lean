@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Crystal.Similarity
-public import TauCeti.RepresentationTheory.LSPath.CappedReflection
+import TauCeti.RepresentationTheory.LSPath.CappedReflection
 public import TauCeti.RepresentationTheory.LSPath.Crystal.Normal
 public import TauCeti.RepresentationTheory.LSPath.Crystal.Operations
 public import TauCeti.RepresentationTheory.LSPath.RationalChain
 import TauCeti.Data.Option.Basic
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
+public import TauCeti.RepresentationTheory.LSPath.Stretch
 
 /-!
 # Littelmann's path similarity under positive-scalar dilation and stretching

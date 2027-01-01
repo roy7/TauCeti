@@ -10,7 +10,11 @@ public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 public import TauCeti.GroupTheory.GroupExtension.Quotient.Basic
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.BaseChange
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CosetBasis
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CosetBasis
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Restrict
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Completed group algebras as crossed products

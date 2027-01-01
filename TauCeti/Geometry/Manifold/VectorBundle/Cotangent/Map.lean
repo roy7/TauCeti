@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The cotangent map of a map with invertible differentials

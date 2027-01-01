@@ -13,6 +13,7 @@ import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.Asymptotics.Expansion.Poincare
 import TauCeti.Analysis.SpecificLimits.Normed
+import TauCeti.Analysis.SpecialFunctions.Pow.Factorial
 
 /-!
 # Algebra of Gevrey asymptotic functions

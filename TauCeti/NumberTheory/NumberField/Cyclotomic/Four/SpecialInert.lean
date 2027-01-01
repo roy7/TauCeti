@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
 public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert.VerySpecial
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
 import TauCeti.NumberTheory.NumberField.Ideal.DegreeOne

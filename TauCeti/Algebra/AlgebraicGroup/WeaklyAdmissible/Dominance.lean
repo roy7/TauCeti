@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.SlopeTuple
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.SlopeTuple
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Basic
 public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Basis
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Tower
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Existence
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.SlopeTuple
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Newton inequality for weakly admissible pairs

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Hypoexponential.PDF
 import TauCeti.Probability.Distributions.Gamma.Pi
 import TauCeti.Probability.Distributions.Gamma.PDF
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Strict positivity of hypoexponential densities

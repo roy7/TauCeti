@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.Geometry.Manifold.ContMDiff.Defs
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.SelfModel
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dilatation of maps between Riemann surfaces

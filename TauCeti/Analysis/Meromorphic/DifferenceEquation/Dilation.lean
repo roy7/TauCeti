@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Basic
+import TauCeti.Analysis.Meromorphic.Basic
 import TauCeti.Topology.Algebra.Module.DilationExtension
+public import Mathlib.Analysis.Meromorphic.Basic
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Meromorphic continuation along a contracting dilation

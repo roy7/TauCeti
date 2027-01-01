@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
 public import TauCeti.LinearAlgebra.QuadraticForm.Matrix
 public import TauCeti.LinearAlgebra.QuadraticForm.ScalarExtension
 import TauCeti.LinearAlgebra.FreeModule.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Values of a nondegenerate quadratic form

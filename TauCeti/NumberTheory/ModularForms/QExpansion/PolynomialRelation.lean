@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
-public import TauCeti.Analysis.Meromorphic.BivariatePolynomial
+import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
+import TauCeti.Analysis.Meromorphic.BivariatePolynomial
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # Polynomial relations between Laurent expansions at the cusp

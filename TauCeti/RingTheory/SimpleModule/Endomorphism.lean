@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.LinearAlgebra.End.Idempotent
 import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Simple modules from one-dimensional endomorphism rings

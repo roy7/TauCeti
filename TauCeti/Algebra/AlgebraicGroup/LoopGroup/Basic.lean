@@ -15,6 +15,8 @@ import TauCeti.Algebra.AlgebraicGroup.Trivial
 import TauCeti.RingTheory.AdicCompletion.Pow
 import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Ideal
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # Formal loop groups and their congruence subgroups

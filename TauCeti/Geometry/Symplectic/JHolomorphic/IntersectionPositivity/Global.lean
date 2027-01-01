@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IntersectionIndex
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.IntersectionNumber
+import TauCeti.Geometry.Manifold.IntersectionNumber
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Support
 import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
@@ -19,6 +19,9 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.LocalIndex
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positivity of intersections of pseudoholomorphic curves, singular curves included

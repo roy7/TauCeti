@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
-public import TauCeti.RepresentationTheory.Smooth.Invariants.Ext
+import TauCeti.RepresentationTheory.Smooth.Invariants.Ext
 import TauCeti.NumberTheory.LocalField.UnitFiltration.UnitProOrder
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.RepresentationTheory.Smooth.Admissible
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 
 /-!
 # `Ext` groups of a compactly induced representation of `Eˣ` in every degree

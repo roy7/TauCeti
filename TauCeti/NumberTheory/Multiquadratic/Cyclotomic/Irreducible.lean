@@ -12,6 +12,9 @@ import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.NumberTheory.Cyclotomic.QuadraticBaseChange
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Conductor
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.NumberTheory.FundamentalDiscriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cyclotomic polynomials over quadratic number fields

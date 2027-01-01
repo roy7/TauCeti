@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
-public import TauCeti.Geometry.Symplectic.Flux.Flow
-public import TauCeti.Geometry.Symplectic.Flux.Trans
+import TauCeti.Geometry.Symplectic.Flux.Flow
+import TauCeti.Geometry.Symplectic.Flux.Trans
+public import TauCeti.Geometry.Symplectic.Flux
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flux group and the endpoint flux homomorphism

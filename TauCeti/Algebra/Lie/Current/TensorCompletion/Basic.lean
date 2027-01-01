@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.HahnModule
+import TauCeti.Algebra.Lie.Current.HahnModule
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Quotient
 
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 
 import Mathlib.Topology.UniformSpace.CompleteSeparated
+public import TauCeti.Algebra.Lie.Current.Topology
+public import TauCeti.RingTheory.LaurentSeries.Lattice
 
 /-!
 # The inverse limit of current order quotients

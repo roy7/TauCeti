@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.GlobalDimension
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.SimpleDimension
+import TauCeti.Algebra.Module.ProjectiveCover.GlobalDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.SimpleDimension
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Cover
+public import TauCeti.RingTheory.GlobalDimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Global dimension and standard modules

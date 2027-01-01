@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local `H^{s,p}` regularity of distributional sections, read in a chart

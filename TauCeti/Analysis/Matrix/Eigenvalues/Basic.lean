@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.Data.Fin.Tuple.Sort
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
-public import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 public import TauCeti.Analysis.Matrix.SelfAdjoint
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.Matrix.EuclideanLin

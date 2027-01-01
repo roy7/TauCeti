@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.Algebra.WordFiltration.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # The PBW filtration of a universal enveloping algebra

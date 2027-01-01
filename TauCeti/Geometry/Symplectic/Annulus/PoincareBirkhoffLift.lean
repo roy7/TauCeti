@@ -10,6 +10,8 @@ public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 public import TauCeti.Geometry.Symplectic.Annulus.DensityNormalization
 public import TauCeti.Geometry.Symplectic.Shear
 import TauCeti.Geometry.Symplectic.Annulus.Strip.Extension
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # Lifts of area-preserving annulus maps with a boundary twist

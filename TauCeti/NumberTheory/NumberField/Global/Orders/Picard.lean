@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.ProperIdeal
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
+public import Mathlib.RingTheory.ClassGroup.Basic
 
 /-!
 # Invertible ideals and the Picard group of an order

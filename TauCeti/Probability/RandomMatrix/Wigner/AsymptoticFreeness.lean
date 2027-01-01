@@ -6,17 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Combinatorics.TreeWalk.Pairing
+import TauCeti.Combinatorics.TreeWalk.Pairing
 public import TauCeti.Probability.FreeProbability.Distribution.Convergence
 public import TauCeti.Probability.FreeProbability.Law.Basic
 public import TauCeti.Probability.FreeProbability.Semicircular.System
-public import TauCeti.Probability.RandomMatrix.MomentBounds
+import TauCeti.Probability.RandomMatrix.MomentBounds
 import Mathlib.Analysis.PSeries
 import TauCeti.Data.Nat.Factorial.Asymptotics
 import TauCeti.Probability.Moments.Chebyshev
 import TauCeti.Probability.RandomMatrix.Covariance
 import TauCeti.Probability.RandomMatrix.SpectralMeasure.Moments
 import TauCeti.Probability.RandomMatrix.Wigner.Trace.Integrability
+import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Combinatorics.NoncrossingPartition.Pairing
 
 /-!
 # Asymptotic freeness of independent Wigner matrices

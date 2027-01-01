@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.ValuationRing
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.ValuationRing
 import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Cover
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Over a valuation ring, theta coordinates span the sections

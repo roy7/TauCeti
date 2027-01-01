@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
-public import TauCeti.Analysis.StarAlgebra.GNS.UnitaryMatrix
+import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
+import TauCeti.Analysis.StarAlgebra.GNS.UnitaryMatrix
 import TauCeti.Analysis.StarAlgebra.GNS.Hopf
+public import TauCeti.Analysis.StarAlgebra.GNS.Bounded
+public import TauCeti.Algebra.HopfAlgebra.Integral.Haar
+public import TauCeti.Algebra.Coalgebra.Star
 
 /-!
 # The Haar GNS representation of a compact-type Hopf star algebra

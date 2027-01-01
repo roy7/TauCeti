@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Isotropy
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Isotropy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Index
 import TauCeti.LinearAlgebra.Dual.PosDef
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The critical values of the norm square of a torus moment map are finite

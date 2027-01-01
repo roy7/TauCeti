@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Reduction
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
 import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Splitting
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The index of a principal congruence subgroup in its Bianchi group

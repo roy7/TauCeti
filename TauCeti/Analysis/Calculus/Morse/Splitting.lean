@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Bott
+import TauCeti.Analysis.Calculus.Morse.Bott
 import TauCeti.Analysis.Calculus.ContDiff.Shear
 import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.Calculus.Morse.LocalNormalForm
+public import TauCeti.Analysis.Calculus.Morse.Index
 
 /-!
 # The splitting lemma in product coordinates

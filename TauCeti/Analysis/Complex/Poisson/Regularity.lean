@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Fourier
-public import TauCeti.Analysis.Sobolev.Circle.Multiplier
+import TauCeti.Analysis.Complex.Poisson.Fourier
+import TauCeti.Analysis.Sobolev.Circle.Multiplier
+public import TauCeti.Analysis.Sobolev.Circle.Basic
+public import TauCeti.Analysis.Complex.Poisson.Dilation
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Fourier regularity of positive powers of Poisson polynomials

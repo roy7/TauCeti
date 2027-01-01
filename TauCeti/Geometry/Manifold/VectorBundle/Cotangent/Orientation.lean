@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
 public import TauCeti.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Topology.VectorBundle.Orientation.Comap
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Orientation.Comap
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 
 /-!

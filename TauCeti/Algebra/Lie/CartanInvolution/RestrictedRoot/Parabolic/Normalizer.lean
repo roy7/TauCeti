@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Lie.Normalizer
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Basic
 import TauCeti.Algebra.Lie.CartanInvolution.Spectral
 import TauCeti.Algebra.Lie.Subalgebra.Engel
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Standard parabolic subalgebras are self-normalizing

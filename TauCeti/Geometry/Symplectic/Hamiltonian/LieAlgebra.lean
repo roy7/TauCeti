@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Ideal
-public import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
+import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
+import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
 public import TauCeti.Geometry.Symplectic.Hamiltonian.FunctionLieAlgebra
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 

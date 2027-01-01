@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Norm
 public import TauCeti.Analysis.CStarAlgebra.TensorProduct
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.Comparison
+import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The maximal C*-tensor product

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.LinearAlgebra.Matrix.Intertwining
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+public import Mathlib.RepresentationTheory.Submodule
 
 /-!
 # Representations of `SL(2, ℤ)`: tests on the generators `S` and `T`

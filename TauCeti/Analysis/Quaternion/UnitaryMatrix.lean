@@ -16,6 +16,8 @@ import TauCeti.Algebra.Quaternion.Basic
 import TauCeti.Analysis.Quaternion.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Householder.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Action
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The compact symplectic group `Sp(n)` of quaternionic unitary matrices

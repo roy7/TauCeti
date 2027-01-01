@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 public import TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction
 -- Private: `TauCeti.card_even_card_finset` and `TauCeti.card_odd_card_finset` are used only
 -- inside proofs.
 import TauCeti.Data.Finset.Basic
+import TauCeti.LinearAlgebra.Basis.Diagonal
 
 /-!
 # The weights of the spinor module

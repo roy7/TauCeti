@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Convergence
+import TauCeti.Probability.Gibbs.Convergence
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
 import TauCeti.Probability.Gibbs.Tail
 import TauCeti.Probability.Kernel.ConditionalExpectation
+public import TauCeti.Probability.Gibbs.Specification
+public import TauCeti.Dynamics.SymbolicDynamics.Subshift.StandardBorel
+public import Mathlib.Probability.Kernel.Condexp
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The extremal decomposition of Gibbs measures

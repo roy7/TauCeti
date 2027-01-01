@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.TypeProjection
 import TauCeti.Algebra.Group.Semiconj
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # False lifts on the forms of a descent pair

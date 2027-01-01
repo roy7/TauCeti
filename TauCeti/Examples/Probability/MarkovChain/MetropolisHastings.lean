@@ -8,6 +8,50 @@ module
 public import TauCeti.Examples.Probability.MarkovChain.AsymptoticVariance
 public import TauCeti.Probability.MarkovChain.MetropolisHastings
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.Statistics.Bayes.MetropolisHastings
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
+import TauCeti.Probability.MarkovChain.TransientLaw
+import TauCeti.Probability.Distributions.Geometric.HasLaw
+import TauCeti.Probability.Kernel.Composition.TotalVariation
+import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Process.HittingTime.Orbit
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
+import TauCeti.Probability.MarkovChain.StrongMarkov.Process
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.SuccessorArray
+import TauCeti.Data.Nat.Nth
+import TauCeti.MeasureTheory.MeasurableSpace.Eval
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.Jordan
+import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.MeasureTheory.Integral.Lebesgue.SetOfEqZero
+import TauCeti.Probability.Moments.Mixture
+import TauCeti.MeasureTheory.Measure.Bool
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
+import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import TauCeti.Data.Set.Countable
+import TauCeti.NumberTheory.FrobeniusNumber
+import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.Data.List.Zip
 
 /-!
 # Examples: the acceptances of Metropolis and of Barker on two states

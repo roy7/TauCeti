@@ -8,7 +8,18 @@ module
 public import TauCeti.AlgebraicTopology.Quasicategory.CatInfty
 public import TauCeti.AlgebraicTopology.Quasicategory.FullyFaithful
 public import TauCeti.AlgebraicTopology.Quasicategory.Spaces.Basic
-public import TauCeti.AlgebraicTopology.SimplicialNerve.FullSubcategory
+import TauCeti.AlgebraicTopology.SimplicialNerve.FullSubcategory
+public import TauCeti.AlgebraicTopology.SimplicialNerve.Basic
+import TauCeti.CategoryTheory.Enriched.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Comparison between `Spaces` and `Cat∞`

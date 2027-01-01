@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded sequence projectives

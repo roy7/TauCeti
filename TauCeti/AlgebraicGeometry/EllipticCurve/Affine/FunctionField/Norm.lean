@@ -7,7 +7,8 @@ module
 
 public import Mathlib.FieldTheory.RatFunc.Degree
 public import Mathlib.RingTheory.Localization.NormTrace
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # The norm of a function on a Weierstrass curve

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Rank
-public import TauCeti.GroupTheory.SurfaceGroup.Free
+import TauCeti.GroupTheory.FreeGroup.Rank
+import TauCeti.GroupTheory.SurfaceGroup.Free
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.GroupTheory.Abelianization.Defs
 
 /-!
 # Abelianizations of surface groups with boundary

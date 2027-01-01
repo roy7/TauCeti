@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.EigenQuotient
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 import TauCeti.Algebra.CharP.Unipotent
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Character coinvariants

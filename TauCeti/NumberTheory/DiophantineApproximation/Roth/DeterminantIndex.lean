@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.SumEstimate
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.SumEstimate
 public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Wronskian
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.BigOperators
 
 /-!
 # The index of the determinant in the inductive step of Roth's lemma

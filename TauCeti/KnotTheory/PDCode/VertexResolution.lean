@@ -8,13 +8,16 @@ module
 public import TauCeti.KnotTheory.PDCode.Planar
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Saddle
 public import TauCeti.KnotTheory.PDCode.ResolvedTurn
-public import TauCeti.KnotTheory.PDCode.SmoothingPairing
-public import TauCeti.Combinatorics.Enumerative.PerfectMatching.ExteriorPairing
+import TauCeti.KnotTheory.PDCode.SmoothingPairing
+import TauCeti.Combinatorics.Enumerative.PerfectMatching.ExteriorPairing
 import Mathlib.GroupTheory.Perm.Fin
 import Mathlib.Logic.Equiv.Fin.Basic
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Resolving a crossing of a PD-code

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Instances.AddCircle.MobiusModule.Complex
-import TauCeti.Topology.Instances.AddCircle.Coe
+public import TauCeti.Topology.Instances.AddCircle.Coe
 import TauCeti.Topology.Separation.Hausdorff
 
 /-!

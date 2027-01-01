@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.TensorPoints
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Points
 public import TauCeti.GroupTheory.GroupExtension.Gauge
 import TauCeti.GroupTheory.GroupExtension.Basic
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Regular factor sets of vector extensions

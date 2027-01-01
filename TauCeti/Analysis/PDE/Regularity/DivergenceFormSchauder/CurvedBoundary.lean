@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.FlatBoundary
-public import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.FlatBoundary
+import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 import TauCeti.Analysis.Calculus.GraphFlattening.Basic
 import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
@@ -20,6 +20,12 @@ import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
 import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+import TauCeti.Analysis.PDE.Regularity.FrozenCoefficient
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Schauder estimates near a curved boundary for divergence-form equations

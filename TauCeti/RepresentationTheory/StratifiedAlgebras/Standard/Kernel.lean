@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
 import TauCeti.Algebra.Category.ModuleCat.Simple
 import TauCeti.Algebra.Module.Submodule.Map
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Comparing standard kernels

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pseudofunctor
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pseudofunctor
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 import Mathlib.CategoryTheory.Adjunction.Mates
 import TauCeti.CategoryTheory.Adjunction.Unique
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.CategoryTheory.Sites.Continuous
 
 /-!
 # The base-change map for direct image on the small étale site

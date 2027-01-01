@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Norm
+import TauCeti.Analysis.Fourier.BooleanCube.Norm
 public import TauCeti.Analysis.Fourier.BooleanCube.RademacherProjection
 public import TauCeti.Analysis.Normed.Module.TypeCotype.WalshResolvent
 import Mathlib.Analysis.Complex.Liouville
@@ -17,6 +17,7 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.Moment
 import TauCeti.Analysis.Semigroups.Resolvent.AnalyticBound
 import TauCeti.Analysis.SpecialFunctions.Exp.RateDoubling
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Rademacher projection on spaces of nontrivial type

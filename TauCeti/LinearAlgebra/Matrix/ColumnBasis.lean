@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Basis
+import TauCeti.Geometry.Convex.Cone.Basis
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.Logic.Function.Extend
 import TauCeti.LinearAlgebra.Matrix.MaximalMinor
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.Geometry.Convex.Cone.Pointed
 
 /-!
 # Column bases of integer matrices

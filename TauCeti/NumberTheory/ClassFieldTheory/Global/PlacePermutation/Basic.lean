@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Augmentation
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Augmentation
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RepresentationTheory.Augmentation.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite-place permutation lattices

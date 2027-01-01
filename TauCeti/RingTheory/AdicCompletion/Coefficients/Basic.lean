@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Regular.RegularSequence
 public import TauCeti.Algebra.CharP.PrimeToPTorsion
 import Mathlib.RingTheory.AdicCompletion.Topology
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Adic coefficients for étale cohomology

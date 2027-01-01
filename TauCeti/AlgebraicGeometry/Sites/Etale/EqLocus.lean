@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
-public import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 /-!

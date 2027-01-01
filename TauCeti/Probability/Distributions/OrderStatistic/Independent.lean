@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Probability.CDF
 public import TauCeti.Data.Fin.Tuple.OrderStatistic
-public import TauCeti.Probability.Distributions.PoissonBinomial.Count
+import TauCeti.Probability.Distributions.PoissonBinomial.Count
 import TauCeti.Probability.Independence.Lattice
+public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
 
 /-!
 # Order statistics of independent, non-identically distributed variables

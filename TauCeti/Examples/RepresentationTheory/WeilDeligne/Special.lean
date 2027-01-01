@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.Special
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Group.Hom.Defs
 
 /-!
 # Checks for the special parameter `Sp(2)`

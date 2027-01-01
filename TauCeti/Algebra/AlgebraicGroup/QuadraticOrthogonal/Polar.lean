@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The orthogonal group scheme of a quadratic form and of its polar form

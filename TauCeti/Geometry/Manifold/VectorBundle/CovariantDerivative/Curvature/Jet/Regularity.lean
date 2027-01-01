@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet.TwoJet
-public import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
 
 /-!
 # Smooth dependence of coordinate curvature on metric jets

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.RingedSpace
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.StructureSheaf
 
 /-!
 # Intrinsic recognition of nodes

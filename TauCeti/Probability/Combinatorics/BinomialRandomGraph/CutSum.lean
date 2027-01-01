@@ -12,6 +12,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Data.Nat.Choose.Cast
 import TauCeti.Analysis.SpecialFunctions.Choose
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Asymptotics of the cut sum

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.KodairaThurston
-public import TauCeti.Geometry.Symplectic.Manifold.Kahler.BettiNumber
-public import TauCeti.Geometry.Symplectic.Manifold.KodairaThurston
+import TauCeti.Geometry.Manifold.DeRham.KodairaThurston
+import TauCeti.Geometry.Symplectic.Manifold.Kahler.BettiNumber
+import TauCeti.Geometry.Symplectic.Manifold.KodairaThurston
+public import TauCeti.Geometry.Symplectic.Manifold.Kahler
+public import TauCeti.Geometry.Manifold.Instances.KodairaThurston
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Kodaira–Thurston manifold is not Kähler

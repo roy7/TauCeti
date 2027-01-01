@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.NonnegSolution
 
 /-!
 # Unimodular matrices and integral vertices of `{x ≥ 0 | A x = b}`

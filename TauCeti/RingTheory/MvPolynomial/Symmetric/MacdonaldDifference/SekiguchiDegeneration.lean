@@ -9,6 +9,12 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Tria
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Sekiguchi
 import TauCeti.Algebra.Ring.TruncatedBinomial
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.LinearAlgebra.SModEq.Basic
 
 /-!
 # Macdonald's difference operators degenerate to Sekiguchi's differential operators

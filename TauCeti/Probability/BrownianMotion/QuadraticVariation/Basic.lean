@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Filtered
+import TauCeti.Probability.BrownianMotion.Filtered
 public import TauCeti.Probability.Process.QuadraticVariation
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Probability.Moments.Covariance.Sum
+public import Mathlib.Probability.BrownianMotion.Basic
 
 /-!
 # Brownian quadratic sums on deterministic partitions

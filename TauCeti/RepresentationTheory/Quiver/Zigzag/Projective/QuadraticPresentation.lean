@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Syzygy
 public import Mathlib.LinearAlgebra.DFinsupp
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quadratic projective presentations of zigzag simple modules

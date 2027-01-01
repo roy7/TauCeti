@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Censoring
+import TauCeti.Probability.Distributions.Gaussian.Censoring
 public import TauCeti.Probability.Distributions.TruncatedNormal.Basic
 
 /-!

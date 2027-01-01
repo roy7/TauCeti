@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Contraction
 
 /-!

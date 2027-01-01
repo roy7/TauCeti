@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
 
 /-!
 # Joint continuity of the gradient of the Duhamel heat potential

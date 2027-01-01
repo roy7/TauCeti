@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sets.Opens
-public import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+public import Mathlib.MeasureTheory.Measure.Hausdorff
 
 /-!
 # Sets whose frontier has finite codimension-one Hausdorff measure

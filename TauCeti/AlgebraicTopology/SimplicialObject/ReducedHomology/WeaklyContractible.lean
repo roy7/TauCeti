@@ -11,6 +11,7 @@ import Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy
 import TauCeti.Algebra.Category.ModuleCat.Adjunctions
 import TauCeti.AlgebraicTopology.SimplicialObject.Homotopy
 import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.SimplicialGroup.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The reduced homology of a weakly contractible simplicial pointed set

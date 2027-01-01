@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.NumberTheory.MulChar.Basic
-public import TauCeti.NumberTheory.NumberField.ResidueDegree
+import TauCeti.NumberTheory.NumberField.ResidueDegree
 import TauCeti.NumberTheory.MulChar.Kernel
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Residue characters with prescribed orders and triviality on roots of unity

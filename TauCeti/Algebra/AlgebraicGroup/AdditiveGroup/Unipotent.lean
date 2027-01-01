@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
 import TauCeti.Algebra.Bialgebra.Primitive
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The additive group is unipotent

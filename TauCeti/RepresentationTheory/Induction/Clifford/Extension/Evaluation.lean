@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
+public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Multiplicity
+public import TauCeti.RepresentationTheory.FDRep.Balanced.Evaluation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Equivariant reconstruction from Clifford multiplicities

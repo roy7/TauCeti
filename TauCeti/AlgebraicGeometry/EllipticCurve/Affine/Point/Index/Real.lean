@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.ComponentCount
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
 -- (`MulByInt.Separability` re-exports `MulByInt.Hom`).
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
 import TauCeti.GroupTheory.Index.NSmul
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # The cokernel of an isogeny on real points

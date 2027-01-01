@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.EquivalenceRelation
-public import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Pullbacks
+import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Pullbacks
 public import TauCeti.CategoryTheory.Sites.GroupoidObject
 
 /-!

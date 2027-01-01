@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Percolation.LastPassage.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Maximum
+import TauCeti.Probability.Distributions.Gaussian.Maximum
 import Mathlib.Probability.Distributions.Gaussian.Fernique
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Mean last passage with two independent Gaussian increments

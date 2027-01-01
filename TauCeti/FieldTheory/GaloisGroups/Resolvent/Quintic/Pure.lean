@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.Separable
 public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
 
 import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Trinomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The resolvent sextic of a pure quintic

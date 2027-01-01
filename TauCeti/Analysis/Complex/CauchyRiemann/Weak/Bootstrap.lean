@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
-public import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
+import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HigherOrder.Basic
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Invariance
 import TauCeti.Analysis.Sobolev.Local.ChainRule.Higher
 import TauCeti.Data.ENNReal.Holder
+import TauCeti.Analysis.Sobolev.Local.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior elliptic bootstrapping for the nonlinear Cauchy–Riemann equation

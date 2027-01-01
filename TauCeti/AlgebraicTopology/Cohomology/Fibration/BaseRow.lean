@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.Naturality
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.Point
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
 
 /-!
 # The base row of the second page of the cohomological Serre spectral sequence

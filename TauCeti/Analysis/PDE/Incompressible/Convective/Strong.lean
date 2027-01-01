@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
+import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.HessianEnergy
 import TauCeti.MeasureTheory.Function.Lp.Duality
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Comp
+public import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective term of a field in `H²` in dimension three

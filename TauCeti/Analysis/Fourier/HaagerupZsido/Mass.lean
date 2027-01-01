@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.HaagerupZsido.Basic
-public import TauCeti.Analysis.SpecialFunctions.Integrals.AbsSin.Exp
+import TauCeti.Analysis.SpecialFunctions.Integrals.AbsSin.Exp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The exact `L¹` mass of the Haagerup–Zsidó kernel

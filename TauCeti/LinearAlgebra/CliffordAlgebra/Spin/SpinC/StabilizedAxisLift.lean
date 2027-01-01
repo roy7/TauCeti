@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Inclusion
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.UnitaryLift
 import TauCeti.Algebra.Group.Fin.Tuple
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Stabilizing the `Spinᶜ` lift of a plane field to the `U(2)` lift

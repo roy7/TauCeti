@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Basic
+import TauCeti.Algebra.Lie.BaseChange.Basic
 public import TauCeti.LinearAlgebra.Complex.Module
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The underlying linear equivalence of a scalar-restricted complex Lie algebra

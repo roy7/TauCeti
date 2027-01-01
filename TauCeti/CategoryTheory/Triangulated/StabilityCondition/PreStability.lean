@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
 public import TauCeti.CategoryTheory.Triangulated.Slicing.Interval
 import Mathlib.Algebra.Order.Interval.Set.Group
 import TauCeti.CategoryTheory.Triangulated.Slicing.GrothendieckGroup
+public import TauCeti.CategoryTheory.Triangulated.Slicing.Uniqueness
 
 /-!
 # Pre-stability conditions and the mass

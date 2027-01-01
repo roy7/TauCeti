@@ -7,7 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.PiSystem
-public import TauCeti.Topology.MetricSpace.Ultra.Basic
+import TauCeti.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Closed balls generate the Borel σ-algebra of an ultrametric space

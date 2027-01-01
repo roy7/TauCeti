@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Lipschitz
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Lipschitz
 public import TauCeti.MeasureTheory.Function.CurveAction.Polygonal
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 import Mathlib.Analysis.InnerProductSpace.PiL2
@@ -14,6 +14,9 @@ import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 import Mathlib.Topology.UnitInterval
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Hat
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Space-time interpolation of a sequence of grid functions

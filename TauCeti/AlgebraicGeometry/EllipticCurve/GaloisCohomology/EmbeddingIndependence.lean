@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Basic
-public import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
+import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Independence of the embeddings of separable closures

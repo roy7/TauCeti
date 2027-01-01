@@ -8,6 +8,7 @@ module
 import TauCeti.Algebra.Module.GradedModule.Coarsen
 import TauCeti.Algebra.Module.Submodule.RestrictScalars
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Degrees of weights that vanish on the roots

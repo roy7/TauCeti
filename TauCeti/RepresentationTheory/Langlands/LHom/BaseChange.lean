@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Langlands.LGroup.BaseChange
 public import TauCeti.RepresentationTheory.Langlands.LHom.Admissible
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Base change of L-homomorphisms

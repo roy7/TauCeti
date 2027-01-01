@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.Extend
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import TauCeti.Algebra.Module.ZMod.Extend
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Duality in degree two makes `H²` right exact

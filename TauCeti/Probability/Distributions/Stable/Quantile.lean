@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Cdf
-public import TauCeti.Probability.Distributions.Stable.Support
+import TauCeti.Probability.Distributions.Stable.Cdf
+import TauCeti.Probability.Distributions.Stable.Support
 public import TauCeti.Probability.Quantile
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.Stable.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # Quantiles of stable laws

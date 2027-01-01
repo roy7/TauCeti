@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentCount
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ContractedMarks
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Incidence
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentCount
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ContractedMarks
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Incidence
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Class
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Stable maps in the line class with contracted components

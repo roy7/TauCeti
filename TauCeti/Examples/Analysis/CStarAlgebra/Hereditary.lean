@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompactOperator
+import TauCeti.Analysis.CStarAlgebra.CompactOperator
 public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
 public import TauCeti.Examples.Analysis.CStarAlgebra.Matrix.Order
 import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
+import TauCeti.Analysis.Normed.Operator.Compact.Ideal
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+public import TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal
+import TauCeti.Analysis.InnerProductSpace.RankOne
+public import Mathlib.Analysis.InnerProductSpace.StarOrder
 
 /-!
 # Hereditary subalgebras, full and strictly positive elements in `M₂(ℂ)` and `K(H)`

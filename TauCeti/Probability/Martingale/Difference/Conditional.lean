@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.Difference.Basic
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Conditional differences

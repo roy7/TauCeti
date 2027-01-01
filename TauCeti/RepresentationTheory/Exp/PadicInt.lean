@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.UnipotentHom
+import TauCeti.NumberTheory.Padics.UnipotentHom
 public import TauCeti.RepresentationTheory.Exp.Monodromy
 public import TauCeti.RingTheory.Nilpotent.QuasiUnipotent
 import TauCeti.Algebra.Module.Rat
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Algebra.Ring.Compact
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Exponential monodromy for a character to the `ℓ`-adic integers

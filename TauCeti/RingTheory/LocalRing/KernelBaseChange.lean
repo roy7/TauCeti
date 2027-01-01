@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.Module
-public import TauCeti.LinearAlgebra.TensorProduct.TensorKer
+import TauCeti.LinearAlgebra.TensorProduct.TensorKer
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.RingTheory.LocalRing.Module
+public import Mathlib.RingTheory.Flat.Equalizer
 
 /-!
 # Cohomology and base change over a local ring

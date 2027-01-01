@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 public import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.MayerVietoris
+import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.MayerVietoris
 import Mathlib.Algebra.Homology.DerivedCategory.Fractions
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.Algebra.Homology.CommSq
 
 /-!
 # The extension-by-zero Mayer–Vietoris triangle

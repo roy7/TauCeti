@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Order.Closure
 public import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
-public import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.QuotientGroup.Index
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
 
 import TauCeti.Algebra.Group.Subgroup.ModularLaw
 import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Abelian layers of a formation

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Bernoulli.Basic
-public import TauCeti.Probability.Renewal.Bernoulli.Measure
-public import TauCeti.Probability.Renewal.Equilibrium
+import TauCeti.Probability.Renewal.Bernoulli.Basic
+import TauCeti.Probability.Renewal.Bernoulli.Measure
+import TauCeti.Probability.Renewal.Equilibrium
 public import TauCeti.Probability.Renewal.Excess.Basic
 import Mathlib.Tactic.NormNum
 import TauCeti.Algebra.Order.Floor.Semifield

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeightSpace
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeightSpace
 public import Mathlib.Algebra.Lie.Weights.Cartan
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
 
 /-!
 # When a maximal abelian subspace of `𝔭` is a Cartan subalgebra

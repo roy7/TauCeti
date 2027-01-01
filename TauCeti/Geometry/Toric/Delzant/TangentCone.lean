@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Toric.Delzant.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.TangentCone
-public import TauCeti.Geometry.Convex.Cone.Basis
+import TauCeti.Analysis.Convex.Polyhedron.TangentCone
+import TauCeti.Geometry.Convex.Cone.Basis
 import Mathlib.Algebra.Module.Submodule.Union
+public import Mathlib.Analysis.Calculus.TangentCone.Defs
 
 /-!
 # Tangent cones at smooth vertices

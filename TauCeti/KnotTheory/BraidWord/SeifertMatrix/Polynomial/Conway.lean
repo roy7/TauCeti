@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.BraidWord.Equivalence
-public import TauCeti.KnotTheory.BraidWord.FreeCancellation.SeifertMatrix
-public import TauCeti.KnotTheory.BraidWord.SeifertMatrix.BraidRelation
+import TauCeti.KnotTheory.BraidWord.FreeCancellation.SeifertMatrix
+import TauCeti.KnotTheory.BraidWord.SeifertMatrix.BraidRelation
 public import TauCeti.KnotTheory.SeifertMatrix.Polynomial.Conway
 
 import TauCeti.KnotTheory.BraidWord.SeifertMatrix.Conway
+public import TauCeti.KnotTheory.BraidWord.SeifertMatrix.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Injective
+import TauCeti.Data.List.Rotate
 
 /-!
 # The Conway polynomial from a braid word

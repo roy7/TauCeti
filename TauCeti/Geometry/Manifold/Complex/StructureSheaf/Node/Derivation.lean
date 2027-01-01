@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.SmoothingIdeal
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Derivation
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Derivation
 public import TauCeti.RingTheory.Derivation.DerivationIdeal
 import TauCeti.RingTheory.Derivation.Ideal
-import TauCeti.RingTheory.Derivation.Quotient.Basic
+public import TauCeti.RingTheory.Derivation.Quotient.Basic
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
 
 /-!
 # The smoothing ideal of a node is intrinsic

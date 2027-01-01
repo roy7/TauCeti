@@ -14,6 +14,7 @@ import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Lie.Exponential.Generation
 import TauCeti.Geometry.Lie.RealReductive.Polar
 import TauCeti.Geometry.Lie.RealReductive.TraceForm
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Conjugacy of maximal abelian subspaces of `𝔭` in a real reductive group

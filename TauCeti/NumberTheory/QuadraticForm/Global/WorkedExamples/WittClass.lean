@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.Global.Ternary.Obstruction
 public import TauCeti.NumberTheory.QuadraticForm.Global.WittLocalization
+import TauCeti.NumberTheory.QuadraticForm.Global.LocalWittClass
 
 /-!
 # A nonzero Witt class over `ℚ` that vanishes at the real place

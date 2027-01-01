@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.GKModule.Compatible
 public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
 public import TauCeti.Algebra.Lie.Orthogonal.ComplexAd
 import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Analytic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The `(𝔤𝔩ₙ(ℂ), O(n))`-module of a rational representation of `GLₙ(ℂ)`

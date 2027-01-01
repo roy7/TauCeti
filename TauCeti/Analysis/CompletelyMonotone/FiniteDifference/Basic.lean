@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Analysis.Calculus.Deriv.Slope
 public import TauCeti.Algebra.Group.ForwardDiff.List
-public import TauCeti.Analysis.CompletelyMonotone.Reparametrization
+import TauCeti.Analysis.CompletelyMonotone.Reparametrization
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
+public import TauCeti.Analysis.CompletelyMonotone.Basic
 
 /-!
 # Complete monotonicity in the finite-difference sense

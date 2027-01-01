@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LinearMultistep.Stability
+import TauCeti.Analysis.ODE.LinearMultistep.Stability
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Normed.Module.RCLike.Real
@@ -13,6 +13,7 @@ import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Analysis.ODE.LinearMultistep.Convergence
 import TauCeti.Analysis.ODE.LinearMultistep.Generated
 import TauCeti.Analysis.ODE.LinearMultistep.RootCondition
+public import TauCeti.Analysis.ODE.LinearMultistep.ZeroStability
 
 /-!
 # Dahlquist's equivalence theorem for linear multistep methods

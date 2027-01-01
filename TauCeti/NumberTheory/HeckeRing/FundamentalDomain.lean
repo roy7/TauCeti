@@ -5,8 +5,9 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 public import TauCeti.NumberTheory.HeckeRing.Basic
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The Hecke coset representatives tile a fundamental domain

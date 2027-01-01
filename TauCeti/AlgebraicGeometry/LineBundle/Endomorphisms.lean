@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Core
+public import Mathlib.CategoryTheory.Core
 
 /-!
 # Endomorphisms and automorphisms of an invertible sheaf

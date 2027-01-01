@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.PowerSeries.Cartier
+import TauCeti.RingTheory.PowerSeries.Cartier
 
 import TauCeti.LinearAlgebra.SModEq.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.RingTheory.PowerSeries.Adic.Complete
 import TauCeti.RingTheory.PowerSeries.Dvd
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # The Frobenius power basis of a power series ring

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Torus.Degree
-public import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
+import TauCeti.AlgebraicTopology.Singular.Torus.Degree
+import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
+public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Exterior
+public import TauCeti.Topology.Category.TopCat.MonObj
+import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.Topology.Instances.AddCircle.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The top exterior power of torus homology

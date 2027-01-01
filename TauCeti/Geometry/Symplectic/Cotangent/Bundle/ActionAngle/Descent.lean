@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.RegularValue
+import TauCeti.Topology.FiberBundle.LocallyCompact
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of actions that factor through a projection

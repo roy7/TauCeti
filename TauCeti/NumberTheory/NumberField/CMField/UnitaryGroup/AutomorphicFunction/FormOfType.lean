@@ -8,8 +8,11 @@ module
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Forms of a type on adelic unitary groups

@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
 public import TauCeti.AlgebraicGeometry.Sites.Perfect
 public import TauCeti.RingTheory.Perfect.TensorProduct
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.WittVector.Units
 import Mathlib.CategoryTheory.Sites.Subsheaf
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.Algebra.Module.ProjectiveLattice.Descent
@@ -21,6 +21,8 @@ import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Pi
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Fpqc descent for Witt vector lattices

@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Algebra.ZMod
 public import Mathlib.RingTheory.FinitePresentation
 public import TauCeti.Algebra.Algebra.Hom.ZMod
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FiniteJet.Basic
-public import TauCeti.RingTheory.Localization.Away.Quotient
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FiniteJet.Basic
+import TauCeti.RingTheory.Localization.Away.Quotient
 public import TauCeti.RingTheory.Perfect.Colimit
 public import TauCeti.RingTheory.WittVector.Truncated.MvPolynomial
 import Mathlib.RingTheory.Localization.Away.AdjoinRoot
+public import TauCeti.LinearAlgebra.Matrix.Determinant.Locus
 
 /-!
 # The finite jet spaces of the Witt vector affine Grassmannian as perfections of affine schemes

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Killing
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Killing
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.Equiv
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generation
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
+import TauCeti.Algebra.Lie.Presentation.Serre.Basis
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The pinned type-D algebra in orthogonal coordinates

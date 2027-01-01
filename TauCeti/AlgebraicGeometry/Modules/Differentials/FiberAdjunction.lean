@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Fiber
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pluriforms
-public import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
 import TauCeti.CategoryTheory.Comma.Over.OverClass
 
 /-!

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.DirectLimit
+import TauCeti.ModelTheory.DirectLimit
 public import TauCeti.ModelTheory.Fraisse.ExtensionRich
 public import TauCeti.ModelTheory.Fraisse.Representative
 

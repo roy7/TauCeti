@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.MeasureTheory.Integral.NormRpow
 
 /-!
 # Tempered measures and the tail condition for Riesz potentials

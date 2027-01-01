@@ -10,7 +10,7 @@ public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 -- Non-public: the semisimplicity of base change for modules over an algebra, and the action of
 -- `L ⊗[k] B` on `L ⊗[k] V`, are used only inside the proof, as is induction on tensors.
-import TauCeti.Algebra.TensorProduct.Module
+public import TauCeti.Algebra.TensorProduct.Module
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Submodule
 import TauCeti.RepresentationTheory.Semisimple.Range
@@ -26,6 +26,8 @@ import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RepresentationTheory.Irreducible.Absolute.RankOne
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple representations under base change

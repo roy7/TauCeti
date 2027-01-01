@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.RankOne.Short
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Short-node rank-one groups in the integral F₄ carrier

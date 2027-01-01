@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.HeisenbergModel.CompletionRepresentation
 public import TauCeti.Analysis.HeisenbergModel.VacuumVector
 import TauCeti.Analysis.HeisenbergModel.Unitary
+import TauCeti.Analysis.HeisenbergModel.Integrated
 
 /-!
 # Stone–von Neumann uniqueness for representations with a vacuum vector

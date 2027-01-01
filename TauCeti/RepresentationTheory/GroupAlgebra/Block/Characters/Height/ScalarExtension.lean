@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.ScalarExtension
 
 /-!
 # Height-zero characters under scalar extension

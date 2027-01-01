@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
 import TauCeti.Analysis.Normed.Operator.Compact.Spectrum
 import TauCeti.LinearAlgebra.End.Idempotent
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Spectral projections of finite rank

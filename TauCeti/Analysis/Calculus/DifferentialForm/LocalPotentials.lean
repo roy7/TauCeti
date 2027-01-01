@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.LocalPotentials
-public import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Local potentials of closed one-forms

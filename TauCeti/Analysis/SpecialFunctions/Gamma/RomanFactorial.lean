@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 public import TauCeti.Data.Int.RomanFactorial
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Meromorphic.TrailingCoefficient
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Roman factorial and the leading coefficient of Gamma

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Recovering reduced closed subgroups from geometric points

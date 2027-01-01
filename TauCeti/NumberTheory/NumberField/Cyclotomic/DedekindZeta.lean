@@ -10,7 +10,7 @@ public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.DedekindZeta
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
 public import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.DirichletCharacter.Polynomial
+import TauCeti.NumberTheory.DirichletCharacter.Polynomial
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Algebra.GroupWithZero.Divisibility
@@ -23,6 +23,7 @@ import TauCeti.NumberTheory.LSeries.Convolution
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 
 /-!
 # The Dedekind zeta function of a cyclotomic field

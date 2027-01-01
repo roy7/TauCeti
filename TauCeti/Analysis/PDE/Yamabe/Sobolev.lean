@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.ConformalInvariance
-public import TauCeti.Analysis.PDE.Yamabe.PositiveApproximation
-public import TauCeti.Analysis.PDE.Yamabe.UpperBound
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Abs
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
+import TauCeti.Analysis.PDE.Yamabe.ConformalInvariance
+import TauCeti.Analysis.PDE.Yamabe.PositiveApproximation
+import TauCeti.Analysis.PDE.Yamabe.UpperBound
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Abs
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Multiplication
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Multiplication
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger
 import TauCeti.Analysis.Normed.Operator.DunfordPettis.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.PowSign
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
@@ -23,6 +23,13 @@ import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
 import TauCeti.MeasureTheory.Integral.AbsRpow
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Analysis.PDE.Yamabe.LowerBound
+public import TauCeti.Analysis.PDE.Yamabe.Quotient
+import TauCeti.Analysis.PDE.Yamabe.Energy
+public import TauCeti.Analysis.PDE.Yamabe.SphereConstant
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Yamabe quotient on the Sobolev space `H¹`

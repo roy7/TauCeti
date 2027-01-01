@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Coupling.Sharpness
+import TauCeti.NumberTheory.Padics.Coupling.Sharpness
 public import TauCeti.RingTheory.MvPowerSeries.CoefficientWitness
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.Coupling.Scale
 import TauCeti.NumberTheory.Padics.Factorial
+public import TauCeti.NumberTheory.Padics.Coupling.Degrees
+public import TauCeti.NumberTheory.Padics.Coupling.NormalForm
+public import TauCeti.NumberTheory.Padics.Coupling.SelectedExponents
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Coefficient witnesses along a coupling family

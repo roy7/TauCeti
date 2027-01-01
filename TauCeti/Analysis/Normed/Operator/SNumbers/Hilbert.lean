@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.Analysis.Normed.Module.HahnBanach
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 public import TauCeti.Analysis.Normed.Operator.SNumbers.IndexLaws
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 
 /-!
 # Hilbert numbers

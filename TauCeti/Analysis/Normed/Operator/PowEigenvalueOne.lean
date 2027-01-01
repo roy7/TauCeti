@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.GDelta.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Smul
+import TauCeti.LinearAlgebra.Eigenspace.Smul
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.LinearAlgebra.Eigenspace.Det
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Generic operators have no power with the eigenvalue one

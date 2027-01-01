@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Normed.Group.BallSphere
+import TauCeti.Analysis.Normed.Group.BallSphere
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
-public import TauCeti.Geometry.Manifold.LocallyFlat.Neat
+import TauCeti.Geometry.Manifold.LocallyFlat.Neat
 public import TauCeti.KnotTheory.SmoothCircle
 import Mathlib.Analysis.Complex.Isometry
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothly and topologically slice knots

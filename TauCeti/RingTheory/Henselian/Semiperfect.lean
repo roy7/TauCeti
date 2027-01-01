@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.Integral
+import TauCeti.RingTheory.Henselian.Integral
 public import TauCeti.RingTheory.Jacobson.Semiperfect
 import TauCeti.RingTheory.Jacobson.Integral
 import Mathlib.RingTheory.Jacobson.Semiprimary
+public import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Module-finite algebras over a Henselian local ring are semiperfect

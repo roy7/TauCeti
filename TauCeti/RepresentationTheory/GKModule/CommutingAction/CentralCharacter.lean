@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Automorphic.CentralCharacter
-public import TauCeti.RepresentationTheory.GKModule.CommutingAction.Schur
+import TauCeti.RepresentationTheory.GKModule.CommutingAction.Schur
 public import TauCeti.Topology.Algebra.Group.SmoothCharacter
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.RepresentationTheory.ScalarAction
 import TauCeti.RepresentationTheory.Smooth.Character
+public import TauCeti.RepresentationTheory.GKModule.CommutingAction
 
 /-!
 # The central character of an irreducible admissible module for the joint action

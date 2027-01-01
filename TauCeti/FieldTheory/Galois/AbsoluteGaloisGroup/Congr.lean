@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
+import TauCeti.FieldTheory.KrullTopology
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
 
 /-!
 # Absolute Galois groups of isomorphic fields

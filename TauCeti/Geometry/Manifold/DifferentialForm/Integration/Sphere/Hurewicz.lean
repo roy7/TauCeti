@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 
 /-!
 # Integrals of closed two-forms on the second homology of a simply connected manifold

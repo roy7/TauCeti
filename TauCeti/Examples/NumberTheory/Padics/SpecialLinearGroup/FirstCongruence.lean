@@ -7,6 +7,36 @@ module
 
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.FirstCongruence
 import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Topology.Discrete
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Regression examples: the first congruence subgroup of `SL₂(ℤ_p)`

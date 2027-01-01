@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ExteriorPower.Plucker
+import TauCeti.Analysis.ExteriorPower.Plucker
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Algebra.Order.AbsoluteValue.Int
 import TauCeti.LinearAlgebra.Matrix.RowCol
 import TauCeti.LinearAlgebra.Matrix.Shear
+public import TauCeti.LinearAlgebra.ExteriorPower.Plucker
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Nonarchimedean changes of coordinates for Plücker vectors

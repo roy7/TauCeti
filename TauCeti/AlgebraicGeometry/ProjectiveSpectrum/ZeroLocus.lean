@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # Projective zero loci and homogeneous quotients

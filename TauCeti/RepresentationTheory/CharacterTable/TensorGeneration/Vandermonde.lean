@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.TensorGeneration
 import TauCeti.LinearAlgebra.Vandermonde
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tensor multiplicities and character fibres

@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.Adjoint
 public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Basic
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Kernel
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Kernel
 import TauCeti.Analysis.Normed.Lp.ProdLp
+import TauCeti.Analysis.Fredholm.ClosedRange
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The external product block on completed tensor products and its index

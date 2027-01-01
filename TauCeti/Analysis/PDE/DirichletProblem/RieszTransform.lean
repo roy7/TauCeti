@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Fourier
+import TauCeti.Analysis.PDE.Incompressible.Fourier
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Lp
 public import TauCeti.Analysis.Sobolev.D1p0.Basic
 import TauCeti.Analysis.Sobolev.D1p0.LerayProjection

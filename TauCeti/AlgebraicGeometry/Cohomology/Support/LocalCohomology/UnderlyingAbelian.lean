@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The local-to-geometric comparison with abelian coefficients

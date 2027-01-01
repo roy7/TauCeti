@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Conjugate
-public import TauCeti.Algebra.Coalgebra.Comodule.Schur
+import TauCeti.Algebra.Coalgebra.Comodule.Schur
 public import TauCeti.Algebra.Coalgebra.Comodule.Unitarization
 public import TauCeti.Algebra.HopfAlgebra.Integral.Haar
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Matrix.PosDef.Trace
+public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Weighted Schur orthogonality and cross-orthogonality

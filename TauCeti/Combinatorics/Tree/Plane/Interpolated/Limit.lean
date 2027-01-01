@@ -10,10 +10,11 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Height
 public import TauCeti.Combinatorics.Tree.Plane.SimplyGenerated.Basic
-public import TauCeti.MeasureTheory.Measure.Tight.ContinuousMap
+import TauCeti.MeasureTheory.Measure.Tight.ContinuousMap
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.Slutsky
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.StoppedPath
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
+public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 
 /-!
 # Height functions and contour functions of large random plane trees

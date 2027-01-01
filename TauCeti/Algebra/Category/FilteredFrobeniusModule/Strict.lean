@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.Nakayama
 public import TauCeti.Algebra.Category.FilteredFrobeniusModule.FilColimit
+import TauCeti.RingTheory.Length
 
 /-!
 # Morphisms of Fontaine–Laffaille torsion modules are strict

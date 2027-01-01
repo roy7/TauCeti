@@ -5,12 +5,13 @@ Authors: Jeromie Beasley
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Basic
-public import TauCeti.Algebra.Lie.SpecialLinear.SymmetricProduct
+import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Basic
+import TauCeti.Algebra.Lie.SpecialLinear.SymmetricProduct
 public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Products
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Basic
 import Mathlib.Data.Fin.Basic
+import TauCeti.Algebra.Lie.Matrix.Single
 
 /-! # Surjectivity of the two adjoint-square contractions
 

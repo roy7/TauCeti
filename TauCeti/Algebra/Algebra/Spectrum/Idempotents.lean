@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Algebra.Spectrum.Basic
 public import Mathlib.LinearAlgebra.Lagrange
 public import Mathlib.RingTheory.Adjoin.Basic
-public import TauCeti.RingTheory.Idempotents.Combination
+import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Spectra of combinations of complete orthogonal idempotents

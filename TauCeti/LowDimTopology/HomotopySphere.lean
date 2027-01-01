@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.PoincareConjecture
 import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
 import TauCeti.Topology.CWComplex.Classical.ULift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The homotopy type of a closed simply connected three-manifold

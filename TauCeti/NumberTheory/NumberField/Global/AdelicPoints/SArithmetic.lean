@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commensurable
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Away.Level
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Away.Level
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Level.Arithmetic
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.GroupTheory.Commensurable
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Away.Basic
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.GlobalPoints
 
 /-!
 # `S`-arithmetic subgroups and independence of the integral model

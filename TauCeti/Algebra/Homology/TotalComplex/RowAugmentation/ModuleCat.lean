@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation
-public import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
+import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.TotalComplex.Product
 
 /-!
 # The image of a row augmentation on homology, through zigzags

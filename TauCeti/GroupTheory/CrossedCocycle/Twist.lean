@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
 import Mathlib.Tactic.Group
+import TauCeti.GroupTheory.GroupExtension.Splitting
 
 /-!
 # Twisting a semidirect product by a crossed cocycle

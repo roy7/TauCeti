@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Enumerative.Stirling
-public import TauCeti.RingTheory.LambdaRing.Gamma.Adams
+import TauCeti.RingTheory.LambdaRing.Gamma.Adams
 
 import TauCeti.Algebra.GradedMonoid
 import TauCeti.Algebra.Group.ForwardDiff.Basic
@@ -14,6 +14,11 @@ import TauCeti.RingTheory.FilteredAlgebra.Basic
 import TauCeti.RingTheory.LambdaRing.Decomposable
 import TauCeti.RingTheory.LambdaRing.Gamma.ZerothQuotient
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Universal
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Gamma
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The λ- and γ-operations on the γ-graded quotients

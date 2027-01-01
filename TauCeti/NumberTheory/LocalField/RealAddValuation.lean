@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.WithTop.Untop0
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
-public import TauCeti.NumberTheory.LocalField.NatCastValuation
-public import TauCeti.RingTheory.Valuation.Discrete.AddVal
-public import TauCeti.RingTheory.Valuation.ToAdditive
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.NumberTheory.LocalField.NatCastValuation
+import TauCeti.RingTheory.Valuation.Discrete.AddVal
+import TauCeti.RingTheory.Valuation.ToAdditive
 import TauCeti.Algebra.Order.Monoid.Unbundled.WithTop
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
 import TauCeti.NumberTheory.LocalField.DiscreteValuation
 import TauCeti.RingTheory.Valuation.Discrete.HasExtension
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.Algebra.CharP.LocalRing
 
 /-!
 # The real-valued normalized additive valuation of a nonarchimedean local field

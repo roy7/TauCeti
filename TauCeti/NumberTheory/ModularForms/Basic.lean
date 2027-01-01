@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.NumberTheory.ModularForms.Basic
 public import Mathlib.NumberTheory.ModularForms.NormTrace
-public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 public import TauCeti.GroupTheory.Index.Indicator
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.GroupTheory.Coset.Basic

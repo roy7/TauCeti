@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
-public import TauCeti.CategoryTheory.Sites.ExtensionByZero.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
+import TauCeti.CategoryTheory.Sites.ExtensionByZero.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
 public import TauCeti.Topology.Sheaves.Over
 
 /-!

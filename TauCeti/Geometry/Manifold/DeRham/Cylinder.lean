@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.RealLine
+import TauCeti.Geometry.Manifold.DeRham.RealLine
 public import TauCeti.Topology.Maps.Proper.Basic
 import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.DeRham.Euclidean
 import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 
 /-!
 # Compactly supported cohomology of a cylinder in degree one

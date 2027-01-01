@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SetTheory.Cardinal.Measurable.Normal
+import TauCeti.Order.Filter.Ultrafilter
 
 /-!
 # Fine and normal ultrafilters on the small subsets of a type

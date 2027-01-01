@@ -14,7 +14,7 @@ import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.Group.Action.Basic
 import TauCeti.Algebra.Module.Lattice.BaseChange
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Algebra.Module.Submodule.Pointwise
@@ -25,6 +25,7 @@ import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Span.ScalarTower
 import TauCeti.Logic.Function.Iterate
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pure models of Frobenius modules

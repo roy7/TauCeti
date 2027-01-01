@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.Mixed
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.SameSide
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Sum
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Residual.Assembly
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.Mixed
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.SameSide
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Sum
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Residual.Assembly
 import TauCeti.KnotTheory.Grid.Commutation.Overlap.Partners
 import TauCeti.Algebra.CharP.Two
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.PentagonInitial.Mixed
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Orientation
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Initial.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.RightLeft.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.LeftRight.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Terminal.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.TurnCut
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The grid commutation map is a chain map

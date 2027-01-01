@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
-public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+public import TauCeti.Topology.VectorBundle.Associated.Metric
 
 /-!
 # The `Spinᶜ` connection adapted to a unit spinor

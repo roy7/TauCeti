@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
 public import Mathlib.MeasureTheory.Measure.Regular
-public import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 
 /-!
 # Regularity under almost everywhere continuous maps, finite sums and absolute continuity

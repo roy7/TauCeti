@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.FieldInclusion
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothDivisor
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothDivisor
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.SobolevOrder
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Atlas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The vortex moduli spaces of different Sobolev orders are diffeomorphic

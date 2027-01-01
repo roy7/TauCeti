@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.PCurvature.Hom
+import TauCeti.RingTheory.Derivation.PCurvature.Hom
 public import TauCeti.RingTheory.Derivation.PCurvature.Nilpotent
-public import TauCeti.RingTheory.Derivation.PCurvature.TensorProduct
+import TauCeti.RingTheory.Derivation.PCurvature.TensorProduct
 import TauCeti.LinearAlgebra.End.LocallyNilpotent.Hom
 import TauCeti.LinearAlgebra.End.TensorProduct
+public import TauCeti.RingTheory.Connection.Hom
 
 /-!
 # Nilpotence bounds for tensor products, Hom and dual connections

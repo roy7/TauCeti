@@ -8,8 +8,11 @@ module
 public import Mathlib.AlgebraicTopology.Quasicategory.StrictSegal
 public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
 public import Mathlib.AlgebraicTopology.SimplicialSet.NerveCodiscrete
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat
+import Mathlib.AlgebraicTopology.Quasicategory.Nerve
 
 /-!
 # Categorical fibrations

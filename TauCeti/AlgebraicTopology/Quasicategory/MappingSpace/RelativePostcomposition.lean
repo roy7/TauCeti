@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Postcomposition
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.KanComplex
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
 
 /-!
 # Relative postcomposition and the fibres of the relative slice map

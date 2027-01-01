@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.ExponentialStructure.Count
+import TauCeti.Combinatorics.Enumerative.ExponentialStructure.Count
 public import TauCeti.Combinatorics.Enumerative.Partition.Basic
 
 import TauCeti.Data.Fintype.Fiber.Basic
@@ -13,6 +13,8 @@ import TauCeti.Order.Interval.Set.Basic
 import TauCeti.Order.Interval.Set.Pi
 import TauCeti.Order.Partition.Fin
 import TauCeti.Order.Partition.MaxChain
+public import TauCeti.Combinatorics.Enumerative.ExponentialStructure
+public import Mathlib.Data.Multiset.Fintype
 
 /-!
 # Types of elements of an exponential structure

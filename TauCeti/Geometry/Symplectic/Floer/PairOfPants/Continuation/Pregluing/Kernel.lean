@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
 
 /-!
 # The kernel along a pair of pants glued to a continuation cylinder

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.CycleWord
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.CycleWord
+import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.RingTheory.PowerSeries.Inverse
+public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.CycleWord
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Atomic traces are multiplicative on disjoint blocks of strands

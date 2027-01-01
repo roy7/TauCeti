@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.PathSpace.Loop
 public import TauCeti.Topology.PathSpace.Moore
-public import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.Topology.UnitInterval.NNReal
 public import Mathlib.Topology.Homotopy.Equiv
 
 /-!

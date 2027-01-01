@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.EulerClass
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Relative.ULift
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
 public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
 
 /-!

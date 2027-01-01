@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Coherent
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Coherent
 
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Flat.Jacobson
 import TauCeti.RingTheory.Flat.LocalCriterion
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Saturated
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.FinitePresentation
+public import TauCeti.RingTheory.Huber.CompleteRankOneBase.Basic
 
 /-!
 # Flatness over algebras topologically of finite presentation

@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.RingTheory.PowerSeries.Quotient.Cyclotomic.Basic
+import TauCeti.RingTheory.PowerSeries.Quotient.Cyclotomic.Basic
 
 import TauCeti.Data.Nat.Totient
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
@@ -17,6 +17,7 @@ import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Quotient.Map
 import TauCeti.RingTheory.PowerSeries.Weierstrass.AevalRoot
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 
 /-!
 # The cyclotomic factors of `(1 + X) ^ p ^ r - 1` after inverting `X` are `ℚ_p(ζ_{p ^ (j + 1)})`

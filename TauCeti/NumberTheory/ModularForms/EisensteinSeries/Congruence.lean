@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Primitive
 public import TauCeti.NumberTheory.ModularForms.CuspComplementDescent
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The cusp--Eisenstein decomposition for congruence subgroups

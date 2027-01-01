@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Cube.Sphere
-public import TauCeti.Topology.Homotopy.Extension.Collapse
+import TauCeti.Topology.Homotopy.Cube.Sphere
+import TauCeti.Topology.Homotopy.Extension.Collapse
 import TauCeti.Topology.Homotopy.Extension.Cube
+public import TauCeti.Topology.Homotopy.Extension.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # A point of a sphere is a closed cofibration

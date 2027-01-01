@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Lie.RankOne
 public import TauCeti.Geometry.Lie.Subgroup.Comap
 public import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Root data along a homomorphism with bijective differential

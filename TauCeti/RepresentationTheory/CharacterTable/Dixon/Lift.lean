@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
 public import TauCeti.RingTheory.Cyclotomic.Lift
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cyclotomic lift at a Dixon prime

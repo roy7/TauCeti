@@ -12,7 +12,7 @@ public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Inseparable
 public import Mathlib.Topology.LocallyClosed
 public import Mathlib.Topology.Maps.OpenQuotient
-public import TauCeti.Data.Setoid.Basic
+import TauCeti.Data.Setoid.Basic
 import Mathlib.Topology.ContinuousMap.Basic
 import Mathlib.Topology.Homeomorph.Quotient
 

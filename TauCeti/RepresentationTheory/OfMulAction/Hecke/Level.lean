@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Algebra.Opposite
 public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Basic
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # The Hecke algebra of a level and its right action on invariants

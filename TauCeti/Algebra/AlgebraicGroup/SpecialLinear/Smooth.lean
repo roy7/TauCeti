@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of the special linear group

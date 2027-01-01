@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ConjFreeModulus
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.Ideal.Squarefree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The level modulus of a descent pair

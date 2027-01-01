@@ -9,6 +9,11 @@ public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Geometry.Shimura.ShimuraData.CenterQuotient
 public import TauCeti.Geometry.Shimura.ShimuraData.PointTopology
 import TauCeti.Topology.Algebra.ProperAction.Coset
+import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The real points of the adjoint group act properly

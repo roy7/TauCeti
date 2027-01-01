@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.KullbackLeibler.Projection
-public import TauCeti.MeasureTheory.OptimalTransport.Entropic.SchroedingerSystem
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.SchroedingerSystem
+public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Basic
+import TauCeti.MeasureTheory.Measure.WithDensity
 
 /-!
 # The dynamic Schrödinger problem

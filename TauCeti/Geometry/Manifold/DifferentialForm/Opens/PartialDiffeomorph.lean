@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Opens
+import TauCeti.Geometry.Manifold.DifferentialForm.Opens
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pullback along a partial diffeomorphism between its source and target

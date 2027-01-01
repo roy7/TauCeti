@@ -19,6 +19,8 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Probability.Concentration.Poincare.Gaussian.ContDiff
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.OrnsteinUhlenbeck.DirichletForm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dirichlet form and spectral gap of an isotropic Gaussian law

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectrumOf
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
+public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 
 /-!
 # The pure point spectrum of a projection-valued measure

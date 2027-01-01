@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.RelativeNorm
 
 /-!
 # The level trace of a bounded automorphic function

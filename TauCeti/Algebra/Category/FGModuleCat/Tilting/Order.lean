@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Correspondence
-public import TauCeti.Order.GaloisConnection.Image
+import TauCeti.Algebra.Category.FGModuleCat.Tilting.Correspondence
+import TauCeti.Order.GaloisConnection.Image
+public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
 
 /-!
 # The order in the Auslander–Reiten correspondence

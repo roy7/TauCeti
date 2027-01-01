@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Opposite
-public import TauCeti.Algebra.Homology.DG.Twisted.Complex
+import TauCeti.Algebra.Homology.DG.Twisted.Complex
 public import TauCeti.Algebra.Homology.DG.Twisted.Map
-public import TauCeti.Algebra.Homology.DG.Module.Opposite
+import TauCeti.Algebra.Homology.DG.Module.Opposite
+public import TauCeti.Algebra.Module.GradedModule.LeftToRight
 
 /-!
 # Transposes of twisting, continuation and parametrized cocycles

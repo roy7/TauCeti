@@ -12,6 +12,10 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Polynomial growth of the Schwartz seminorms of the Hermite functions

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Central
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
 
 /-!
 # The simply connected cover of a Cartan datum times a torus

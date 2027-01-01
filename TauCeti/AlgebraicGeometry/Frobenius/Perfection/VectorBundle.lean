@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Perfection.Limit
-public import TauCeti.AlgebraicGeometry.VectorBundle.Limit
+import TauCeti.AlgebraicGeometry.VectorBundle.Limit
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 
 /-!
 # Vector bundles on the perfection

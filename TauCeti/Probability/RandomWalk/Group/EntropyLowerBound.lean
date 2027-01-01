@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Collision
+import TauCeti.InformationTheory.PartitionEntropy.Collision
 public import TauCeti.Probability.RandomWalk.Group.AvezEntropy
-public import TauCeti.Probability.RandomWalk.Group.Measure
+import TauCeti.Probability.RandomWalk.Group.Measure
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import TauCeti.Probability.RandomWalk.Group.Basic
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Avez's lower bound for the entropy of a symmetric walk

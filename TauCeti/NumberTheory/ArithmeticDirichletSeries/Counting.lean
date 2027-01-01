@@ -13,7 +13,7 @@ import Mathlib.Order.Filter.AtTopBot.Finset
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 public import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Norm
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NormCoeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.NormCoeff
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
 public import TauCeti.Order.Northcott.Basic
 

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Restriction
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Abelianization
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Abelianization
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Low-degree functoriality for finite normal layers

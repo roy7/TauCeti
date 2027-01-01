@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Discriminant
-public import TauCeti.NumberTheory.ModularForms.Adelization.DifferentialEquations
+import TauCeti.NumberTheory.ModularForms.Adelization.DifferentialEquations
 import TauCeti.NumberTheory.ModularForms.Adelization.Nebentypus
+public import TauCeti.NumberTheory.ModularForms.Adelization.Smooth
+public import TauCeti.NumberTheory.ModularForms.RaisingLowering.Basic
+public import TauCeti.RepresentationTheory.Automorphic.GeneralLinear
+public import TauCeti.RepresentationTheory.GL2.CompactCartan
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 
 /-!
 # Checks for the differential equations of the adelization

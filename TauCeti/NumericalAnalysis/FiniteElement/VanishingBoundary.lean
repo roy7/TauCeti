@@ -13,6 +13,13 @@ import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Boundary
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.NumericalAnalysis.FiniteElement.BoundaryFacet
 import TauCeti.NumericalAnalysis.FiniteElement.ContinuousRepresentative
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.Wkp.Zero
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous representatives with zero boundary values on a mesh

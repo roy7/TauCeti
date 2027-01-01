@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.PeriodicPts.Defs
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
-public import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.Topology.Algebra.Module.Determinant
 
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Dynamics.PeriodicPts.Basic

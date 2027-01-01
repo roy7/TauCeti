@@ -13,6 +13,11 @@ import TauCeti.NumberTheory.ModularForms.FiniteDimensional
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Finite
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A finitely generated integer module for the coefficients of a cusp form

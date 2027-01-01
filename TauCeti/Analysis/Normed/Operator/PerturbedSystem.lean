@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 public import TauCeti.Analysis.Normed.Ring.StableSequence
+public import Mathlib.Analysis.Normed.Operator.NormedSpace
 
 /-!
 # Forward error in perturbed linear systems

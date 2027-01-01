@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # The sharp spectral gap on the circle

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Parametric.Conformal
 import TauCeti.Analysis.Calculus.FDeriv.ParametricSum
 import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Fredholm.LevelSet.Parametric
 
 /-!
 # The Floer section over finitely many Hamiltonian variations

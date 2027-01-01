@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.ClosedRange
 public import TauCeti.Analysis.ODE.CenterEquation.LinearizedOperator
 import TauCeti.Analysis.Distribution.DuBoisReymond
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.ODE.CompactlySupportedSolution
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.Algebra.Module.FiniteDimension.DenseRange
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # The kernel and cokernel of the linearized operator of a degenerate end

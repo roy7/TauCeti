@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Vertex
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
 public import TauCeti.CategoryTheory.Comma.Reflection.Adjunction
 public import TauCeti.RepresentationTheory.Species.BranchReflection
+public import TauCeti.Algebra.Category.FGModuleCat.Comma
 
 /-!
 # Dimension vectors under adjoint reflection

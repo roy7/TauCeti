@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Moments.SubGaussian
-public import TauCeti.Probability.Moments.Bernstein.Basic
+import TauCeti.Probability.Moments.Bernstein.Basic
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.Pi
 import TauCeti.Probability.Moments.Variance.Bounded

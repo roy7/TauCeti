@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.FiniteDimensional
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.FiniteDimensional
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.PointTwist
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
 public import TauCeti.Topology.Sheaves.Cech.Skyscraper.Quotient
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import Mathlib.Topology.VectorBundle.FiniteDimensional
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # The point-twist cohomology sequence of a holomorphic bundle

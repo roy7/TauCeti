@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
 public import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
 import TauCeti.RepresentationTheory.Tensor.Induction.ChangeTransversal.Resolution
 import TauCeti.RepresentationTheory.Tensor.Induction.Cochain
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The tensor norm on canonical homogeneous cocycles

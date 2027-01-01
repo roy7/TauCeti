@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ConvergenceFactor
+import TauCeti.NumberTheory.LocalField.ConvergenceFactor
 public import TauCeti.NumberTheory.LocalField.Units.Haar.Basic
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
@@ -14,6 +14,13 @@ import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.MeasureTheory.Group.Units
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The form measure on the units of a local field

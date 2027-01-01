@@ -11,6 +11,8 @@ import Mathlib.RingTheory.Polynomial.Eisenstein.Distinguished
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.PowerSeries.Order
+import TauCeti.RingTheory.PowerSeries.Ideal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Iwasawa invariants under twisting by automorphisms of `O⟦X⟧`

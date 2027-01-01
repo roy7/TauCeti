@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
 import Mathlib.Algebra.Star.Orthogonal
 import Mathlib.Analysis.CStarAlgebra.GelfandDuality
+public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Norm
+import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The maximal C*-norm distributes over direct sums

@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 public import Mathlib.RingTheory.FractionalIdeal.Operations
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.AlmostIntegral
-public import TauCeti.RingTheory.Perfection
-public import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.RingTheory.Perfection
+import TauCeti.Algebra.Group.Submonoid.Membership
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Localization.Tower
 

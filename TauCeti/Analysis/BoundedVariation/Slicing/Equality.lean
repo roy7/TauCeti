@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Slicing.Excess
+import TauCeti.Analysis.BoundedVariation.Slicing.Excess
 import TauCeti.Analysis.BoundedVariation.Slicing.Measurability
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # Equality in the joint slicing inequality forces interval sections

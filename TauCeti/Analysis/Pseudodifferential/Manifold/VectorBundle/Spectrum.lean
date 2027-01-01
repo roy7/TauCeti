@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Northcott
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Smooth
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spectrum of an elliptic operator on a vector bundle over a compact manifold

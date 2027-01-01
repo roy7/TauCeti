@@ -11,6 +11,7 @@ import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.RingTheory.Flat.IsBaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localization commutes with integral lattice duality

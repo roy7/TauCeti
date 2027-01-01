@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
-public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Binary
+import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Binary
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Canonical
-public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Unimodular
+import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Unimodular
 import TauCeti.NumberTheory.Padics.SerreSigns
+import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Prod
 
 /-!
 # Checks: Conway–Sloane `2`-adic symbols

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Lifting
 public import TauCeti.Topology.Covering.Quotient
-public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
 public import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # The transfer of a finite covering on singular chains

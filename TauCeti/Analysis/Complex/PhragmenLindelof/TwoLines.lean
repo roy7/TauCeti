@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PhragmenLindelof.Basic
+import TauCeti.Analysis.Complex.PhragmenLindelof.Basic
 import TauCeti.Analysis.Complex.Coordinates
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Entire functions of exponential type bounded on two lines

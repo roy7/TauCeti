@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CentralSimple.Degree
-public import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import Mathlib.RingTheory.SimpleRing.Congr
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
 import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The even Clifford algebra in odd dimension is central simple

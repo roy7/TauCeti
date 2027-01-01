@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
-public import TauCeti.Analysis.SpecialFunctions.Gamma.LogConvex
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.FiniteProduct
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogConvex
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.FiniteProduct
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Pow
 

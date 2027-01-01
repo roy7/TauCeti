@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Data.Int.Interval
 public import Mathlib.Data.Set.Card
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # Boxes of integer polynomial systems with bounded degree and coefficients

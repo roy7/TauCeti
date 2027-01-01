@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Normed.Lp.Shift
 public import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.NormalForm.Immersion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks of the immersion theorem on Banach manifolds

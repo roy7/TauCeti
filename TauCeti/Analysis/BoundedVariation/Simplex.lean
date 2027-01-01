@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.SurfaceArea
+import TauCeti.Analysis.BoundedVariation.SurfaceArea
 public import TauCeti.Geometry.Euclidean.Altitude
 import Mathlib.Analysis.Convex.Measure
 import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
@@ -20,6 +20,9 @@ import TauCeti.Geometry.Euclidean.Volume.Simplex
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.MeasureTheory.Integral.Simplex
 import TauCeti.MeasureTheory.Measure.Hausdorff
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The divergence theorem on a simplex

@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Infinite
 import TauCeti.Algebra.Ring.Units
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Markov traces on the infinite type-A Hecke algebra

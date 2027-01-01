@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Trivial solvable radicals of direct products

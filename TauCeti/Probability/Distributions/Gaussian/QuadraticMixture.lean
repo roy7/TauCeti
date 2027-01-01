@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticMixture
+import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticMixture
 public import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Probability.Distributions.Gaussian.HazardSquare
 import TauCeti.Probability.Distributions.Gaussian.TailComparison
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Gaussian quadratic exponential mixtures

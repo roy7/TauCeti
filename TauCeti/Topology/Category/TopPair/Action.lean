@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.Action
+import TauCeti.Topology.Category.TopCat.Action
 public import TauCeti.Topology.Category.TopPair
+public import Mathlib.CategoryTheory.SingleObj
 
 /-!
 # Continuous actions on pairs as functors to `TopPair`

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Carrier
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PointsFunctor
+import TauCeti.Algebra.Lie.F4.ShortRoot.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
 
 /-!
 # Points of the short-root type-F4 prime-field carrier

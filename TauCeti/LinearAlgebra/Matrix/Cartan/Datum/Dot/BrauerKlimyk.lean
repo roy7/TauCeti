@@ -8,7 +8,8 @@ module
 public import Mathlib.GroupTheory.Coxeter.Inversion
 public import TauCeti.Data.Fintype.Fiber.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Dot.Action
-import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Alternating sums over dot orbits and the Brauer–Klimyk identity

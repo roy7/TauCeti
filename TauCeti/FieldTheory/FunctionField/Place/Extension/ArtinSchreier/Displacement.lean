@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Basic
 
 import TauCeti.FieldTheory.ArtinSchreier.Basic
 import TauCeti.RingTheory.Valuation.PowSubPow
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois displacements at a reduced Artin--Schreier pole

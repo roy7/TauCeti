@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Presentation.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Presentation.Basic
 public import TauCeti.Algebra.Module.MinimalProjectivePresentation.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
-public import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
+public import TauCeti.Algebra.Module.Projective.FinitePresentation
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Projective dimension and finite projective presentations

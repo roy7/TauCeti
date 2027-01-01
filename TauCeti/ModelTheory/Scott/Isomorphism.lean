@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Countable
-public import TauCeti.ModelTheory.Infinitary.GraphTranslation.BackTranslate
-public import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.Infinitary.GraphTranslation.BackTranslate
+import TauCeti.ModelTheory.Scott.PotentialIso
+public import TauCeti.ModelTheory.Scott.Sentence
 
 /-!
 # Scott's isomorphism theorem

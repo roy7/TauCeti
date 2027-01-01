@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.FieldTheory.FG
+import TauCeti.FieldTheory.FG
 public import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.KroneckerDimension
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.FieldTheory.PrimeField
+import TauCeti.FieldTheory.AlgebraicClosure
 
 /-!
 # Constants and global subfields of finitely generated fields

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+public import TauCeti.Topology.PathSpace.Moore
 
 /-!
 # Moore paths along the segments from the corner of a cube

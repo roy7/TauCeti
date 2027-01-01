@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.RingTheory.Discriminant
 public import TauCeti.Algebra.CentralSimple.TraceForm
-public import TauCeti.LinearAlgebra.BilinearMap.Gram.Determinant
+import TauCeti.LinearAlgebra.BilinearMap.Gram.Determinant
 public import TauCeti.RingTheory.Discriminant.Regular
 public import TauCeti.RingTheory.Semisimple.Trace.Reduced
 import TauCeti.RingTheory.Semisimple.Trace.Form
 import TauCeti.RingTheory.Semisimple.Trace.Reduced.Functorial
+import TauCeti.RingTheory.Semisimple.CenterDimension
 
 /-!
 # The reduced trace form and reduced trace discriminants

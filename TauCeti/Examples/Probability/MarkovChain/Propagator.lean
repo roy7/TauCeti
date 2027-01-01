@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Propagator
-public import TauCeti.Analysis.Matrix.Exponential.TwoStateGenerator
+import TauCeti.Analysis.Matrix.Exponential.TwoStateGenerator
 import TauCeti.Analysis.Matrix.Exponential.Metzler
 import TauCeti.LinearAlgebra.Matrix.BirthDeath
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Tactic.FinCases
+public import TauCeti.LinearAlgebra.Matrix.TwoStateGenerator
 
 /-!
 # Two-state examples for stochasticity of propagators and the forward equation

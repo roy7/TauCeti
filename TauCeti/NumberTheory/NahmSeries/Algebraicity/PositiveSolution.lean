@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NahmSeries.Algebraicity.Basic
+import TauCeti.NumberTheory.NahmSeries.Algebraicity.Basic
 public import TauCeti.NumberTheory.NahmSeries.PositiveSolution
+import TauCeti.Analysis.SpecialFunctions.Pow.PositiveRootLift.Algebraicity
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Algebraicity of the positive Nahm solution

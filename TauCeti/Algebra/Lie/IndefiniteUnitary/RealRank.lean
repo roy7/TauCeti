@@ -11,6 +11,8 @@ import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.IndefiniteUnitary.Cartan
 import TauCeti.Algebra.Lie.IndefiniteUnitary.Reindex
 import TauCeti.Algebra.Lie.IndefiniteUnitary.Split
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The real rank of `𝔰𝔲(p, q)`

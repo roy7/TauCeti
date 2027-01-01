@@ -5,11 +5,13 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Identification
-public import TauCeti.RingTheory.Huber.LocalizationTopology.StronglyNoetherian
+import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Identification
+import TauCeti.RingTheory.Huber.LocalizationTopology.StronglyNoetherian
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
 import TauCeti.Topology.Algebra.GroupCompletion
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Presentation
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 
 /-!
 # Strong noetherianness of a completed rational localisation

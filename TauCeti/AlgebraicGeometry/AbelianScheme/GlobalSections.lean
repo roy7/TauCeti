@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.StructureSheaf
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.StructureSheaf
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 
 /-!
 # Global functions on abelian schemes

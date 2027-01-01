@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
+public import TauCeti.Topology.Category.TopCat.MonObj
 
 /-!
 # Pontryagin products of families of loops

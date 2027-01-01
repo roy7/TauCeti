@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.PhaseSpace
-public import TauCeti.Dynamics.Billiard.PolygonalTable.ForwardRegular
+import TauCeti.Dynamics.Billiard.PhaseSpace
+import TauCeti.Dynamics.Billiard.PolygonalTable.ForwardRegular
 public import TauCeti.Dynamics.Billiard.PolygonalTable.Unfolding
 import TauCeti.Dynamics.Billiard.PolygonalTable.Frontier
 import TauCeti.Dynamics.Billiard.PolygonalTable.Measurable
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Complex.OrientedLine.Measure
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The singular set of a polygonal billiard table

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Flow
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Linearization
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Flow
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Linearization
 import TauCeti.Geometry.Manifold.Flow.Monodromy
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Return derivatives of closed suspension orbits

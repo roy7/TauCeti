@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capped
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capped
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Compactness of the capped comparison family

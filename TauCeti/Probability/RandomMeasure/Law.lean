@@ -5,9 +5,10 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.BooleanPartition
-public import TauCeti.MeasureTheory.Measure.GiryMonad
+import TauCeti.MeasureTheory.Measure.BooleanPartition
+import TauCeti.MeasureTheory.Measure.GiryMonad
 public import Mathlib.MeasureTheory.Constructions.Projective
+public import Mathlib.MeasureTheory.Measure.GiryMonad
 
 /-!
 # Laws of random measures from evaluations

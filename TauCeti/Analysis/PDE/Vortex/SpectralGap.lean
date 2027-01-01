@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
-public import TauCeti.Analysis.PDE.Vortex.ModulusBound
+import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.Analysis.PDE.Vortex.Gauge.Weitzenbock
 import TauCeti.Analysis.Sobolev.Poincare.Schrodinger
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spectral gap of `L_x L_x*` at a plane vortex

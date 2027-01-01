@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.DiscMollification.Submersion
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+import TauCeti.Analysis.Calculus.DifferentialForm.DiscMollification.Submersion
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
 import TauCeti.Topology.Discrete
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import Mathlib.Analysis.Distribution.TestFunction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Stabilization of the disc charges along a submersive family of discs

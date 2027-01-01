@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Harmonic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Harmonic
 import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Analysis.MvPolynomial.Sphere
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Indicial roots of the Euclidean Laplacian

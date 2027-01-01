@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.SmoothMap
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.TensorProduct
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.TensorProduct
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Product.Cone
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Product
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Product
 import TauCeti.Topology.Sets.Opens.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the product of distributions in the normal topology

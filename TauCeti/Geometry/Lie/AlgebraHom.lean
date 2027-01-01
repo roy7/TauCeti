@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.AutomaticSmoothness
 public import TauCeti.Geometry.Lie.Functor
+import TauCeti.Geometry.Lie.Exponential.OneParameter
 
 /-!
 # The Lie map of an algebra homomorphism on units

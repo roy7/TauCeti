@@ -10,6 +10,8 @@ import Mathlib.RingTheory.Flat.Tensor
 import TauCeti.RingTheory.Ideal.ArtinRees
 import TauCeti.RingTheory.Ideal.KrullIntersection
 import TauCeti.RingTheory.Ideal.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flatness from bijections on infinitesimal quotients

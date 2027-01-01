@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.TensorProduct.Finite
 public import TauCeti.Algebra.Polynomial.Roots
 public import TauCeti.LinearAlgebra.End.Aeval
 
-import Mathlib.Algebra.GroupWithZero.Units.Equiv
+public import Mathlib.Algebra.GroupWithZero.Units.Equiv
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.Algebra.Polynomial.RingDivision
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Basic

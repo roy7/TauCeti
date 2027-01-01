@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Module.Triangular
+import TauCeti.Algebra.Bialgebra.Module.Triangular
 public import TauCeti.Algebra.Category.HopfModuleCat.Braided
 
 /-!

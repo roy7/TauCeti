@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Analysis.Polynomial.Path
+import TauCeti.Analysis.Polynomial.Path
 public import TauCeti.Topology.Algebra.Group.Generation.Flows
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.Analysis.Polynomial.Matrix.Basic

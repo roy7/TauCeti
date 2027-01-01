@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 public import TauCeti.Analysis.Holder.Normed
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Normalized
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Normalized
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -28,6 +28,9 @@ import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Topology.MetricSpace.BallCutoff
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Pseudoholomorphic discs with a prescribed centre and first jet

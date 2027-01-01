@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Trace.Basic
-public import TauCeti.FieldTheory.FunctionField.Different.Complementary
+import TauCeti.FieldTheory.FunctionField.Different.Complementary
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
-public import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
 public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.AlmostEverywhere
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trace of repartitions along an extension of function fields

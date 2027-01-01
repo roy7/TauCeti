@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Cohomology
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Cohomology
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` Hilbert complex of an elliptic complex on a compact manifold

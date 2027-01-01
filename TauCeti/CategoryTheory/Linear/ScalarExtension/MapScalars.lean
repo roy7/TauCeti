@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Functoriality
 public import TauCeti.CategoryTheory.Linear.ScalarExtension
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Change of coefficients of an extension of scalars

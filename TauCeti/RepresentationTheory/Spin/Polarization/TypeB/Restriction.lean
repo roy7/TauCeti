@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
-public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
+import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Odd
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Restricting the type-B spin representation to type D

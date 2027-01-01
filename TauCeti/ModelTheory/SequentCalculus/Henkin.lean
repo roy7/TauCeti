@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.ConstantAbstraction
-public import TauCeti.ModelTheory.Infinitary.FirstOrderImage
-public import TauCeti.ModelTheory.Infinitary.Subst.Open
+import TauCeti.ModelTheory.Infinitary.ConstantAbstraction
+import TauCeti.ModelTheory.Infinitary.FirstOrderImage
+import TauCeti.ModelTheory.Infinitary.Subst.Open
 public import TauCeti.ModelTheory.SequentCalculus.Instance
+public import TauCeti.ModelTheory.Infinitary.Subst.Bounds
 
 /-!
 # Henkin sentences of first-order formulas

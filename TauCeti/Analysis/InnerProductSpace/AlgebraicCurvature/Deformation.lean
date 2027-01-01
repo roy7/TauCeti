@@ -9,10 +9,12 @@ public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Cone
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Decomposition
 import Mathlib.Analysis.InnerProductSpace.Trace
 import Mathlib.Tactic.Module
-import Mathlib.Topology.Algebra.Module.Equiv.Submodule
+public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Analysis.InnerProductSpace.Symmetric.TwoNonneg
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The Böhm–Wilking deformation of algebraic curvature tensors

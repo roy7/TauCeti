@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Density
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Pairing
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.Density.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dual-density tests from a pairing and a density

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Coprime
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Coprime
 public import TauCeti.RingTheory.Huber.BanachModule.ZeroAtInfty
 import TauCeti.Algebra.Polynomial.Reverse
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
+public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+public import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Completed-tensor base change of `(Pr)` modules, Fredholm series and Riesz projections

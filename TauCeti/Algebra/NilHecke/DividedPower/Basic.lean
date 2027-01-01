@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Idempotent
-public import TauCeti.Algebra.NilHecke.Endomorphisms
+import TauCeti.Algebra.NilHecke.Endomorphisms
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The regular nilHecke module as a sum of divided powers

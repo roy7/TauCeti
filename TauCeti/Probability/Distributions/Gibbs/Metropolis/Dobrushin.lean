@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Diam
 public import TauCeti.Probability.Distributions.Gibbs.Metropolis
-public import TauCeti.Probability.MarkovChain.Dobrushin
+import TauCeti.Probability.MarkovChain.Dobrushin
 import TauCeti.Probability.Kernel.Composition.ListProd
+public import TauCeti.Probability.MarkovChain.Mixing
 
 /-!
 # The Dobrushin coefficient of a block of Metropolis kernels

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.QuasiIso
 public import TauCeti.Algebra.Homology.MixedComplex.DerivedCategory.Basic
 public import TauCeti.Algebra.Homology.MixedComplex.Periodic.QuasiIso
+public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.QuasiIso
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Totalizations on the derived category of mixed complexes

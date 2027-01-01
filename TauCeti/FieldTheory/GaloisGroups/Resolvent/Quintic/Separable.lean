@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.PolynomialGaloisGroup
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Orbit
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Orbit
 
 import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.Data.ZMod.Periodic
 import TauCeti.FieldTheory.GaloisGroups.Orbits
 import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Solvable
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
 
 /-!
 # Separation of the quintic `F₂₀` resolvent sextic

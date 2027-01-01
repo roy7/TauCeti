@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential forms on the flat torus

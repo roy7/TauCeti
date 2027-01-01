@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Orthogonality
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Orthogonality
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Flag.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Positive Ext vanishing for standard and proper costandard flags

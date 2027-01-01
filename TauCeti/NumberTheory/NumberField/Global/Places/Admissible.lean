@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.NumberField.Global.Places.LocalDegree
 import Mathlib.Algebra.AlgebraicCard
 import TauCeti.FieldTheory.Galois.CountableTower
 import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+public import Mathlib.FieldTheory.Galois.GaloisClosure
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Admissible sets of places

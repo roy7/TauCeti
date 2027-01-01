@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.Young.RowStandardTableau.Basic
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Row-standard tableaux, minimal coset representatives, and tabloids

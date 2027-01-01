@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Flower
 public import TauCeti.Combinatorics.Graph.Stallings.Fold.Termination
-public import TauCeti.Combinatorics.Graph.Stallings.Core
+import TauCeti.Combinatorics.Graph.Stallings.Core
+public import TauCeti.Combinatorics.Graph.Serre.Core
 
 /-!
 # Stallings graphs of finitely generated subgroups

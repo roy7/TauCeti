@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WeilRestriction.Smooth
+import TauCeti.RingTheory.WeilRestriction.Smooth
 public import Mathlib.RingTheory.Etale.Basic
 
 import TauCeti.Algebra.TensorProduct.Ideal
+public import TauCeti.RingTheory.WeilRestriction.Basic
 
 /-!
 # Unramifiedness and étaleness of Weil restrictions

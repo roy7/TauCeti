@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Zariski.Basic
 public import TauCeti.RingTheory.Huber.Pair.InfinitesimalLifting
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
+public import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Affinoid normal crossings charts

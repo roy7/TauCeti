@@ -5,10 +5,11 @@ Authors: Jon Crall, Claude Opus 5
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arcsin
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arcsin
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NormNum
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Rectangular double-angle Gram identities

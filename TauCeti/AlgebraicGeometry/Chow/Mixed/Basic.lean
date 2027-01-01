@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.Cubical.Degeneracy
+import TauCeti.AlgebraicGeometry.Chow.Cubical.Degeneracy
 public import TauCeti.AlgebraicGeometry.Chow.Simplicial.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.Order.Fin.Induction
+public import TauCeti.AlgebraicGeometry.Chow.Cubical.Basic
+import TauCeti.Topology.LocallyFinsupp.Supported
 
 /-!
 # Face-admissible cycles on products of a cube and a simplex

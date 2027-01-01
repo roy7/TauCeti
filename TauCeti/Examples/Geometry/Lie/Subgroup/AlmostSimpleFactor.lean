@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
-public import TauCeti.Geometry.Lie.SpecialLinear.Basic
-public import TauCeti.Geometry.Lie.Subgroup.AlmostSimpleFactor.Prod
+import TauCeti.Geometry.Lie.SpecialLinear.Basic
+import TauCeti.Geometry.Lie.Subgroup.AlmostSimpleFactor.Prod
 public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 import TauCeti.Algebra.Lie.Prod.Ideal
 import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.Subalgebra.Automorphism
 import TauCeti.Geometry.Lie.Prod
+public import TauCeti.Geometry.Lie.Subgroup.AlmostSimpleFactor.Basic
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The almost-simple factors of `SL₂(ℝ) × SL₂(ℝ)`

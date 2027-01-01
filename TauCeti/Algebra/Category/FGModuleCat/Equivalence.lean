@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Projective
 public import TauCeti.Algebra.Module.Generator
-public import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Adjunction.Additive
 public import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # The regular module under an equivalence of finitely generated modules

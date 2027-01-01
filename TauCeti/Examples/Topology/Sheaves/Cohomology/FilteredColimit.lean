@@ -7,6 +7,8 @@ module
 
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Topology.Sheaves.Cohomology.FilteredColimit
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples: cohomology and filtered colimits of sheaves

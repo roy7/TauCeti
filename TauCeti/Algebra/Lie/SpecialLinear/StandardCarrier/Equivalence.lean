@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.SpecialLinear
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.TwistedFrobenius
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.SpecialLinear
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.TwistedFrobenius
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.GraphAutomorphism
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Frobenius
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.GraphAutomorphism
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.FieldPoints
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
 
 /-!
 # Comparing the type-A standard carrier with special linear matrices

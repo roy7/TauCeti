@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
+import TauCeti.Geometry.Symplectic.Floer.Cap.Area
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Reflection
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Center
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The area of caps glued along a pair of pants

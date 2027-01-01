@@ -11,11 +11,12 @@ public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.Topology.Covering.Quotient
 public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
 public import TauCeti.Topology.CWComplex.Classical.Map
-public import TauCeti.Topology.Covering.Convex
+import TauCeti.Topology.Covering.Convex
 public import TauCeti.Topology.SeparatedMap
 import TauCeti.SetTheory.Cardinal.Finite
 import TauCeti.Topology.CWComplex.Comparison
 import TauCeti.Topology.Covering.Pullback
+import TauCeti.Data.Set.Prod
 
 /-!
 # Lifting a CW structure along a covering map

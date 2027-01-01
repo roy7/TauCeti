@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Order.Group.Cone
 public import Mathlib.Algebra.Order.Monoid.OrderDual
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.RingTheory.HahnSeries.Multiplication
-public import TauCeti.Order.WellFounded.Set
+import TauCeti.Order.WellFounded.Set
 
 /-!
 # Hahn series supported below finitely many translated cones

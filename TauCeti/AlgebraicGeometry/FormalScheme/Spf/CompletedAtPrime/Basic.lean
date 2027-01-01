@@ -16,6 +16,8 @@ import TauCeti.RingTheory.AdicCompletion.Localization.Basic
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.Flat.Colimit
 import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.CategoryTheory.Limits.Filtered
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The completed localisations of an adic ring at its open primes

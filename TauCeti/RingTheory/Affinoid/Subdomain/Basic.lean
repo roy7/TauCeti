@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Affinoid.MaximalSpectrum
 public import TauCeti.RingTheory.Spectrum.Maximal.Topology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affinoid subdomains

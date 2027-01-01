@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic
 import Mathlib.Topology.Sheaves.LocalPredicate
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Local one-forms of a prescribed kind modulo a family of covector subgroups

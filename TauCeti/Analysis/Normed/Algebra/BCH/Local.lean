@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Analytic.Constructions
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Naturality
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Naturality
+public import Mathlib.Topology.Germ
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # The local Baker--Campbell--Hausdorff map

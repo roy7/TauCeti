@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Int.Units
-public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.ReturnWord
+import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.RingTheory.NovikovSeries.OrbitZeta.ReturnWord
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Cancellation
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Dual
 import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Rescale
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.GradedMatrixCancellation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The sign-refined parity torsion and its death and birth identities

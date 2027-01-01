@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.HalfSpace
 import Mathlib.Analysis.Calculus.Deriv.Abs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finite reflection across an initial time slice

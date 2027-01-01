@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.LinearDistortion
 import TauCeti.Analysis.InnerProductSpace.LinearDistortion.Comparison
 import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples of linear distortion

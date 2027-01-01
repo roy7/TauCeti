@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DoldKan.Retract
-public import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
-public import TauCeti.AlgebraicTopology.SimplicialObject.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
+import TauCeti.AlgebraicTopology.SimplicialObject.Cylinder
 import TauCeti.Algebra.Homology.Homotopy
+public import TauCeti.AlgebraicTopology.SimplicialObject.Homotopy
+public import Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy
 
 /-!
 # Simplicial homotopies and chain homotopies across the Dold–Kan correspondence

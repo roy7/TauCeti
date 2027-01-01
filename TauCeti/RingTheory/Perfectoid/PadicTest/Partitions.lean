@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.WittVector
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Quotient
 
 import TauCeti.RingTheory.Localization.Prod
 import TauCeti.RingTheory.Perfectoid.PreTilt.Pi
+import TauCeti.RingTheory.WittVector.Pi
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Partitions and binary-product preservation on `p`-adic tests

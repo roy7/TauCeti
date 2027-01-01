@@ -7,8 +7,13 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.LocalDatum
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.TameModulus
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.TameModulus
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue.MatrixLift
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal.MulChar
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.Basic
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.TameModulus
+public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Matched functions modulo an ideal, on the completions at the places dividing it

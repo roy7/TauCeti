@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LatticeFieldTheory.Correlation
+import TauCeti.Probability.LatticeFieldTheory.Correlation
 import TauCeti.Algebra.Ring.Subsemiring.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.FiniteProduct
 import TauCeti.MeasureTheory.Integral.Ginibre
 import TauCeti.Probability.Moments.NegInvariant
+public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
 
 /-!
 # Griffiths' inequalities

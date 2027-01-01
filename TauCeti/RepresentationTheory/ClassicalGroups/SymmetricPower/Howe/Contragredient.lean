@@ -8,12 +8,18 @@ module
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Contragredient
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
 public import TauCeti.RepresentationTheory.Tensor.External
 
 import TauCeti.RepresentationTheory.ClassicalGroups.InverseTranspose
 import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Howe.Cauchy.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Irreducible
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Howe duality for inverse-left substitution on rectangular forms

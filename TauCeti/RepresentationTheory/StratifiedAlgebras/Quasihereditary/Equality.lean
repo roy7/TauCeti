@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.GlobalDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.GlobalDimension
 import TauCeti.Order.LTSeries
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Chains
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.GlobalDimension
+public import TauCeti.RingTheory.GlobalDimension
+import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 
 /-!
 # Equality in the global dimension bounds

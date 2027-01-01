@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The limit of the pair-of-pants continuation family breaks off a periodic orbit at each end

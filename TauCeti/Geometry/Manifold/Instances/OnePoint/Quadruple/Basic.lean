@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
 public import TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic
 import TauCeti.Topology.Constructions.Pi
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The moduli space `M(0, 4)` of four ordered distinct points on the Riemann sphere

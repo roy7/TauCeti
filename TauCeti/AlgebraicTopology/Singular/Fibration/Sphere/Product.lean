@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.SpectralSequen
 import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Degeneration
 import TauCeti.AlgebraicTopology.Singular.Circle
 public import TauCeti.Topology.Category.TopCat.Trivialization
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # The Serre spectral sequence of the product `Sⁿ × F → Sⁿ`

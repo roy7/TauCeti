@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Round
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pfister forms are round

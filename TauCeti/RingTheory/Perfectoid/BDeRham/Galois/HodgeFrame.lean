@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.HodgeFrame
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
 public import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
 import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Invariants
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hodge frames over `B_dR⁺`

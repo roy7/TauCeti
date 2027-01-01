@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Taubes's pointwise bound on the spinor component `β` at large parameter

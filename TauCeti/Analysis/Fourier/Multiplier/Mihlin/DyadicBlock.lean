@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Glue
+import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Glue
 public import Mathlib.Data.Int.Log
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
 import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.LatticeDilation
+public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
 
 /-!
 # Operator-valued dyadic block symbols

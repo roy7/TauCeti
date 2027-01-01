@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
 import TauCeti.NumberTheory.Padics.Exp.Disc
+public import Mathlib.NumberTheory.Padics.AddChar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `p`-adic powers of the principal part of a `p`-adic unit

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.DiscreteSeries.LowerLiePart
-public import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf
-public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
+import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf
+import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.QR
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Unitary.GroupOf
+import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.Analysis.SpecialFunctions.Exponential
 
 /-!
 # The open orbit of `U(diag ε)` on flags

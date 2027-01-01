@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.StableLattice.CoeffRing
+import TauCeti.RepresentationTheory.Continuous.StableLattice.CoeffRing
 public import TauCeti.RepresentationTheory.GroupAlgebra.MatrixQuotient
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Finite free group-ring quotients for a family of p-adic representations

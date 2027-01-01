@@ -10,6 +10,10 @@ public import TauCeti.Analysis.ODE.InitialCondition
 public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 public import TauCeti.Dynamics.Flow.LieBracket
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
+public import Mathlib.Analysis.Calculus.VectorField
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The straightening theorem for vector fields on a normed space

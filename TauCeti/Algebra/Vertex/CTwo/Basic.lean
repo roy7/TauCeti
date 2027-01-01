@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Vertex.Module.Hom
 public import TauCeti.Algebra.Vertex.Hom
 import TauCeti.Algebra.Vertex.Module.Identities
 import TauCeti.Algebra.Vertex.SkewSymmetry
+import TauCeti.Algebra.Vertex.Borcherds.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The subspace `C₂` of a vertex algebra and of its weak modules

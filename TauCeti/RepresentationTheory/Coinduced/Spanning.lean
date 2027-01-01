@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced.Level
+import TauCeti.RepresentationTheory.Coinduced.Level
 import TauCeti.LinearAlgebra.Span.Pi
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.GroupTheory.DoubleCoset.Basic
+public import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Spanning a coinduced character level by bounded forms

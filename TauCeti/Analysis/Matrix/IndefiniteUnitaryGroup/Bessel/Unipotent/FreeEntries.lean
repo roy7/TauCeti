@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
-public import TauCeti.LinearAlgebra.Matrix.LDU
-public import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
+import TauCeti.LinearAlgebra.Matrix.LDU
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The free entries of the unipotent Bessel group `U`

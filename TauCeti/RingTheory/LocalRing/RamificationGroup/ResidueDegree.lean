@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.SeparableDegree
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 public import TauCeti.RingTheory.LocalRing.FixedPoints.Basic
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 public import TauCeti.RingTheory.LocalRing.RingHom.Subalgebra
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
 import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
+import TauCeti.RingTheory.LocalRing.Pointwise
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Ramification groups and separable residue degrees

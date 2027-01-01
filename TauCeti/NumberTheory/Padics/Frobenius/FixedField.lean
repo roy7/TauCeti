@@ -8,10 +8,14 @@ module
 public import Mathlib.Analysis.Normed.Algebra.Basic
 public import Mathlib.FieldTheory.IntermediateField.Basic
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.NumberTheory.Padics.Basic
-public import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
+import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.Topology.Algebra.Valued.FrobeniusLift
+import TauCeti.Topology.Algebra.Valued.Integer
+public import Mathlib.Topology.Algebra.Valued.NormedValued
+public import Mathlib.Topology.Algebra.Valued.ValuedField
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The field fixed by a Frobenius lift on a `p`-adic field

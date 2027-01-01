@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quotient
+import TauCeti.RepresentationTheory.Quotient
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 import TauCeti.RepresentationTheory.Dual
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polynomial invariants of a faithful quotient

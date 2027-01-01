@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.FinsetSum
+import TauCeti.Analysis.Fourier.FinsetSum
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Randomized bounds for disjoint frequency projections

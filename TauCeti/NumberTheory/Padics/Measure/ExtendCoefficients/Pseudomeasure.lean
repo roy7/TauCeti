@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Algebra
 public import TauCeti.NumberTheory.Padics.Measure.Units.Pseudomeasure
 public import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scalar-valued character evaluations of integral pseudomeasures

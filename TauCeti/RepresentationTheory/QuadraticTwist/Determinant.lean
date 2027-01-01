@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.InvariantForm.CharEigenspace
+import TauCeti.RepresentationTheory.InvariantForm.CharEigenspace
 public import TauCeti.RepresentationTheory.QuadraticTwist.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Restrict
 import TauCeti.LinearAlgebra.BilinearForm.SelfAdjoint
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The determinant of a quadratic twist on a character eigensubmodule

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.Basic
 public import TauCeti.RingTheory.TotallySplit
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Split points of the Weil restriction of the general linear group

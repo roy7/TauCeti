@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Posterior
+import TauCeti.Probability.Kernel.Posterior
 public import TauCeti.Probability.MarkovChain.ChainPath
+public import Mathlib.Probability.Kernel.Posterior
 
 /-!
 # Time reversal by posterior kernels

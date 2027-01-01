@@ -6,8 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.GenusOne
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.GenusOne
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Separated
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.UniversallyClosed
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of the two-chart model

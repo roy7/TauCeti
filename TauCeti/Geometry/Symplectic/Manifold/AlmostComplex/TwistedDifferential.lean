@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.TangentEndomorphism
 import TauCeti.Geometry.Symplectic.AlmostComplex.Determinant
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The twisted differential on an almost complex manifold

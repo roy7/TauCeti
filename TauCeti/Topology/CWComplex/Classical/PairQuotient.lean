@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.TopPair.Quotient
-public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
-public import TauCeti.Topology.CWComplex.Classical.Pushout
+import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import TauCeti.Topology.CWComplex.Classical.Pushout
 public import TauCeti.Topology.CWComplex.Classical.Subcomplex
 
 /-!

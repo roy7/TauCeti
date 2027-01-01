@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.Jet.Higher
 public import TauCeti.Topology.Algebra.Module.Multilinear.Symmetric
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Analysis.Calculus.ContDiff.Prod
 
 /-!
 # Affine fibers of jet truncation in bundle coordinates

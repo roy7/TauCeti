@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Categorical.Basic
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Construct
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Construct
 public import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.MeasureTheory.Measure.Bool
 import TauCeti.Probability.Distributions.Bernoulli.Measurability
+public import TauCeti.Probability.Process.IIDMixture.Basic
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Exchangeable coin flips with a random bias

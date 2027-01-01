@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.BaseChange
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.BaseChange
 public import TauCeti.Algebra.Category.ModuleCat.Twist
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+public import TauCeti.Algebra.Category.ModuleCat.Pseudofunctor
 
 /-!
 # Equivariance of coefficient base change for twisting actions

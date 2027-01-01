@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Group.Equiv.Defs
 public import Mathlib.Algebra.Group.Pi.Basic
 public import Mathlib.Algebra.Group.Prod
-public import TauCeti.Algebra.Group.Equiv.Pi
-public import TauCeti.Data.Finset.Pi
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
 public import TauCeti.Data.Finset.Sum
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Products of monoids indexed by finite sets

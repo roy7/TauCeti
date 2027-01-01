@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separable
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separable
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Commute
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Commute
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
 -- Proof-only: every isogeny is a separable isogeny after a Frobenius power, `p ^ r` divides the
@@ -17,6 +17,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factori
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dual isogeny

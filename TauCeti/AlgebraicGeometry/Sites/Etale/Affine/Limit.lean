@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
-public import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 
 import TauCeti.RingTheory.RingHom.Etale
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Affine étale objects over affine inverse limits

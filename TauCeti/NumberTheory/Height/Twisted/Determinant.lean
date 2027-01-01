@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Twisted.Basic
+import TauCeti.NumberTheory.Height.Twisted.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # The determinant product of a system of linear forms

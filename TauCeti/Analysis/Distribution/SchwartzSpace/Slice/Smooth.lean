@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Regularization
+import TauCeti.Analysis.Distribution.TemperedDistribution.Regularization
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Smooth dependence of Schwartz slices on the parameter

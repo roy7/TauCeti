@@ -6,6 +6,7 @@ Authors: Fedor K. Popov, jcguu95
 module
 
 public import TauCeti.Algebra.Vertex.Module.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Morphisms of weak modules

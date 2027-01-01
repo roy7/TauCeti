@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.InnerProductSpace.SubspaceIteration.Basic
+import TauCeti.Analysis.InnerProductSpace.SubspaceIteration.Basic
 public import TauCeti.LinearAlgebra.Matrix.Eigenvalue.QRIteration
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Flag
 import TauCeti.LinearAlgebra.Basis.Flag
 import TauCeti.LinearAlgebra.Basis.Triangular
+public import TauCeti.LinearAlgebra.Eigenspace.Dominant
+public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 
 /-!
 # Column flags of the QR algorithm

@@ -7,7 +7,13 @@ module
 
 public import TauCeti.MeasureTheory.Function.LpSection.Action.ExternalTensor
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum
+public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.EvenToOdd
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct.GradedTensorSum
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Index
+public import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # The equivariant index of the external product block on `L²` sections

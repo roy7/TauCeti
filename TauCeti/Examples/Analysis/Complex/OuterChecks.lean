@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Unique
+import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Unique
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.PositiveHarmonic
@@ -18,6 +18,9 @@ import TauCeti.Analysis.SpecialFunctions.Log.Limits
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for outer functions on the upper half-plane

@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.ExteriorAlgebra.ReversalPairing
 public import TauCeti.RepresentationTheory.InvariantForm
 public import TauCeti.RepresentationTheory.Spin.Representation
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The reversal pairing on the spinor module

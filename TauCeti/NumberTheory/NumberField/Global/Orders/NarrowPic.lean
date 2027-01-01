@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Picard
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # The narrow Picard group of a number-field order

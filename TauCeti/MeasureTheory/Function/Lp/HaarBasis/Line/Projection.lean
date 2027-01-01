@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
-import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.Topology.Instances.RealVectorSpace
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Banach-valued Haar projections on shifted grids of the line

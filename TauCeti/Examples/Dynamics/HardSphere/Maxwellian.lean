@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.HardSphere.Maxwellian
 public import Mathlib.Probability.Moments.Variance
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: Maxwellians

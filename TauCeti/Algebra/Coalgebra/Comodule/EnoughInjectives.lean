@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Adjunction
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Adjunction
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
-public import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
+import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
+public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Zero
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Enough injectives for comodules over a flat coalgebra

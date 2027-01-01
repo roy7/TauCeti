@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Split
-public import TauCeti.RepresentationTheory.Spin.HalfSpin.Weight
+import TauCeti.RepresentationTheory.Spin.HalfSpin.Weight
+public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Half-spin parity in the split type-D model

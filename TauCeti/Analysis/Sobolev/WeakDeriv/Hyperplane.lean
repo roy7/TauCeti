@@ -12,10 +12,12 @@ import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
-import TauCeti.Analysis.Distribution.TestFunction.Prod
+public import TauCeti.Analysis.Distribution.TestFunction.Prod
 import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Truncation
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Obstruction to weak differentiation across a hyperplane

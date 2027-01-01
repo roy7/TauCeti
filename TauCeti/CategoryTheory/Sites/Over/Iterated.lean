@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.CategoryTheory.Sites.Equivalence
+import TauCeti.CategoryTheory.Sites.Equivalence
 
 /-!
 # Sheafification on iterated slice sites

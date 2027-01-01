@@ -7,10 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Transitive
 import TauCeti.AlgebraicGeometry.GroupScheme.Translation
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Open orbits on connected group schemes over an algebraically closed field

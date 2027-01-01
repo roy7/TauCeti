@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Codex
 module
 
 public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.DirectSum.Supported
+import TauCeti.Algebra.DirectSum.Supported
 
 /-!
 # Graded modules supported on a translated monoid

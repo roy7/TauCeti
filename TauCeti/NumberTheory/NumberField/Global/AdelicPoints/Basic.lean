@@ -9,7 +9,11 @@ public import Mathlib.GroupTheory.DoubleCoset
 public import Mathlib.NumberTheory.NumberField.AdeleRing
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Extension
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
-public import TauCeti.Topology.Algebra.PointTopology.Prod
+import TauCeti.Topology.Algebra.PointTopology.Prod
+import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Adelic points of an affine group scheme

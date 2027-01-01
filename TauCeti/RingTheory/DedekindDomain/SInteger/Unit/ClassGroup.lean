@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.OfUnits
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.ClassGroup
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.LinearAlgebra.Exact
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The unit and class group sequence of the `S`-integers

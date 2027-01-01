@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
 public import TauCeti.Topology.Homotopy.AddCircle
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 
 /-!
 # Periodic orbits of functions of the actions on `T*Tⁿ`

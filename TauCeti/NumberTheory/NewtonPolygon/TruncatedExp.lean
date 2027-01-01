@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
-public import TauCeti.RingTheory.PowerSeries.Exp.Trunc
+import TauCeti.RingTheory.PowerSeries.Exp.Trunc
 import TauCeti.Algebra.Polynomial.Coeff.Basic
 import TauCeti.Data.Nat.Factorial.Prime
 import TauCeti.Data.Rat.NumDenDvd
@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.NewtonPolygon.Irreducible
 import TauCeti.NumberTheory.Padics.LogGauge
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
 import TauCeti.RingTheory.Valuation.AddValuation
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Newton polygons of the truncated exponential and Schur's theorem

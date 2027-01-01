@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Congruences for integral unit ideles

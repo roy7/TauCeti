@@ -11,6 +11,11 @@ import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Project
 import TauCeti.Geometry.Manifold.ExtChartAt.Comp
 import TauCeti.Geometry.Manifold.ExtChartAt.ModelCoordinate
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ContMDiff.Analytic
+import TauCeti.Geometry.Manifold.ExtChartAt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Łojasiewicz's property (A) for maps to real analytic manifolds

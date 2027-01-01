@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.PlaceSpace.LocalPoint
+import TauCeti.Algebra.Category.Ring.PlaceSpace.LocalPoint
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Proper
-public import TauCeti.RingTheory.Valuation.Composite.Basic
+import TauCeti.RingTheory.Valuation.Composite.Basic
 public import TauCeti.RingTheory.VonNeumannRegular
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 import TauCeti.CategoryTheory.Yoneda
 import TauCeti.RingTheory.Spectrum.Prime.Point
+public import TauCeti.Algebra.Category.Ring.PlaceSpace
 
 /-!
 # Properness of the space of places

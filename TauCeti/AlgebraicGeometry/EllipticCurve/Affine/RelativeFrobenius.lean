@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
 public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.Algebra.Polynomial.Expand
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Relative Frobenius on affine coordinate rings

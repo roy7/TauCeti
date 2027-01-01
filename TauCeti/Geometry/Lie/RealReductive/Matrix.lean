@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Adjoint
-public import TauCeti.Analysis.Matrix.Cartan.Closed.GeneralLinear
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Symplectic
+import TauCeti.Analysis.Matrix.Cartan.Closed.Adjoint
+import TauCeti.Analysis.Matrix.Cartan.Closed.GeneralLinear
+import TauCeti.Analysis.Matrix.Cartan.Closed.Symplectic
 public import TauCeti.Geometry.Lie.RealReductive.Basic
 import TauCeti.Geometry.Lie.RealReductive.SelfAdjoint
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Cartan
+public import TauCeti.LinearAlgebra.Matrix.Realify
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Real reductive matrix groups

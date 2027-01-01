@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Gaussian.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Borel
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
-public import TauCeti.MeasureTheory.Measure.FrechetMean.TwoPoint
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Gaussian.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Borel
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+import TauCeti.MeasureTheory.Measure.FrechetMean.TwoPoint
 public import Mathlib.Probability.Distributions.Gaussian.Fernique
+public import TauCeti.Probability.Distributions.Gaussian.PosDefMap
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import TauCeti.Analysis.Matrix.GeometricMean
+import TauCeti.Probability.Distributions.Gaussian.Affine
+public import TauCeti.Topology.MetricSpace.Length
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interpolation and barycenters of two Gaussian laws

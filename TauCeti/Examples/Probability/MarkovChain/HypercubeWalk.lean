@@ -13,6 +13,7 @@ import TauCeti.Probability.MarkovChain.Examples.HypercubeWalk.Spectrum
 import TauCeti.Probability.MarkovChain.LogSobolev.Redraw
 import TauCeti.Probability.MarkovChain.Product.LogSobolev
 import TauCeti.Probability.MarkovChain.Product.SpectralGap
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples for the random walks on the hypercube

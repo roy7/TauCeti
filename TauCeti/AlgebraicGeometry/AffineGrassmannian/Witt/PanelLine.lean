@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.AffineLine
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Flag
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.RingTheory.AffineGrassmannian.Lattice.IwahoriChain.SimpleReflection
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
-public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Growth
+import TauCeti.Topology.Algebra.Group.SplitCoordinates.Growth
+public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Basic
 
 /-!
 # Closed contraction groups in split coordinates

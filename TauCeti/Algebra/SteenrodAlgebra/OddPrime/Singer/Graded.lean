@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 public import TauCeti.Algebra.DirectSum.RestrictScalars
 public import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Grading
 public import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Singer.Basic
 import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Singer.Coinvariants
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
 
 /-!
 # The Singer construction on graded modules at an odd prime

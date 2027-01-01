@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.NumberedFiber
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Intermediate
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Intermediate
 public import Mathlib.CategoryTheory.Elements
 public import Mathlib.CategoryTheory.Category.Preorder
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.FundamentalGroupAction
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Pointed connected covers are the subgroups of the fundamental group

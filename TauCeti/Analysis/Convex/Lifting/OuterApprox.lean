@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Affine
 public import Mathlib.Analysis.Convex.Function
-public import TauCeti.Analysis.Convex.Lifting.Basic
+import TauCeti.Analysis.Convex.Lifting.Basic
 public import TauCeti.Analysis.Convex.Lifting.SupportRows
 import Mathlib.Algebra.Order.Hom.Monoid
 import Mathlib.Analysis.Calculus.FDeriv.Comp

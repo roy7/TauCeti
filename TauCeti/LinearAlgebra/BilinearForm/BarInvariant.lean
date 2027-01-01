@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Basis.BarInvariant
-public import TauCeti.LinearAlgebra.BilinearForm.AlmostOrthonormal
+import TauCeti.LinearAlgebra.BilinearForm.AlmostOrthonormal
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.LinearMap.FixedPoints
+public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Almost orthonormal bases fixed by a semilinear map

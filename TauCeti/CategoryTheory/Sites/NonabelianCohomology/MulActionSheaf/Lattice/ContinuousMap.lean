@@ -7,12 +7,14 @@ module
 
 public import TauCeti.CategoryTheory.Sites.ContinuousMap
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.Limit
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Limit
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 public import TauCeti.Topology.Algebra.Group.Quotient.RightRel
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sheaves with a free action of a topological group as limits over compact open subgroups

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.RepeatedFactors
+import TauCeti.NumberTheory.ArithmeticProbability.RepeatedFactors
 import Mathlib.Tactic.Simproc.Factors
 
 /-!

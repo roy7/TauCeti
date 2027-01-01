@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.Padics.Complex
 import Mathlib.Algebra.AlgebraicCard
 import TauCeti.NumberTheory.Padics.Cardinality
+import TauCeti.Analysis.Complex.FieldEmbedding
 
 /-!
 # `ℓ`-adic criterion for algebraicity of complex numbers

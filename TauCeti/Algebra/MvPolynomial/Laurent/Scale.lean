@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
-public import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
+import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
 import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.Algebra.Group.FreeAbelianCharacter
 
 /-!
 # Scaling the variables of a Laurent ring

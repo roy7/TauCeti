@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
 public import TauCeti.KnotTheory.Grid.XHomotopy.SimplyBlocked
+public import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigrading of the `X`-marking homotopy

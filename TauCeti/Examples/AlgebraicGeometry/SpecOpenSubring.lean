@@ -6,6 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.AlgebraicGeometry.SpecOpenSubring
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Localization.OpenSubring
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Group.DenseRange
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Examples: the spectrum of an open subring of a Huber ring

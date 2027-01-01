@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Triangulated.Recollement.TStructure
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Functor
 import TauCeti.CategoryTheory.Adjunction.IsZero
+import TauCeti.CategoryTheory.Triangulated.Recollement.Triangle
 
 /-!
 # The heart of a glued t-structure

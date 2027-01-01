@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of elliptic curves over a scheme

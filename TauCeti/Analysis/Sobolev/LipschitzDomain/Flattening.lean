@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flattening a `Cᵏ` boundary graph by a change of variables

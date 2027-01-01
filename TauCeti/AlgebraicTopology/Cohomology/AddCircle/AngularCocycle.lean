@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
 import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
 import TauCeti.Topology.Instances.AddCircle.Lift
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 
 /-!
 # An explicit cocycle for the angular class of `ℝ / pℤ`

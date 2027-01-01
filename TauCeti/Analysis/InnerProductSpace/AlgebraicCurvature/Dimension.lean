@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.BivectorForm
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.BivectorForm
 import Mathlib.Data.Fin.Tuple.Reflection
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
@@ -15,6 +15,8 @@ import Mathlib.Tactic.Ring
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.Multilinear.SectionalPolarization
 import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Polarization and dimension of algebraic curvature tensors

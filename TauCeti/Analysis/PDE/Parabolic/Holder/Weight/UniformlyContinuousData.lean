@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.UniformlyContinuousData
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Solvability
+import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Solvability
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Basic
+public import TauCeti.Analysis.Holder.Algebra
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted Cauchy and terminal-value problems with uniformly continuous data

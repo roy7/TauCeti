@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.SubquotientPresentation
+import TauCeti.CategoryTheory.Abelian.SubquotientPresentation
 import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Subobject.Limits
+public import Mathlib.CategoryTheory.Subobject.Limits
+public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 
 /-!
 # The second isomorphism theorem for subobjects

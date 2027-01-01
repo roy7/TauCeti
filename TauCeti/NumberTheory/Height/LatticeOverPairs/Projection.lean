@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.Basic
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 public import TauCeti.RingTheory.CentralIdempotent
 import TauCeti.NumberTheory.Height.FamilyOverPairs.IntegralAction
 import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentCoefficients
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Scaled central projections on twisted lattices

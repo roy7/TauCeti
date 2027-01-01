@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Action
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Energy
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Energy
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
 import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Topology.Path.Extend.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of a PSS plane at cap classes of its asymptotic loop

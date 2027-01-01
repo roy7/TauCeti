@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.BlockSum
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Real
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Real
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Prod
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Continuity of the block sum `Spinᶜ(m) × Spinᶜ(n) → Spinᶜ(m + n)`

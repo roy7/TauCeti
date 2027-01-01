@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Dual.Family
-public import TauCeti.Analysis.Normed.Lp.ProdLp.FinTwo
+import TauCeti.Analysis.Normed.Lp.Dual.Family
+import TauCeti.Analysis.Normed.Lp.ProdLp.FinTwo
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.Normed.Lp.ProdLp
 
 /-!
 # Dual pairing for binary ℓᵖ products

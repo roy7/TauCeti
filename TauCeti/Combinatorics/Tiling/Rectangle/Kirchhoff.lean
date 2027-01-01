@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Measure.Real
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Combinatorics.Tiling.Rectangle.Poles
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kirchhoff's laws for the Smith network of a rectangle tiling

@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.Ball
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Examples.RegularDomain
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Examples.RegularDomain
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The closed unit ball through the defining function `e^{⟪e, x⟫} (1 - ‖x‖²)`

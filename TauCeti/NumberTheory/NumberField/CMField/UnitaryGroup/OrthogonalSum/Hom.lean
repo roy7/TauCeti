@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Maps between framed spaces under relabellings and orthogonal sums

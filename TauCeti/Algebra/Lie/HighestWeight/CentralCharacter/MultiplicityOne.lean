@@ -17,6 +17,7 @@ import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.RootSystem.DominantCone
 import TauCeti.LinearAlgebra.RootSystem.Weyl.HalfSystem
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplicity one for the central character of a highest weight

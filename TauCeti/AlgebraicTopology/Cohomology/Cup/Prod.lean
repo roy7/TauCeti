@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Mon
-public import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cup products of pulled-back classes on a product

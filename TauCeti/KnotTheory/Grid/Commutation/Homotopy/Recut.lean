@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Disjoint
-public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Cancellation
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Disjoint
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Cancellation
+public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recut pairing of hexagon--rectangle terms in the commutation homotopy equation

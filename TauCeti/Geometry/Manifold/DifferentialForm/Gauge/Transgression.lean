@@ -10,10 +10,11 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
 public import TauCeti.Geometry.Manifold.DifferentialForm.RayForm
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.MultilinearPow
-public import TauCeti.Topology.Algebra.Module.Multilinear.Symmetric
+import TauCeti.Topology.Algebra.Module.Multilinear.Symmetric
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Multilinear.Interior
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Lie.Basic
 
 /-!
 # The transgression form of a potential

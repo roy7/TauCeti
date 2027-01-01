@@ -7,6 +7,13 @@ module
 
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Basic
 public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Parker loop

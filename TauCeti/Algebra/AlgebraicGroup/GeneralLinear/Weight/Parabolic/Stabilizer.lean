@@ -8,7 +8,8 @@ module
 public import Mathlib.LinearAlgebra.Basis.Flag
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.BlockWeight
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.Coordinate
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
 
 /-!
 # Weight parabolics of `GL_N` as stabilizers of flags

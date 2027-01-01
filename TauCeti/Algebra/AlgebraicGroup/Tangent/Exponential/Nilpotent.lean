@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Bialgebra.Convolution
 public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Congruence
-public import TauCeti.Algebra.Coalgebra.Convolution.Scalar
+import TauCeti.Algebra.Coalgebra.Convolution.Scalar
 public import TauCeti.RingTheory.Nilpotent.Log
 import Mathlib.RingTheory.Bialgebra.GroupLike
 import TauCeti.Algebra.Coalgebra.Convolution.Ideal

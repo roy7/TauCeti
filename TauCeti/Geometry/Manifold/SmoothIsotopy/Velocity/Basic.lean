@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.Differential
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Topology.Compactness.LocallyCompact
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 public import Mathlib.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Ambient velocity on a compact part of a smooth motion

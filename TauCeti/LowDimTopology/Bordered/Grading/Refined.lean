@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.Grading.Generator
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The refined gradings of domains and generators of a bordered Heegaard diagram

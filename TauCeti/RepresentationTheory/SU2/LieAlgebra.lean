@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
+import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
 public import TauCeti.RepresentationTheory.SU2.Adjoint
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 public import Mathlib.Algebra.Lie.TraceForm
 import TauCeti.RepresentationTheory.Continuous.Subrepresentation
 import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+public import TauCeti.Analysis.Matrix.Normed
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.UnitaryGroup
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialUnitary
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Pauli coordinates on the native Lie algebra of SU(2)

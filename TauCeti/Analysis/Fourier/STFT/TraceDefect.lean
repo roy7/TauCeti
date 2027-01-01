@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Fourier.STFT.Berezin
 public import TauCeti.Analysis.Fourier.STFT.Concentration
 import TauCeti.Topology.Algebra.InfiniteSum.Order
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Trace defect and transition eigenvalues

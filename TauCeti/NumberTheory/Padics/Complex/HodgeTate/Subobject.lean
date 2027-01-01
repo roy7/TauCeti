@@ -10,6 +10,7 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Finite
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hodge–Tate jumps of subobjects of products

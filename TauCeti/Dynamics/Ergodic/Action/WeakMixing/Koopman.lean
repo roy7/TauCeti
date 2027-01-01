@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
+import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Correlation
 import TauCeti.Analysis.SpecificLimits.Cesaro.Integral
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Const
+public import TauCeti.Dynamics.Ergodic.Action.Koopman
+public import TauCeti.Analysis.Semigroups.Group.Eigenspace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weak mixing in `L²`

@@ -10,7 +10,10 @@ public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 public import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
 public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
-public import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 /-!
 # Étale sheaves of modules: geometric stalks and finite lisse sheaves

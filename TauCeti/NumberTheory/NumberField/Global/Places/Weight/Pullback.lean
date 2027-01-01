@@ -8,6 +8,9 @@ module
 public import Mathlib.Data.Finsupp.Weight
 public import TauCeti.LinearAlgebra.Finsupp.WeightedPullback
 public import TauCeti.NumberTheory.NumberField.Global.Places.LocalDegree
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weighted pullback of integral families on global places

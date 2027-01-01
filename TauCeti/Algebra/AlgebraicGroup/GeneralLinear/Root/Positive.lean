@@ -8,8 +8,11 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Over
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Space
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Tangent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Space
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Tangent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
+import TauCeti.LinearAlgebra.RootSystem.Positive
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Positive and simple roots of the standard general-linear torus and Borel

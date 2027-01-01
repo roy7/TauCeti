@@ -11,6 +11,9 @@ import TauCeti.MeasureTheory.Measure.Haar.Quotient.Fubini
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # The coefficient along a frame with one more column

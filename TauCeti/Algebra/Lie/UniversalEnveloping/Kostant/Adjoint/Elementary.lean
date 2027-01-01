@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Adjoint.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Subsystem
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Adjoint.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Subsystem
+public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
 
 /-!
 # The adjoint elementary Chevalley group of a Chevalley system

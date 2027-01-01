@@ -10,6 +10,7 @@ import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.Hankel
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel bound and absolute convergence of the Hankel transform

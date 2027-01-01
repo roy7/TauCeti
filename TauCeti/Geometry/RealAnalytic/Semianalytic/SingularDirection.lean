@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.SingularDirection
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.CommonZeros
+import TauCeti.Analysis.Analytic.SingularDirection
+import TauCeti.Geometry.RealAnalytic.Semianalytic.CommonZeros
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Finite jets detecting singular directions

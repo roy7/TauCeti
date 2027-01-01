@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Skeleton
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Skeleton
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Cells
+public import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
 
 /-!
 # The quotients of the skeletal filtration of the chains on the based path space

@@ -12,6 +12,11 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.WeightedC
 import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Evaluation
 import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Support
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.LinearAlgebra.Matrix.InvariantBasisNumber
+import Mathlib.RingTheory.FiniteType
 
 /-!
 # Section sums of matched data

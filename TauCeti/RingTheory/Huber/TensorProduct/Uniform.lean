@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Pair
 public import TauCeti.RingTheory.Huber.TateGauge.Spectral.Uniformization
+import TauCeti.RingTheory.Huber.Completion.Uniform
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The uniform completed tensor product of Tate Huber pairs

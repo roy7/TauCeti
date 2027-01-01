@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Exten
 public import TauCeti.RingTheory.MennickeSymbol.Kubota
 public import TauCeti.RingTheory.MennickeSymbol.SpecialLinear
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.RankThree
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Extension.Basic
 
 /-!
 # The extension of Kubota's homomorphism to rank three

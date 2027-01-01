@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Funext
-public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
+import TauCeti.Algebra.MvPolynomial.Funext
+import TauCeti.RingTheory.MvPolynomial.Dehomogenization
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Good shear directions over infinite integral domains

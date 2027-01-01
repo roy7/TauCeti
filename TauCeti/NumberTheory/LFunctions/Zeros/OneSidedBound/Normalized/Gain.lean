@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.PrimeGain
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PrimeAdicGain
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PrimeAdicGain
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.GainFactor
+public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 
 /-!
 # The local norm of a theta chain's normalizing factor

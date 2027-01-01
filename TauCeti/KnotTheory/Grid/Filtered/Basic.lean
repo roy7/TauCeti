@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.XHomotopy.Annulus
+import TauCeti.KnotTheory.Grid.XHomotopy.Annulus
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Empty
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.KnotTheory.Grid.Differential.Square.DoubleTransposition
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Basic
+public import TauCeti.KnotTheory.Grid.Unblocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The filtered grid complex

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
-public import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.ENNReal
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Integral.Bochner.RelativelyCompact
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.Integral
 
 /-!
 # Integration against a vector measure with density

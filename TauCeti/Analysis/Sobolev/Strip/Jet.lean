@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Analysis.Calculus.FDeriv.Add
@@ -32,6 +32,7 @@ import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import TauCeti.Topology.Compactness.Normed
 import TauCeti.MeasureTheory.Function.Lp.ContinuousRepresentative
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The strip measure and jets of sections over the strip

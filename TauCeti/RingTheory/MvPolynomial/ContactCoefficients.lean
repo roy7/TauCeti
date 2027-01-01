@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import TauCeti.RingTheory.MvPolynomial.LocalOrder
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+public import TauCeti.RingTheory.Ideal.Order.Basic
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Coefficient presentations relative to a contact coordinate

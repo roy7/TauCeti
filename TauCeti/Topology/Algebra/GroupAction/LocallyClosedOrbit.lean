@@ -8,8 +8,8 @@ module
 public import Mathlib.Topology.Algebra.Group.OpenMapping
 public import Mathlib.Topology.Baire.LocallyCompactRegular
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.GroupTheory.GroupAction.Quotient.Basic
-public import TauCeti.Topology.LocallyClosed
+import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+import TauCeti.Topology.LocallyClosed
 import TauCeti.Topology.Algebra.MulAction.Basic
 
 /-!

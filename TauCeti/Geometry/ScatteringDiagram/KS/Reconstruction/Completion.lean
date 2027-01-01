@@ -8,7 +8,8 @@ module
 import TauCeti.Combinatorics.Quiver.Vertices
 
 public import TauCeti.Geometry.ScatteringDiagram.KS.Completion
-public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.PathProduct
+import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.PathProduct
+public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Basic
 
 /-!
 # Completed middle-factor reconstruction

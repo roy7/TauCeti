@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Basic
-public import TauCeti.GroupTheory.Perm.SumCongr
-public import TauCeti.Logic.Equiv.Sum
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.Logic.Equiv.Sum
 public import TauCeti.LowDimTopology.Bordered.CurveHomology
 public import TauCeti.LowDimTopology.Bordered.Grading.Domain
 public import TauCeti.LowDimTopology.Heegaard.Stabilization

@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Analysis.Complex.Order
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.BaseChange
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Radical
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Radical
 import Mathlib.Basic.Complex.BigOperators
 import TauCeti.Basic.Complex.BigOperators
 import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Positivity and faithfulness of the complexified Clifford scalar trace

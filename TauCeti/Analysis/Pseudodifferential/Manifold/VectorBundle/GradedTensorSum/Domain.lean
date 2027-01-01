@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.Amplification
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor
 import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
 import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev space `H^r(M × N)` in the domain of the even-to-odd block of `D_P ⊗ 1 + Γ ⊗ D_Q`

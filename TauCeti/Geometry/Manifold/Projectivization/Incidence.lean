@@ -5,11 +5,13 @@ Authors: Xuanji Li, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 public import TauCeti.Analysis.Fredholm.Parametric
-public import TauCeti.Analysis.MvPolynomial.Homogeneous.Submodule
-public import TauCeti.Geometry.Manifold.Projectivization.Polynomial
+import TauCeti.Analysis.MvPolynomial.Homogeneous.Submodule
+import TauCeti.Geometry.Manifold.Projectivization.Polynomial
 public import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Linearization of projective incidence equations

@@ -11,6 +11,11 @@ import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.CellSeminorm
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.WeightBound
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Facet
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approximation by Scott–Zhang interpolation

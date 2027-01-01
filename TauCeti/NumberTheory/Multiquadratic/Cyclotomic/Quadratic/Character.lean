@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.FixedField
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Square
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Square
 public import TauCeti.NumberTheory.DirichletCharacter.GaussSum
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+public import TauCeti.NumberTheory.FundamentalDiscriminant
 
 /-!
 # The quadratic character cuts out the quadratic cyclotomic subfield

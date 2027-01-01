@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
-public import TauCeti.AlgebraicTopology.Cellular.Comparison
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Skeleton
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Skeleton
+public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The spectral sequence of the skeletal filtration of a CW complex

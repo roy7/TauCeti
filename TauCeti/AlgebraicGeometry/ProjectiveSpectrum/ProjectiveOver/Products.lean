@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Polynomial
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Polynomial
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 
 /-!
 # Products of projective schemes

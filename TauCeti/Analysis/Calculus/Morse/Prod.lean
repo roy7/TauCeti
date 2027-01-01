@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Analysis.Calculus.Morse.Linearization
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Analysis.ODE.Basic
@@ -18,6 +18,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.Calculus.Morse.GradientFlow
 import TauCeti.Analysis.Calculus.Morse.OneDimensional
 import TauCeti.Topology.Order.Sublevel
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Nondegenerate critical points of separated sums

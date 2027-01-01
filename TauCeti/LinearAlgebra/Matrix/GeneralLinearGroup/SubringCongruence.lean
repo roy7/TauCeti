@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Submonoid.Units
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Data.Matrix.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Congruence subgroups of `GL_n` attached to a subring and a scalar

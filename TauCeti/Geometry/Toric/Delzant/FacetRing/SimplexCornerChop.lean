@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.CornerChop
+import TauCeti.Geometry.Toric.Delzant.FacetRing.CornerChop
 
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Algebra.Ring.Commute
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.Basic
+public import TauCeti.Geometry.Toric.Delzant.CornerChop
 
 /-!
 # The facet presentation ring of `ℂPⁿ` blown up at a point

@@ -10,14 +10,17 @@ public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import Mathlib.MeasureTheory.Group.Integral
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
-public import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Lie
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Bump functions and smearing on the unitary group of a Hermitian form

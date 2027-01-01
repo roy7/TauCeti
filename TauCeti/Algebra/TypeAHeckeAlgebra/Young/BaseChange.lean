@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.BaseChange
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.BaseChange
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coefficient change of Young row symmetrizers and Murphy elements

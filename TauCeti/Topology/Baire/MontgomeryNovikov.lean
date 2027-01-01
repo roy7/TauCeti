@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Baire.Lemmas
+import TauCeti.Topology.Baire.Lemmas
 public import Mathlib.MeasureTheory.MeasurableSpace.Prod
 public import Mathlib.MeasureTheory.PiSystem
 public import Mathlib.Topology.Baire.BaireMeasurable

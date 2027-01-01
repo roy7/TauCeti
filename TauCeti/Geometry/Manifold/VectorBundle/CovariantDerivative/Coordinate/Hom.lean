@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Chart
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The induced connection on endomorphisms of the tangent bundle in a chart

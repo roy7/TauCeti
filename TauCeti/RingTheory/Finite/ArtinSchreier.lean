@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.CharP.Frobenius
 public import Mathlib.GroupTheory.Index
 public import Mathlib.RingTheory.Trace.Defs
-public import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 import TauCeti.Algebra.CharP.Two
 import TauCeti.FieldTheory.Finite.ArtinSchreier

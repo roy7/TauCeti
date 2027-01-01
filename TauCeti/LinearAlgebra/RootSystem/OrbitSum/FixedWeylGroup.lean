@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 
 /-!
 # The fixed Weyl group of a diagram automorphism

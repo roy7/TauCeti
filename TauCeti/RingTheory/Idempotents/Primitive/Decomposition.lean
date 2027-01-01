@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.DirectSum.Idempotents
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.RingTheory.Idempotents.Module
-public import TauCeti.RingTheory.KrullSchmidt.Existence
-public import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.Algebra.Group.Idempotent
 
 /-!
 # Decomposing `1` into primitive orthogonal idempotents

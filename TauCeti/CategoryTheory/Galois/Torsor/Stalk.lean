@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Galois.GroupStalk
 public import TauCeti.CategoryTheory.Sites.Point.TorsorStalk
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Torsor
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stalks of torsors on finite continuous `G`-sets and continuous nonabelian `H¹`

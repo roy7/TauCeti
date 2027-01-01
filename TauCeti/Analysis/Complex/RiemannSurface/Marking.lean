@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Congr
-public import TauCeti.Geometry.Manifold.Complex.Orientation
+import TauCeti.Geometry.Manifold.Complex.Orientation
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Geometry.Manifold.Complex.Diffeomorph
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
@@ -16,6 +16,7 @@ public import TauCeti.Geometry.Manifold.SmoothAmbientIsotopic.Basic
 import TauCeti.Geometry.Diffeomorphism.Composition
 import TauCeti.Geometry.Manifold.SmoothAmbientIsotopic.Composition
 import Mathlib.Tactic.TypeStar
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Marked Riemann surfaces and smooth equivalence

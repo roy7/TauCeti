@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.SurfaceGroup.PureMappingClass
 public import TauCeti.GroupTheory.Automorphism.ConjugacyStabilizer
 import TauCeti.GroupTheory.PresentedGroup
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Algebraic higher Prym cohomology

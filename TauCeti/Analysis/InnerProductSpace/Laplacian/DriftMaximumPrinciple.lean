@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
 import TauCeti.Analysis.Complex.ReProdIm
 import TauCeti.Topology.Frontier.SuperlevelSet
+import TauCeti.Topology.Order.Compact
+import TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The maximum principle for `Δ + b·∇` (a first-order drift term)

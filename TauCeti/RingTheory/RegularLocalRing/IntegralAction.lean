@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CohenMacaulay.Ring
-public import TauCeti.RingTheory.Finiteness.Action
+import TauCeti.RingTheory.Finiteness.Action
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.LocalProperties.Projective
 import TauCeti.RingTheory.Depth.Flat
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.RegularLocalRing.Free
+import TauCeti.RingTheory.Coherent.Basic
 
 /-!
 # Projectivity for finite actions of regular rings

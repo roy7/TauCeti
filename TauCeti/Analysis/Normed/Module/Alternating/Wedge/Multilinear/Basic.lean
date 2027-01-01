@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 public import Mathlib.Data.Nat.Choose.Multinomial
-public import TauCeti.Analysis.Normed.Module.Alternating.Alternatization
+import TauCeti.Analysis.Normed.Module.Alternating.Alternatization
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 
 /-!
 # Wedges of several forms paired by a multilinear map

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Star
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 -- Private: ring involution identities, `√2 * √2 = 2` in `ℂ`, basis coordinate transport,
 -- orthogonal generator and even-bivector identities, functoriality of Clifford involutions, and
 -- real-form positivity are used only inside proofs and internal transport constructions.
@@ -19,6 +19,17 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.BaseChange
+public import TauCeti.Basic.Complex.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Star
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The even Clifford representation of the Temperley–Lieb algebra at `δ = √2`

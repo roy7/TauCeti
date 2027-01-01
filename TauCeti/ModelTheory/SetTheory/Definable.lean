@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Definability.Basic
-public import TauCeti.ModelTheory.SetTheory.Pair
-public import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.ModelTheory.SetTheory.Pair
+import TauCeti.SetTheory.ZFC.Basic
 import TauCeti.ModelTheory.SetTheory.Class.Axioms
+public import TauCeti.ModelTheory.SetTheory.ZFSet
 
 /-!
 # Closure of a transitive model of ZF under definable operations

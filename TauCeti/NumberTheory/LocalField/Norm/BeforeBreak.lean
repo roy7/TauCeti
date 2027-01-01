@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Norm.Graded
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Frobenius coordinates for the norm before a ramification break

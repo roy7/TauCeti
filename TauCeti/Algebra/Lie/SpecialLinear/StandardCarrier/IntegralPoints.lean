@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Generation
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Generation
 import Mathlib.Topology.Algebra.Group.Matrix
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 
 /-!
 # Integral points of the type A full-weight carrier

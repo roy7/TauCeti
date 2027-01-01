@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Handlebody.Meridian
-public import TauCeti.LowDimTopology.Heegaard.SecondHomology
+import TauCeti.LowDimTopology.Heegaard.SecondHomology
 import TauCeti.LinearAlgebra.Prod.Ker
+import TauCeti.LowDimTopology.Heegaard.Frontier
+public import TauCeti.LowDimTopology.Heegaard.Splitting
 
 /-!
 # The attaching curves of a Heegaard splitting and the homology of the manifold

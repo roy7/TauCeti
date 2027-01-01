@@ -5,8 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complementary regions of a collared root

@@ -7,13 +7,16 @@ module
 
 public import Mathlib.NumberTheory.Modular
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Fricke
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Kernel
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.SemidirectProduct
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Invariants
 import TauCeti.Analysis.SpecialFunctions.Elliptic.TateUniformization
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
 import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+import TauCeti.NumberTheory.Modular.Orbits
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Checks for the complex uniformisation: normalizations, automorphisms and level structures

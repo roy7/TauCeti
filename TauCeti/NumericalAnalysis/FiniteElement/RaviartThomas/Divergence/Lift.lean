@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.NumericalAnalysis.FiniteElement.Cell.PolynomialL2
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.PolynomialL2
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Interpolation
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Interpolation
 import Mathlib.Algebra.MvPolynomial.CommRing
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Algebra.Order.Field.Basic
@@ -18,6 +18,11 @@ import TauCeti.Analysis.MvPolynomial.Divergence
 import TauCeti.Analysis.Normed.Module.FiniteDimension.EquivalentNorms
 import TauCeti.MeasureTheory.Function.Lp.LinearMap
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Basic
+public import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Divergence of Raviart–Thomas bubbles

@@ -15,6 +15,10 @@ import TauCeti.Topology.Connected.Arcwise
 import TauCeti.Topology.JordanCurve.Path
 import TauCeti.Topology.Path.Arc
 import TauCeti.Topology.Path.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Arcs as sets with two endpoints

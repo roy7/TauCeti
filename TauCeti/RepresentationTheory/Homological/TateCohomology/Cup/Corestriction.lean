@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Corestriction.Naturality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Corestriction.Naturality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Corestriction.ConnectingMap
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The projection formula for Tate cup products

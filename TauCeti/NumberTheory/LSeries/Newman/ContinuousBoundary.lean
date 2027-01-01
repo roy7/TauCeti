@@ -13,6 +13,7 @@ import TauCeti.Analysis.LaplaceTransform.UniformStep
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.FloorStep
 import TauCeti.NumberTheory.LSeries.Newman.Tauberian
 import TauCeti.Topology.Order.OrderClosed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Continuous boundary values do not force Laplace convergence

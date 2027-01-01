@@ -13,12 +13,13 @@ public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 public import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import TauCeti.Geometry.Manifold.MFDeriv.Det
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.LinearAlgebra.Matrix.Trace.NonsingularInverse
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Chart Gram matrices of a Riemannian metric

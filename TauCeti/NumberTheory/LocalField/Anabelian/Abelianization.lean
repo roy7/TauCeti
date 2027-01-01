@@ -5,17 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Abelianization
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Abelianization
 public import TauCeti.NumberTheory.LocalField.Anabelian.NumericalInvariants
 public import TauCeti.Topology.Algebra.Group.DerivedSeries
 import TauCeti.Data.Nat.GCD
 import TauCeti.GroupTheory.Torsion.Basic
-import TauCeti.NumberTheory.LocalField.InertiaDegree
+public import TauCeti.NumberTheory.LocalField.InertiaDegree
 import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import TauCeti.Topology.Algebra.Group.DerivedSeries.Quotient
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.RingTheory.RootsOfUnity.PPower
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+public import TauCeti.NumberTheory.LocalField.Henselian
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The numerical invariants of the abelianized Galois group of a `p`-adic field

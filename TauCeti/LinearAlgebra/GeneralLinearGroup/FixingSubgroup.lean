@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
 import TauCeti.LinearAlgebra.Submodule.Compl
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 
 /-!
 # Block-triangular parametrization of pointwise fixing subgroups

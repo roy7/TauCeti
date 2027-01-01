@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Order.Floor.Extended
 public import Mathlib.Topology.Instances.ENat
-public import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 public import TauCeti.MeasureTheory.Measure.LocallyFiniteMeasure.Basic
 
 import TauCeti.Data.ENat.ENNReal
+public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
+public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 
 /-!
 # Point measures and their counts

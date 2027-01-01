@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
-public import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
+import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Affine
 import TauCeti.Geometry.Euclidean.Volume.Measure
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scaled Sobolev trace bounds on simplex facets

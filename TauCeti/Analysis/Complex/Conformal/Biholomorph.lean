@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Complex.Conformal
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
 
 /-!
 # Injective holomorphic maps as partial homeomorphisms

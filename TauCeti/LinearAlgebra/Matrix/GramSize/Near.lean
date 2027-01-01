@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GramSize.Head.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Near
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Near points for the floors of the split unitary group are balanced

@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.QuotientMeasure
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.Energy
 import TauCeti.Analysis.Complex.UpperHalfPlane.Smoothness
 import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Unfolding
 import TauCeti.Topology.Algebra.ConstMulAction.Support
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
+import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Periodization to `Γ \ ℍ` and the symmetry of the hyperbolic Laplacian

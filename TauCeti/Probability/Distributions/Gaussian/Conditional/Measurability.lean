@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Measurability of conditional Gaussian parameters

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Group.Action.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual
-import TauCeti.Algebra.TensorProduct.Module
+public import TauCeti.Algebra.TensorProduct.Module
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.Uncurry
+public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
 
 /-!
 # Evaluation in the mixed bimodule bidual

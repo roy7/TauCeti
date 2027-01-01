@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.OneExchange.Independence
+import TauCeti.Algebra.Cluster.OneExchange.Independence
 public import TauCeti.Algebra.Ring.Subsemiring.LaurentAdjoin
 
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Pow
+import TauCeti.Algebra.Ring.Subsemiring.Pointwise
+import TauCeti.Algebra.Group.Submonoid.MulAction
+import Mathlib.LinearAlgebra.LinearIndependent.Basic
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Normal forms for one skew Laurent exchange

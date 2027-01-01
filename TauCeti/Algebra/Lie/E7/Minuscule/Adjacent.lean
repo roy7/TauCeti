@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
-public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Adjacent
+import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Adjacent
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Adjacent-root Heisenberg subgroups of the type-E₇ minuscule carrier

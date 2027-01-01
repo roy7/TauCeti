@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
-public import TauCeti.LinearAlgebra.Matrix.Alternating.ModIdeal
-public import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.Matrix.Alternating.ModIdeal
+import TauCeti.LinearAlgebra.Matrix.ToLin
 public import TauCeti.LinearAlgebra.QuadraticForm.Matrix
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Congruence
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The orthogonal group scheme of a quadratic form

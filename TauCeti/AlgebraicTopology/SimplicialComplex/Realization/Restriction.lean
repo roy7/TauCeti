@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Restriction
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Vertex restrictions and compact factorization

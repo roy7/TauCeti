@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.AB
 public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.Algebra.DirectSum.Finsupp
 public import Mathlib.LinearAlgebra.Basis.Defs
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Cellular incidence coefficients

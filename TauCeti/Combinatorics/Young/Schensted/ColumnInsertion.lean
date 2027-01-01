@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Schensted.KnuthEquiv
-public import TauCeti.Combinatorics.Young.Schensted.Transpose
+import TauCeti.Combinatorics.Young.Schensted.Transpose
+import TauCeti.Data.List.Transpose
 
 /-!
 # Column insertion

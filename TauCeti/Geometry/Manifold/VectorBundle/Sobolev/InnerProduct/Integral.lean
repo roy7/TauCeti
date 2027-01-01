@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral.RiemannianVolume
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Surjective
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` inner product of Sobolev sections

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.OfHom
-public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Basic
-public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Basic
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Basic
+import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Basic
+public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
 
 /-!
 # Extension of scalars for differential graded right modules

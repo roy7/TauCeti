@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.VectorSpace
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ReturnMapPerturbation
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TranslationPerturbation
+import TauCeti.Geometry.Symplectic.Flux.CompactSupport.VectorSpace
+import TauCeti.Geometry.Symplectic.Hamiltonian.ReturnMapPerturbation
+import TauCeti.Geometry.Symplectic.Hamiltonian.TranslationPerturbation
 import Mathlib.Dynamics.FixedPoints.Topology
 import TauCeti.Analysis.Calculus.FDeriv.Perturbation
 import TauCeti.Dynamics.PeriodicPts.Finite
@@ -15,6 +15,13 @@ import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
 import TauCeti.Dynamics.PeriodicPts.Persistence
 import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint.Persistence
 import TauCeti.LinearAlgebra.BilinearForm.Isometry
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.Geometry.Symplectic.Complex.Line
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Making periodic points nondegenerate: one period, and all periods up to a cutoff

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Spec
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Spec
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
 import TauCeti.RingTheory.Kaehler.SpreadSurjection
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The stalk criterion for locally free quotients of the differentials, local step

@@ -7,12 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
 public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Prism.Comma
 import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Strict
 import TauCeti.AlgebraicTopology.SimplicialSet.RelativeExtension
 import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
 import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.IdVertex
 
 /-!
 # The universal property of right Kan extensions in functor quasicategories

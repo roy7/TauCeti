@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.Profinite
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Profinite
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Group
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
+import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The peripheral automorphism group as a profinite group

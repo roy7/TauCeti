@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminants
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminants
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Examples.Lists
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Even
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Concrete Legendre criteria for the first genus-field examples

@@ -8,7 +8,8 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Map
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
 public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.NormSubgroup
-public import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+public import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The local class formation of a finite extension inside that of the base

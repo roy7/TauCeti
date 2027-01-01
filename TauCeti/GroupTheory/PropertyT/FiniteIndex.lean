@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.PropertyT.KazhdanPair
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Induced
+import TauCeti.GroupTheory.PropertyT.KazhdanPair
+import TauCeti.RepresentationTheory.Continuous.Unitary.Induced
+public import TauCeti.GroupTheory.PropertyT.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Relative property (T) and subgroups of finite index

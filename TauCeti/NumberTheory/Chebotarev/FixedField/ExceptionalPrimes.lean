@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Primes.AboveRamifiedPrimes
+import TauCeti.NumberTheory.Chebotarev.Primes.AboveRamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Ramification below a fixed field

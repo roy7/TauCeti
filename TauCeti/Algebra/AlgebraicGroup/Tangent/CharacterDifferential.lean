@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
-public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Characters
-public import TauCeti.RingTheory.Kaehler.Section
+import TauCeti.Algebra.HopfAlgebra.FiniteDual.Characters
+import TauCeti.RingTheory.Kaehler.Section
 
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.MonoidAlgebra
+public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Functoriality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The character differential of a finite locally free group

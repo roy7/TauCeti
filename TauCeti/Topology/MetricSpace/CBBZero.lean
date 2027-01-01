@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.Convex.StrictConvexBetween
 public import Mathlib.Analysis.InnerProductSpace.Convex
 public import Mathlib.Geometry.Euclidean.Triangle
-public import TauCeti.Analysis.Convex.Midpoint.Basic
+import TauCeti.Analysis.Convex.Midpoint.Basic
 public import TauCeti.Topology.MetricSpace.CATZero
-public import TauCeti.Topology.MetricSpace.Length
+import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Spaces of nonnegative curvature in the sense of Alexandrov

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint orbits of the Lie group `U(n)`

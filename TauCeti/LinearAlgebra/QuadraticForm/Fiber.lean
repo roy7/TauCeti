@@ -7,6 +7,8 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Nondegeneracy of quadratic forms on fibres

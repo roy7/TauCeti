@@ -26,6 +26,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.ZerothOrderMaximumPrinciple
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.LinearAlgebra.LinearPMap.SmulSub
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Laplacian on `Lᵖ` in the sense of distributions

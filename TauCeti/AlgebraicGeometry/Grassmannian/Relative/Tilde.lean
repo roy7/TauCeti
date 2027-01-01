@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 /-!
 # The relative Grassmannian of the sheaf of a module

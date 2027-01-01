@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
 public import TauCeti.RepresentationTheory.CharacterTable.Table
-public import TauCeti.RingTheory.Semisimple.Wedderburn.Blocks
+import TauCeti.RingTheory.Semisimple.Wedderburn.Blocks
 import Mathlib.RingTheory.SimpleRing.Matrix
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.CharacterTable.Wedderburn
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+public import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
 
 /-!
 # The Wedderburn blocks of `k[G]` classify its irreducible representations

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Eigenrow
 public import TauCeti.RepresentationTheory.CharacterTable.Table
+public import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+public import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
+public import TauCeti.RepresentationTheory.CharacterTable.Wedderburn
 
 /-!
 # The eigenrows of the class-multiplication matrices are the central characters

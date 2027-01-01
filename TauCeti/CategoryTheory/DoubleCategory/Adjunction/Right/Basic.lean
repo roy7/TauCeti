@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
 public import TauCeti.CategoryTheory.DoubleCategory.Transport
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Functor
+public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Basic
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 
 /-!
 # Right-adjoint squares and the strict double isomorphism of mates

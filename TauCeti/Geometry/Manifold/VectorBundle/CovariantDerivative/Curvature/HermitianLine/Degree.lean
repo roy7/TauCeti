@@ -6,17 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cutoff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Winding
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cutoff
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Winding
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Topology.Circle.FreeLoop
+import TauCeti.Topology.Circle.FreeLoop
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 import TauCeti.Topology.Circle.Degree.Disc
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.VectorBundle.Riemannian.FrameCoord
+public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
+public import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
 
 /-!
 # The curvature integral of a Hermitian line over a surface and local degrees

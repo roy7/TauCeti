@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.SymmetricAlgebra.BaseChange
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.Basic
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of basic invariants

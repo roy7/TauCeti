@@ -12,6 +12,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 public import Mathlib.CategoryTheory.Preadditive.LeftExact
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Full subcategories closed under kernels or cokernels

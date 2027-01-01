@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Milgram
+import TauCeti.LinearAlgebra.IntegralLattice.Milgram
 public import TauCeti.LinearAlgebra.IntegralLattice.Level
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
 
 /-!
 # The rescaled dual of an integral lattice

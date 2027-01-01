@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Cyclotomic
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 
 /-!
 # The marked pro-`p` Galois group of `ℚ_p(μ_p)`

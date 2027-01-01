@@ -7,6 +7,13 @@ module
 
 import TauCeti.ModelTheory.Graph.BoundedExtension
 import TauCeti.ModelTheory.Infinitary.QuantifierRank
+import TauCeti.ModelTheory.BackAndForth.Karp
+import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.ModelTheory.Syntax
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Regression examples: quantifier rank and agreement under bounded extension

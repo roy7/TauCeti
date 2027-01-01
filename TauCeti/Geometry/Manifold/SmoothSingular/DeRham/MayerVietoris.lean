@@ -7,13 +7,16 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Basic
 public import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.SmoothSingular.MayerVietoris
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.SmoothSingular.MayerVietoris
 public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
 import Mathlib.Algebra.FiveLemma
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Module
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Theorem
+import TauCeti.Topology.Sets.FinTwo
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Data.Set.Lattice
 
 /-!
 # The de Rham homomorphism and the Mayer–Vietoris connecting maps

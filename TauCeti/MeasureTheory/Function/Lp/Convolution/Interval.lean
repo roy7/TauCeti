@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # One-sided moving averages in Lᵖ

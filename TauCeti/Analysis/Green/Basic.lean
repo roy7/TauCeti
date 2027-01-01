@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
-public import TauCeti.Analysis.Calculus.Deriv.Complex
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+import TauCeti.Analysis.Calculus.Deriv.Complex
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
 import Mathlib.Analysis.Calculus.FDeriv.Const
+public import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
 
 /-!
 # Planar circulation and curl

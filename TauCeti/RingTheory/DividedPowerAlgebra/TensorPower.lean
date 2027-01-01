@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowerAlgebra.Representability
+import TauCeti.RingTheory.DividedPowerAlgebra.Representability
 public import TauCeti.LinearAlgebra.TensorPower.PolynomialLaw
 import TauCeti.Data.Finsupp.Multiset
+public import TauCeti.RingTheory.DividedPowerAlgebra.UniversalLaw
 
 /-!
 # The integral comparison from divided powers to tensor powers

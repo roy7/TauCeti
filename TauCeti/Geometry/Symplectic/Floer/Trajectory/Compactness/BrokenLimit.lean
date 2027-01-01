@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Heights
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Heights
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck
 import TauCeti.Data.Fin.Chain
 import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
 import TauCeti.Geometry.Symplectic.Floer.Compactness.RemovableSingularity.Cylinder
@@ -19,6 +19,12 @@ import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Breaking Floer cylinders, half-cylinders and long necks converge to chains of levels

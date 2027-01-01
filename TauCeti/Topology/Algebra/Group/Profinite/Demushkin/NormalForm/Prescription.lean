@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Orientation
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Basic
-public import TauCeti.Algebra.Group.CrossedHom.LabuteComm
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
+import TauCeti.Algebra.Group.CrossedHom.LabuteComm
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+public import TauCeti.Algebra.Group.CrossedHom
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical characters of the Demushkin normal forms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!

@@ -11,7 +11,7 @@ public import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.RingTheory.Binomial
 public import Mathlib.RingTheory.Polynomial.Pochhammer
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 import Mathlib.Analysis.Asymptotics.Lemmas
 import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics

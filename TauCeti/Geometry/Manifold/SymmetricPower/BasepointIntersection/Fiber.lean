@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Num
 public import TauCeti.Geometry.Manifold.SymmetricPower.Fiber
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.TotallyRamified
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
+import TauCeti.Geometry.Manifold.ExtChartAt
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The basepoint multiplicity of the unordered fibres of a branched cover

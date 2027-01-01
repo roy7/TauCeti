@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.Open
-public import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
-public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Gluing effective descent data

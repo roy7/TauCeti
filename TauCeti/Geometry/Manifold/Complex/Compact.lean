@@ -12,6 +12,7 @@ public import Mathlib.Topology.Perfect
 import Mathlib.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Compact open sets and injective holomorphic maps

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 public import Mathlib.Combinatorics.SimpleGraph.Metric
-public import TauCeti.Combinatorics.SimpleGraph.Matching.Berge
+import TauCeti.Combinatorics.SimpleGraph.Matching.Berge
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Basic
 
 /-!
 # Factor-critical sets and Gallai's lemma

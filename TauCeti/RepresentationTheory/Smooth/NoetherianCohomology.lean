@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In.Bounded
-public import TauCeti.CategoryTheory.Abelian.SerreClass.Noetherian
-public import TauCeti.RepresentationTheory.Smooth.CompactGeneration
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.In.Bounded
+import TauCeti.CategoryTheory.Abelian.SerreClass.Noetherian
+import TauCeti.RepresentationTheory.Smooth.CompactGeneration
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import Mathlib.CategoryTheory.Subobject.NoetherianObject
 
 /-!
 # Noetherian cohomology of compact complexes of smooth representations

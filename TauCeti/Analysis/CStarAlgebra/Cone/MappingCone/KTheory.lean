@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cone.MappingCone.Homotopy
-public import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
+import TauCeti.Analysis.CStarAlgebra.Cone.MappingCone.Homotopy
+import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
 public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Prod
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Prod
+public import TauCeti.Analysis.CStarAlgebra.Cone.MappingCone.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K`-theory of mapping cones

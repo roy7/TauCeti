@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
-public import TauCeti.MeasureTheory.Function.SeparatedVariables
+import TauCeti.MeasureTheory.Function.SeparatedVariables
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
+public import TauCeti.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Mean oscillation of a function of fewer variables

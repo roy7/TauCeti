@@ -7,9 +7,16 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.EulerNumber
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Subbundle
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Subbundle
 public import TauCeti.Topology.VectorBundle.Complex.Orientation
-public import TauCeti.Topology.VectorBundle.Complex.EulerClass
+import TauCeti.Topology.VectorBundle.Complex.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex line bundle `(T_u, J)`

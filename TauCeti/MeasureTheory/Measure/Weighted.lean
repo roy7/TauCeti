@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 public import Mathlib.Probability.Kernel.WithDensity
-public import TauCeti.MeasureTheory.Measure.NatCast
+import TauCeti.MeasureTheory.Measure.NatCast
 
 /-!
 # Measures weighted by a nonnegative function

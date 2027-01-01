@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.Analysis.InnerProductSpace.Orientation
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Data.Fin.VecNotation
+public import Mathlib.Analysis.InnerProductSpace.Orientation
 
 /-!
 # Skew-adjoint endomorphisms and the Hodge star in dimension four

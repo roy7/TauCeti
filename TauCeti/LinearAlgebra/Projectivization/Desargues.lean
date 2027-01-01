@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Collinear
+import TauCeti.LinearAlgebra.Projectivization.Collinear
+public import Mathlib.LinearAlgebra.Projectivization.Collinear
+import TauCeti.LinearAlgebra.Projectivization.Basic
 
 /-!
 # Desargues' theorem in projective space

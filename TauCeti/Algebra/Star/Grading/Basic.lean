@@ -11,7 +11,7 @@ public import Mathlib.Basic.Complex.Basic
 public import Mathlib.Algebra.Star.UnitaryStarAlgAut
 public import Mathlib.Tactic.LinearCombination
 public import Mathlib.Tactic.Module
-public import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Algebra.Star.Unitary.Basic
 
 /-!
 # `ℤ/2`-graded star algebras

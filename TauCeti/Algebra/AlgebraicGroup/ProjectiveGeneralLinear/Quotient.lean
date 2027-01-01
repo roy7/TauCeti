@@ -11,6 +11,10 @@ public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Conjugation
 import Mathlib.RingTheory.Finiteness.FinitePresentationLocal
 import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # `PGLₙ` represents the fppf quotient of `GLₙ` by its center

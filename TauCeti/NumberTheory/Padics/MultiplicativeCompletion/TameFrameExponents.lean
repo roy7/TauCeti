@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.TwoGeneratorQuotient
+import TauCeti.Algebra.MonoidAlgebra.TwoGeneratorQuotient
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.UnramifiedQuadratic
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Torsion
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Torsion
 import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.NumberTheory.Multiplicity
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Sharp exponents for a tame frame

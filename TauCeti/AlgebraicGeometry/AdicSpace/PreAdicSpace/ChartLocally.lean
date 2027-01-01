@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Restrict
+import TauCeti.Topology.Category.TopCat.Opens
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of pre-adic spaces chart-locally induced by morphisms of Huber pairs

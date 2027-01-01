@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
-public import TauCeti.RingTheory.Ideal.Norm.RelNorm
+import TauCeti.RingTheory.Ideal.Norm.RelNorm
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Coefficients of the relative discriminant

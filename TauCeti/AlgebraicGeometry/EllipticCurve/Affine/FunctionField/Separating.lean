@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # The generic x-coordinate is a separating element

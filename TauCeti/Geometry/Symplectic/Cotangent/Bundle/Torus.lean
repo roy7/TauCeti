@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Torus
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import TauCeti.Geometry.Manifold.DeRham.Torus
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
 
 /-!
 # Lagrangian sections of the cotangent bundle of a torus

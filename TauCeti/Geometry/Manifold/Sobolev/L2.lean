@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 public import TauCeti.Geometry.Manifold.Sobolev.Completion
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Geometry.Manifold.Sobolev.Smooth
-import TauCeti.Geometry.Manifold.ContMDiffMap.L2
+public import TauCeti.Geometry.Manifold.ContMDiffMap.L2
 import TauCeti.MeasureTheory.Function.Lp.ContinuousFunctions
 
 /-!

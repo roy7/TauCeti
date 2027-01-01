@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
-public import TauCeti.GroupTheory.FiniteAbelian.EulerFactor
+import TauCeti.GroupTheory.FiniteAbelian.EulerFactor
 import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.NumberTheory.DirichletCharacter.Basic

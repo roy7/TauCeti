@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.TangentCone.Real
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 public import TauCeti.InformationTheory.Coding.Elementary.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

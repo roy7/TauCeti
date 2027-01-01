@@ -5,10 +5,11 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
 public import TauCeti.MeasureTheory.Function.BoundedBorel.Phase
 public import TauCeti.Analysis.InnerProductSpace.PartialIsometry
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
 
 /-!
 # Phase factorization of spectral integrals

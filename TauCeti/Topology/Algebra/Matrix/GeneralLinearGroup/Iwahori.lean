@@ -10,7 +10,7 @@ public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 -- `Matrix.GeneralLinearGroup` topology and `Continuous.generalLinearGroup_map`.
 public import Mathlib.Topology.Algebra.Group.Matrix
 -- `TauCeti.mem_map_iwahoriOne_iff` characterizes membership in `I₁` by entry valuations.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
 
 import Mathlib.Topology.Algebra.Valued.ValuedField
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
@@ -20,6 +20,7 @@ import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ValuationSubring
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 
 /-!
 # Topology of Iwahori and pro-`p` Iwahori subgroups of `GL_m`

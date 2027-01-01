@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Data.Finset.Piecewise
 public import TauCeti.NumericalAnalysis.QuasiMonteCarlo.HlawkaZaremba
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 import Mathlib.Order.Interval.Set.Pi
 import TauCeti.Order.Interval.Set.Subdivision
 import TauCeti.Topology.EMetricSpace.PartitionVariation
 import TauCeti.Algebra.BigOperators.Finset.Powerset
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Vitali and Hardy–Krause variation

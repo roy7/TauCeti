@@ -8,9 +8,15 @@ module
 public import Mathlib.Algebra.Central.Defs
 public import Mathlib.Algebra.Lie.DirectSum
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.Submodule.Atom
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 import TauCeti.Algebra.Lie.DirectSum
+public import Mathlib.Algebra.Lie.Semisimple.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The enveloping-algebra dictionary for Lie modules

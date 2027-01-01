@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Reindex
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.BoundedBelow
+import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Reindex
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.BoundedBelow
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
 -- The classical-indexing spectral sequences are by definition reindexings of the native one.
 import all TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
+public import TauCeti.Algebra.Homology.SpectralObject.FilteredAbutment
+public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
 
 /-!
 # Classical convergence of filtered complexes in the classical indexings

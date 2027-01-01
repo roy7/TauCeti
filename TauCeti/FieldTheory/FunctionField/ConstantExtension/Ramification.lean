@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Place
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RelativeRamification
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
-import TauCeti.FieldTheory.RatFunc.Map
+public import TauCeti.FieldTheory.RatFunc.Map
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ramification over the rational function field after extending constants

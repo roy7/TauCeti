@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Banding.Descent
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Banding.Descent
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Universal
+import TauCeti.CategoryTheory.Sites.Descent.Banding.LocallyEssSurj
+public import TauCeti.CategoryTheory.Sites.Descent.Banding
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Abelian bandings on stackification

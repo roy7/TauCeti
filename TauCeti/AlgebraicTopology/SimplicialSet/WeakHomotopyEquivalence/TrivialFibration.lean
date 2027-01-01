@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
 import Mathlib.CategoryTheory.MorphismProperty.RetractArgument
 import TauCeti.AlgebraicTopology.SimplicialSet.GraphFactorization
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Kan fibrations which are weak homotopy equivalences

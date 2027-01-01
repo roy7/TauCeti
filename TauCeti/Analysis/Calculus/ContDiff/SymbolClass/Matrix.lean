@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Infinity
 public import TauCeti.Analysis.Calculus.FDeriv.EuclideanMatrix
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Matrix-valued symbols

@@ -10,10 +10,10 @@ public import Mathlib.RingTheory.Valuation.Discrete.Basic
 public import Mathlib.Data.Nat.PadicValNat
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Defs
 public import TauCeti.RingTheory.Valuation.Discrete.AddVal
-public import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.Valuation.ValuationSubring
 public import Mathlib.RingTheory.Valuation.Extension
 public import Mathlib.Topology.Algebra.Valued.NormedValued
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 public import TauCeti.RingTheory.Valuation.Continuous.Basic
 public import TauCeti.RingTheory.Valuation.NormNormalization
 

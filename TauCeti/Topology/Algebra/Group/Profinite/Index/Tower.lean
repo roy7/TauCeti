@@ -7,7 +7,12 @@ module
 
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.GroupTheory.Index.Prime.Part
+import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Profinite index in a subgroup tower

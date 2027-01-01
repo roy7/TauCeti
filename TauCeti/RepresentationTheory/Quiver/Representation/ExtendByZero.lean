@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.PathCategory.MorphismProperty
 public import Mathlib.Combinatorics.Quiver.Cast
 public import TauCeti.Combinatorics.Quiver.Embedding
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 
 /-!

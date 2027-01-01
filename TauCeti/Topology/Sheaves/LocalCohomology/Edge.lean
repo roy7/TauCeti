@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.LocalCohomology.LongExactSequence
+import TauCeti.Topology.Sheaves.LocalCohomology.LongExactSequence
 import TauCeti.Topology.Sheaves.SupportedCohomology.Composition
+public import TauCeti.Topology.Sheaves.LocalCohomology.Module
+import TauCeti.Topology.Sheaves.Flasque.Module
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Support truncation and the edge comparison for module coefficients

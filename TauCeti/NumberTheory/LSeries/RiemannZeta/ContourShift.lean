@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.LSeries.RiemannZeta.Perron
 import TauCeti.NumberTheory.LSeries.RiemannZeta.PerronEdges
 import TauCeti.NumberTheory.LSeries.RiemannZeta.ZeroSum.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Riemann zeta Perron contour at a safe height

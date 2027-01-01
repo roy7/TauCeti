@@ -7,8 +7,13 @@ module
 
 public import TauCeti.RingTheory.Valuation.CofinalIdeal.Greatest
 public import TauCeti.RingTheory.Valuation.Continuous.Basic
-public import TauCeti.RingTheory.Valuation.RestrictToConvex
+import TauCeti.RingTheory.Valuation.RestrictToConvex
 import TauCeti.Algebra.Order.Hom.MonoidWithZero
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Restricting a valuation to `cΓ_v(I)`

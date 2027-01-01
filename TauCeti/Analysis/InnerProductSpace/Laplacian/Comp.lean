@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
 import TauCeti.Analysis.Calculus.SecondDerivative
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Laplacian of a composite with a nonlinear change of variables

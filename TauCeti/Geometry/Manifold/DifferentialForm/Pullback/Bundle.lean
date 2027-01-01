@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import TauCeti.Topology.VectorBundle.Pullback
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Regularity of pullback for bundle-valued forms

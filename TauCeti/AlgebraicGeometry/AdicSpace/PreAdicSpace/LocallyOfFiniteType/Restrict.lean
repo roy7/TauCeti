@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.BaseChange
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.BaseChange
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.Basic
-public import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
+import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restricting morphisms locally of finite type over opens of the target

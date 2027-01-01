@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LittlewoodRichardson
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MurnaghanNakayama
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Pieri
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LittlewoodRichardson
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MurnaghanNakayama
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Pieri
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Basic
-public import TauCeti.Combinatorics.Young.StandardTableau.Corner.Skew
+import TauCeti.Combinatorics.Young.StandardTableau.Corner.Skew
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.SelfDual
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+public import TauCeti.Combinatorics.Young.RimHook
+public import TauCeti.Combinatorics.Young.LittlewoodRichardson.Basic
+public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Basic
+public import TauCeti.Combinatorics.Young.VerticalStrip
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Skew Schur functions

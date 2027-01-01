@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.RelativeProj.BasicOpen
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Standard opens of a relative `Proj` under base change

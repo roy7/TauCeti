@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Primitive
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.IsotropicPoints
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.IsotropicPoints
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.Algebra.Group.Submonoid.Defs
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.Matrix.Nondegenerate
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.Projectivization.Action
 import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Elementary
+public import TauCeti.LinearAlgebra.Matrix.SiegelTransvection
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
 
 /-!
 # Primitivity of a special unitary group on its isotropic points

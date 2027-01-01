@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regular and irregular cusps

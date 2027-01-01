@@ -11,6 +11,9 @@ public import TauCeti.RepresentationTheory.LSPath.Crystal.Normal
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
+import TauCeti.RepresentationTheory.LSPath.OrbitStable
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Ray
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Central transport as a strict isomorphism of Lakshmibai–Seshadri path crystals

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.Reflection
+import TauCeti.RepresentationTheory.Species.Reflection
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.LinearIndependent
+public import TauCeti.RepresentationTheory.Species.Tensor
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
+public import TauCeti.Algebra.Category.FGModuleCat.Comma
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Indecomposables from independent tuples

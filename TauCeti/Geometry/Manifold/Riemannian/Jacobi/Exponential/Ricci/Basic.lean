@@ -5,8 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Transverse
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Transverse
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.RadialFrame
+public import TauCeti.Analysis.InnerProductSpace.Compression
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial exponential Jacobians and Ricci curvature

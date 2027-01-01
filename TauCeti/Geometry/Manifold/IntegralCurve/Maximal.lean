@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.IntegralCurve.Extension
+import TauCeti.Geometry.Manifold.IntegralCurve.Extension
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 
 /-!
 # The maximal integral curve of a vector field

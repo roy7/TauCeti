@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import TauCeti.RingTheory.JetAlgebra.Basic
 public import TauCeti.RingTheory.WeilRestriction.Basic
 

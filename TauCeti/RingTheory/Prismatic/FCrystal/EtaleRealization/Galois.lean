@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.RingTheory.Prismatic.FCrystal.EtaleRealization.Basic
-public import TauCeti.RingTheory.Prismatic.FCrystal.FrobeniusModule.Action
+import TauCeti.RingTheory.Prismatic.FCrystal.FrobeniusModule.Action
 public import TauCeti.RingTheory.WittVector.Action
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.MulSemiringAction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Galois action on the étale realisation of an F-crystal

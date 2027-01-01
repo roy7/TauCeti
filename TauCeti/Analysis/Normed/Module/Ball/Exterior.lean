@@ -12,6 +12,7 @@ import TauCeti.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Topology.Homotopy.StarConvexComplement
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Path-connected and simply connected exteriors of closed balls and of unions of convex sets

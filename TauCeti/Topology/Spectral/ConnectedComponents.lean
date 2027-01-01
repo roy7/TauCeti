@@ -9,9 +9,11 @@ public import Mathlib.Topology.Spectral.Prespectral
 public import Mathlib.Topology.QuasiSeparated
 public import Mathlib.Topology.Separation.Hausdorff
 public import Mathlib.Topology.Spectral.Basic
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.ConnectedComponents
 import Mathlib.Topology.Separation.Regular
 import TauCeti.Topology.Spectral.PatchCriterion
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected components of spectral spaces

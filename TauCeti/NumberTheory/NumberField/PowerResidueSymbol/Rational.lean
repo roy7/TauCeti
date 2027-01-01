@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
 public import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.NumberTheory.NumberField.Ideal.DegreeOne
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The quadratic residue symbol over `ℚ` is the Jacobi symbol

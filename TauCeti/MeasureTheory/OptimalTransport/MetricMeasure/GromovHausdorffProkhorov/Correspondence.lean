@@ -7,6 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Distance
 public import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.Topology.EMetricSpace.MetricCoupling.Infimum
+public import TauCeti.MeasureTheory.OptimalTransport.Coupling
 
 /-!
 # The correspondence bound for the Gromov–Hausdorff–Prokhorov distance

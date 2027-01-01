@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Basic
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Sphere
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Sphere
 
 /-!
 # The first cohomology of the divisor sheaf `𝒪_0` of the Riemann sphere vanishes

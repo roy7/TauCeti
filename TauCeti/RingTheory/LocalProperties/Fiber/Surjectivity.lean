@@ -7,13 +7,14 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import TauCeti.LinearAlgebra.TensorProduct.Homology.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.TensorKer
+import TauCeti.LinearAlgebra.TensorProduct.TensorKer
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.Free
 import TauCeti.Algebra.Module.FinitePresentation
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Flat.Extensions
+public import Mathlib.RingTheory.Flat.Equalizer
 
 /-!
 # The surjectivity locus for homology base change

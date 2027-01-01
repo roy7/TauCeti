@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
-public import TauCeti.Algebra.Homology.PrincipalIdealRing
-public import TauCeti.AlgebraicTopology.Cellular.Comparison
-public import TauCeti.AlgebraicTopology.Cellular.Projective
-public import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+import TauCeti.Algebra.Homology.PrincipalIdealRing
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Cellular.Projective
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Cellular.Coproduct
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Projectivity and freeness of cellular homology in a degree without cells above it

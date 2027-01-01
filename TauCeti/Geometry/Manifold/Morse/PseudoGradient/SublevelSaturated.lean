@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
 public import TauCeti.Topology.Connected.SublevelSaturated
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flow of an adapted pseudo-gradient on a saturated region

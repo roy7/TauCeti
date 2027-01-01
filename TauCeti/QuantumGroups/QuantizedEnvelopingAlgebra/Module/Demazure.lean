@@ -11,6 +11,7 @@ import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.DividedPowerCommutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The recursion for Demazure modules over the integral form

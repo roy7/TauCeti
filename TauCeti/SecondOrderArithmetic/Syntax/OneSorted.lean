@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SecondOrderArithmetic.Syntax.Semantics
-public import TauCeti.ModelTheory.Satisfiability
+import TauCeti.ModelTheory.Satisfiability
 import Mathlib.Data.Fin.Tuple.Reflection
 import Mathlib.Data.Set.Finite.Range
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.ModelTheory.Semantics
+public import Mathlib.ModelTheory.Satisfiability
 
 /-!
 # A one-sorted presentation of monadic second-order logic

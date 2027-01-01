@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Gluing
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fibre products of adic spaces are local on the source

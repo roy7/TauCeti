@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.VariableBase
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion.Uniform
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Exponential charts along a map

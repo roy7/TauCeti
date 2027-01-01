@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.Matching
+import TauCeti.LinearAlgebra.Matrix.Rank.Matching
 public import TauCeti.Order.Dilworth.Matching
 public import TauCeti.RepresentationTheory.Quiver.Multisegment.CutWeight
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # The endpoint order on occurrences of a multisegment

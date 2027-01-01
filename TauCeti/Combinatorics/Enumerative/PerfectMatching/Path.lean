@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching
-public import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
-public import TauCeti.GroupTheory.Perm.Cycle.Reversal.FixedPoint
+import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
+import TauCeti.GroupTheory.Perm.Cycle.Reversal.FixedPoint
 
 /-!
 # Paths of an involution and a perfect matching

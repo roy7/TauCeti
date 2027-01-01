@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Riccati
 import TauCeti.Analysis.ODE.DiracSystem.Constant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The scattering functions of a constant potential

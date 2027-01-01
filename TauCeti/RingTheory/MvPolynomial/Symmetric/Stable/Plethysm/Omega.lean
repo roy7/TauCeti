@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Omega
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.PowerSum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Omega
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.PowerSum
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PowerSum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plethysm and the involution `ω`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
-public import TauCeti.RingTheory.Flat.Balanced.Lambek
+import TauCeti.RingTheory.Flat.Balanced.Lambek
 
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Module.Shrink
@@ -15,6 +15,9 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
 import TauCeti.RingTheory.Flat.Balanced.Closure
 import TauCeti.RingTheory.Flat.Balanced.SingleObj
+public import TauCeti.Algebra.Module.CharacterModule.MulOpposite
+public import TauCeti.RingTheory.Flat.Balanced.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Tensor and `Tor` tests for flat modules over a ring

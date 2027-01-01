@@ -7,6 +7,10 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
 public import TauCeti.KnotTheory.PDCode.VertexResolution
+public import TauCeti.CategoryTheory.Functor.OfCubeEdges
+import TauCeti.RingTheory.PiTensorProduct.Equiv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The faces of the cube of resolutions at a crossing

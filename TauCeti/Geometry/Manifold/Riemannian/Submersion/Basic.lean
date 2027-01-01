@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
-public import TauCeti.Geometry.Manifold.Submersion.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
 public import TauCeti.Analysis.InnerProductSpace.PartialIsometry
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # Riemannian submersions and horizontal lifts

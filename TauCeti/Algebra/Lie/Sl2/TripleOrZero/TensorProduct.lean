@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
-public import TauCeti.Algebra.Lie.Weights.TensorProduct
+import TauCeti.Algebra.Lie.Weights.TensorProduct
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 
 /-!
 # The weight filtration of a tensor product

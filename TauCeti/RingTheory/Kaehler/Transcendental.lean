@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Kaehler.BaseChange
 import TauCeti.RingTheory.Kaehler.Separable
 import TauCeti.RingTheory.Smooth.Field
 import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Detecting transcendence by derivations

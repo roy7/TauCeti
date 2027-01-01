@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
-public import TauCeti.NumberTheory.Padics.Measure.Moments
-public import TauCeti.NumberTheory.Padics.Measure.Units.Basic
+import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
+import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Units.Basic
+public import Mathlib.NumberTheory.Padics.Measure.Monoid
+public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Positive moments and regular elements of the measure algebra of `ℤ_pˣ`

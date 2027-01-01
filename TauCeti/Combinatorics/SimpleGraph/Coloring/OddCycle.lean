@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 public import Mathlib.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # Odd cycles and the graphs with `χ = Δ + 1`

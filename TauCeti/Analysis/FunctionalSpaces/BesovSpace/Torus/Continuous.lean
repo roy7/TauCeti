@@ -9,6 +9,8 @@ public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus
 public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Periodic Besov spaces of order `s > d/p` consist of continuous functions

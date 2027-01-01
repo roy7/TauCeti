@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
 public import TauCeti.Topology.Covering.Monodromy.Germ
+import TauCeti.Topology.Homotopy.Lifting.Basic
 
 /-!
 # Local holomorphic descent for free Fuchsian actions

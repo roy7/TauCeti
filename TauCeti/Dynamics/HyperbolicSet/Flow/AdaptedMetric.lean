@@ -18,6 +18,7 @@ import TauCeti.Topology.VectorBundle.Section.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import Mathlib.Topology.VectorBundle.FiniteDimensional
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Adapted metrics for hyperbolic sets of flows

@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.TensorProduct
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight
 import Mathlib.RingTheory.Flat.Domain
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Basis
 import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Tensor
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Cyclic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Highest weight vectors for a cocharacter of a diagonalizable group

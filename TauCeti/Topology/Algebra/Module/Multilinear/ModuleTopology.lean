@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Cardinality
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.LinearAlgebra.Multilinear.Basis
+import TauCeti.LinearAlgebra.Multilinear.Basis
+public import Mathlib.LinearAlgebra.Multilinear.Basic
 
 /-!
 # Multilinear maps out of finite modules with the module topology

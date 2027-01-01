@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle.Between
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle.Between
 import Mathlib.Topology.Order.IntermediateValue
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Between
+public import TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Geodesic segments and the convexity of half-planes

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
@@ -16,6 +16,12 @@ import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Descent
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.NormalSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
 import TauCeti.RingTheory.TensorProduct.Reduced
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Reductivity of the identity component

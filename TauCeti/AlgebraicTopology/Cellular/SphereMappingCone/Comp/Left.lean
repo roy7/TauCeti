@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Permutation
+import TauCeti.AlgebraicTopology.Cellular.Permutation
 public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Cohomology
-public import TauCeti.Topology.CWComplex.Classical.Sphere.Map
+import TauCeti.Topology.CWComplex.Classical.Sphere.Map
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Postcomposing the attaching map of a cell attached to a sphere

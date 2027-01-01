@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 import TauCeti.Analysis.Pseudodifferential.Manifold.Spectrum
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.LinearAlgebra.Complex.RealForm
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.RCLike
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 
 /-!
 # The spectrum and eigenspaces of the `H²` realization of the Laplacian

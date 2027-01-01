@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
-public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
 public import TauCeti.Combinatorics.Graph.Connectivity.CutCapacity
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Isomorphism
-public import TauCeti.Combinatorics.Graph.Simple
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Isomorphism
+import TauCeti.Combinatorics.Graph.Simple
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Isomorphism invariance of multigraph connectivity

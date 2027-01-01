@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Basic
-public import TauCeti.Analysis.PDE.Transport.ConstantVelocity
+import TauCeti.Analysis.PDE.Transport.ConstantVelocity
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Algebra.Order.Star.Real

@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.Hypergraph.Triadic.SingleColor
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Preimage
 import Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise
+import TauCeti.Combinatorics.Hypergraph.Triadic.InducedCounting
+import TauCeti.Data.Fintype.Card.Embedding
 
 /-!
 # Induced counting needs top regularity

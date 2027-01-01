@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Hom
 public import TauCeti.Geometry.Manifold.Morse.Boundary.TriangleHomotopy
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The integral triangle homotopy of a composition of continuations

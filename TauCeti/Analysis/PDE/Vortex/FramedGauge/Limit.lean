@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Sobolev
 
 /-!
 # Limits of gauges and the closed gauge orbit relation

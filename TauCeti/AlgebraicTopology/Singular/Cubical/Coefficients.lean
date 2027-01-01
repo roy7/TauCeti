@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Augment
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
 
 /-!
 # Change of coefficients for cubical chains

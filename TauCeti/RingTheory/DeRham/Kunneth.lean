@@ -7,8 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.Localization
 public import TauCeti.RingTheory.DeRham.KoszulFiltration
-public import TauCeti.RingTheory.Kaehler.Pushout
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.Kaehler.Pushout
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.RingTheory.Kaehler.BaseChange
 
 /-!
 # The Künneth formula for differential forms

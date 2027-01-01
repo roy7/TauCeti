@@ -12,6 +12,10 @@ import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stability of Sekiguchi's operators

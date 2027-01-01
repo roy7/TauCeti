@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.FlatTorus
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.FlatTorus
 
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TwoPiMul
+public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.CoordinateForm
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples: harmonic representatives, Green operator and primitive selector on the flat torus

@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Ramification
+import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Field.ZMod
 public import
   TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Ramification
 public import TauCeti.FieldTheory.FunctionField.Different.Hurwitz

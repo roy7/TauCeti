@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic
 import TauCeti.RepresentationTheory.OfMulAction.Trace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two extreme Young permutation modules

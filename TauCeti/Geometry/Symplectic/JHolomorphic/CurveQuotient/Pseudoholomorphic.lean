@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The simple curve underlying a closed pseudoholomorphic curve is pseudoholomorphic

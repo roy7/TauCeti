@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Norm
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Norm
 import TauCeti.FieldTheory.Normal.Closure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Norm functoriality of the absolute global Artin map

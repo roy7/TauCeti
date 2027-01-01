@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.Topology.Homotopy.MappingPath.Fiber
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Topology.Homotopy.MappingPath.Fiber
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+public import TauCeti.Topology.PathSpace.Moore
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The homology of the loop space of a sphere

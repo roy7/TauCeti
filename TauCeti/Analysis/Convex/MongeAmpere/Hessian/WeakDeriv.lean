@@ -18,6 +18,8 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Coordinates
 import TauCeti.Analysis.Sobolev.WeakDeriv.DifferentiableAt
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import Mathlib.Analysis.Convex.Continuous
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # Weak second derivatives of Monge–Ampère solutions

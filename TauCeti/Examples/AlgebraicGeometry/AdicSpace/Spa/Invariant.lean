@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Invariant.Quotient
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Action
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Tests: the orbit space of the adic spectrum

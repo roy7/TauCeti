@@ -8,10 +8,11 @@ module
 public import Mathlib.NumberTheory.Bernoulli
 public import Mathlib.RingTheory.LaurentSeries
 public import TauCeti.RingTheory.PowerSeries.CyclotomicSeries
-public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
+import TauCeti.RingTheory.PowerSeries.MahlerDerivation
 
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # The smoothing series as a Laurent series and after substituting `exp X - 1`

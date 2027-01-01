@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors, Jon Crall, Claude Opus 5, Adam Bornemann
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # The pair shift and a self-adjointness criterion

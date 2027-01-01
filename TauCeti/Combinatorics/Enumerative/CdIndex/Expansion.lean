@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.CdIndex.AbIndex
 public import TauCeti.Combinatorics.Enumerative.CdIndex.Substitution
+import TauCeti.Algebra.FreeAlgebra.Grading
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # The expansion of cd-words into ab-words

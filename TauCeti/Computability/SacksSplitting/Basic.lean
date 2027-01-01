@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SacksSplitting.Routing
-public import TauCeti.Computability.Priority.Agreement.Stabilization
-public import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Priority.Agreement.Stabilization
+import TauCeti.Computability.Enumeration.Domain
 import Mathlib.Order.Filter.Finite
+import TauCeti.Computability.Priority.Agreement.Basic
+public import TauCeti.Computability.SingleOracle.Agreement
+import TauCeti.Computability.Enumeration.Code
+import TauCeti.Computability.Partrec.FiniteSet
 
 /-!
 # Sacks splitting: the stage machine and non-reduction of both halves

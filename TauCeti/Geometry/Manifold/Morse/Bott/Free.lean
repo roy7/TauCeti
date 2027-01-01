@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Free
-public import TauCeti.Geometry.Manifold.Morse.Bott.Vanishing
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Free
+import TauCeti.Geometry.Manifold.Morse.Bott.Vanishing
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+public import TauCeti.Geometry.Manifold.Morse.Bott.Family.NegativeOrientation
+import TauCeti.AlgebraicTopology.Singular.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.DirectSum.Basis
 
 /-!
 # Free homology from a Morse–Bott function over a principal ideal ring

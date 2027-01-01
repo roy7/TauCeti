@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.Arrays.Basic
-public import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Kernel.Randomization
 import TauCeti.Probability.Exchangeability.Arrays.Strip.Independence
 import TauCeti.Probability.Exchangeability.Arrays.Strip.DirectingMeasure
 import TauCeti.Probability.DeFinetti.Coding
 import TauCeti.Probability.Kernel.ConditionalRandomization
 import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Probability.Exchangeability.FullyExchangeable
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Vertex noise for the strips of an exchangeable array

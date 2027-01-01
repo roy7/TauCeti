@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
-public import TauCeti.RingTheory.Regular.ProjectiveDimension
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
+import TauCeti.RingTheory.Regular.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Projective dimension over the ambient ring of a hypersurface

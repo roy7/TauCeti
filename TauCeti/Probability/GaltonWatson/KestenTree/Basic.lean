@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.MeasurableSpace.Projection
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.GaltonWatson.GenerationSize
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # Kesten's tree

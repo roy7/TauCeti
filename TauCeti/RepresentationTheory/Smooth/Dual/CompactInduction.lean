@@ -8,9 +8,12 @@ module
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.RelativeModulus
 public import TauCeti.RepresentationTheory.Character.Twist
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Averaging
-public import TauCeti.RepresentationTheory.Smooth.Dual.Invariants
-public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder.CompactOpenSubgroup
+import TauCeti.RepresentationTheory.Smooth.Dual.Invariants
+import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder.CompactOpenSubgroup
 public import Mathlib.Topology.Separation.Connected
+public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 
 /-!
 # The smooth dual of a compactly induced representation

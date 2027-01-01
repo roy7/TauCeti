@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
-public import TauCeti.LinearAlgebra.BilinearForm.QuotientDual
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.LinearAlgebra.BilinearForm.QuotientDual
+public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal quotient of a Lagrangian subspace

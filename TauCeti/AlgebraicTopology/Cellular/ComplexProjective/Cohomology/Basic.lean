@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ComplexProjective
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ComplexProjective
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The additive singular cohomology of complex projective space

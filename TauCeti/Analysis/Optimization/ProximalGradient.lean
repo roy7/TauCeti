@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Analysis.Optimization.GradientDescent.Convex
 import TauCeti.Analysis.Optimization.GradientDescent.StrongConvex
 import TauCeti.Analysis.Variational.FirstVariation
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proximal gradient descent

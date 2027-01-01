@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Translation
 public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LocalDiffeomorph
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pulling the normal operator of a torus back along a finite cover

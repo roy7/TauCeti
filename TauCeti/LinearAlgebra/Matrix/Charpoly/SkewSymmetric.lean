@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Comp.NegX
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Neg
+import TauCeti.Algebra.Polynomial.Comp.NegX
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Neg
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic

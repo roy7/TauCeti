@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk.Dimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk.Dimension
 public import TauCeti.RingTheory.CohenMacaulay.Basic
 import TauCeti.RingTheory.CohenMacaulay.RegularSequence
 import TauCeti.AlgebraicGeometry.AffineScheme.RegularSequence
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.LinearAlgebra.Unimodular
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.RingTheory.KrullDimension.Quotient
 
 /-!
 # Regular sequences on affine neighbourhoods of a zero scheme

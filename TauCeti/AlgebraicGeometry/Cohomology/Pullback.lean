@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.ToSheaf
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
 import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
+public import TauCeti.Topology.Sheaves.Functors
 
 /-!
 # Pullback on the cohomology of sheaves of modules

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Optimization.LipschitzSmooth
 public import TauCeti.Analysis.Optimization.PolyakLojasiewicz.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Polyak–Łojasiewicz modulus of a smooth function

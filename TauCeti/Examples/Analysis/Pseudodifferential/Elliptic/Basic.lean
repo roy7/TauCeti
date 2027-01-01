@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.DeRham.Symbol
-public import TauCeti.Analysis.Pseudodifferential.Elliptic
-public import TauCeti.Analysis.Sobolev.BesselPotential.Holder
-public import TauCeti.Examples.Analysis.Pseudodifferential.HomogeneousSymbol
+import TauCeti.Analysis.Pseudodifferential.Elliptic
+import TauCeti.Analysis.Sobolev.BesselPotential.Holder
+import TauCeti.Examples.Analysis.Pseudodifferential.HomogeneousSymbol
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+public import TauCeti.Analysis.Holder.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Checks for elliptic symbols and elliptic regularity

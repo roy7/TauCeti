@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.RingTheory.AdicCompletion.CofinitelyGenerated
 public import TauCeti.RingTheory.AdicCompletion.Flat.LinearMap
-import TauCeti.LinearAlgebra.End.Basic
+public import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.RingTheory.AdicCompletion.Map
 
 /-!

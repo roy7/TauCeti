@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.IntegerValued.Selection
-public import TauCeti.MeasureTheory.Measure.Sub
+import TauCeti.MeasureTheory.Measure.IntegerValued.Selection
+import TauCeti.MeasureTheory.Measure.Sub
+public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
+public import TauCeti.MeasureTheory.MeasurableSpace.Option
+import TauCeti.MeasureTheory.Measure.Dirac
+public import Mathlib.MeasureTheory.Measure.GiryMonad
 
 /-!
 # Measurable enumeration of finite integer-valued measures

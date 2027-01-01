@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.Dimension
+import TauCeti.Geometry.RealAnalytic.Semianalytic.Dimension
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Geometry.RealAnalytic.Semianalytic.Decomposition
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Local finite determination of common analytic zeros

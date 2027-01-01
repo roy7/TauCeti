@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
+import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A local identity in a chart, pulled back to `ℂ ⊗ V`

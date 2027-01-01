@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 public import Mathlib.CategoryTheory.Preadditive.Opposite
-public import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Adjunction.Additive
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 
 /-!

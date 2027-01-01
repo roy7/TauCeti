@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Contraction
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Restrict
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Normalization
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Flatness of the target of the contraction of an invertible sheaf

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.DenseRange
-public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Range
+import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Range
+public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Basic
+public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Range
 
 /-!
 # Polar decomposition of adjointable maps between Hilbert C⋆-modules

@@ -12,6 +12,10 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Automorphism
 import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing local isomorphisms of symplectic toric manifolds over the polytope

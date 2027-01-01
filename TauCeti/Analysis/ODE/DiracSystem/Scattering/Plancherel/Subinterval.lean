@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Basic
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Translation
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Dirac Plancherel identity of a subinterval

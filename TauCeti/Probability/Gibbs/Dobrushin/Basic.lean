@@ -9,6 +9,7 @@ public import TauCeti.Probability.Gibbs.Specification
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Dobrushin coefficients and site oscillations

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Bot
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Duality
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Duality
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
-public import TauCeti.CategoryTheory.IsoCat
-public import TauCeti.AlgebraicTopology.SimplexCategory.TopBotDuality
+import TauCeti.CategoryTheory.IsoCat
+import TauCeti.AlgebraicTopology.SimplexCategory.TopBotDuality
 
 /-!
 # The mixed negative-to-positive hom-category as top-preserving simplex maps

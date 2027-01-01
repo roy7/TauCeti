@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Multiplier
-public import TauCeti.Analysis.CStarAlgebra.Completion
+import TauCeti.Analysis.CStarAlgebra.Completion
 public import TauCeti.Analysis.Normed.Operator.Completion
 public import TauCeti.MeasureTheory.Function.Lp.CompactlySupported
 public import TauCeti.MeasureTheory.Function.Lp.GroupConvolution
-public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Function.Lp.Star
 public import TauCeti.Topology.Algebra.UniformRing
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
@@ -20,6 +20,9 @@ import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.MeasureTheory.Function.Lp.LocallyCompact
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Group.Convolution.Support
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Realizing the twisted `L¹` Banach ⋆-algebra in Bochner `L¹`

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.RealCoordinates
-public import TauCeti.Analysis.Sobolev.Strip.WeakDeriv
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.RealCoordinates
+import TauCeti.Analysis.Sobolev.Strip.WeakDeriv
 import Mathlib.Analysis.Calculus.TangentCone.Prod
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.Strip
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex.EquivRealProd
+public import TauCeti.Analysis.Sobolev.Strip.W1p
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regularity of `W^{1,p}` solutions of Cauchy–Riemann equations on the strip

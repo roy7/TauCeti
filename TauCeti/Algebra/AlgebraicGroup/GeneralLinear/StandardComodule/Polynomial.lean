@@ -11,6 +11,10 @@ public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Scalar
 import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.ScalarPoint
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Closed stabilizers of spaces of polynomial equations

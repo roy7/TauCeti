@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
-public import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 
 /-!
 # Natural density of completely split primes

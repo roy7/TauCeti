@@ -18,6 +18,7 @@ import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
 import TauCeti.Algebra.Homology.ModuleCat.FiniteFreeResolution.MappingCone
 import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
 import TauCeti.Algebra.Module.PseudoCoherent.Homology
+import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!
 # Finite free models of complexes are local on `Spec A`

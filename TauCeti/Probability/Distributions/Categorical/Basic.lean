@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Multinomial.Measurability
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+import TauCeti.Probability.Distributions.Multinomial.Measurability
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.Geometry.Convex.ConvexSpace.Defs
 import TauCeti.Probability.Distributions.Multinomial.Transforms
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.MeasureTheory.MeasurableSpace.StdSimplex
+public import TauCeti.Probability.Distributions.Multinomial.Basic
+public import TauCeti.Geometry.Convex.ConvexSpace.NNReal
+public import Mathlib.Probability.CDF
 
 /-!
 # Categorical distributions

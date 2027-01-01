@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupWithZero.Hom
+import TauCeti.Algebra.GroupWithZero.Hom
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
-public import TauCeti.RingTheory.FiniteType.PointSeparation
-public import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+import TauCeti.Algebra.MonoidAlgebra.Center
 
 /-!
 # Central characters of blocks

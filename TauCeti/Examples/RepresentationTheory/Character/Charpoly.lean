@@ -8,6 +8,18 @@ module
 public import TauCeti.RepresentationTheory.Character.Charpoly.Basic
 public import TauCeti.RepresentationTheory.Charpoly
 public import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import TauCeti.RepresentationTheory.Character.Pow
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Checks for characters and characteristic polynomials

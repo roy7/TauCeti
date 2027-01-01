@@ -8,6 +8,10 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Block
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.LeadingMinor.Basic
 import TauCeti.Order.Fin.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Tactic.Bound
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Leading-minor weight vectors on rectangular matrices

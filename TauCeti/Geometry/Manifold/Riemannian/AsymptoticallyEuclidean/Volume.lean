@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Distance
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Decay
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Large balls in a manifold with an asymptotically Euclidean end

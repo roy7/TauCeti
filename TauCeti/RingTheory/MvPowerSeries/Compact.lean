@@ -7,6 +7,9 @@ module
 
 public import Mathlib.RingTheory.MvPowerSeries.PiTopology
 public import TauCeti.Topology.Algebra.Module.Compact
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Compact multivariate power series

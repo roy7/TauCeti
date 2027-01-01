@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.DescendsTo
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Short
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Short
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quadratic twists that descend to a subfield

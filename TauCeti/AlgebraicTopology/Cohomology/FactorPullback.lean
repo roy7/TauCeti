@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Slant
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.Slant
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+public import Mathlib.Topology.Category.TopCat.Monoidal
+import TauCeti.Algebra.Homology.Linear
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pulled-back classes on a product under a change of coefficients

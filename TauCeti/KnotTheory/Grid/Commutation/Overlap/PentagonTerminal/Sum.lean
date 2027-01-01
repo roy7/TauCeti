@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Pairing
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Basic
+import TauCeti.Algebra.BigOperators.Finset.Pairing
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Basic
 import Mathlib.Algebra.CharP.Two
 import Mathlib.RingTheory.MvPolynomial.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.Decomposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cancellation of terminal self-pairs in the pentagon--rectangle sum

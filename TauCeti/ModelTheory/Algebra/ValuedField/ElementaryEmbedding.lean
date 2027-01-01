@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Algebra.ValuedField.Embedding
-public import TauCeti.ModelTheory.Algebra.ValuedField.ResidueField
-public import TauCeti.ModelTheory.Algebra.ValuedField.ValueGroup
+import TauCeti.ModelTheory.Algebra.ValuedField.Embedding
+import TauCeti.ModelTheory.Algebra.ValuedField.ResidueField
+import TauCeti.ModelTheory.Algebra.ValuedField.ValueGroup
 public import TauCeti.RingTheory.Valuation.ValuationSubring.ValueGroupMap
 public import Mathlib.ModelTheory.ElementaryMaps
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.ModelTheory.Algebra.ValuedField.Language
+public import TauCeti.ModelTheory.Algebra.OrderedGroup.Language
 
 /-!
 # Elementary embeddings of valued fields on residue fields and value groups

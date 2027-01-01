@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Spectral.Basic
-public import TauCeti.Topology.Spectral.ConstructibleTopology
-public import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.PatchCriterion
 
 /-!
 # Spectrality descends along a surjection that has a basis with compact preimages

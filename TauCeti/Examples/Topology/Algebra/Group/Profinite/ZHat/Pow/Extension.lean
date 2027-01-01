@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.NumberTheory.Padics.ProperSpace
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Extension
 import Mathlib.Analysis.Normed.Group.Ultra
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 
 /-!
 # Examples: unramified characters `Φ ↦ α` that do and do not exist

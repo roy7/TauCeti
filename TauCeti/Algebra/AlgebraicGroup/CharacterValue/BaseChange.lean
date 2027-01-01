@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Evaluating characters after a change of coefficients

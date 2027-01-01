@@ -7,10 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 public import TauCeti.Geometry.Manifold.ExtChartAt.Image
-public import TauCeti.Geometry.Manifold.Measure.Atlas
+import TauCeti.Geometry.Manifold.Measure.Atlas
 public import TauCeti.Geometry.Manifold.MFDeriv.Chart.TangentHom
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Measure.AE
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Measurable differential coefficients of a map between manifolds

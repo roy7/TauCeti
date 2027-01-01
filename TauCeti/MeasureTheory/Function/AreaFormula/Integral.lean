@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AreaFormula.Basic
+import TauCeti.MeasureTheory.Function.AreaFormula.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Weighted area integration on injective regular parametrizations

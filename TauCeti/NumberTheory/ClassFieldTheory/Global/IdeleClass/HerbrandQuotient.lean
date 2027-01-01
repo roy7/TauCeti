@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.SIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.SIdeles
 import TauCeti.NumberTheory.ClassFieldTheory.Global.OrdinaryUnits
 import TauCeti.NumberTheory.ClassFieldTheory.Global.SUnitsCohomology
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Units
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Support
+import TauCeti.NumberTheory.ClassFieldTheory.Global.FiniteSIdeles
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Archimedean
+import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Herbrand quotient of the idele classes

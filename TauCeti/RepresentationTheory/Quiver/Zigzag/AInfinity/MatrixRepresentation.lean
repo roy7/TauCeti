@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Bipartite
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.MatrixRepresentation
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.MatrixRepresentation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Loop.Basic
+import TauCeti.Combinatorics.SimpleGraph.Copy
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.IntrinsicFormality.Criterion
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Higher Hochschild classes and non-formal deformations from matrix representations

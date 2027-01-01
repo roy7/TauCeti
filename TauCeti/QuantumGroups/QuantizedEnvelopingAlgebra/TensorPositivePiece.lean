@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Basic
+public import TauCeti.QuantumGroups.HalfAlgebra.Grading
 
 /-!
 # The subspaces `U ⊗ U⁺_ν`

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Defs
-public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
+import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
 import Mathlib.GroupTheory.GroupAction.Ring
 import TauCeti.Algebra.DirectSum.HomogeneousExtend
 import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Generators
 import TauCeti.LinearAlgebra.Matrix.Triangular.Derivation
+public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Grading
+import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Basic
 
 /-!
 # Derivations of the signed symmetric algebra

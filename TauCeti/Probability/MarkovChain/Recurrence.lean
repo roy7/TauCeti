@@ -5,14 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Visits
-public import TauCeti.Probability.Kernel.ClosedClass.Basic
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Kernel.ClosedClass.Basic
 public import TauCeti.Probability.MarkovChain.Period
-public import TauCeti.Probability.Process.HittingTime.Orbit
+import TauCeti.Probability.Process.HittingTime.Orbit
 import TauCeti.Data.Set.Card
 import TauCeti.Probability.MarkovChain.Reachability
 import TauCeti.Probability.MarkovChain.Returns
 import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
 
 /-!
 # Recurrence and communicating classes

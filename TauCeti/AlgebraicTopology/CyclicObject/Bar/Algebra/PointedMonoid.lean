@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ReducedFree
-public import TauCeti.Algebra.MonoidAlgebra.Pointed.TensorProduct
+import TauCeti.Algebra.Category.ModuleCat.ReducedFree
+import TauCeti.Algebra.MonoidAlgebra.Pointed.TensorProduct
 public import TauCeti.AlgebraicTopology.CyclicObject.Bar.Algebra.Basic
 public import TauCeti.AlgebraicTopology.CyclicObject.Bar.Weight
 public import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology
@@ -17,6 +17,7 @@ import Mathlib.CategoryTheory.Adjunction.Whiskering
 import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.CategoryTheory.Category.Pointed.Limits
+public import TauCeti.Algebra.MonoidAlgebra.Pointed.Basic
 
 /-!
 # The cyclic bar construction of a pointed monoid algebra

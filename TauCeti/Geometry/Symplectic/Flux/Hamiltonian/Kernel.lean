@@ -5,18 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
-public import TauCeti.Geometry.Manifold.DeRham.Period
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Eulerian
-public import TauCeti.Geometry.Symplectic.Flux.Endpoint
+import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
+import TauCeti.Geometry.Manifold.DeRham.Period
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Eulerian
+import TauCeti.Geometry.Symplectic.Flux.Endpoint
 public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
-public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Velocity
-public import TauCeti.Geometry.Symplectic.Flux.OrderedFlow
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Velocity
+import TauCeti.Geometry.Symplectic.Flux.OrderedFlow
 public import TauCeti.Geometry.Symplectic.Flux.PathClass
-public import TauCeti.Geometry.Symplectic.Flux.Reparam
+import TauCeti.Geometry.Symplectic.Flux.Reparam
 
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Geometry.Symplectic.Flux.Trans
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SymplecticVectorField
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Symplectic isotopies of zero flux are homotopic to Hamiltonian isotopies

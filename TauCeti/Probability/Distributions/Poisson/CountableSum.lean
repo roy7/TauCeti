@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Sum
-public import TauCeti.Probability.Distributions.Poisson.SizeBias
+import TauCeti.Probability.Distributions.Poisson.Sum
+import TauCeti.Probability.Distributions.Poisson.SizeBias
 public import Mathlib.Probability.Independence.InfinitePi
 public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Countable sums of independent Poisson counts

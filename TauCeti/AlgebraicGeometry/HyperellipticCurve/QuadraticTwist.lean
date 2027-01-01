@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
 public import TauCeti.AlgebraicGeometry.HyperellipticCurve.Smooth
 public import TauCeti.AlgebraicGeometry.HyperellipticCurve.WeierstrassCurve
+import Mathlib.Algebra.MvPolynomial.Division
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quadratic twists of hyperelliptic Weierstrass models

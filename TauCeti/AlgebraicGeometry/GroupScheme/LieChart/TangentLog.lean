@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.LieChart
 public import TauCeti.LinearAlgebra.Matrix.SignatureCondition
 public import TauCeti.AlgebraicGeometry.GroupScheme.Tangent.Log
 import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Torsion
 
 /-!
 # The tangent logarithm of a Lie chart with the signature condition

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Split.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Weitzenbock
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Split.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Weitzenbock
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+public import TauCeti.Geometry.Manifold.Riemannian.Killing.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Square
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # The energy identity of a Dirac operator split along a parallel unit field

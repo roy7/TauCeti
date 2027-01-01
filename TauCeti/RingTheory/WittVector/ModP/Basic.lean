@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
 
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Witt vectors modulo `p`

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+import TauCeti.Topology.Homotopy.Cube.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Cone
+import TauCeti.AlgebraicTopology.Singular.Cubical.Cone
 public import TauCeti.Algebra.Homology.AcyclicModels
 
 import TauCeti.Topology.Homotopy.Contractible
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalization
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Augment
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.AlgebraicTopology.TopologicalSimplex
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The models of the cubical–simplicial comparison

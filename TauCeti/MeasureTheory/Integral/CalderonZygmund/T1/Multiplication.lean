@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.MeasureTheory.Function.Lp.Duality
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Bump
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # Multiplication operators in the `T(1)` theorem

@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.BaseChange
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Rational.Basic
-public import TauCeti.RingTheory.Huber.TensorProduct.Rational.Base.Pair
-public import TauCeti.RingTheory.Huber.TensorProduct.Rational.Pair
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Rational.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.Rational.Base.Pair
+import TauCeti.RingTheory.Huber.TensorProduct.Rational.Pair
 public import TauCeti.RingTheory.Huber.TensorProduct.Rational.Presentation
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PlusComparison
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rational localisations and adic spectra of completed tensor products

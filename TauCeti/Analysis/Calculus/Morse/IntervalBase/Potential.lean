@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.OneDimensional
+import TauCeti.Analysis.Calculus.Morse.OneDimensional
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import TauCeti.Analysis.Calculus.Morse.Index
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 /-!
 # The double-well potential of the interval base

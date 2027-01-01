@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Homotopy
-public import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Homotopy
+import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality of the Conley–Zehnder index

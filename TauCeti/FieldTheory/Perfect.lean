@@ -14,6 +14,7 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Perfect fraction fields and residue fields, simple roots and imperfect fields

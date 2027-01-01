@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.CompactAction
+import TauCeti.Analysis.HeisenbergModel.Fock.CompactAction
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
 public import TauCeti.Analysis.HeisenbergModel.Fock.Moment
 public import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Calculus.ContDiffZPow
 -- Non-public: the operator norm of a block diagonal matrix and of a submatrix, in the norm bound
 -- only.
 import TauCeti.Analysis.Matrix.L2OpNorm
+public import TauCeti.Analysis.HeisenbergModel.Fock.ComplexLinearPart
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # The unitary pair action over a finite family of places

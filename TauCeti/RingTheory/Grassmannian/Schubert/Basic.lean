@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Algebra.MvPolynomial.Lift
 public import TauCeti.LinearAlgebra.Basis.Flag
 public import TauCeti.RingTheory.Grassmannian.Chart.Basic
 public import TauCeti.RingTheory.Grassmannian.RankLocus

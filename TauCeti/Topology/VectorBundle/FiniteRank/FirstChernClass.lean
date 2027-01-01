@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiniteRank.Biproduct
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Topology.VectorBundle.FiniteRank.Biproduct
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a complex finite-rank core

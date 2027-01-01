@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PowSubstitution
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity.Linear
-public import TauCeti.Analysis.Complex.Wirtinger.Root.Normalization
+import TauCeti.Analysis.Complex.PowSubstitution
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.Linear
+import TauCeti.Analysis.Complex.Wirtinger.Root.Normalization
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of the root branches of the Newton coefficient equation at a collision

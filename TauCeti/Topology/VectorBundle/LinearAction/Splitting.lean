@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.LinearAction.HomAverage
-public import TauCeti.Topology.VectorBundle.Splitting
+import TauCeti.Topology.VectorBundle.LinearAction.HomAverage
+import TauCeti.Topology.VectorBundle.Splitting
 
 import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.VectorBundle.LinearAction
+import Mathlib.Topology.VectorBundle.FiniteDimensional
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Equivariant splitting of exact sequences of `G`-vector bundles

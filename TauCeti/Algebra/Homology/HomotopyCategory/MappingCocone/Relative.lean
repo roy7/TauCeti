@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
-public import TauCeti.LinearAlgebra.Prod.MappingFiber
+import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
+import TauCeti.LinearAlgebra.Prod.MappingFiber
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Relative coordinates on the shifted mapping cone

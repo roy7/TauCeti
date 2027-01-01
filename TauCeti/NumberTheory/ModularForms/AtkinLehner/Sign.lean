@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.OldSpace
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.OldSpace
 public import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
 public import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
 import TauCeti.NumberTheory.ModularForms.AtkinLehner.Hecke
 import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
 import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.Newforms.MultiplicityOne
+public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalized
 
 /-!
 # The Atkin–Lehner signs of a newform of trivial nebentypus

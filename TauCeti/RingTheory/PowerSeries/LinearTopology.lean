@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.Topology.Algebra.LinearTopology
 public import Mathlib.Topology.Algebra.Ring.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
 
 import TauCeti.RingTheory.PowerSeries.Center
 

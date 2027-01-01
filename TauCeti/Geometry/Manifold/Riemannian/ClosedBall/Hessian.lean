@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.SecondDerivative
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The Hessian on the closed unit ball

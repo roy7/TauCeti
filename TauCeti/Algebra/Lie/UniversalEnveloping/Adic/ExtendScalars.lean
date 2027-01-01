@@ -8,7 +8,11 @@ module
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.Completion
 public import TauCeti.Algebra.Lie.UniversalEnveloping.BaseChange
 public import TauCeti.Algebra.TensorProduct.BaseChange
-public import TauCeti.RingTheory.FilteredAlgebra.ExtendedIdeal.BaseChange
+import TauCeti.RingTheory.FilteredAlgebra.ExtendedIdeal.BaseChange
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Completed enveloping algebras under finite extension of scalars

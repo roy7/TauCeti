@@ -16,6 +16,8 @@ import TauCeti.Algebra.Polynomial.Normalize
 import TauCeti.Algebra.QuadraticAlgebra.Basic
 import TauCeti.Algebra.QuadraticAlgebra.RealPolynomial
 import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Sign variations of polynomials with roots in a sector

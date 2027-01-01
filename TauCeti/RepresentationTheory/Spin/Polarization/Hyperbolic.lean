@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Dual
-public import TauCeti.LinearAlgebra.Submodule.Prod.Basic
-public import TauCeti.RepresentationTheory.Spin.Polarization.Complement
+import TauCeti.LinearAlgebra.QuadraticForm.Dual
+import TauCeti.LinearAlgebra.Submodule.Prod.Basic
+import TauCeti.RepresentationTheory.Spin.Polarization.Complement
+public import Mathlib.LinearAlgebra.QuadraticForm.Dual
+public import TauCeti.RepresentationTheory.Spin.Polarization.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The split polarization of a hyperbolic quadratic space

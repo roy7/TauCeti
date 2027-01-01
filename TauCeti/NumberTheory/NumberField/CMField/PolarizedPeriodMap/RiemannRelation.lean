@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Product
 import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Translation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Riemann's theta relation for theta tori

@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.LocallyFinsupp.Supported
 
 /-!
 # Cycles on quasi-compact schemes and the Chow group in the top dimension

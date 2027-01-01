@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Open
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ProductFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ArtinNorm
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Admissible moduli, the conductor, and the real places

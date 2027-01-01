@@ -17,6 +17,7 @@ import TauCeti.InformationTheory.KullbackLeibler.Projection
 import TauCeti.Probability.Kernel.Composition.LebesgueDecomposition
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The conditional chain rule for relative entropy

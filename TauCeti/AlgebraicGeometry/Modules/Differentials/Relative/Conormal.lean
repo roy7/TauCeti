@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Pullback
 
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # The conormal map over an arbitrary base

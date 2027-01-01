@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 public import TauCeti.Topology.Algebra.Group.Connected
 public import Mathlib.Topology.Algebra.Ring.Real
 
 import TauCeti.LinearAlgebra.JordanChevalley.Real.Parts
 import TauCeti.Topology.Connected.TypeTags
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Unipotent elements of a real algebraic subgroup

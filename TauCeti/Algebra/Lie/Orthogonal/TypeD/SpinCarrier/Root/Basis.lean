@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.IntegralMatrix
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBasis
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBasis
 
 /-!
 # Root subgroup moves on the type-D spin coordinate basis

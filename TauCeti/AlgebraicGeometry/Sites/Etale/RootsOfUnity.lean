@@ -8,8 +8,8 @@ module
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 public import TauCeti.AlgebraicGeometry.Sites.Etale.DirectImage.MultiplicativeGroup
-public import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Etale.MultiplicativeGroup
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.MultiplicativeGroup
 public import TauCeti.RingTheory.RootsOfUnity.ZMod
 
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
@@ -23,6 +23,8 @@ import TauCeti.CategoryTheory.Sites.Sieves.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 import TauCeti.RingTheory.RootsOfUnity.LocalRing
+public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The sheaf `μ_n` is étale locally constant

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Pro.Hom
+import TauCeti.CategoryTheory.Pro.Hom
 public import TauCeti.CategoryTheory.Pro.Reindex
-public import TauCeti.CategoryTheory.Bicategory.Functor.FilteredTwoColimit.Desc
+import TauCeti.CategoryTheory.Bicategory.Functor.FilteredTwoColimit.Desc
 public import TauCeti.CategoryTheory.Bicategory.Functor.FilteredTwoColimit.Strict
 
 /-!

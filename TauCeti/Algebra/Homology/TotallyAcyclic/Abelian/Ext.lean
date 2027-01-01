@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Gorenstein-projective objects have no higher extensions by projectives

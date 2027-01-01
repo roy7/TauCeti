@@ -8,12 +8,17 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.GroupTheory.FixedPointFree
 public import TauCeti.AlgebraicGeometry.Frobenius.GroupScheme
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 import TauCeti.AlgebraicGeometry.Frobenius.Thickening
 import TauCeti.AlgebraicGeometry.GroupScheme.Surjective.AlgClosed
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Pullback.Over
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Lang's theorem for group schemes over a finite field

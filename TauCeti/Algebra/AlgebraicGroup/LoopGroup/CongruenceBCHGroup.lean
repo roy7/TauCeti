@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Congruence
 public import TauCeti.Algebra.Lie.Free.BCH.Evaluation
 public import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.RingTheory.PowerSeries.AdicSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Baker–Campbell–Hausdorff group of tangent vectors of level `t ^ N`

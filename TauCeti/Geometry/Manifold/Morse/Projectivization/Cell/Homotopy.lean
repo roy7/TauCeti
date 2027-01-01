@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
-public import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
 public import TauCeti.Geometry.Manifold.Morse.Projectivization.Cell.Chart
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.LinearAlgebra.Complex.Realification.Index
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Fin.PartialProd
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Morse cell at `[eₘ]` on `ℂℙⁿ` is homotopic to the standard `2m`-cell

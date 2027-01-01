@@ -6,9 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
-public import TauCeti.Geometry.RicciFlow.Scalar.QuadraticScalarCurvatureDecay
+import TauCeti.Geometry.RicciFlow.Scalar.QuadraticScalarCurvatureDecay
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Topology.MetricSpace.ProperSpace
+public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Normalization at finite positive asymptotic scalar curvature ratio

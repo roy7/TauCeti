@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.ConstantCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.ConstantCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.InjectivityRadius
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugate points and critical values of the exponential map of the round sphere

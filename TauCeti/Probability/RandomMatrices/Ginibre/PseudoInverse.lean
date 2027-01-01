@@ -12,6 +12,8 @@ import TauCeti.Analysis.Matrix.CovariancePseudoInverse
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Probability.RandomMatrices.Ginibre.Rank
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments of the pseudoinverse of a real Ginibre matrix

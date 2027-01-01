@@ -9,6 +9,34 @@ import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.NumberTheory.Height.Arakelov.SiegelsLemma
 import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
+import TauCeti.NumberTheory.Height.Arakelov.KernelBasis
+import TauCeti.NumberTheory.Height.Arakelov.BombieriVaaler
+import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
+import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+import TauCeti.NumberTheory.NumberField.Index.Exponent
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.PowerBasis
+import TauCeti.NumberTheory.Height.Arakelov.Comparison
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.NumberTheory.NumberField.FractionalIdeal.Basic
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Algebra.Module.ZLattice.Rank
+import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.Analysis.Convex.Gauge.Basic
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Worked examples: Siegel's lemma and kernel bases over `ℚ` and `ℚ(i)`

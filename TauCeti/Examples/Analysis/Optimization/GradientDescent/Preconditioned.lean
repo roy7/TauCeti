@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.Optimization.GradientDescent.Basic
-public import TauCeti.Analysis.Optimization.GradientDescent.Preconditioned
+import TauCeti.Analysis.Optimization.GradientDescent.Basic
+import TauCeti.Analysis.Optimization.GradientDescent.Preconditioned
 import Mathlib.Analysis.Matrix.Hermitian
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.InnerProductSpace.PiL2
-import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Analysis.Optimization.LipschitzSmooth
 
 /-!
 # Examples of preconditioned gradient descent

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.Theta
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Specialization.Kernel
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+import TauCeti.RingTheory.Perfectoid.AMax.Theta
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Specialization.Kernel
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
 import TauCeti.Algebra.Divisibility.Hom
 import TauCeti.RingTheory.Perfectoid.AMax.Reduction
+public import TauCeti.RingTheory.Perfectoid.AMax
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius descent of divisibility by `τ = φ⁻¹(μ)` in `B⁺_max`

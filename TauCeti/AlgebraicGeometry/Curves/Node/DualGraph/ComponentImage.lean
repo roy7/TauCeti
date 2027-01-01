@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Basic
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
+import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Components
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FunctionField
+public import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Curves.Image.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.Topology.Sober
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Images of the components of the normalization of a prestable curve

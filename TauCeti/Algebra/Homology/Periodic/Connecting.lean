@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Periodic.Suspension
 public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Connecting maps of periodic cone conflations

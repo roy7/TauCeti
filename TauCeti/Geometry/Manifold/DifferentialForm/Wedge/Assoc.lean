@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
 
 /-!
 # Associativity of wedge products of rough forms

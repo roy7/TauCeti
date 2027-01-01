@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Frobenius.Norm
+import TauCeti.RingTheory.PowerSeries.Frobenius.Norm
 
 import Mathlib.RingTheory.NormTrace
 import TauCeti.RingTheory.Norm.Congruence
 import TauCeti.RingTheory.PowerSeries.Frobenius.Trace
+public import TauCeti.RingTheory.PowerSeries.Frobenius.Basis
 
 /-!
 # Congruences for Coleman's norm

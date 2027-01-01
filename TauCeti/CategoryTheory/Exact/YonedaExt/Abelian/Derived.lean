@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
-public import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.Algebra.Homology.Ext.Realization
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 
 /-!
 # Comparing Yoneda extensions with derived Ext

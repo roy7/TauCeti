@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
 import TauCeti.RingTheory.Idempotents.Prime
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Idempotents.Module
 
 /-!
 # The rank decomposition of a finite projective module

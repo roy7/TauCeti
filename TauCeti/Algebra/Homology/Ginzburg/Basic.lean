@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Map
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # The two-dimensional Ginzburg differential graded algebra of a quiver

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
-public import TauCeti.Geometry.Manifold.Immersion.Diffeomorph
+import TauCeti.Geometry.Manifold.Immersion.Diffeomorph
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Components of a level as open subsets of a regular fibre

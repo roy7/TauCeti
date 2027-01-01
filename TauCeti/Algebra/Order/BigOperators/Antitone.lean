@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Finset
+import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Finset
 public import Mathlib.Data.Finset.Max
 public import Mathlib.Data.Fintype.Basic
 public import Mathlib.Order.Fin.Basic
@@ -14,6 +14,7 @@ public import Mathlib.Basic.NNReal.Defs
 import Mathlib.Basic.NNReal.Basic
 import Mathlib.Algebra.Order.Chebyshev
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Sums and products of antitone sequences over finite sets of indices

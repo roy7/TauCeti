@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Assoc
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Assoc
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
-public import TauCeti.RepresentationTheory.Tensor.Pi.Discrete
+import TauCeti.RepresentationTheory.Tensor.Pi.Discrete
 public import TauCeti.RepresentationTheory.Tensor.Power
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Tensor powers of a discrete `G`-module as cup-product coefficients

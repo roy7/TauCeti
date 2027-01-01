@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.Flow.ClosedOrbit
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Orientation.TopForm.Existence
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Oriented parametrization of compact one-manifolds

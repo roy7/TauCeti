@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.TwistingSheaf
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Section
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Homogeneous coordinates and the morphism to projective space

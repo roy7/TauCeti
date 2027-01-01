@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Lp
-public import TauCeti.Analysis.Complex.Pompeiu.Weak
-public import TauCeti.Analysis.Complex.Wirtinger.Beurling.Cauchy
+import TauCeti.Analysis.Complex.Pompeiu.Lp
+import TauCeti.Analysis.Complex.Pompeiu.Weak
+import TauCeti.Analysis.Complex.Wirtinger.Beurling.Cauchy
 public import TauCeti.Analysis.Complex.Wirtinger.Lp
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Lp.SmoothApprox
 import TauCeti.Analysis.Sobolev.WeakDeriv.Limit
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+public import TauCeti.Analysis.Complex.Wirtinger.Beurling.Basic
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy transform of `Lᵖ` data is weakly differentiable

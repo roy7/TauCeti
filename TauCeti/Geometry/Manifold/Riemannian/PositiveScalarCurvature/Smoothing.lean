@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Smoothing
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Time
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Cylinder
+import TauCeti.Geometry.Manifold.Riemannian.Smoothing
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Time
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Cylinder
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.CompTime
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Relative smoothing of isotopies of positive scalar curvature metrics

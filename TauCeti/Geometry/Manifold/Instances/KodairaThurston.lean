@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Topology.DiscreteSubset
 public import Mathlib.Topology.Instances.ZMultiples
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
 public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The Kodaira–Thurston manifold

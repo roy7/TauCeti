@@ -8,9 +8,13 @@ module
 public import TauCeti.QuantumGroups.HalfAlgebra.Braiding
 public import TauCeti.QuantumGroups.HalfAlgebra.Hopf
 public import TauCeti.QuantumGroups.HalfAlgebra.IntegralForm
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.DividedPower.Basic
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.DividedPower.Basic
 
 import TauCeti.Algebra.HopfAlgebra.Form.LaurentPolynomial
+import TauCeti.Algebra.HopfAlgebra.Form.BaseChange
+public import TauCeti.RingTheory.TensorProduct.BaseChange.TensorPower
+public import TauCeti.Algebra.TensorProduct.Subalgebra
+public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 
 /-!
 # The braided coproduct of the specialized half

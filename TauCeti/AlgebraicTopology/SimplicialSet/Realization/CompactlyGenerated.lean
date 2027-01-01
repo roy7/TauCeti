@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Prod
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Prod
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
 public import TauCeti.Topology.Category.CompactlyGenerated.CartesianClosed
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
-import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
+public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
 import TauCeti.Topology.Category.CompactlyGenerated.CWComplex
 import TauCeti.Topology.Homotopy.HomotopyGroup.GeneratedBy
+public import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 
 /-!
 # Products of simplicial realizations in compactly generated spaces

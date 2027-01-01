@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
 
 import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Leray.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Injective
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+import TauCeti.Algebra.Homology.Single.Kernel
+public import Mathlib.CategoryTheory.Preadditive.Injective.Resolution
+public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 
 /-!
 # Detecting cohomology classes by a Čech cover

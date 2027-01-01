@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Integral Gram matrices

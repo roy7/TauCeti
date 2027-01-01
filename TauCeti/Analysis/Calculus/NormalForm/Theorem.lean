@@ -11,6 +11,9 @@ public import TauCeti.Analysis.Calculus.NormalForm.LyapunovSchmidt
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Topology.Algebra.Module.Complement
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal form theorem on Banach spaces

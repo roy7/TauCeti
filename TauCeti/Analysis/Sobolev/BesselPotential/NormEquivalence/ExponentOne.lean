@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
 import Mathlib.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.Conjugation
@@ -16,12 +16,15 @@ import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Inner
 import TauCeti.Analysis.SpecialFunctions.Log.DivSub
 import TauCeti.Analysis.SpecialFunctions.Ramp
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
-import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.MeasureTheory.Function.Lp.RCLike
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
 
 /-!
 # The Bessel-potential and weak-derivative scales differ at `p = 1`

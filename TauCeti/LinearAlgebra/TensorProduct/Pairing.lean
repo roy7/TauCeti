@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.Matrix
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Matrix
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Tower
+public import Mathlib.Algebra.Exact.Basic
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Pairings with coefficients in a tensor product

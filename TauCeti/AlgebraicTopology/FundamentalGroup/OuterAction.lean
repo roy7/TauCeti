@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Path
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
-public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup
+import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Ambient
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Outer action of the topological mapping class group

@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Geometry.Symplectic.Complex.HolomorphicGraph
+import TauCeti.Geometry.Symplectic.Complex.HolomorphicGraph
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import TauCeti.Analysis.Calculus.DoublePoints
 import TauCeti.Analysis.Calculus.FDeriv.Perturbation
@@ -17,6 +17,8 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.Holomorphic
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod.Bijective
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Geometry.Symplectic.Complex.Line
+public import TauCeti.Geometry.Symplectic.Prod.Basic
 
 /-!
 # The signed count of double points under perturbation

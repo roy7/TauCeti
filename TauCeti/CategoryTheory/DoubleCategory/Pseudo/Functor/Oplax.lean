@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Prelax
-public import TauCeti.CategoryTheory.Bicategory.Functor.Oplax
+import TauCeti.CategoryTheory.Bicategory.Functor.Oplax
+public import Mathlib.CategoryTheory.Bicategory.Functor.Oplax
 
 /-!
 # Oplax double functors

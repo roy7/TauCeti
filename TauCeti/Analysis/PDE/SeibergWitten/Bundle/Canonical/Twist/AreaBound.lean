@@ -7,11 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Twist
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Twist
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.LargeParameter
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Twist
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Twist
@@ -21,6 +21,19 @@ import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine.Circle
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Twist
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Solution
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Projection
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The energy of a large-parameter solution on `s_ω ⊗ E` is bounded by the area of `E`

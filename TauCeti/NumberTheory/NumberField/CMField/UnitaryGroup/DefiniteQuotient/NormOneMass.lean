@@ -12,6 +12,9 @@ import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralWitt
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Components
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The class sum of the norm-one vectors of the standard lattices

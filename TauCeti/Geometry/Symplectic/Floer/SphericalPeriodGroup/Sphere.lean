@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
 public import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a map of the Riemann sphere in the period group

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.CharacteristicHomotopy
-public import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
-public import TauCeti.Geometry.Manifold.Morse.Cell.Width
-public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Inv
+import TauCeti.Geometry.Manifold.Morse.Cell.CharacteristicHomotopy
+import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
+import TauCeti.Geometry.Manifold.Morse.Cell.Width
+import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Inv
+public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Basic
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparing families of Morse cell attachments over a compact parameter space

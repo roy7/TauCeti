@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Corestrict
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
 import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorGeneration
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Families of comodules with weights in one finite set

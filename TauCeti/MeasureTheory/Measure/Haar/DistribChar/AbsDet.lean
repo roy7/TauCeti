@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # The modulus of the determinant

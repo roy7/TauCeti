@@ -6,10 +6,17 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Volume
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Boundary
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Divergence.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Divergence.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 import TauCeti.Geometry.Manifold.Riemannian.Boundary.Flux
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+public import TauCeti.Geometry.Manifold.Boundary.Integration
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Integral comparisons for the Riemannian volume form and divergence

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 /-!

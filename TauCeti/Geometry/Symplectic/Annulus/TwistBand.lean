@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 public import TauCeti.Geometry.Symplectic.Annulus.CyclicAction
 public import TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction
 import Mathlib.Analysis.Calculus.Darboux
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.Topology.Instances.Real.Periodic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Global generating functions of twist maps of the strip

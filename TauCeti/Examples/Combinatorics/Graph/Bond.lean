@@ -5,10 +5,12 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Bond
-public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
-public import TauCeti.Combinatorics.Graph.Union
+import TauCeti.Combinatorics.Graph.Connectivity.Bond
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
+import TauCeti.Combinatorics.Graph.Union
 public import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Graph.Connectivity.Component
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # A two-edge bond and a singleton bond in one multigraph

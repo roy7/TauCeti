@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Euler characteristic of a finite simplicial realization

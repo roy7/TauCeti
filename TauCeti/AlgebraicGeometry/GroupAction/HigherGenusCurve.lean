@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.IdentityComponent
-public import TauCeti.AlgebraicGeometry.GroupScheme.Reduced
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Action
+import TauCeti.AlgebraicGeometry.GroupScheme.Reduced
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Action
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.CategoryTheory.Monoidal.Cartesian.SectionAction
 import TauCeti.GroupTheory.Index.Map
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+import TauCeti.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group schemes acting on curves of genus at least two

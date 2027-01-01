@@ -15,6 +15,8 @@ import TauCeti.RepresentationTheory.RestrictScalars
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
 import TauCeti.RingTheory.Filtration.FinitePeriod
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.FiniteModule
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 /-!
 # Smoothness of continuous representations of groups with invertible pro-order

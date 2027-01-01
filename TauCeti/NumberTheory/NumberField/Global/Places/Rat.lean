@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.FiniteSupport.Basic
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 public import Mathlib.NumberTheory.Ostrowski
-public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 import Mathlib.NumberTheory.NumberField.ProductFormula
 import TauCeti.Analysis.AbsoluteValue.Equivalence
@@ -16,6 +16,9 @@ import TauCeti.NumberTheory.NumberField.FinitePlace.InfinitePlace
 import TauCeti.NumberTheory.Padics.AbsoluteValue
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # Finite places of the rational numbers

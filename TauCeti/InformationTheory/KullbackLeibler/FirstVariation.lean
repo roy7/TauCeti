@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Optimization.LipschitzSmooth
-public import TauCeti.InformationTheory.KullbackLeibler.Basic
+import TauCeti.InformationTheory.KullbackLeibler.Basic
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.Calculus.Gradient.SqrtLog
@@ -16,6 +16,7 @@ import TauCeti.InformationTheory.KullbackLeibler.Variational
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.LogLikelihoodRatio
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
 
 /-!
 # A first variation lower bound for relative entropy

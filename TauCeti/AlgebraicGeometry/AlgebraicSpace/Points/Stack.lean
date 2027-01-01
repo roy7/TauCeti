@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Basic
 public import TauCeti.AlgebraicGeometry.Stack.OfSheaf
-public import TauCeti.AlgebraicGeometry.Stack.PointSet
+import TauCeti.AlgebraicGeometry.Stack.PointSet
 
 /-!
 # The points of an algebraic space as a stack

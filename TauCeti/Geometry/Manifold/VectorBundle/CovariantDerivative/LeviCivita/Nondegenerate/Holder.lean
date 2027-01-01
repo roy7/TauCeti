@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Strong
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Strong
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Holder
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Within
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Christoffel symbols of a strong metric of class `C^{1,α}`

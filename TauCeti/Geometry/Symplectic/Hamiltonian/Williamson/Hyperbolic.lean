@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Nondegenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Nondegenerate
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
 import Mathlib.Data.Finset.Sort
 import TauCeti.Geometry.Symplectic.Darboux.SkewAdjoint
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Hyperbolic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Williamson's classification of nondegenerate families: the hyperbolic case

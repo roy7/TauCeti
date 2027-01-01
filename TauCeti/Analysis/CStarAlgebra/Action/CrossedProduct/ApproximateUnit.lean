@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
-public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.ApproximateUnit
-public import TauCeti.Analysis.Normed.Ring.ApproximateUnit
+import TauCeti.Analysis.CStarAlgebra.Action.Convolution.ApproximateUnit
+import TauCeti.Analysis.Normed.Ring.ApproximateUnit
+public import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Coefficient-compatible approximate units of the full crossed product

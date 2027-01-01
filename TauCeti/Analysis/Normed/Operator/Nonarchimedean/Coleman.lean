@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Entire
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Entire
 public import TauCeti.Analysis.Polynomial.Coleman.Entire
-public import TauCeti.RingTheory.Polynomial.Resultant.Coleman
+import TauCeti.RingTheory.Polynomial.Resultant.Coleman
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.CharPowerSeries
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Spectral mapping for Fredholm determinants under polynomials and entire functions

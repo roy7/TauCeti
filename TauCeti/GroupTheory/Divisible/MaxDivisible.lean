@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import TauCeti.GroupTheory.Divisible.DivisibleSubgroup
-public import TauCeti.GroupTheory.Divisible.Splitting
+import TauCeti.GroupTheory.Divisible.Splitting
 public import TauCeti.Algebra.Group.Primary.Basic
 public import Mathlib.GroupTheory.Exponent
 import TauCeti.GroupTheory.Divisible.Torsion
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.GroupTheory.Divisible.Basic
 
 /-!
 # The maximal divisible subgroup of an abelian group

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Grading
-public import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
+import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
 import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Submodule
+public import Mathlib.RingTheory.Jacobson.Radical
 
 /-!
 # Graded Nakayama fails for submodules that are not homogeneous

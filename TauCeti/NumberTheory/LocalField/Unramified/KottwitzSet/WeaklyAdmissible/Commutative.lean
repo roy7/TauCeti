@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Commutative
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
 
 /-!
 # Weakly admissible pairs for commutative groups over a local field

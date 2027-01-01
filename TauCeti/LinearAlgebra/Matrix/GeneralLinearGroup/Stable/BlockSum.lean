@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
 import TauCeti.Data.Fin.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 
 /-!
 # Contiguous block sums of invertible matrices and their `K₁` classes

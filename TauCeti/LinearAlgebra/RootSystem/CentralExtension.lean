@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Base
-public import TauCeti.LinearAlgebra.PerfectPairing.Prod
+import TauCeti.LinearAlgebra.PerfectPairing.Prod
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!

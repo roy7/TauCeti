@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Submonoid.Closure
-public import TauCeti.Algebra.MonoidAlgebra.Exactness
+import TauCeti.Algebra.Group.Submonoid.Closure
+import TauCeti.Algebra.MonoidAlgebra.Exactness
 public import Mathlib.RingTheory.FiniteType
 
 import Mathlib.Algebra.MvPolynomial.Variables

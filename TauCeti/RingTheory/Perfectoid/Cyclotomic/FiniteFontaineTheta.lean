@@ -7,9 +7,15 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Level
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
-public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Kernel
+import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Kernel
 
 import TauCeti.RingTheory.WittVector.Truncated.Cyclotomic
+import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Surjective
+public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Shifted
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cyclotomic presentations of finite Witt rings

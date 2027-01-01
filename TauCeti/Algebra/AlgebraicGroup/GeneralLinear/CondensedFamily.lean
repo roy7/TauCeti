@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.EntryFamily
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.EntryFamily
 import Mathlib.Topology.Separation.Connected
 import TauCeti.LinearAlgebra.Matrix.Charpoly.ConjugatePow
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import TauCeti.RingTheory.Nilpotent.UnipotentRoot
 import TauCeti.Topology.Algebra.Module.FGContinuous.Dense
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.EntriesAndInv
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 
 /-!
 # Condensed homomorphisms into closed subgroups of `GLₙ`

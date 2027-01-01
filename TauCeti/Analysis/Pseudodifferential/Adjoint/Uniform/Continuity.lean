@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Uniform.Symbol
 public import TauCeti.Analysis.Pseudodifferential.Quantization.Uniform
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The adjoint of a uniform symbol depends continuously on the symbol

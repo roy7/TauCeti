@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Trace
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.MayerVietoris
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.MayerVietoris
 import TauCeti.AlgebraicGeometry.Scheme.Place.Repartition
+import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Boundary
+import TauCeti.AlgebraicGeometry.Modules.Differentials.WeilRegularity
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue trace of a Mayer–Vietoris class

@@ -9,15 +9,16 @@ public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
 public import TauCeti.Algebra.Module.GradedModule.SignOperator
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Weight
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial
-public import TauCeti.QuantumGroups.QuantumInteger.Neg
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial
+import TauCeti.QuantumGroups.QuantumInteger.Neg
 
 import Mathlib.Algebra.Field.NegOnePow
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Sum
 
 /-!
 # The sign comparison of quantized enveloping algebras

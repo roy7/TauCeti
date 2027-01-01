@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Additivity
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Additivity
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
-public import TauCeti.CategoryTheory.Limits.Shapes.Products.Kernels
+import TauCeti.CategoryTheory.Limits.Shapes.Products.Kernels
+import TauCeti.Algebra.Homology.ShortComplex.Limit
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Additivity of relative cohomology with values in a local system

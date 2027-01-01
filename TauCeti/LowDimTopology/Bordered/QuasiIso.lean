@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.BalancedTensor
+import TauCeti.LowDimTopology.Bordered.BalancedTensor
+public import TauCeti.LowDimTopology.Bordered.InducedModule
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-isomorphism invariance of the box tensor product

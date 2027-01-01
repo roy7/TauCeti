@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Subspace
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Subspace
 import TauCeti.LinearAlgebra.BilinearForm.Null.Hyperplane
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Examples of Lorentzian forms

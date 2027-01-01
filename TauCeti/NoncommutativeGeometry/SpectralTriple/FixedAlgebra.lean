@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NoncommutativeGeometry.SpectralTriple.OppositeAction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The fixed algebra of a real spectral triple

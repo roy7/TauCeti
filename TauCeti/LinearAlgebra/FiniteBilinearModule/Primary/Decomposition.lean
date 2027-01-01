@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Primary.Decomposition
+import TauCeti.Algebra.Group.Primary.Decomposition
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Component
+import TauCeti.Algebra.Group.Primary.Card
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primary decomposition of finite bilinear and quadratic modules

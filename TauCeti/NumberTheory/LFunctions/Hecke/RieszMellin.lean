@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Data.Finsupp.BigOperators
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
-public import TauCeti.NumberTheory.LFunctions.Hecke.Conjugate
+import TauCeti.NumberTheory.LFunctions.Hecke.Conjugate
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Conjugation of Hecke Riesz Mellin expressions

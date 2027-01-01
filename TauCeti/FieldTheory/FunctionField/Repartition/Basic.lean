@@ -9,6 +9,11 @@ public import Mathlib.Algebra.Algebra.Pi
 public import Mathlib.LinearAlgebra.Finsupp.Pi
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Repartitions of an algebraic function field

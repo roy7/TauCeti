@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Trace
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Trace
 import TauCeti.Analysis.InnerProductSpace.RankOne.FiniteRank
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.HilbertSchmidt
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The kernel unitary `L²(μ ⊗ ν) ≅ S₂(L²(ν), L²(μ))`

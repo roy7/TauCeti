@@ -9,6 +9,9 @@ public import Mathlib.Topology.Compactness.SigmaCompact
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Locally finite chains as an inverse limit of relative chains

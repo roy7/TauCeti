@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.CarrierDilation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localizing a dilated lattice carrier

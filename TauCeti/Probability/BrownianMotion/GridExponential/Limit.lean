@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.GridExponential.Basic
-public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.MeasureTheory.Function.UniformIntegrable
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.MeasureTheory.Function.UniformIntegrable
 
 /-!
 # Limits of bounded Brownian grid likelihoods

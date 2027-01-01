@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Finite
-public import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.RepresentationTheory.Tensor.External
 public import TauCeti.RepresentationTheory.Tensor.Induction.Basic
 import TauCeti.RepresentationTheory.Tensor.Induction.Trace
+import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+public import Mathlib.RepresentationTheory.Character
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The representation `σ ≀ τ` of a wreath product

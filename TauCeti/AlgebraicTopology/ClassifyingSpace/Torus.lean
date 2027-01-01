@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.FirstHomology
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.FirstHomology
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.FirstHomology
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
-public import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
 public import TauCeti.AlgebraicTopology.UniversalCover.Torus.EilenbergMacLane
-public import TauCeti.Topology.CWComplex.Classical.Circle
-public import TauCeti.Topology.CWComplex.Classical.Product
+import TauCeti.Topology.CWComplex.Classical.Circle
+import TauCeti.Topology.CWComplex.Classical.Product
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.Homology
+public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Exterior
+public import TauCeti.Topology.Category.TopCat.MonObj
+public import TauCeti.AlgebraicTopology.UniversalCover.Torus.FundamentalGroup
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Finite tori and Milnor's classifying space

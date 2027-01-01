@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.MooreReplacement
 -- The coefficient complex is a graded cochain complex and the fibration comparison a graded
 -- cochain map followed by the cubical identification; the proofs of this file compare cochain maps
 -- built on that description, which stays hidden from consumers.
 import all TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 import all TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
 
 /-!
 # Brown's theorem in homology

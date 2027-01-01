@@ -13,6 +13,8 @@ import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.GraphFlattening.Extension
 import TauCeti.Analysis.Holder.FaaDiBruno
 import TauCeti.Analysis.Holder.HalfSpace.Reflection
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extension of `C^{1,β}` functions across a `C²` graph

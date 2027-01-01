@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ImplicitAtlas.Boundary.DeformationSpace
-public import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
-public import TauCeti.Topology.Sheaves.KSheaf.Pushforward
+import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
+import TauCeti.Topology.Sheaves.KSheaf.Pushforward
+public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Basic
+public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
 
 /-!
 # The boundary partial complexes of an implicit atlas with boundary

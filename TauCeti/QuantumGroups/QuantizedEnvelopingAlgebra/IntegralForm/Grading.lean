@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.DirectSum.RestrictScalars
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.RingTheory.GradedAlgebra.Generators
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Module.Submodule.Map

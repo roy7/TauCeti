@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
-public import TauCeti.Algebra.Homology.DG.Algebra.Prod
-public import TauCeti.Algebra.Homology.DG.Algebra.Subalgebra
+import TauCeti.Algebra.Homology.DG.Algebra.Prod
+import TauCeti.Algebra.Homology.DG.Algebra.Subalgebra
 
 import Mathlib.RingTheory.LocalRing.Pullback
+public import TauCeti.RingTheory.GradedAlgebra.Prod
+import TauCeti.Algebra.Algebra.Subalgebra.LinearMap
 
 /-!
 # Fibre products of differential graded algebras

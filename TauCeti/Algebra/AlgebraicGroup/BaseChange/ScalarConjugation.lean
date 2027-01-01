@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
-public import TauCeti.Algebra.Bialgebra.GaloisDescent
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
+import TauCeti.Algebra.Bialgebra.GaloisDescent
 public import TauCeti.Algebra.Bialgebra.ScalarConjugation
 public import TauCeti.Algebra.Bialgebra.SemilinearAut
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Scalar automorphisms and conjugacy after base change

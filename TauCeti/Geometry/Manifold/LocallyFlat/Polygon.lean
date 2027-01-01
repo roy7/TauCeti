@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.Manifold.LocallyFlat.Segment
+import TauCeti.Geometry.Manifold.LocallyFlat.Segment
 public import TauCeti.Geometry.Polygon.Simple
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polygonal knots are locally flat

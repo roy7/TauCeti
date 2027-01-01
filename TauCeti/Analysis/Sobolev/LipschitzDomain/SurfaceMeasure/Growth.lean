@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Fractional.Boundary
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Basic
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.MeasureTheory.Integral.DistRpow
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Growth of the surface measure of a Lipschitz boundary

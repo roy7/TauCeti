@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Contact.ContactElements
 public import TauCeti.Geometry.Contact.Contactomorphism
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
 
 /-!
 # The cooriented double cover of the space of contact elements

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
 public import TauCeti.Algebra.Module.GradedModule.Opposite
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 
 /-!
 # The differential of a free bimodule over a differential graded algebra

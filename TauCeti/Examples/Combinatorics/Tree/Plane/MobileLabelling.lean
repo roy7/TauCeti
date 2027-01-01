@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.MobileLabelling
+import TauCeti.Combinatorics.Tree.Plane.MobileLabelling
 
 /-!
 # Examples of mobile labellings

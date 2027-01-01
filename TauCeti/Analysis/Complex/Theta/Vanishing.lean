@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-public import TauCeti.Analysis.Complex.Theta.Fourier
+import TauCeti.Analysis.Complex.Theta.Fourier
 import Mathlib.LinearAlgebra.Dimension.Finite
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+public import TauCeti.Analysis.Complex.Theta.Sections
 
 /-!
 # Boundary vanishing and level-0 classification of theta sections

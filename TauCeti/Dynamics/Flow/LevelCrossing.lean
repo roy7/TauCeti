@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.ConnectingOrbit
-public import TauCeti.Dynamics.Flow.TimeSlice
+import TauCeti.Dynamics.Flow.TimeSlice
 public import Mathlib.Topology.Homeomorph.Quotient
 public import Mathlib.Topology.ContinuousMap.Basic
 import Mathlib.Topology.Order.IntermediateValue
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Level slices of connecting orbits

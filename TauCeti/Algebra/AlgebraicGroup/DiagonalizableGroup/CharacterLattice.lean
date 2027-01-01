@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Character groups of diagonalizable groups

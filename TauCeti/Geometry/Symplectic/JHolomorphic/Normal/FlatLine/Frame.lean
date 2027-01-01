@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.Quotient.Lattice
 import TauCeti.Algebra.Module.ZLattice.AddChar
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Clutching
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The zero section of a flat line as a symplectic submanifold

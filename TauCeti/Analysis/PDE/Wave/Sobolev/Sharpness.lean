@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.Wave.Propagator
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.LogLogExample
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave Strichartz estimate at `(∞, ∞)` fails for `\dot H^1` data in the plane

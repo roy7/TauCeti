@@ -13,6 +13,18 @@ import TauCeti.Algebra.AlgebraicGroup.Pinning.PositiveRoot
 import TauCeti.Algebra.AlgebraicGroup.Reductive.OppositeRoot
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
+import TauCeti.Algebra.AlgebraicGroup.Reductive.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Tangent
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Uniqueness of isomorphisms of pinned reductive groups

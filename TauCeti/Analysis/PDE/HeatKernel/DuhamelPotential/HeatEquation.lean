@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.InitialTrace
+import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.InitialTrace
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
@@ -14,6 +14,10 @@ import TauCeti.Analysis.PDE.HeatKernel.Derivatives
 import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
+public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Duhamel heat potential solves the inhomogeneous heat equation

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient
-public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Multiplier
+import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient
+import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Multiplier
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic
 
 /-!
 # Factoring homomorphisms with the same pullback of classes

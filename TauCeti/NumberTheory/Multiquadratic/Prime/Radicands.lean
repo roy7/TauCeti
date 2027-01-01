@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Squarefree
-public import TauCeti.NumberTheory.Multiquadratic.Degree
+import TauCeti.Algebra.Squarefree
+import TauCeti.NumberTheory.Multiquadratic.Degree
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Data.Rat.Lemmas
 public import Mathlib.Data.Nat.Squarefree
 import Mathlib.FieldTheory.KummerPolynomial
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # Multiquadratic fields with prime radicands

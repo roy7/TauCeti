@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.Topology.Algebra.ProperAction.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.Immersion.Interior
 import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # Orbit maps of smooth Lie group actions

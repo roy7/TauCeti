@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.HasseDerivBound
-public import TauCeti.Analysis.Matrix.DeterminantBound
-public import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
+import TauCeti.Analysis.MvPolynomial.HasseDerivBound
+import TauCeti.Analysis.Matrix.DeterminantBound
+import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.JetEvaluation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Bounds on multivariate jet minors

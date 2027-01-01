@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.BoundedDenominatorSpan
-public import TauCeti.NumberTheory.ModularForms.WeakForm.Scale
+import TauCeti.NumberTheory.ModularForms.WeakForm.Scale
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scale
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.ConjGL
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import TauCeti.RingTheory.LaurentSeries.BoundedDenominators
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Scaling bounded-denominator generators

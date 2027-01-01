@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Int
-public import TauCeti.Analysis.InnerProductSpace.Propagation
+import TauCeti.Analysis.InnerProductSpace.Propagation
+public import TauCeti.Analysis.Normed.Lp.Propagation
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Bandwidth of scalar operators on the integer line

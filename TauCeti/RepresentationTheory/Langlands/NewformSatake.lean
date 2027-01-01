@@ -13,6 +13,10 @@ import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
 import TauCeti.NumberTheory.ModularForms.Newforms.Eigensequence
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PrimeDensity
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A newform does not have the Satake parameters of a sum of Hecke characters

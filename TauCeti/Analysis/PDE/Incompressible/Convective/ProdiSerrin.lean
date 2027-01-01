@@ -16,6 +16,7 @@ import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective form against a velocity in `Lᵖ`

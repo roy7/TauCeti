@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.TypeCotype.Comparison
 import TauCeti.Probability.RandomSums.Gaussian.Moments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Logarithmic comparison of Gaussian and unit random sums

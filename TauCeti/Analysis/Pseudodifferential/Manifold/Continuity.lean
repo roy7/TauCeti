@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Complete
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Continuity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.TrivialLineBundle
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators and continuous families of functions

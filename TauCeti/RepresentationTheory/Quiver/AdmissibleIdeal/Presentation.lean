@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Kernel
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Kernel
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
 public import TauCeti.RingTheory.Idempotents.Corner.RadicalLayer
-public import TauCeti.RingTheory.Morita.BasicAlgebra
+import TauCeti.RingTheory.Morita.BasicAlgebra
 import TauCeti.Algebra.Algebra.Subalgebra.Nilpotent
 import TauCeti.RingTheory.Idempotents.LinearIndependent
+public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
+public import TauCeti.RingTheory.Semisimple.BasicAlgebra
+import TauCeti.RingTheory.Morita.Corner.Basic
+public import Mathlib.RingTheory.Morita.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Bound-quiver presentations of basic algebras

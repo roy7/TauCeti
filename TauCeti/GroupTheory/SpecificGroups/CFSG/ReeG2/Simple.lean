@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.NormalClosure
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.TitsSystem
+import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.NormalClosure
+import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.TitsSystem
 import TauCeti.GroupTheory.DoubleCoset.Generation
+import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Bruhat
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Borel
+import TauCeti.GroupTheory.TitsSystem.NormalClosure
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simplicity of the Ree groups `²G₂(q)`

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
 
 /-!
 # Tests for derived tensor products of sheaves of modules

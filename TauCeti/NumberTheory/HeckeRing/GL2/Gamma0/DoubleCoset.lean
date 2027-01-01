@@ -5,11 +5,13 @@ Authors: Chris Birkbeck, Claude
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
 
 -- the coprime-level generation and `Γ(N) ≤ Γ₀(N)` are used only inside proofs here
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Split
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # The `Γ₀(N)` double coset of a coprime-determinant element

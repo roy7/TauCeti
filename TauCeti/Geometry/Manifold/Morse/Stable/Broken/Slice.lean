@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.ConnectingOrbit
+import TauCeti.Dynamics.Flow.ConnectingOrbit
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Trajectory records, traced paths and the middle-level slice

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Prod
+import TauCeti.Geometry.Lie.Adjoint.Prod
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
 
 /-!
 # Connection forms on fibre products of principal bundles

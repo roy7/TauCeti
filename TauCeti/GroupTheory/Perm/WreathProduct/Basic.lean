@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.PUnit
 public import Mathlib.Data.Finite.Perm
 public import Mathlib.Data.Matrix.Mul
 public import TauCeti.Algebra.BigOperators.Pi
-public import TauCeti.Algebra.Group.Action.End
+import TauCeti.Algebra.Group.Action.End
 public import TauCeti.GroupTheory.SemidirectProduct
 
 import Mathlib.Algebra.Group.Subgroup.Finite

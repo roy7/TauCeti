@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Presentation.Serre
 public import TauCeti.Algebra.Octonion.Derivation
 import TauCeti.Algebra.Lie.Sl2.Basic
 import TauCeti.LinearAlgebra.Matrix.Cartan.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # Chevalley generators of type `G₂` in the derivations of the split octonions

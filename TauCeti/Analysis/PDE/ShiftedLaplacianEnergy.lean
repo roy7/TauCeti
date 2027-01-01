@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Integrated.Basic
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Lower bounds for the shifted-Laplacian energy form

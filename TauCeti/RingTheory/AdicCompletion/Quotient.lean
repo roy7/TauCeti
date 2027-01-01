@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Finite
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import Mathlib.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.AdicCompletion.Extended

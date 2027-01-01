@@ -9,11 +9,13 @@ public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Complex.Wirtinger.DivergenceLaplace.Basic
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
-import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Sobolev.Leibniz
 import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
 import TauCeti.Analysis.Sobolev.Mollification.TestField
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Order-zero regularity for real Cauchy–Riemann equations with Sobolev coefficients

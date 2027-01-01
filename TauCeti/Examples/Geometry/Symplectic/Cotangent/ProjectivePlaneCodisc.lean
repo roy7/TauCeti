@@ -7,6 +7,8 @@ module
 
 import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Thom
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The codisc bundle of the real projective plane

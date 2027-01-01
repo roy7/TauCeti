@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.LinearMap.CoefficientCutoff
-public import TauCeti.NumberTheory.ModularForms.PrincipalParts.BoundedCongruence
+import TauCeti.NumberTheory.ModularForms.PrincipalParts.BoundedCongruence
+public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Finite augmented coefficient keys for vector-valued weak forms

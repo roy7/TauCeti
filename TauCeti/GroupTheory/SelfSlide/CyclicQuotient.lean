@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Data.ZMod.Units
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Module.Primitive.Basic
+import TauCeti.Algebra.Module.Primitive.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Cyclic quotients for a nonprimitive slide class

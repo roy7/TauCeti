@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Equivalence
 public import TauCeti.CategoryTheory.Simple.Classes
 import Mathlib.Algebra.Category.ModuleCat.Simple
-import TauCeti.CategoryTheory.Linear.FullyFaithful
+public import TauCeti.CategoryTheory.Linear.FullyFaithful
 
 /-!
 # Simple objects and the grading monoid of a twisted pointed category

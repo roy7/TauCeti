@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Rigidity
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Rigidity
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
 import TauCeti.Geometry.Symplectic.Complex.Line
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of `C¹` pseudoholomorphic maps from the plane into a vector space

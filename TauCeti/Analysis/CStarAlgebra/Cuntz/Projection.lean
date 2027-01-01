@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Star.Projection
-public import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.Algebra.Star.PartialIsometry
 public import TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence
 import TauCeti.Algebra.Order.Star.Basic
 import TauCeti.Analysis.CStarAlgebra.Projection.Approximate

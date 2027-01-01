@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Algebra.Module.ZLattice.Rank
+import TauCeti.Algebra.Module.ZLattice.Rank
 import TauCeti.Analysis.Convex.Gauge.Basic
 import TauCeti.Analysis.Convex.Star
 import TauCeti.Basic.NNReal.Pointwise

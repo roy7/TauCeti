@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
-public import TauCeti.Analysis.PDE.Strichartz.LittlewoodPaley
+import TauCeti.Analysis.PDE.Strichartz.LittlewoodPaley
 import Mathlib.MeasureTheory.Function.LpSeminorm.Count
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Reconstruction
 import TauCeti.MeasureTheory.Function.Lp.InfiniteSum
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Series
+import TauCeti.Analysis.Fourier.LittlewoodPaley
 
 /-!
 # Evolution of data in the homogeneous Besov space `\dot B^σ_{2,1}` by dyadic series

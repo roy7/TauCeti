@@ -10,8 +10,10 @@ public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.CategoryTheory.Category.Preorder
 public import Mathlib.CategoryTheory.ConcreteCategory.Basic
 public import Mathlib.Geometry.Manifold.ChartedSpace
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
 import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Transport along paths of a presheaf on the subsets of a manifold

@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.Connected.LocallyConnected
 public import Mathlib.Topology.Separation.Regular
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Boundary bumping

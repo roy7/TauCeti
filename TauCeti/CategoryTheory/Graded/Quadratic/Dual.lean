@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Graded.Quadratic.Square
-public import TauCeti.LinearAlgebra.DirectSum.Pairing
-public import TauCeti.LinearAlgebra.TensorProduct.Dual
+import TauCeti.LinearAlgebra.DirectSum.Pairing
+import TauCeti.LinearAlgebra.TensorProduct.Dual
+public import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Ordered pairing on composable tensor squares

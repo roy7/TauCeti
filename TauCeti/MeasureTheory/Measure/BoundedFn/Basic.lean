@@ -9,7 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Constructions.Projective
 public import TauCeti.Analysis.Normed.Lp.Infty
-public import TauCeti.MeasureTheory.Measure.Tight.Basic
+import TauCeti.MeasureTheory.Measure.Tight.Basic
+public import Mathlib.MeasureTheory.Measure.Tight
 
 /-!
 # Borel laws on `ℓ^∞(T)` and their finite-dimensional marginals

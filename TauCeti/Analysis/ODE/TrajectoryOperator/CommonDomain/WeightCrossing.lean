@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Shift.Path
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Shift.Path
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.LpSeminorm.SMul
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the trajectory operator as a weight crosses an eigenvalue, on a common domain

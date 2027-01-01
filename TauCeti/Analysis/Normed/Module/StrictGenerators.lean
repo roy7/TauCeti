@@ -15,6 +15,9 @@ import Mathlib.Analysis.Normed.Group.Constructions
 import TauCeti.Analysis.Normed.Group.OpenMapping
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Topology.Algebra.IsUniformGroup.Quotient
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite strict generating systems of normed submodules

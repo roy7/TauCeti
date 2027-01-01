@@ -7,6 +7,10 @@ module
 
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Invariant vector fields on primitive elements

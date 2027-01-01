@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Latour cells are contractible

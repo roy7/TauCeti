@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
 public import TauCeti.Topology.PathSpace.Moore.Between.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The chain bimodule of Moore paths between two basepoints

@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.Morse.Prod
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Prod
 import TauCeti.Geometry.Manifold.TangentCone.Prod
 import TauCeti.Topology.Instances.Real.IcoScale
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing metric flow trees broken at the root

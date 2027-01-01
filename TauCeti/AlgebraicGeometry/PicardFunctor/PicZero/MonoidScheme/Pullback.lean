@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
 import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
 
 /-!
 # Pullback of the translation-invariant rigidified Picard functor

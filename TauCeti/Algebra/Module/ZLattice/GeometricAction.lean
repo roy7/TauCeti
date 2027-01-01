@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Topology.Algebra.GroupAction.Geometric
 import TauCeti.Topology.Algebra.Module.CompactQuotient
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # Geometric translation actions of lattices

@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Betti
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Matrix
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Betti
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Matrix
 public import TauCeti.Algebra.Category.GradedModuleCat.DualNumberResolution
-public import TauCeti.Algebra.Polynomial.Laurent.Coeff
-public import TauCeti.RingTheory.TrivSqZeroExt
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.RingTheory.TrivSqZeroExt
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
+public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Betti
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The dual numbers with `ε` in degree one

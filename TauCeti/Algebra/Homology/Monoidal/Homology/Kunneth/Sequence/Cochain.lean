@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Regrade
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Regrade
+import TauCeti.CategoryTheory.GradedObject.Monoidal
 import TauCeti.Algebra.Homology.Bifunctor.Basic
 import TauCeti.CategoryTheory.Monoidal.Epi
+public import TauCeti.Algebra.Homology.Embedding.Regrade
+import TauCeti.Algebra.Homology.Monoidal.Summand
+public import TauCeti.Algebra.Homology.ComplexShape.Signs
 
 /-!
 # The Künneth short exact sequence of cochain complexes

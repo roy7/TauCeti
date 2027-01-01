@@ -16,7 +16,7 @@ public import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.Order
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Algebra.Order.AbsoluteValue.Basic
 
 /-!

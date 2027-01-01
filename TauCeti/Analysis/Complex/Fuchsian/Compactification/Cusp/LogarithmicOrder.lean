@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 import TauCeti.Analysis.Meromorphic.LogarithmicOrder
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cusp orders from logarithmic growth

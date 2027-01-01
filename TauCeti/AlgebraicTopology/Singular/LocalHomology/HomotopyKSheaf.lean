@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
+import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Chains
 public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+public import TauCeti.Topology.Sets.Compacts
 
 /-!
 # Relative singular chains as a homotopy K-sheaf

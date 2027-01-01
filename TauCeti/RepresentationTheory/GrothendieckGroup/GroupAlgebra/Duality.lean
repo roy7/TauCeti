@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
 
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.FDRep.Dual
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+import TauCeti.RepresentationTheory.Rep.Dual
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contragredient duality on the Grothendieck ring of a group algebra

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Quadratic
+import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Quadratic
 import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.QuarterPeriods
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Addition
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
+public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Neville
+public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
 
 /-!
 # Derivatives and differential equations of the Jacobian elliptic functions

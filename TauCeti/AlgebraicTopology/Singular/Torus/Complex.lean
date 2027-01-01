@@ -12,6 +12,8 @@ public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Geometry.Manifold.Instances.Quotient
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The action of holomorphic maps of complex tori on first homology

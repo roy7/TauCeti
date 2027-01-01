@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Analysis.PDE.GreenFunction.Disk
 public import TauCeti.Analysis.PDE.GreenFunction.Ball
-public import TauCeti.Analysis.Complex.Poisson.Basic
+import TauCeti.Analysis.Complex.Poisson.Basic
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.HarmonicContOnCl
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Gradient
 import Mathlib.Analysis.Complex.Harmonic.Poisson
+public import Mathlib.Analysis.Complex.Poisson
+import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
+import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import TauCeti.Analysis.Normed.Module.Ball
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Planar Poisson kernels and the Euclidean ball kernel

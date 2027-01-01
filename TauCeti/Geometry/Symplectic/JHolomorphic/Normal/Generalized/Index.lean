@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Operator
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Index
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Index
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Fredholm
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.RiemannRoch
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
+public import TauCeti.Geometry.Symplectic.JHolomorphic.VirtualDimension
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the normal Cauchy–Riemann operator of a closed curve with critical points

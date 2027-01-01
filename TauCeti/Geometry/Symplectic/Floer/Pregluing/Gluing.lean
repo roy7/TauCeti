@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
 
 /-!
 # Gluing broken Floer cylinders

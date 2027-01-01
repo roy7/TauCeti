@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Lattice.Basic
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.ConditionalProbability
 public import Mathlib.MeasureTheory.Function.Floor
 
 /-!

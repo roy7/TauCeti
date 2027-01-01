@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.InvariantDiffe
 public import TauCeti.AlgebraicGeometry.Sites.Big.BaseChangeHom
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.GeneratorGluing
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of the invariant differential line

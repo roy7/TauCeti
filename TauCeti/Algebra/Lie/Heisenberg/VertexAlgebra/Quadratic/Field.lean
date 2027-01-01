@@ -8,6 +8,7 @@ module
 
 public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Defs
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # State fields of finite quadratic Fock states

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.LaplaceTransform.Basic
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Remainder
 import Mathlib.NumberTheory.LSeries.Linearity
 import TauCeti.Analysis.Calculus.LogDeriv

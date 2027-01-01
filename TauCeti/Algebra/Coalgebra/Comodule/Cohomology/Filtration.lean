@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
 
 /-!
 # Vanishing of cohomology for filtered comodules

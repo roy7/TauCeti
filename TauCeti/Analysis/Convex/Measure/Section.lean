@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Measure
 import Mathlib.MeasureTheory.Integral.Indicator
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Analysis.Convex.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # One-sided limits of masses of parallel convex sections

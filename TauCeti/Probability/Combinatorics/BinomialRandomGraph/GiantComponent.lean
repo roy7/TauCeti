@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Asymptotics.Defs
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.MaxComponentSize
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.EdgeProb
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
@@ -18,6 +18,7 @@ import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Supercritical
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SurvivalProbability
 import TauCeti.Probability.Combinatorics.GiantComponent
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 
 /-!
 # The giant component of a supercritical binomial random graph

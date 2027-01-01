@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Sum
-public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
+import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Sum
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
 import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.NumberTheory.LocalField.MassFormula.Main
+public import TauCeti.NumberTheory.LocalField.MassFormula.Representative
+public import TauCeti.NumberTheory.LocalField.Unramified.IntermediateField
+import TauCeti.NumberTheory.LocalField.Unramified.Factorization
 
 /-!
 # Isomorphism-class sums over the unramified part

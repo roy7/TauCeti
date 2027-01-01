@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Linear
-public import TauCeti.GroupTheory.GroupAlgGeom.Separated
-public import TauCeti.GroupTheory.LimitGroup.Characterization
+import TauCeti.GroupTheory.GroupAlgGeom.Linear
+import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import TauCeti.GroupTheory.LimitGroup.Characterization
+public import TauCeti.GroupTheory.LimitGroup.MarkedGroup
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Descending chains of residually free groups stabilise

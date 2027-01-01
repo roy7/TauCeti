@@ -10,6 +10,7 @@ public import TauCeti.Topology.FiberBundle.MapFiber
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The circle bundle of a character over an orbit space

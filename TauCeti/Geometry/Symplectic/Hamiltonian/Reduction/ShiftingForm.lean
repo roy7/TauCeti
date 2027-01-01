@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
 public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Manifold.Prod
 import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The shifting identity on `G × μ⁻¹(c)` and on `G ×_{G_c} μ⁻¹(c)`

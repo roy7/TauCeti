@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass
+import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology
 public import TauCeti.Geometry.Manifold.PontryaginThom.NormalCoordinate
 import TauCeti.AlgebraicTopology.Singular.Fibration.FiberInclusion

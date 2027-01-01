@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.A
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Interpolation
 import TauCeti.LinearAlgebra.Trace.Submodule
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Equal multiplicities of split Hecke eigenparts on residue images

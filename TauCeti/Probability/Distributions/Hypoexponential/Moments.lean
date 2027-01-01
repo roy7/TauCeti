@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypoexponential.Transforms
-public import TauCeti.Probability.Moments.Pi
+import TauCeti.Probability.Distributions.Hypoexponential.Transforms
+import TauCeti.Probability.Moments.Pi
+public import TauCeti.Probability.Distributions.Hypoexponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Natural moments of hypoexponential laws

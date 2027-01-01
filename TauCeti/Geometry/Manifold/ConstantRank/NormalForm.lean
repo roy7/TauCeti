@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ConstantRank.Basic
+import TauCeti.Geometry.Manifold.ConstantRank.Basic
 public import Mathlib.Geometry.Manifold.Immersion
 public import Mathlib.Geometry.Manifold.Submersion
 import Mathlib.Analysis.Normed.Operator.Banach
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.FiniteDimensional.RankNormalForm
+public import TauCeti.Geometry.Manifold.RegularValue.Rank
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Normal forms of analytic maps of constant rank

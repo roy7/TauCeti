@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
 import TauCeti.Data.SignType.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Orientation transport read in trivializations

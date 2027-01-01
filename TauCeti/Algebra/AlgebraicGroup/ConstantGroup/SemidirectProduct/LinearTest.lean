@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Topology
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Topology
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ClosedImmersion
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.RepresentationTheory.OfGL
+import TauCeti.RepresentationTheory.OfGL
+public import TauCeti.Topology.Algebra.Group.Semidirect.Product
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 
 /-!
 # Faithful tests of a semidirect product by a finite constant group

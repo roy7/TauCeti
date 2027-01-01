@@ -15,6 +15,11 @@ import TauCeti.Algebra.Lie.Sl2.WeightString
 import TauCeti.Algebra.Lie.Weights.Eigenvector
 import TauCeti.LinearAlgebra.Complex.Conjugation
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+import TauCeti.Algebra.Group.Pointwise.Set.Finite
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The real roots of a compact Lie algebra form a reduced root pairing

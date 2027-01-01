@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Matrix.Grading
 public import TauCeti.LowDimTopology.Bordered.Grading.Reverse
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.BoundaryMonotone
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Matched
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading law of the type `D` structure of a bordered Heegaard diagram

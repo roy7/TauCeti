@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.RingTheory.Henselian.AffineSystem
 import TauCeti.RingTheory.Valuation.FinsetDvd
 import TauCeti.RingTheory.Valuation.PowSubPow
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Unique lifts of Fontaine's truncated period solutions

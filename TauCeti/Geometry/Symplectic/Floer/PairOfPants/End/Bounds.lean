@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization.Bounds
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization.Bounds
 
 /-!
 # Bounded derivatives on an end of the pair of pants converging to an orbit

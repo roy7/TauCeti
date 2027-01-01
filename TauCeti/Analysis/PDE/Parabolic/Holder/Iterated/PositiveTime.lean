@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Restriction
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.SpaceIndependent
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Restriction
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.SpaceIndependent
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Matrix.QuadraticBounds
 import TauCeti.Analysis.PDE.Parabolic.Holder.PositiveTime.Basic
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Operator
+import TauCeti.Analysis.PDE.Parabolic.Holder.Schauder
+import TauCeti.Analysis.PDE.Parabolic.Holder.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Parabolic Schauder estimates at positive times, at every order

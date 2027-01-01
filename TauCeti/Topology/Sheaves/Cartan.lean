@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Operations
-public import TauCeti.Topology.Sheaves.Cech.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.Topology.Sheaves.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.CategoryTheory.Sites.EpiMono
 import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
@@ -17,6 +17,16 @@ import TauCeti.Topology.Sheaves.Flasque.Basic
 import TauCeti.Topology.Sheaves.SheafCondition.Sites
 import TauCeti.CategoryTheory.Limits.Lattice
 import TauCeti.CategoryTheory.Preadditive.Endomorphism
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.Algebra.Category.Grp.AB
+public import Mathlib.Algebra.Category.Grp.FilteredColimits
+public import Mathlib.CategoryTheory.Sites.Spaces
 
 /-!
 # Cartan's criterion: Čech acyclicity on a basis implies cohomological acyclicity

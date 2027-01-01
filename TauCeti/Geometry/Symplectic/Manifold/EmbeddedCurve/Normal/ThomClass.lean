@@ -15,6 +15,10 @@ import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Disc
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.UnitDisc
 import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.Tube
 import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The relative Thom class of an embedded pseudoholomorphic curve

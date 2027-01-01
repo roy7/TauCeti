@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Roots
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.CosetMinimum
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Glued
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Roots of overlattices in ADE glue coordinates

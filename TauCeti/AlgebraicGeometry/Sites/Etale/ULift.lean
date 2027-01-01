@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.CoefficientChange
-public import TauCeti.CategoryTheory.Sites.ULift
+import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.CoefficientChange
+import TauCeti.CategoryTheory.Sites.ULift
 
 import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+public import Mathlib.Algebra.Category.ModuleCat.Ulift
+public import Mathlib.Algebra.Category.Grp.Ulift
 
 /-!
 # Lifting the universe of abelian group and module coefficients on the small étale site

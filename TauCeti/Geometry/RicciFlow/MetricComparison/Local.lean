@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
 import TauCeti.Geometry.Manifold.Riemannian.RicciFlow.MetricComparison
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Local distance comparison along Ricci flow

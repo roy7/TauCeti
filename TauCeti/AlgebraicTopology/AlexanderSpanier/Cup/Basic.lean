@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicTopology.AlexanderSpanier.Basic
 
 import all TauCeti.AlgebraicTopology.AlexanderSpanier.Basic
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Logic.Equiv.Fin.Basic
 
 /-!
 # The cup product in Alexander–Spanier cohomology

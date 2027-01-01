@@ -7,7 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import TauCeti.KnotTheory.Grid.Homology.Basic
-public import TauCeti.KnotTheory.Grid.Stabilization.Comparison
+import TauCeti.KnotTheory.Grid.Stabilization.Comparison
+public import TauCeti.KnotTheory.Grid.Stabilization.XHomotopy
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fully blocked stabilization factor

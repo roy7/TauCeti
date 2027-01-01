@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.FunctionalEquations.Monovary
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Analysis.FunctionalEquations.Monovary
+import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.PiWithDensity
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Order.Monotone.Monovary
 
 /-!
 # Almost everywhere monovarying sample sums

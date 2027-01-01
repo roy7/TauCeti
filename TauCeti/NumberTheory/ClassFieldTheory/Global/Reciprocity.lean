@@ -10,6 +10,13 @@ import Mathlib.GroupTheory.FiniteAbelian.Duality
 import TauCeti.FieldTheory.Galois.Abelian.Basic
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Open
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Level
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbsoluteArtinMap
+public import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite global reciprocity

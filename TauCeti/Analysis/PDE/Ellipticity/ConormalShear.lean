@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Transvection
 public import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # The conormal shear vector of a matrix

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Inversion
-public import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Inversion
+import TauCeti.Geometry.Euclidean.Inversion
+public import Mathlib.Geometry.Euclidean.Inversion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Kelvin transform of measures for Riesz potentials

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundedDomain
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundedDomain
 public import TauCeti.MeasureTheory.Function.Morrey
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Basic
 import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Schauder estimates for divergence-form equations with data in a Morrey space

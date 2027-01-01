@@ -9,11 +9,16 @@ public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.Algebra.CharP.Frobenius.Fixed
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
-public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import TauCeti.RingTheory.WittVector.Primitive.Basic
 import TauCeti.RingTheory.AdicCompletion.Perfection
 import TauCeti.RingTheory.AdicCompletion.Pow
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 
 /-!

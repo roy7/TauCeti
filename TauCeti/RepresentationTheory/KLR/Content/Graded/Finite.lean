@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Grading
-public import TauCeti.RepresentationTheory.KLR.Graded.Finite
+import TauCeti.RepresentationTheory.KLR.Graded.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Finiteness of the homogeneous pieces of fixed-content quiver Hecke algebras

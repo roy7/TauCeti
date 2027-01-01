@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The `ℤ_p`-bilinear graded bracket of a pro-`p` group

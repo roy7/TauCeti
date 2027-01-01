@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
 public import TauCeti.NumberTheory.ModularForms.DiamondOperators
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.DoubleCoset
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.DoubleCoset
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Gamma1
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
 
 /-!
 # The classical `Tₚ` on `M_k(Γ₁(N))` and `S_k(Γ₁(N))`, at every prime

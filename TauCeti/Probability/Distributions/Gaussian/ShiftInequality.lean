@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.Probability.Distributions.Gaussian.Density
-public import TauCeti.Probability.Distributions.Gaussian.NullSets
-public import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.NullSets
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 
 import TauCeti.Analysis.InnerProductSpace.UnitVector
 import TauCeti.Statistics.Testing.NeymanPearson
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.CDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Gaussian shift inequality

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Normed.Module.Essential
+import TauCeti.Analysis.Normed.Module.Essential
 import TauCeti.Analysis.Normed.Module.Unitization.Basic
 import TauCeti.Analysis.Normed.Ring.Units
+public import TauCeti.Topology.Algebra.Module.Essential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cohen–Hewitt factorization for Banach left modules

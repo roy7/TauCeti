@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.AlgHom
+import TauCeti.Algebra.GroupAction.AlgHom
 public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
-public import TauCeti.NumberTheory.LocalField.LowerIndex
+import TauCeti.NumberTheory.LocalField.LowerIndex
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import TauCeti.NumberTheory.LocalField.Monogenic
+import TauCeti.NumberTheory.LocalField.RealAddValuation
+public import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # Lower ramification orbits of field embeddings

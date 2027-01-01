@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ArchimedeanCoordinates
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.ArchimedeanCoordinates
 

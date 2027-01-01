@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Core
-public import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.RelativeExtension
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 
 /-!
 # Full subcategories of quasicategories

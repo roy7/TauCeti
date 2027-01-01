@@ -6,9 +6,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
 import Mathlib.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Projective maps over the fibrewise generation locus

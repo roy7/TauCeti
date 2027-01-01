@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Signed
 public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
 
 import Mathlib.GroupTheory.Perm.Cycle.Type
 import TauCeti.Combinatorics.SimpleGraph.Matching.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # The matching polynomial and characteristic polynomials of signings

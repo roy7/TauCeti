@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.TwoForm.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
 
 import TauCeti.Geometry.Lie.FundamentalVectorField.Flow
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.LinearAlgebra.Multilinear.Quotient
+public import TauCeti.Geometry.Manifold.DifferentialForm.LieDeriv
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Forms invariant under a Lie group action

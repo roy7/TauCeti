@@ -8,11 +8,12 @@ module
 public import Mathlib.RingTheory.Bialgebra.Convolution
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import Mathlib.RingTheory.Coalgebra.GroupLike
-public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import TauCeti.Algebra.Bialgebra.GroupLike.Map
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike.Coefficient
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Group-like elements of monoid algebras

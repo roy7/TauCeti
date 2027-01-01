@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The fixed field in the finite-quotient Shapiro argument

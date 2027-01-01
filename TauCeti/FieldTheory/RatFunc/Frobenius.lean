@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.Basic
-public import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.FieldTheory.RatFunc.PowerTower
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # The `q`-th powers in a rational function field

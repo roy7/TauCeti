@@ -18,6 +18,7 @@ import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Restriction
 import TauCeti.RepresentationTheory.Semisimple.Induction
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weak primitivity under extension of scalars

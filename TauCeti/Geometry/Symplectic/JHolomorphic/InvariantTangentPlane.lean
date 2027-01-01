@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Beltrami.Isothermal
+import TauCeti.Analysis.Complex.Beltrami.Isothermal
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.Topology.Maps.DomRestrict
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Surfaces with `J`-invariant tangent planes are images of `J`-holomorphic curves

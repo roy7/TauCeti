@@ -8,6 +8,9 @@ module
 public import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.Plancherel
 import TauCeti.Combinatorics.Young.Partitions.JackContentSum
 import Mathlib.Data.Nat.Choose.Cast
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Extremal eigenvalues of the random transposition shuffle

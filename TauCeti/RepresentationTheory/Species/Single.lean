@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Category.FGModuleCat.Comma
 public import TauCeti.CategoryTheory.Comma.Pullback
 public import TauCeti.CategoryTheory.Inserter.UniversalProperty
 public import TauCeti.RepresentationTheory.Species.Basic
-import TauCeti.Algebra.Category.FGModuleCat.Zero
+public import TauCeti.Algebra.Category.FGModuleCat.Zero
 
 /-!
 # Representations of a one-arrow species

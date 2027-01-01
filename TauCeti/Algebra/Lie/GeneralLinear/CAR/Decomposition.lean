@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.CAR.Isotypic
-public import TauCeti.Algebra.Lie.GeneralLinear.CAR.WeightMultiplicity
-public import TauCeti.Algebra.Lie.GeneralLinear.CompleteReducibility
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Multiplicity
+import TauCeti.Algebra.Lie.GeneralLinear.CAR.Isotypic
+import TauCeti.Algebra.Lie.GeneralLinear.CAR.WeightMultiplicity
+import TauCeti.Algebra.Lie.GeneralLinear.CompleteReducibility
+import TauCeti.Algebra.Lie.UniversalEnveloping.Multiplicity
 import TauCeti.Algebra.Lie.Weights.Multiplicity
 import TauCeti.Data.Nat.Choose.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import TauCeti.Algebra.Lie.GeneralLinear.Fock
+public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
+public import TauCeti.Algebra.Lie.Multiplicity
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The numerical CAR isotypic decomposition

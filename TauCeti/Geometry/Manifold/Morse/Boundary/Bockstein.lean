@@ -11,6 +11,9 @@ public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
 import TauCeti.Algebra.Homology.Linear
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Change of coefficients and the Bockstein map in Morse cohomology

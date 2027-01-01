@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Topology.Homotopy.Homotopic.With
 public import TauCeti.Topology.Path.Extend.Real
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Homotopies from paths of maps

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Kolmogorov
 import TauCeti.Analysis.Normed.Module.KadecSnobar
+import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Rank
 
 /-!
 # Projection bounds for approximation numbers

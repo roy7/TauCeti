@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Condensation.MassRV
-public import TauCeti.Probability.Distributions.Zipf.Basic
+import TauCeti.Probability.Condensation.MassRV
+import TauCeti.Probability.Distributions.Zipf.Basic
 import Mathlib.NumberTheory.LSeries.Dirichlet
 
 /-!

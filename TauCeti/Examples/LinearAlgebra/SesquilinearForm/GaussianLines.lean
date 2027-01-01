@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Dual
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hermitian lines over `ℚ(i)`: `⟨2⟩ ≅ ⟨1⟩` and their trace forms

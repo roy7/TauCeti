@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.LocalInverse
 import TauCeti.Geometry.Manifold.Algebra.Monoid
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 
 /-!
 # Recognizing smooth homomorphisms through the exponential

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Equalizers
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of target maps along clutching

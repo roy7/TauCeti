@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.LinearAlgebra.Span.Basic
 
 /-!
 # Modules saturated with respect to an ideal

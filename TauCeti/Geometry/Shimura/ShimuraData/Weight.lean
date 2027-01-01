@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Weight
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Weight
 public import TauCeti.Geometry.Shimura.ShimuraData.CenterQuotient
 public import TauCeti.Geometry.Shimura.ShimuraData.Product
 import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Weight
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight of a pure Shimura datum

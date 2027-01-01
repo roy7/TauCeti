@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
-public import TauCeti.Analysis.Normed.Operator.SNumbers.Entropy.Hilbert
+import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
+import TauCeti.Analysis.Normed.Operator.SNumbers.Entropy.Hilbert
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Kolmogorov
-public import TauCeti.Analysis.Normed.Operator.SNumbers.MaxDifference
+import TauCeti.Analysis.Normed.Operator.SNumbers.MaxDifference
 public import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.Normed.Operator.SNumbers.Compact
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Analysis.Normed.Operator.SNumbers.Entropy.Basic
 
 /-!
 # s-numbers against entropy numbers

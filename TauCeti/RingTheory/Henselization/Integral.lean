@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselization.Map
-public import TauCeti.RingTheory.Henselian.Integral
+import TauCeti.RingTheory.Henselian.Integral
 import Mathlib.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+public import Mathlib.RingTheory.Henselian
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Integral base change of henselization

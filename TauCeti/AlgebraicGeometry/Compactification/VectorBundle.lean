@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.AlgebraicGeometry.Compactification.LocallyConstant
 import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.StrictTransform
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FinitePresentation
+import TauCeti.AlgebraicGeometry.VectorBundle.FittingIdeal
+import TauCeti.AlgebraicGeometry.Compactification.Cofiltered
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 
 /-!
 # Compactifications to which a vector bundle extends

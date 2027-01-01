@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Error
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.Analysis.Complex.RealChart.Mul
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex.EquivRealProd
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The pre-glued composition in the cylindrical metric of the plumbed sphere

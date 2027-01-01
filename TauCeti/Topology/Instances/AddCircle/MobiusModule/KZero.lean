@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Naturality
-public import TauCeti.Topology.Instances.AddCircle.MobiusModule.Complex
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Naturality
+import TauCeti.Topology.Instances.AddCircle.MobiusModule.Complex
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
+public import TauCeti.Topology.Instances.AddCircle.MobiusModule.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Complexification kills the Möbius class in projective K₀

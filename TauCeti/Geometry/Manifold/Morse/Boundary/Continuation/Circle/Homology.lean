@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle.Homology
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Circle.Rotating
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Circle.Rotating
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Hom
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.RotatingField
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The circle continuation maps on integral Morse homology

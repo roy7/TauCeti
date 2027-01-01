@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.MaximalIdealTensor
+import TauCeti.RingTheory.Valuation.MaximalIdealTensor
 import TauCeti.RingTheory.Flat.TorsionFree
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import Mathlib.RingTheory.Flat.Equalizer
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
 
 /-!
 # Tensor exactness with almost coefficients

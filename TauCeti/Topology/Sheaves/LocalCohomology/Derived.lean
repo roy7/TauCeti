@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.LocalCohomology.LongExactSequence
+import TauCeti.Topology.Sheaves.LocalCohomology.LongExactSequence
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Derived
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Acyclic
+public import TauCeti.Topology.Sheaves.LocalCohomology.Module
+import TauCeti.Topology.Sheaves.Flasque.Module
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Homology
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Local cohomology as a derived functor

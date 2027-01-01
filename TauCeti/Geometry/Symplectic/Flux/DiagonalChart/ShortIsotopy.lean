@@ -6,8 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
-public import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.WeakWhitney
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Family
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Short symplectic isotopies with the same end are homotopic through symplectic isotopies

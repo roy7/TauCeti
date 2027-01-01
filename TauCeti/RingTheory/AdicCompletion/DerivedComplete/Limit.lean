@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.DerivedLimit
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Derived limits of derived complete objects

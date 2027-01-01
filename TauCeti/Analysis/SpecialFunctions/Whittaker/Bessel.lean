@@ -5,10 +5,11 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Bessel
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Bessel
 public import TauCeti.Analysis.SpecialFunctions.Whittaker.W
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+public import TauCeti.Analysis.SpecialFunctions.Bessel.K.Basic
 
 /-!
 # Whittaker's function at zero first parameter and the modified Bessel function K

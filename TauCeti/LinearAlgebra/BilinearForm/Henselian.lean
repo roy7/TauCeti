@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Henselian
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Henselian
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.BilinearForm.Odd.LocalRing
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.Henselian
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Unimodular symmetric forms and Jordan splittings over Henselian local rings

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.Optimization.Online.Euclidean
+import TauCeti.Analysis.InnerProductSpace.Projection.Box
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Follow the regularized leader and mirror descent on a square

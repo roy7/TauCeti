@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Simple
-public import TauCeti.Order.CompactlyGenerated
-public import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
-public import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.Order.CompactlyGenerated
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.RingTheory.Idempotents.Corner.Local
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+import TauCeti.RingTheory.Idempotents.Projective
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import TauCeti.Algebra.Module.Submodule.Superfluous
 
 /-!
 # Projective covers of finitely generated modules over semiperfect rings

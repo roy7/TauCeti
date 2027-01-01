@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Central.TensorProduct
+import TauCeti.Algebra.Central.TensorProduct
 public import Mathlib.RingTheory.SimpleRing.Basic
 
 import TauCeti.Algebra.TensorProduct.Mul
@@ -16,6 +16,8 @@ import Mathlib.RingTheory.SimpleRing.Congr
 import Mathlib.RingTheory.SimpleRing.Matrix
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.RingTheory.TwoSidedIdeal.Operations
+public import Mathlib.Algebra.Central.Defs
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Central simple algebras are closed under tensor product

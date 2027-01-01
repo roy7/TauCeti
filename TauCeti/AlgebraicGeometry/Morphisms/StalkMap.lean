@@ -10,12 +10,12 @@ public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.KrullDimension.Basic
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
-public import TauCeti.AlgebraicGeometry.Restrict
-public import TauCeti.RingTheory.Etale.Locus
-public import TauCeti.RingTheory.QuasiFinite.Localization
-public import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.RingTheory.Etale.Locus
+import TauCeti.RingTheory.QuasiFinite.Localization
+import TauCeti.RingTheory.Unramified.LocalRing
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Flat.Noetherian
@@ -24,6 +24,7 @@ import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
 import TauCeti.RingTheory.LocalRing.ResidueField.Map
 import TauCeti.RingTheory.Unramified.Normal
 import TauCeti.RingTheory.QuasiFinite.ZariskisMainTheorem
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Unramified, étale and quasi-finite at a point, read off from the stalk map

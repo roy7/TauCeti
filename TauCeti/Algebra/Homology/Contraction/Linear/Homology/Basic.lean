@@ -8,7 +8,11 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import TauCeti.Algebra.Homology.Contraction.Linear.Basic
 public import TauCeti.Algebra.Module.GradedModule.Homology
-public import TauCeti.LinearAlgebra.Graded.Splitting
+import TauCeti.LinearAlgebra.Graded.Splitting
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Contracting a graded complex onto its homology when its image and homology are projective

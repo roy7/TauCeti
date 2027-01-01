@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Tuple
-public import TauCeti.RingTheory.PiTensorProduct.Map
+import TauCeti.RingTheory.PiTensorProduct.Map
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Limits of tuples along a cocharacter and orbit closures

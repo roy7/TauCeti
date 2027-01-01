@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.AffineProd
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Theorem
+import TauCeti.NumberTheory.Height.Primitive
+import TauCeti.NumberTheory.Height.SInteger
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Finiteness of the two-variable S-unit equation

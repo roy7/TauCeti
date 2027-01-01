@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
@@ -21,6 +21,10 @@ import TauCeti.Geometry.Manifold.Riemannian.Hessian.NormSq
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Regularity
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian.ChainRule
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.Geometry.Manifold.Riemannian.CriticalHessian
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Squared distance on a normal ball

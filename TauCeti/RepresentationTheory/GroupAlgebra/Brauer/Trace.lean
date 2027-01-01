@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Projection
-public import TauCeti.GroupTheory.PGroup.FixedPointSum
-public import TauCeti.GroupTheory.Subgroup.FixedCoset
+import TauCeti.GroupTheory.PGroup.FixedPointSum
+import TauCeti.GroupTheory.Subgroup.FixedCoset
 
 /-!
 # The Brauer projection of a relative trace

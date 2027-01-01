@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.HolomorphicAtCusp
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.HolomorphicAtCusp
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
-public import TauCeti.RingTheory.LaurentSeries.Substitution.Lattice
-public import TauCeti.RingTheory.LaurentSeries.Substitution.Order
+import TauCeti.RingTheory.LaurentSeries.Substitution.Lattice
+import TauCeti.RingTheory.LaurentSeries.Substitution.Order
+public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm.WeaklyHolomorphic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Holomorphy of Tate expansions after a change of parameter

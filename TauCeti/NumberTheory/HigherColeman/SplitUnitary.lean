@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.MaximalParabolic
-public import TauCeti.NumberTheory.HigherColeman.BundleWeight
+import TauCeti.NumberTheory.HigherColeman.BundleWeight
+public import TauCeti.NumberTheory.HigherColeman.Weight
+import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # The weight dictionary of split `U(n, 1)`

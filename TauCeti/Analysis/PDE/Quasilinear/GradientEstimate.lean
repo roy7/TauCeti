@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
+import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
 import TauCeti.Analysis.Holder.Superposition
 import TauCeti.Analysis.PDE.Quasilinear.Regularity
 import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundaryData
@@ -19,6 +19,11 @@ import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundedDomain
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The global `C^{1,β}` estimate for quasilinear divergence-form equations

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.Gauge
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.StableDepth.RealPlace
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Complex
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Complex
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.Matrix.DotProduct
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.OrthogonalRows
 import TauCeti.MeasureTheory.Measure.Lebesgue.OrthonormalColumns
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Common bounds at the complex place

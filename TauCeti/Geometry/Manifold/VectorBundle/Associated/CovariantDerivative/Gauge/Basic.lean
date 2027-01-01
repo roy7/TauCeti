@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
 
 /-!
 # Gauge covariance of the induced covariant derivative

@@ -6,6 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.Algebra.Order.Group.ConvexSubgroup.Basic
+import TauCeti.Algebra.Order.Group.Subgroup
 
 /-!
 # Cofinal elements of an ordered group

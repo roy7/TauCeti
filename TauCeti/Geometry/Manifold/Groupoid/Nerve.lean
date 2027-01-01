@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Functor
-public import TauCeti.Topology.CategoryTheory.ComposableArrows
+import TauCeti.Topology.CategoryTheory.ComposableArrows
 import TauCeti.Geometry.Manifold.FiberProduct.Identity
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+public import TauCeti.Topology.CategoryTheory.Nerve
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The smooth nerve of a Lie groupoid

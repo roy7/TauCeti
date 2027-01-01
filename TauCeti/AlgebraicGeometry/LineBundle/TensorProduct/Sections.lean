@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
+import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Products of sections of a line bundle commute

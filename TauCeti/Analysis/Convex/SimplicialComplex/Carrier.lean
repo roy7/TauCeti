@@ -12,6 +12,7 @@ import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Topology.Frontier
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The open simplex carrying a point of a geometric simplicial complex

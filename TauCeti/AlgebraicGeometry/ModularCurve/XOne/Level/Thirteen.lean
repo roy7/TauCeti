@@ -13,6 +13,8 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Level.Thirteen
 import TauCeti.Algebra.QuadraticAlgebra.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.Resultant.PseudoDivision
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reduction and point counts of the genus-two model of `X₁(13)`

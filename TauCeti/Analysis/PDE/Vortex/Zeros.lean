@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Deformation
-public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
 import TauCeti.Topology.Algebra.Module.LocalFactorization
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
 
 /-!
 # Isolated zeros and local multiplicities of plane vortex sections

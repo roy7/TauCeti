@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Sylvester.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Sylvester.Basic
 import TauCeti.Analysis.Fourier.HaagerupZsido.Fourier
 import TauCeti.Analysis.Fourier.HaagerupZsido.Mass
 import TauCeti.Analysis.InnerProductSpace.Projection.ReducedExtension
 import TauCeti.Analysis.InnerProductSpace.Symmetric.FunctionalCalculus
+public import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
+import TauCeti.Analysis.InnerProductSpace.FanDominance
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
+public import TauCeti.Analysis.InnerProductSpace.KyFan
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The pairwise Sylvester bound in unitarily invariant seminorms

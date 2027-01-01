@@ -6,7 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.ChosenPullback
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Comma.Over
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
+public import Mathlib.CategoryTheory.Comma.Over.Pullback
 
 /-!
 # Base change of chosen pullbacks in over categories

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Presentation.Serre
-public import TauCeti.Algebra.Lie.Sl2.Weyl.WeightOne
+import TauCeti.Algebra.Lie.Sl2.Weyl.WeightOne
 import Mathlib.Algebra.Ring.Action.ConjAct
+public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
 
 /-!
 # Single-bond Weyl braid relations for Serre operators

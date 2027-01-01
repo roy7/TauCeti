@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Torsion
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Torsion
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent
 
 /-!

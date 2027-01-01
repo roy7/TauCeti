@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Two
+import TauCeti.GroupTheory.Index.Two
 public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.D8Plus.Isometry
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Signed
-public import TauCeti.LinearAlgebra.IntegralLattice.Unit
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.D8Plus.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Signed
+import TauCeti.LinearAlgebra.IntegralLattice.Unit
 import Mathlib.Algebra.BigOperators.Field
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Two-neighbors of the standard lattice without unit vectors

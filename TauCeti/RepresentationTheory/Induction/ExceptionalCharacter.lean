@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.TrivialIntersection
-public import TauCeti.RepresentationTheory.Induction.VirtualCharacter
+import TauCeti.RepresentationTheory.Induction.TrivialIntersection
+import TauCeti.RepresentationTheory.Induction.VirtualCharacter
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+public import TauCeti.GroupTheory.TrivialIntersection
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.GroupTheory.Index.Basic
 
 /-!
 # The exceptional character attached to a trivial-intersection subgroup

@@ -13,7 +13,7 @@ public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
-public import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Tactic.Positivity.Finset
 import TauCeti.Analysis.InnerProductSpace.PiL2

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.AmiceOperators
+import TauCeti.NumberTheory.Padics.Measure.AmiceOperators
 public import TauCeti.NumberTheory.Padics.Measure.Smoothing.PadicUnit
-public import TauCeti.NumberTheory.Padics.Measure.Translation
+import TauCeti.NumberTheory.Padics.Measure.Translation
 import TauCeti.NumberTheory.Padics.Measure.FrobeniusTrace
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
+public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smoothed Bernoulli measure of a `p`-adic unit on the units

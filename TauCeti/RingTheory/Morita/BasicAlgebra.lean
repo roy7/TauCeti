@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Jacobson.Semiperfect
-public import TauCeti.RingTheory.Morita.Corner.Basic
+import TauCeti.RingTheory.Morita.Corner.Basic
 public import TauCeti.RingTheory.Semisimple.BasicAlgebra
 import TauCeti.RingTheory.Idempotents.Corner.Jacobson
 import TauCeti.RingTheory.Idempotents.Full
 import TauCeti.RingTheory.Semisimple.FullIdempotent
+public import Mathlib.RingTheory.Morita.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Morita reduction to a basic ring

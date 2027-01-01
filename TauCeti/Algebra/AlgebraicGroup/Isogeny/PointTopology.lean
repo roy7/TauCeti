@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
-public import TauCeti.FieldTheory.Galois.Lift
-public import TauCeti.Topology.Algebra.Group.Covering
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.FieldTheory.Galois.Lift
+import TauCeti.Topology.Algebra.Group.Covering
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.PointTopology.Integral
 import TauCeti.Topology.Algebra.PointTopology.Separation
+public import Mathlib.Topology.Covering.Quotient
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Isogenies are covering maps on points, and Galois representations lift through them

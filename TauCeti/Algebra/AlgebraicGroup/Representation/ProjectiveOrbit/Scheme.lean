@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LocallyClosed
 public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.LocallyClosed
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FiniteType
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Projective orbit schemes

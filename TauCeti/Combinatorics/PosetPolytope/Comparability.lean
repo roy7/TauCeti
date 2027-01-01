@@ -7,7 +7,7 @@ module
 
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Combinatorics.Enumerative.PPartition.OrderPolynomial
-public import TauCeti.Combinatorics.PosetPolytope.Basic
+import TauCeti.Combinatorics.PosetPolytope.Basic
 import TauCeti.Combinatorics.PosetPolytope.LatticePoints
 import TauCeti.Combinatorics.PosetPolytope.Volume
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding

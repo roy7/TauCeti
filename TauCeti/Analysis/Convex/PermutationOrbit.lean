@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convex.Birkhoff
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Data.Fin.Tuple.Sort
-public import TauCeti.Algebra.BigOperators.Finset.PartialSum
+import TauCeti.Algebra.BigOperators.Finset.PartialSum
 public import TauCeti.Algebra.Order.BigOperators.Majorization.RobinHood
 
 import Mathlib.Algebra.Order.Rearrangement

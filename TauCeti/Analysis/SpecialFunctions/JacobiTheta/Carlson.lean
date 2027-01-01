@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Basic
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
+import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Deriv
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Legendre
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.AGM
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.OneVariable
+import TauCeti.Analysis.SpecialFunctions.JacobiTheta.ImaginaryAxis
+public import TauCeti.NumberTheory.ModularForms.ModularLambda.Basic
+public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
 
 /-!
 # Carlson's symmetric integral at theta constants

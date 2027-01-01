@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Completed
 public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Frobenius
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 public import TauCeti.RingTheory.WittVector.PadicInt
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Functorial crystalline plus periods

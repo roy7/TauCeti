@@ -5,14 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Induced.Trivial
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Extension
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Induced.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Extension
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.LinearlyReductive
 import Mathlib.Algebra.Group.Ext
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Exact
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.LinearHom
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Ideals
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Functor
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Vanishing of the cohomology of a dynamic parabolic subgroup

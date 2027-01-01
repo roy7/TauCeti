@@ -12,6 +12,7 @@ import TauCeti.Analysis.Convex.Continuous
 import TauCeti.Analysis.Convex.Function.LowerBound
 import TauCeti.InformationTheory.KullbackLeibler.Variational
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Relative entropy with respect to Gibbs laws

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 import Mathlib.GroupTheory.Perm.Fin
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Wedge products of two real two-forms

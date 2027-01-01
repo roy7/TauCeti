@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Analysis.Convex.Gauge
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Analysis.Calculus.BumpFunction.Semiconcavity
+import TauCeti.Analysis.Calculus.BumpFunction.Semiconcavity
 import TauCeti.Analysis.Convex.Gauge.Basic
 import TauCeti.Analysis.Convex.Gauge.Translate
+import TauCeti.Analysis.Convex.Strong
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Smooth convex inner approximation of a bounded convex set

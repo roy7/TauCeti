@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
 import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation between conjugate subgroups in every degree

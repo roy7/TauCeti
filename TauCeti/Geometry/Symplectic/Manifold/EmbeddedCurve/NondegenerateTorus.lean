@@ -16,6 +16,11 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.GenericPoints
 import TauCeti.Topology.FiberBundle.Countable
 import TauCeti.Topology.Sequences.Countable
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Nondegenerate pseudoholomorphic tori are countable

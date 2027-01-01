@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.Geometry.Diffeomorphism.HomologyAction
-public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
-public import TauCeti.Topology.Compactification.OnePoint.Sphere
+import TauCeti.Topology.Compactification.OnePoint.Sphere
 import TauCeti.AlgebraicTopology.Sphere.Puncture
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The factor swap of `S² × S²` on integral homology

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Eigenspace.PositiveEigenbasis
 public import TauCeti.Algebra.Algebra.Unipotent
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.ToLin
 
 /-!

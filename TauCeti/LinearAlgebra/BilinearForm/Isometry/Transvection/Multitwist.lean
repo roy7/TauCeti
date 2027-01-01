@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
-public import TauCeti.LinearAlgebra.Projection.Transfer
+import TauCeti.LinearAlgebra.Projection.Transfer
 public import Mathlib.GroupTheory.NoncommPiCoprod
 import Mathlib.Algebra.Group.Equiv.TypeTags
 import Mathlib.Tactic.Abel

@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.BaseChange
 public import TauCeti.RepresentationTheory.KLR.Grading
 import TauCeti.RepresentationTheory.KLR.CoefficientGrading
 import TauCeti.RingTheory.GradedAlgebra.Generators.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension of quiver Hecke word-degree pieces

@@ -8,7 +8,10 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Filtration.Hom
 public import TauCeti.Examples.Algebra.Homology.SpectralSequence.AdicNotFaithful
 public import TauCeti.Examples.CategoryTheory.Filtration.Decreasing
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import TauCeti.RingTheory.Ideal.Operations
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Check: the comparison theorem needs completeness

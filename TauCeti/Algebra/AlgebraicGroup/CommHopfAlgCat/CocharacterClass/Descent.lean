@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CocharacterClass.Galois
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
 import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Containment
 import TauCeti.Algebra.AlgebraicGroup.Borel.Existence
 import TauCeti.Algebra.AlgebraicGroup.Borel.FieldExtension
@@ -19,6 +19,17 @@ import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Image
 import TauCeti.Algebra.AlgebraicGroup.Torus.Existence
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Reduced
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of cocharacter classes along extensions of algebraically closed fields

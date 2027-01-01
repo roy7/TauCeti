@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Isometry
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Mahler
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Isometry
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Mahler
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transition
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Transition
 public import TauCeti.NumberTheory.Padics.Distribution.Dual
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Basis
+import TauCeti.RingTheory.PowerSeries.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Amice transform of locally analytic distributions

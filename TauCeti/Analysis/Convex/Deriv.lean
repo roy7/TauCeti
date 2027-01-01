@@ -17,6 +17,7 @@ import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Analysis.Convex.Monotone
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Derivatives and convexity on intervals

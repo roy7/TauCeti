@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Tensor.Square
+import TauCeti.RepresentationTheory.Tensor.Square
+public import TauCeti.RepresentationTheory.ExteriorPower
+public import TauCeti.RepresentationTheory.SymmetricPower
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Frobenius-Schur indicator

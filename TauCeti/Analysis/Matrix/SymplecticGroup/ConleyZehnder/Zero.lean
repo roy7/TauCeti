@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Multiplicity
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Multiplicity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The zero axiom for the Conley–Zehnder index

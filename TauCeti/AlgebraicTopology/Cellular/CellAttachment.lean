@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Products
-public import TauCeti.AlgebraicTopology.Cellular.AttachCells
+import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.AlgebraicTopology.Cellular.AttachCells
 public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Category.ModuleCat.Colimits
+public import TauCeti.AlgebraicTopology.Singular.DiskSphere
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # The homology of a cell attachment in the dimension of the cells and the one below

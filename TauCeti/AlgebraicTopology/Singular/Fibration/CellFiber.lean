@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.AlgebraicTopology.Cellular.Boundary
 public import TauCeti.AlgebraicTopology.Disk.SupBall
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Disk
+import TauCeti.AlgebraicTopology.Singular.Fibration.Disk
 public import TauCeti.Topology.MetricSpace.Pseudo.ULift
+public import TauCeti.Topology.Category.TopCat.Pullback
 
 /-!
 # The skeletal filtration of a Serre fibration and the fibres over the cells

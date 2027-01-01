@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Haar.Basic
-public import TauCeti.Analysis.Fourier.Interval
-public import TauCeti.Analysis.Fourier.Convolution
+import TauCeti.Analysis.Fourier.Interval
+import TauCeti.Analysis.Fourier.Convolution
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc
 
 /-!
 # Fourier transform of the Haar correlation

@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
-public import TauCeti.Analysis.Normed.Operator.Compact.Domination
-public import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Compactness
+import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
+import TauCeti.Analysis.Normed.Operator.Compact.Domination
+import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
+import TauCeti.Analysis.Sobolev.Wkp.Local.Compactness
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
 import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Embedding
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rellich–Kondrachov compactness and Ehrling's inequality for Sobolev sections of a vector bundle

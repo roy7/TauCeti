@@ -7,10 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.SmallObject.Basic
 public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
-public import TauCeti.Algebra.Homology.ModelCategory.MonoQuasiIso
+import TauCeti.Algebra.Homology.ModelCategory.MonoQuasiIso
 
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 import TauCeti.CategoryTheory.Abelian.GrothendieckCategory.SmallObjectArgument
+import TauCeti.Algebra.Homology.ModelCategory.Injective
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Colimits
 
 /-!
 # K-injective resolutions in Grothendieck abelian categories

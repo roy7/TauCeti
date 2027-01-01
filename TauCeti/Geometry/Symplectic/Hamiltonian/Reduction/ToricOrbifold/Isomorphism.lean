@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.Quotient.OrbitSpaceMap
 
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isomorphisms of symplectic toric orbifolds

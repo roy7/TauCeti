@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.SpecialLinear
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
 public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
 public import TauCeti.RepresentationTheory.ExteriorPower
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
 import TauCeti.RepresentationTheory.Spin.Exceptional.Six.Hyperbolic
 import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Basic
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # The vector representation of `Spin₆` as an exterior square

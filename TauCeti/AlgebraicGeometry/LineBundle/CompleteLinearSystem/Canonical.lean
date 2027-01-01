@@ -5,8 +5,23 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Differentials
-public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.Degree
+import TauCeti.AlgebraicGeometry.Curves.Differentials
+import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.Degree
+import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.ProjectiveSections
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+public import Mathlib.LinearAlgebra.Projectivization.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical linear system

@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Semigroups.Group.Unitary
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Slope
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The unitary group of a projection-valued measure on the line

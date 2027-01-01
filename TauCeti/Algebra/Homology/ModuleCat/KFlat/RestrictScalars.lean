@@ -10,9 +10,12 @@ public import Mathlib.RingTheory.RingHom.Flat
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Map
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Map
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.RingTheory.RingHom.Flat
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Restriction of scalars and the derived tensor product

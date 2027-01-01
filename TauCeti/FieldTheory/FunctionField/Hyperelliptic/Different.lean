@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
 import TauCeti.FieldTheory.FunctionField.Different.Radical
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
-import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 -- Proof-only: the place at infinity of `y ^ n = f(x)` for `n` prime to `deg f`.
 import TauCeti.FieldTheory.FunctionField.Radical.Infinity
+public import TauCeti.FieldTheory.FunctionField.Radical.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Radical
+public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of an odd-degree squarefree polynomial model

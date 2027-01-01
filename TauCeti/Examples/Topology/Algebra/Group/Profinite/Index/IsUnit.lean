@@ -7,6 +7,7 @@ module
 
 import TauCeti.Topology.Algebra.Group.Profinite.Index.IsUnit
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Examples of invertible indices of open subgroups

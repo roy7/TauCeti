@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.MixedAdic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.PrimeToP
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.MixedAdic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.PrimeToP
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Checks for the Taylor charts over the `p`-adic integers

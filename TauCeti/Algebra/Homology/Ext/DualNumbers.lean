@@ -13,9 +13,10 @@ public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 public import Mathlib.RingTheory.DualNumber
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+public import Mathlib.CategoryTheory.Abelian.Projective.Ext
 
 /-!
 # `Extⁿ` over the dual numbers is free of rank one in every degree

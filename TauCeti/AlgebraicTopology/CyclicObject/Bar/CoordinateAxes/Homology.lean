@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.CyclicObject.Bar.CoordinateAxes.Simplices
-public import TauCeti.AlgebraicTopology.CyclicObject.OrbitCell
-public import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology
+import TauCeti.AlgebraicTopology.CyclicObject.OrbitCell
+import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology
 public import TauCeti.Combinatorics.Words.Primitive
 import TauCeti.Data.List.Chain
 import TauCeti.Logic.Equiv.Fin.Rotate
+public import TauCeti.AlgebraicTopology.CyclicObject.Pointed
+public import TauCeti.Algebra.Homology.MixedComplex.Double
+public import TauCeti.Algebra.Ring.Parity
+public import TauCeti.Algebra.Ring.GeomSum
 
 /-!
 # The reduced homology of the word parts of the cyclic bar construction of the coordinate axes

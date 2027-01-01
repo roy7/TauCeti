@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Algebra.BigOperators.Pi
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Differentiability of multiset products

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.Sets.Compacts
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.CompactSupport
-public import TauCeti.Topology.Algebra.Group.Coinduced
+import TauCeti.Topology.Algebra.Group.Coinduced
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.Topology.Algebra.GroupAction.FineTopology
+public import TauCeti.Geometry.Diffeomorphism.Inversion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The inductive limit topology on compactly supported diffeomorphisms

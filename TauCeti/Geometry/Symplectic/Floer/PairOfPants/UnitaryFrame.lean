@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Truncation
@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame.Matching
 import TauCeti.Topology.VectorBundle.Complex.ThricePuncturedSphere
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary frames along a pair of pants with prescribed ends

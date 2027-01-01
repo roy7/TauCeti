@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PositiveDefinite.Kernel.MaximumMeanDiscrepancy
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
+import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # The maximum mean discrepancy against transport costs and total variation

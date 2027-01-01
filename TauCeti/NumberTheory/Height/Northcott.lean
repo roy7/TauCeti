@@ -7,8 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Height.Projectivization
 public import Mathlib.Order.Northcott
-public import TauCeti.LinearAlgebra.Projectivization.Basic
-public import TauCeti.NumberTheory.Height.Basic
+import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.NumberTheory.Height.Basic
 public import TauCeti.NumberTheory.Height.ProjectiveTuple
 import TauCeti.NumberTheory.Height.Absolute
 

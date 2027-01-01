@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.CompletedAlgClosure
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Field neighbourhoods of the adic geometric point

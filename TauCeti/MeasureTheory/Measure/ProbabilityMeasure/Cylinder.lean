@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 public import Mathlib.MeasureTheory.Measure.Portmanteau
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
 public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
+public import Mathlib.MeasureTheory.Measure.DiracProba
+public import Mathlib.MeasureTheory.Constructions.Cylinders
 
 /-!
 # The weak topology on a closed set of configurations

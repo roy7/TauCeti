@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.Inclusion
+import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.Inclusion
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Reduction
+public import TauCeti.NumberTheory.ComplexMultiplication.IdealClass.Picard
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Reduction of Picard invariants in the ring class field

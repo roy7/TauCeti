@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
 import Mathlib.GroupTheory.NoncommCoprod
-import Mathlib.RingTheory.Congruence.Hom
-import Mathlib.RingTheory.Flat.Basic
+public import Mathlib.RingTheory.Congruence.Hom
+public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.Algebra.Bialgebra.BaseChange
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Central points of an affine group scheme

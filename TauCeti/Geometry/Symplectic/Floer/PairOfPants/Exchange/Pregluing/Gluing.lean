@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.W1p
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Gluing
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Error
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Gluing a Floer cylinder at the output end of the input-exchange family

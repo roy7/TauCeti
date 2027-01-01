@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.OuterAction
 public import TauCeti.AlgebraicTopology.FundamentalGroup.RepresentationAction
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 
 /-!
 # The mapping class action on character varieties of fundamental groups

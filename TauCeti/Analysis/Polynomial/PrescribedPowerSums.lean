@@ -12,6 +12,7 @@ import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.Analysis.Polynomial.L1Norm
 import TauCeti.Analysis.Polynomial.Monic.RootBound
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Bounds on Newton coefficients and on the roots of the Newton polynomial

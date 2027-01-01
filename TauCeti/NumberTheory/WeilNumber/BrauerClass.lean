@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
 public import TauCeti.NumberTheory.WeilNumber.TateInvariant
 import TauCeti.Algebra.AddCircle
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Exactness
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Brauer class of a Weil number

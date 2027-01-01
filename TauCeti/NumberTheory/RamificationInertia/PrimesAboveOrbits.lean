@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
 public import TauCeti.RepresentationTheory.OfMulAction.CharTwist
+public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # Galois orbits of the primes above a set of primes

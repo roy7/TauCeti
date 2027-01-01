@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Boundary.Orientation
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Outward
+import TauCeti.Analysis.Green.Comparison.Boundary.Orientation
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Outward
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
 public import Mathlib.Topology.Path
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Topology.Circle.Arc
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Analysis.Calculus.Deriv.Linear
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Inclusion
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+public import Mathlib.LinearAlgebra.Complex.Orientation
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The counterclockwise loop on the actual disk boundary

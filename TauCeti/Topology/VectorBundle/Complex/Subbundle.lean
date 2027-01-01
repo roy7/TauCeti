@@ -8,6 +8,9 @@ module
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 public import TauCeti.Topology.VectorBundle.Subbundle
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Complex structures on invariant subbundles

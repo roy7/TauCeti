@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.OrderOfElement.Basic
-public import TauCeti.RingTheory.NovikovSeries.Norm
+import TauCeti.RingTheory.NovikovSeries.Norm
 public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Norm.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Norms of orbit zeta functions along finite covers

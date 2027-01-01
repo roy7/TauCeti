@@ -7,6 +7,13 @@ module
 
 public import TauCeti.Algebra.Lie.Current.Sugawara.Anchor.Basic
 public import TauCeti.Algebra.Lie.Current.Sugawara.FeiginFrenkel
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Fiber
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.CharP.Invertible
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The anchor and the self-extensions for `sl₂` at the critical level

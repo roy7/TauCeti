@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
 public import TauCeti.RepresentationTheory.Tensor.External
 import TauCeti.Algebra.MonoidAlgebra.TensorProduct
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Central character idempotents of external tensor products

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RingTheory.Huber.Restricted.UnitWeight
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Iterate.Basic
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Sum
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Sum
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Iteration compatibility of the completed Gauss comparison

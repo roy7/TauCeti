@@ -15,6 +15,7 @@ import TauCeti.RepresentationTheory.Langlands.LHom.BaseChange
 import TauCeti.RepresentationTheory.Langlands.LHom.Diagonalizable
 import TauCeti.RepresentationTheory.Langlands.LHom.MultiplicativeGroup
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for L-homomorphisms

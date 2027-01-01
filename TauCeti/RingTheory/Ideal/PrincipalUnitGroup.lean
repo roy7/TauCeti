@@ -23,6 +23,7 @@ import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Jacobson.Polynomial
 import TauCeti.RingTheory.LocalRing.Residue
 import TauCeti.RingTheory.Ideal.Operations
+public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!
 # The units congruent to one modulo an ideal

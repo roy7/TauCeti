@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.Probability.Ergodic.Bernoulli.Shift
-public import TauCeti.MeasureTheory.Constructions.FullShift.Shift
+import TauCeti.Probability.Ergodic.Bernoulli.Shift
+import TauCeti.MeasureTheory.Constructions.FullShift.Shift
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Independent
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.TwoSidedGenerator
 import TauCeti.Dynamics.SymbolicDynamics.Shift
 import TauCeti.InformationTheory.PartitionEntropy.ProductMeasure
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.PathLaw.Basic
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Entropy of a countable Bernoulli shift

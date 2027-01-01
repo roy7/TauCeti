@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus.IdealSheaf
+import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus.IdealSheaf
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.CokernelPullback
 import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
+public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of the ramification and branch loci

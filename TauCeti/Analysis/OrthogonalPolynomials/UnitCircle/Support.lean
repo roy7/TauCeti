@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
 import TauCeti.Algebra.Polynomial.OfFn
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Verblunsky coefficients and the number of points carrying a measure

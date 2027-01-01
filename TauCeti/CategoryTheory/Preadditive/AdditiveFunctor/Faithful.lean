@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Functor.ReflectsIso.Faithful
+import TauCeti.CategoryTheory.Functor.ReflectsIso.Faithful
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Kernels
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
+public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 
 /-!
 # Faithfulness of additive functors that reflect isomorphisms

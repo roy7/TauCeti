@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
+import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
 public import TauCeti.Geometry.Manifold.Morse.Stable.IteratedProd
 import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationChange
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse complex of an iterated product

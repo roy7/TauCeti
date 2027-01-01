@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Independence
-public import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.FieldTheory.FunctionField.Differential.Independence
+import TauCeti.RingTheory.LocalRing.Module
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Derivative
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+import TauCeti.FieldTheory.FunctionField.Differential.LocalOrder
+import TauCeti.FieldTheory.FunctionField.Frobenius
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Regular Kähler differentials at places

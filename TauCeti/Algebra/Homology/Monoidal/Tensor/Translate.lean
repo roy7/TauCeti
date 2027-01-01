@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.Restriction
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.Algebra.Homology.ComplexShape.Signs
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 import TauCeti.Algebra.Homology.Monoidal.Summand
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # Translating the grading of one factor of a tensor product of chain complexes

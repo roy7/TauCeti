@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Topology
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FixedLocus
 
 /-!

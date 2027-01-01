@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.InformationTheory.KullbackLeibler.Basic
-public import TauCeti.Analysis.Complex.Pick.Nevanlinna
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
+import TauCeti.Analysis.Complex.Pick.Nevanlinna
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.CircleMeasure
 public import TauCeti.MeasureTheory.Group.Circle
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Cayley
 import TauCeti.InformationTheory.KullbackLeibler.Reciprocal
 import TauCeti.Probability.Distributions.Cauchy.PDF
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The entropy of arc length relative to a measure on the real line

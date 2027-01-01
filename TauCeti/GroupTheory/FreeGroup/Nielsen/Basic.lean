@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Data.Finset.NoncommProd
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
-public import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Basic
 import Mathlib.GroupTheory.FreeGroup.Reduce
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Elementary automorphisms of free groups

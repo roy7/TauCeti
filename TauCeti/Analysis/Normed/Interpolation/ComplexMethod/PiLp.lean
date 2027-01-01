@@ -12,6 +12,8 @@ import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.SemicontinuousMajorant
 import TauCeti.MeasureTheory.Integral.GeometricMean
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Complex interpolation of finite `ℓ^q` sums: `[ℓ^{q₀}(X₀), ℓ^{q₁}(X₁)]_θ = ℓ^q([X₀, X₁]_θ)`

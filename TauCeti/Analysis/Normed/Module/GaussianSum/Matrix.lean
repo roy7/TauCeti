@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.Normed.Module.GaussianSum.LawNorm
+import TauCeti.Analysis.Normed.Module.GaussianSum.LawNorm
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Matrices acting on Gaussian sums

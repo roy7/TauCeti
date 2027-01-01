@@ -7,10 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Marking
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.TateUniformization
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.WeilPairing
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.WeilPairing
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.VariableChange
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+public import TauCeti.Algebra.GroupWithZero.Divisibility
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.RootsOfUnity.Complex
 
 /-!
 # The full torsion frame of the complex Tate curve

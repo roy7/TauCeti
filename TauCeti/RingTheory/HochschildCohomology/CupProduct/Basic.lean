@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Multilinear.TensorProduct
-public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
+import TauCeti.Algebra.Homology.ModuleCat.Bilinear
 public import TauCeti.RingTheory.HochschildCohomology.Bimodule
 import Mathlib.Tactic.Module
 import TauCeti.Data.Fin.Tuple.Basic

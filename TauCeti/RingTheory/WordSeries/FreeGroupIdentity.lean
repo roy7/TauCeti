@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Computability.FreeGroupIdentityLanguage
 public import TauCeti.RingTheory.WordSeries.Algebraic
+import TauCeti.Computability.Language
 
 /-!
 # The identity language of a free group is algebraic

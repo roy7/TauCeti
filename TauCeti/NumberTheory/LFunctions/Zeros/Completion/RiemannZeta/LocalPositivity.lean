@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform.IntervalSupport
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Digamma.Basic
+import TauCeti.Analysis.MellinTransform.IntervalSupport
+import TauCeti.Analysis.SpecialFunctions.Gamma.Digamma.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.WeilForm
 import TauCeti.Analysis.MellinTransform.Decay
 import TauCeti.Analysis.MellinTransform.Plancherel
@@ -16,6 +16,11 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.ExplicitFormula
 import TauCeti.Topology.Instances.Real.TSupport
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
+import TauCeti.Analysis.MellinTransform.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local positivity of Weil's quadratic form

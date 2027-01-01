@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # Decomposable exterior vectors

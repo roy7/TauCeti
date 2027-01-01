@@ -8,10 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Pointed.Quotient
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ExactOrder
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.GammaSet
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The complex moduli of elliptic curves with a point of order `N`

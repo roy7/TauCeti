@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Galois
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import Mathlib.Analysis.Normed.Field.Instances
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
 import TauCeti.RingTheory.RootsOfUnity.Endomorphism
 import TauCeti.Topology.Algebra.UniformRing
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Arithmetic inertia acts unipotently on Tate-curve torsion

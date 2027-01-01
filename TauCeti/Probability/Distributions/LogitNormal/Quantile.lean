@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.LogitNormal.Basic
 public import TauCeti.Probability.Quantile
 import TauCeti.Probability.Distributions.Gaussian.Quantile
 import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.Dirac
 
 /-!
 # Quantiles of logit-normal laws

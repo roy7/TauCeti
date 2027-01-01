@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Residue
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Residue
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # The origin and trivial-zero terms of the Dedekind zeta Riesz formula

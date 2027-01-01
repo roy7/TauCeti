@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.DirectIndex
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Index
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.UnitQuotient
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
+import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The index theorem for quadratic norms, and bimultiplicativity of the local Hilbert symbol

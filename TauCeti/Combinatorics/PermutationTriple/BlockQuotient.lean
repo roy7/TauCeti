@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.Primitivity.Defs
-public import TauCeti.GroupTheory.Perm.Imprimitivity
-public import TauCeti.GroupTheory.Perm.Semiconj
+import TauCeti.GroupTheory.Perm.Imprimitivity
+import TauCeti.GroupTheory.Perm.Semiconj
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import Mathlib.Tactic.Linarith
 import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Quotient triples by blocks

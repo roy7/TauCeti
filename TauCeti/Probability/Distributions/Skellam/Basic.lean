@@ -6,10 +6,11 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-public import TauCeti.Probability.Distributions.Poisson.Measurability
-public import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
 
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # The Skellam distribution

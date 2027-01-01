@@ -5,7 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Connected
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Connected
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Normal diagonalizable subgroups are central

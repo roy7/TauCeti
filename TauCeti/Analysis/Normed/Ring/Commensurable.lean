@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Ring.LogGauge.Rational
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.UnitBall
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Order properties and discrete-ring comparison for rational valuations

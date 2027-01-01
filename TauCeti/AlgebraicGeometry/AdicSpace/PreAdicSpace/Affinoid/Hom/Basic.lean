@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Plus.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Stalk.GlobalSections
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
 public import Mathlib.CategoryTheory.HomCongr
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.PresentationLimit
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Recovering Huber-pair maps from affinoid morphisms

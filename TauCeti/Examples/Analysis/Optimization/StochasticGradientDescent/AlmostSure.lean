@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Optimization.StochasticGradientDescent.AlmostSure
+import TauCeti.Analysis.Optimization.StochasticGradientDescent.AlmostSure
 import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.PSeries
 import TauCeti.MeasureTheory.Function.UniformIntegrable
+public import TauCeti.Analysis.Optimization.StochasticGradientDescent
 
 /-!
 # Step sizes for the almost sure convergence of stochastic gradient descent

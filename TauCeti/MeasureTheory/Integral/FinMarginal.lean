@@ -11,6 +11,7 @@ import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.MeasureTheory.Constructions.Pi.Append
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # Marginals of a density of `N` variables over its first `s` variables

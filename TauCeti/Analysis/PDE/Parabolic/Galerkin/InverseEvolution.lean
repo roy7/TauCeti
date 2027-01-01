@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SolutionMap
 public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parabolic equations through their elliptic inverses

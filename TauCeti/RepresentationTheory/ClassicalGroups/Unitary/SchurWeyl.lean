@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.Matrix.Kronecker.FactorPermutation
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Power
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Unitary
 import TauCeti.RepresentationTheory.Symmetric.TensorAction.GeneralLinear
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Schur–Weyl duality for the unitary group

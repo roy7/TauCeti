@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Injective
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Compactness.Injectivity
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps close to an embedding in `C¹` are embeddings

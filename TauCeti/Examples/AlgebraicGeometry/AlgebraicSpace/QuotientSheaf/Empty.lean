@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleEquivRel.Examples
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleEquivRel.Examples
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
+public import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
+public import TauCeti.CategoryTheory.Sites.QuotientSheaf
 
 /-!
 # The quotient sheaf of the empty pre-relation does not restrict along coverings

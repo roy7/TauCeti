@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSqua
 public import TauCeti.Order.Northcott.Int
 import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Isogeny
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.LocalSquareClass
+public import TauCeti.NumberTheory.FundamentalDiscriminant
 
 /-!
 # The even Goldfeld conjecture

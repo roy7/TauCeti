@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RamificationInertia.Ramification
-public import TauCeti.Algebra.DirectSum.Comap
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.Algebra.DirectSum.Comap
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!

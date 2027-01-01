@@ -9,6 +9,8 @@ public import TauCeti.CategoryTheory.Triangulated.Slicing.Map
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.Action
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.Metric
 import TauCeti.CategoryTheory.EssentialImage
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration.Map
+import TauCeti.CategoryTheory.ObjectProperty.Map
 
 /-!
 # The image of a stability condition under a triangulated equivalence

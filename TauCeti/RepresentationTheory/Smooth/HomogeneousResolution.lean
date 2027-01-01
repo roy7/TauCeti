@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Homology.FullSubcategory
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
 public import TauCeti.RepresentationTheory.Smooth.DiscreteComparison
-public import TauCeti.RepresentationTheory.Smooth.Exact
+import TauCeti.RepresentationTheory.Smooth.Exact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The homogeneous resolution of a smooth representation

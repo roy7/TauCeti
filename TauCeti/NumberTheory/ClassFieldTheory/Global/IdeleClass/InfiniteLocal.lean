@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ArtinMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ComplexConjugation
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Archimedean components of the absolute global Artin map

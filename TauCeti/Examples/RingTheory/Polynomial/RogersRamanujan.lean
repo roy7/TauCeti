@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.RogersRamanujan
+import TauCeti.RingTheory.Polynomial.RogersRamanujan
 
 /-!
 # Examples of Schur's polynomial identities

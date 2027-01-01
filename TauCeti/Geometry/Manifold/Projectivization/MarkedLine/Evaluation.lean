@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Geometry.Manifold.Projectivization.Map
 public import TauCeti.Geometry.Manifold.Projectivization.MarkedLine
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.LinearAlgebra.Pi
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The space of three-pointed lines and its evaluation map

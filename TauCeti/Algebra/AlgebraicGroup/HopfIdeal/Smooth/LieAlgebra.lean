@@ -12,6 +12,12 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Dimension
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.RingTheory.Derivation.Idempotent
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Smooth closed subgroups with the full Lie algebra

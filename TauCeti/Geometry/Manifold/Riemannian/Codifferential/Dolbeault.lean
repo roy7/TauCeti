@@ -11,6 +11,8 @@ import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType.Vanishing
 import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The type components `∂*` and `∂bar*` of the codifferential

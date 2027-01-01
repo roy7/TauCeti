@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Projectivization.DirectSum
+import TauCeti.Topology.VectorBundle.Projectivization.DirectSum
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
 import TauCeti.Algebra.BigOperators.Ring.Finset
+public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Whitney sum formula for Stiefel–Whitney classes

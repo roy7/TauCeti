@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Lie.Orthogonal.CoadjointOrbit
 public import TauCeti.RepresentationTheory.SU2.LieAlgebra
 public import TauCeti.RepresentationTheory.SU2.StandardBasis
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The coadjoint orbits of `SU(2)`

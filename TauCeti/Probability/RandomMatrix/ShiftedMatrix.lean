@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Shifted and scaled entry arrays

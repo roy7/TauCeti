@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Levy.Cdf
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Levy.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Quantile
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.Levy.Basic
+public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Lévy laws

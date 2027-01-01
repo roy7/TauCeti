@@ -7,7 +7,12 @@ module
 
 public import TauCeti.CategoryTheory.Linear.Mat
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
-public import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Monoidal.Linear
+public import Mathlib.CategoryTheory.Monoidal.Linear
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Monoidal linearity of the matrix category

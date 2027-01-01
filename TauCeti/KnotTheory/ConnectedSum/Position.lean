@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Basic
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.SphereBoost
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Straightening
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Straightening
 public import TauCeti.KnotTheory.ConnectedSum.Concordance
 import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Sphere
 

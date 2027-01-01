@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Symmetries.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading of diagram reflections of the quiver Hecke algebra

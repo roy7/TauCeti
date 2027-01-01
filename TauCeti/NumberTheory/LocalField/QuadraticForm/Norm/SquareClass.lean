@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.SquareClasses
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Uniformizer
-public import TauCeti.NumberTheory.LocalField.Squares
-public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Uniformizer
+import TauCeti.NumberTheory.LocalField.Squares
+import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import Mathlib.Data.Set.Card
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Square classes in the uniformizer norm family

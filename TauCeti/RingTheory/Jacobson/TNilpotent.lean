@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Superfluous
+import TauCeti.Algebra.Module.Submodule.Superfluous
 
 import TauCeti.Algebra.Module.BassModule
+public import TauCeti.Order.Superfluous
+public import Mathlib.Algebra.Algebra.Operations
+public import Mathlib.RingTheory.Ideal.Defs
 
 /-!
 # Left T-nilpotence and Nakayama's lemma for all modules

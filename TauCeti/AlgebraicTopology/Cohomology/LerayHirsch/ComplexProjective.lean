@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.FiniteCover
-public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.FiniteCover
+import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
 public import TauCeti.Topology.VectorBundle.Projectivization.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Leray–Hirsch theorem for bundles with fibre `CPᴺ`

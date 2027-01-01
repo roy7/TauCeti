@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Local
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
 import TauCeti.NumberTheory.LFunctions.Zeros.Counting.CappedReciprocal
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Window
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weighted counts of Dirichlet zeros

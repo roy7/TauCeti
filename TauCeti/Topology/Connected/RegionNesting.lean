@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.Frontier
+import TauCeti.Topology.Frontier
 public import Mathlib.Order.Preorder.Finite
+public import Mathlib.Topology.Connected.Basic
 
 /-!
 # Region comparison and innermost selection

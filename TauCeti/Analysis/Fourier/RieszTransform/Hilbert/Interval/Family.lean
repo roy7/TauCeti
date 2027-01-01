@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Family
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
-public import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Analysis.Fourier.Multiplier.Family
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
+import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.RandomizedInterval
 import TauCeti.Analysis.Normed.Operator.RBounded.Dense
 import TauCeti.MeasureTheory.Measure.Haar.Basic
 import TauCeti.Probability.RandomSums.CoefficientLaw.Phase
+public import TauCeti.Analysis.Fourier.Multiplier.Algebra
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds for interval projections

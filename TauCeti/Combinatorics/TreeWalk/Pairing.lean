@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.PlanarMatching.DyckWord
 public import TauCeti.Combinatorics.TreeWalk.Basic
-public import TauCeti.Combinatorics.TreeWalk.Leading
+import TauCeti.Combinatorics.TreeWalk.Leading
 import Mathlib.Data.Fintype.Fin
 
 /-!

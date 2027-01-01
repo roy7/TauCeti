@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import TauCeti.Geometry.Manifold.DifferentialForm.TestDual
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.DualDensityTest
+import TauCeti.Geometry.Manifold.VectorBundle.Section.DualDensityTest
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 
 /-!
 # Test forms and currents on a manifold

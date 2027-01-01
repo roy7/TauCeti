@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 public import TauCeti.Geometry.Toric.Delzant.Basic
 import Mathlib.Analysis.Real.Cardinality
 import Mathlib.LinearAlgebra.Countable
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral weights of the weight model

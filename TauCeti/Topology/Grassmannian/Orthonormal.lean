@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.CrossProduct
-public import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
+import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.Topology.Grassmannian.Basic
 import TauCeti.LinearAlgebra.Matrix.Module
+public import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 
 /-!
 # Orthonormal frames and compactness of finite Grassmannians

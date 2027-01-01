@@ -17,6 +17,10 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arcsin
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TwoMulIntMulPi
 import TauCeti.LinearAlgebra.Basis.Fin
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Algebra.Module.ZLattice.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse–Bott regularity of the sheared torus

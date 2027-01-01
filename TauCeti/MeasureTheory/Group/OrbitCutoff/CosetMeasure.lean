@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
-public import TauCeti.MeasureTheory.Measure.WithDensity.Fibre
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Measure.WithDensity.Fibre
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
 
 /-!
 # Coset measures from orbit cutoffs

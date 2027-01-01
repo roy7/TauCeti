@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Boundary
+import TauCeti.Analysis.Convex.Polyhedron.Boundary
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Topology.Algebra.Affine.Span
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
+public import Mathlib.Analysis.Convex.Intrinsic
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
 
 /-!
 # Singular support of wall families

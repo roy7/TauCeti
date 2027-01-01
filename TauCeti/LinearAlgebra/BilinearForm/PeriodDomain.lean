@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.Projectivization.Basic
 
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 
 /-!
 # The period domain of a real bilinear form

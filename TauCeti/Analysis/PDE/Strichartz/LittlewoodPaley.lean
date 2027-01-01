@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LittlewoodPaley
+import TauCeti.Analysis.Fourier.LittlewoodPaley
 import Mathlib.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Reconstruction
 import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Function.LpSeminorm.SquareSum
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
+public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 
 /-!
 # Summing frequency-localized mixed-norm estimates over Littlewood–Paley blocks

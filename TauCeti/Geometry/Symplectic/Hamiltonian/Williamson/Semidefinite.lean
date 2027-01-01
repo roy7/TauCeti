@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
-import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Lie.SkewAdjoint
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.SkewAdjoint
 
 /-!
 # Semidefinite members of a torus of compact elements of `sp(V, ω)`

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Algebra.Ring.Real
 public import Mathlib.Topology.ContinuousOn
-public import TauCeti.Analysis.Convex.Between
+import TauCeti.Analysis.Convex.Between
 public import TauCeti.Analysis.Convex.Polyhedron.Basic
+public import Mathlib.Analysis.Convex.Between
 
 /-!
 # Piecewise-linear maps between real topological vector spaces

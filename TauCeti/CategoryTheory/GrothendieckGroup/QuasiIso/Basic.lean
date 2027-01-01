@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
-public import TauCeti.Algebra.Homology.HomologicalComplex.Double
+import TauCeti.Algebra.Homology.HomologicalComplex.Double
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
 import Mathlib.Algebra.Ring.Periodic
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
+public import Mathlib.Algebra.Homology.Double
 
 /-!
 # `K₀` of a class of complexes modulo quasi-isomorphisms

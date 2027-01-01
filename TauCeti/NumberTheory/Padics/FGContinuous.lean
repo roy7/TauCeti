@@ -9,12 +9,13 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 public import TauCeti.RepresentationTheory.Continuous.FGContinuous
-public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
+import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.NumberTheory.Padics.Module
 import TauCeti.NumberTheory.Padics.PadicInt.ModuleTopology
 import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.Topology.Algebra.Ring.Compact
+import TauCeti.NumberTheory.Padics.Basic
 
 /-!
 # FG-continuous functions over `ℤ_p`

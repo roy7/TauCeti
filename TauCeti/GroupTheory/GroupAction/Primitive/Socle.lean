@@ -15,6 +15,7 @@ import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.GroupAction.Regular.Basic
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.Centralizer.Transitive
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
 
 /-!
 # The socle of a primitive permutation group

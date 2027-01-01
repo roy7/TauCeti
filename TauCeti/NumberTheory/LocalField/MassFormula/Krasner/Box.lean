@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Integral
-public import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.Integral
+import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Separable
+public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Region
+public import TauCeti.FieldTheory.IntermediateField.RootCount
+public import TauCeti.RingTheory.Polynomial.Eisenstein.Ore
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 
 /-!
 # Krasner's discriminant boxes in Eisenstein coefficient space

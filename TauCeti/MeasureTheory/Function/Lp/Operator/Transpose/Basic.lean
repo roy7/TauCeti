@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
-public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Function.Lp.Star
 import TauCeti.Analysis.InnerProductSpace.L2.Star
 
 /-!

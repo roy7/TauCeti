@@ -8,7 +8,10 @@ module
 public import TauCeti.Algebra.NilHecke.GradedSimple
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Duality
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.PerfectPairing.GradedTrilinearProduct
+import TauCeti.LinearAlgebra.PerfectPairing.GradedTrilinearProduct
+import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees of the coinvariant Poincaré pairing

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.ERealExp
-public import TauCeti.Probability.Moments.CompactDeterminacy
+import TauCeti.Analysis.SpecialFunctions.Log.ERealExp
+import TauCeti.Probability.Moments.CompactDeterminacy
 public import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 public import Mathlib.Probability.IdentDistrib
 import Mathlib.Data.EReal.BigOperators

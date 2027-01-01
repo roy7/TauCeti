@@ -8,6 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Product
 public import TauCeti.Geometry.Manifold.Groupoid.Fibers
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Lie action groupoids

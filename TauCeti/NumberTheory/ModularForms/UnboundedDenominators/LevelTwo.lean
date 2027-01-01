@@ -7,8 +7,11 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.LambdaField
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
-public import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
 import TauCeti.NumberTheory.ModularForms.ModularLambda.FunctionRing
+import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # `ℚ(λ)` is the field of rational modular functions generated at level `2`

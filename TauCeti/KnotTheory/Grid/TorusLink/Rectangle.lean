@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.TorusLink.Basic
 public import TauCeti.KnotTheory.Grid.Unblocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rectangles into the `X`-marking state of a torus link grid

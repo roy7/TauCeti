@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.Measure.Differentiable
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
 import TauCeti.MeasureTheory.Function.LusinN.MeasurableImage
+import TauCeti.MeasureTheory.MeasurableSpace.Graph
 
 /-!
 # Riemannian volume of an image under a differential bound

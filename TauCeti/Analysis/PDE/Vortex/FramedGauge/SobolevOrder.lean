@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Divisor
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev moduli of framed vortices do not depend on the Sobolev order

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import Mathlib.Order.SaddlePoint
-public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
 public import TauCeti.GameTheory.Bimatrix.Approximate
 import Mathlib.Tactic.Linarith
 import Mathlib.Topology.Instances.Matrix

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 public import Mathlib.Dynamics.TopologicalEntropy.NetEntropy
-public import TauCeti.Dynamics.OrbitWindow.Factor
+import TauCeti.Dynamics.OrbitWindow.Factor
+public import TauCeti.Dynamics.OrbitWindow
 
 /-!
 # Finite-window spanning and separated sets

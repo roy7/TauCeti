@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus.Normal
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus.Normal
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Geometry.Manifold.TubularNeighborhood.PrescribedDifferential
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative
 import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative.Equivariant
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.FixedPoints
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic neighbourhood theorem

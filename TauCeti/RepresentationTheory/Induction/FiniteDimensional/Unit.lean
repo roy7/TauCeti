@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 public import TauCeti.RepresentationTheory.Induction.Restriction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The unit map into an induced representation

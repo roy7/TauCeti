@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Orbits
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Presentation
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Orbits
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Presentation
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Basic
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 
 /-!
 # The order of the McLaughlin permutation model

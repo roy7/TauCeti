@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Vector
-public import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.Algebra.Lie.Sl2.Spectrum
 public import Mathlib.Analysis.Real.Sqrt
-import Mathlib.LinearAlgebra.Reflection
+public import Mathlib.LinearAlgebra.Reflection
 import TauCeti.LinearAlgebra.BilinearForm.Coroot
+public import Mathlib.Algebra.Lie.Sl2
 
 /-!
 # The `𝔰𝔩₂` triple of a restricted root and integrality

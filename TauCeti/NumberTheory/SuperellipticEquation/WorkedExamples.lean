@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Factorization.PowMul
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.BinaryForm
+import TauCeti.Data.Nat.Factorization.PowMul
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.BinaryForm
+import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Basic.Finite.Defs
+public import Mathlib.Algebra.Group.Int.Defs
 
 /-!
 # The superelliptic equation `y ^ 3 = 2 x (x - 3)` via Thue equations

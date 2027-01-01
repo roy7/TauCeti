@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Substitution
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Pseudocharacter.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Pseudocharacters and substitution of words

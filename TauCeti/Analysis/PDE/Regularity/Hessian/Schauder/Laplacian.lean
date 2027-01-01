@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.WholeSpace
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.WholeSpace
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.HolderNorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The scale-invariant Schauder estimate for the Laplacian on the whole space

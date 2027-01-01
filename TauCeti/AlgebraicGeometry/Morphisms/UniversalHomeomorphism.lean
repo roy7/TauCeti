@@ -9,11 +9,12 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Morphisms.Integral
 public import Mathlib.FieldTheory.IsPerfectClosure
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
-public import TauCeti.Topology.Sheaves.Homeomorph
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
+import TauCeti.Topology.Sheaves.Homeomorph
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.RingTheory.Perfect.IsPRadical.Spectrum
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective
 
 /-!
 # Universal homeomorphisms of schemes

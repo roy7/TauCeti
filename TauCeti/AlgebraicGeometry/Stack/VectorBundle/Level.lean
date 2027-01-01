@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
 public import TauCeti.CategoryTheory.Sites.Descent.Mapping.Framed
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
 import TauCeti.CategoryTheory.Sites.Descent.Core
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Vector bundles with full level structure

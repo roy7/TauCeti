@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Truncated.Convective
+import TauCeti.Analysis.PDE.Incompressible.Truncated.Convective
 import TauCeti.Analysis.Calculus.Deriv.Norm.Sq
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.Analysis.ODE.Gronwall.Power
@@ -13,6 +13,8 @@ import TauCeti.Analysis.ODE.Nonautonomous
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation.BandLimited
 import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation.Complexification
+public import TauCeti.Analysis.PDE.Incompressible.Convective.BesselPotential
+public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.BesselPotential
 
 /-!
 # The Fourier-truncated Euler and Navier–Stokes equations

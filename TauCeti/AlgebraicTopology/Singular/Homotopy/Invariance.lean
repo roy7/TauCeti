@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 public import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
 public import Mathlib.Topology.Homotopy.Equiv
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
 import Mathlib.CategoryTheory.MorphismProperty.Retract
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homotopy invariance of relative singular homology

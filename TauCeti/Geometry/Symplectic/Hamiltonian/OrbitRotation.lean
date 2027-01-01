@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Geometry.Symplectic.ConleyZehnder.Homotopy
 import TauCeti.LinearAlgebra.Eigenspace.Comp
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Rotating the time origin of a Hamiltonian orbit

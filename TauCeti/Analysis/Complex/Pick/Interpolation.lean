@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Analysis.Complex.Pick.InverseStep
+import TauCeti.Analysis.Complex.Pick.InverseStep
 import Mathlib.Data.Fintype.Option
 import Mathlib.Topology.Separation.Hausdorff
 import TauCeti.Analysis.Complex.Conformal.Moebius
@@ -15,6 +15,11 @@ import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.SchurComplement.Rank
+public import TauCeti.Analysis.Complex.Pick.Schur
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Pick's interpolation theorem

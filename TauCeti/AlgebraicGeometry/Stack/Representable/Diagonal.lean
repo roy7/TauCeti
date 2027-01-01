@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Pi
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
-public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.Diagonal.Pi
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.Diagonal.Pi
 
 import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
+public import TauCeti.AlgebraicGeometry.Stack.Representable
 
 /-!
 # The diagonal of a stack in groupoids is representable iff its points are

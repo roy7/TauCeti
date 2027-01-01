@@ -9,10 +9,12 @@ public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import TauCeti.MeasureTheory.Function.CurveAction.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-public import TauCeti.MeasureTheory.Measure.Tight.ContinuousMap
+import TauCeti.MeasureTheory.Measure.Tight.ContinuousMap
 import TauCeti.Analysis.Normed.Lp.AscoliCounterexample
 import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
 import TauCeti.MeasureTheory.Measure.Tight.Basic
+public import Mathlib.MeasureTheory.Measure.Tight
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tightness and closedness of laws of curves with bounded expected action

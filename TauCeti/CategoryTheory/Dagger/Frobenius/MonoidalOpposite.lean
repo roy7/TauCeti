@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Dagger.Frobenius
 public import TauCeti.CategoryTheory.Dagger.Monoidal.Opposite
-public import TauCeti.CategoryTheory.Monoidal.Opposite.Mon
+import TauCeti.CategoryTheory.Monoidal.Opposite.Mon
+public import Mathlib.CategoryTheory.Monoidal.Opposite.Mon
 
 /-!
 # Opposites of dagger Frobenius objects

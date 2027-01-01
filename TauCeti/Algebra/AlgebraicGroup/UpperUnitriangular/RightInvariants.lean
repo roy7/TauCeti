@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
-public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Localization
+import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Localization
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.ColumnInvariants
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Basic
+import Mathlib.RingTheory.PiTensorProduct
+public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Coordinate.HopfAlgebra
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Right invariants of the upper unitriangular group on matrices and on `GLₙ`

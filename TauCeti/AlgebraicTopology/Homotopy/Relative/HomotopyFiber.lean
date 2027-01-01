@@ -8,7 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Group
 public import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
 public import TauCeti.Topology.Homotopy.MappingPath.Exact
-public import TauCeti.Topology.Homotopy.MappingPath.Transport
+import TauCeti.Topology.Homotopy.MappingPath.Transport
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Category.TopPair
 
 /-!
 # Relative homotopy groups and the homotopy fibre of the inclusion

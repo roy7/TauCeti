@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.RepresentationTheory.FinitelyGenerated
+import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.FinitelyGenerated
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 public import Mathlib.RingTheory.FiniteLength
 public import Mathlib.RingTheory.KrullDimension.Basic

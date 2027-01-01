@@ -13,6 +13,8 @@ import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Divergence
 import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Sobolev
 import TauCeti.Analysis.Sobolev.WeakDeriv.Coordinates
 import TauCeti.MeasureTheory.Function.Lp.HilbertSchmidt
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The pressure of the linear Stokes system

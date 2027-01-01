@@ -8,11 +8,13 @@ module
 public import Mathlib.GroupTheory.PGroup
 public import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 import Mathlib.Topology.Algebra.ClopenNhdofOne
 import Mathlib.Topology.Separation.Connected
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Pro-p groups

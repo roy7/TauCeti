@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Limits.Connected
 public import Mathlib.CategoryTheory.Limits.Types.Limits
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
-public import TauCeti.CategoryTheory.Limits.Types.Sections
+import TauCeti.CategoryTheory.Limits.Types.Sections
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tilde-limits of adic spaces

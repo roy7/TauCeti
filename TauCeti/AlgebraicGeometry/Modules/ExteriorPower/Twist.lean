@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Modules.Tensor.AffineSections
 import TauCeti.LinearAlgebra.ExteriorPower.Twist
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 
 /-!
 # Exterior powers of a twist by a line bundle

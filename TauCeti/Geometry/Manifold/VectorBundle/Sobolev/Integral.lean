@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.PositiveDensity
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.PositiveDensity
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrating Sobolev sections against continuous covector fields

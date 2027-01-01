@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Adapted points from Weil data

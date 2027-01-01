@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Vanishing of the cohomology of line bundles on a curve above degree one

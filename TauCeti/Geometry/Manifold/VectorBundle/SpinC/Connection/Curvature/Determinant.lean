@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature.HalfSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature.HalfSpinor
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
 import TauCeti.Geometry.Lie.FundamentalVectorField.Character
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The curvature of the determinant line of a `Spinᶜ` structure

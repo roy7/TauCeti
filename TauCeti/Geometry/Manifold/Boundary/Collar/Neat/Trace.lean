@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Neat.Isotopy
-public import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.LinearAlgebra.Quotient.Prod
 import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The collared trace of a neat isotopy

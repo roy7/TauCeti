@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Ring.QInteger
 public import TauCeti.RingTheory.PowerSeries.CyclotomicSeries
 import Mathlib.Algebra.Ring.Regular
 import Mathlib.RingTheory.PowerSeries.Inverse
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `q`-integers and `q`-factorials in power series rings

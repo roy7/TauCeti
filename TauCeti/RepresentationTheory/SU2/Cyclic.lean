@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.Analysis.Complex.RootsOfUnity.Circle
+import TauCeti.Analysis.Complex.RootsOfUnity.Circle
 public import TauCeti.RepresentationTheory.SU2.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Concrete cyclic subgroups of SU(2)

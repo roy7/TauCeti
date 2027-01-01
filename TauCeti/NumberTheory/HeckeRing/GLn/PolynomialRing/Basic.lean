@@ -8,6 +8,10 @@ module
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.NumberTheory.HeckeRing.GL2.Basic
 public import TauCeti.NumberTheory.HeckeRing.GLn.PrimeDecomposition
+public import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generators of the `p`-local Hecke ring

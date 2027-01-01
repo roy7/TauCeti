@@ -10,6 +10,7 @@ import TauCeti.Algebra.Group.AddChar.Order
 import TauCeti.Analysis.Complex.AppellHumbert.SelfDual
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
 
 /-!
 # Theta coordinates of a polarized period map and the theta law

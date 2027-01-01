@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Valuation.RigidElement.ValuationSubring
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Push
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Group.Submonoid.OfUnits
 
 /-!
 # Creating valuations from rigid elements

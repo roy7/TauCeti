@@ -16,6 +16,7 @@ import TauCeti.Probability.PointProcess.Poisson.Covariance
 import TauCeti.Probability.PointProcess.Poisson.Martingale
 import TauCeti.Topology.Order.Cadlag.UniformLimit
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Order
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The compensated sum of the small marks converges uniformly on bounded time intervals

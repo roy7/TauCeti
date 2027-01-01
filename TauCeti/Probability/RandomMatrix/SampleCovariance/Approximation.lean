@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.SampleCovariance.Concentration
+import TauCeti.Probability.RandomMatrix.SampleCovariance.Concentration
 
 import TauCeti.Analysis.Matrix.SpectralMeasure.CovariancePerturbation
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -15,6 +15,11 @@ import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Separable
 import TauCeti.Probability.Moments.BoundedApproximation
 import TauCeti.Probability.RandomMatrix.Frobenius
 import Mathlib.MeasureTheory.Measure.Portmanteau
+public import TauCeti.Probability.RandomMatrix.SampleCovariance.ExpectedSpectralMeasure
+import TauCeti.Probability.Independence.Matrix
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bounded-entry reduction for sample covariance limits

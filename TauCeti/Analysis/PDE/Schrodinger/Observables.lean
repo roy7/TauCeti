@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
-public import TauCeti.Analysis.Fourier.LpSpace.Modulation
+import TauCeti.Analysis.Fourier.LpSpace.Modulation
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Fourier.LpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The momentum and the variance of an `L²` function

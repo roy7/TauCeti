@@ -5,8 +5,12 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Cont.OfIdeal
-public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Cont.OfIdeal
+import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
+public import TauCeti.AlgebraicGeometry.AdicSpace.Cont.Basic
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Spectral.SpectralMap
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `Cont A` is a spectral space: the second half of Wedhorn's Corollary 7.12

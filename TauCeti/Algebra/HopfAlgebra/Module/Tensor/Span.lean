@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Module.Regular
+import TauCeti.Algebra.HopfAlgebra.Module.Regular
 import TauCeti.Algebra.Coalgebra.Basic
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.Span.Image2
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+import TauCeti.Algebra.HopfAlgebra.Antipode
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Generators of a coproduct tensor product

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.Fpqc
 public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum
 import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.QuasiAffine
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
+import TauCeti.AlgebraicGeometry.Descent.Gluing
+public import TauCeti.AlgebraicGeometry.Descent.Open
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Ampleness and descent

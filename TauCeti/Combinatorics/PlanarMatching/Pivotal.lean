@@ -7,8 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
-public import TauCeti.Combinatorics.PlanarMatching.CornerDrag
-public import TauCeti.Combinatorics.PlanarMatching.Factorization
+import TauCeti.Combinatorics.PlanarMatching.CornerDrag
+import TauCeti.Combinatorics.PlanarMatching.Factorization
 public import TauCeti.Combinatorics.PlanarMatching.Rigid
 
 /-!

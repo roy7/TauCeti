@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
 public import Mathlib.Analysis.Normed.Field.Ultra
 
 import TauCeti.Algebra.Order.Archimedean.Basic
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Ring.UnitBall
+public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
+public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalization of Berkovich points over a valued field

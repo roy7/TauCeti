@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.GaloisGroup
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.RamifiedPrimes
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.ElementaryTwoQuotient
 
 /-!
 # The relative candidate-genus-field Galois group has the same order as `Cl⁺ / Cl⁺²`

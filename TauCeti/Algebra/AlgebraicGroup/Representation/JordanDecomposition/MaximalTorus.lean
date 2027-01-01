@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.ClosedFactors
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.ClosedFactors
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
 import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
 import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Commutative
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unique maximal torus of a commutative affine group

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.SquareClassGroup.Sign
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Range
+import TauCeti.FieldTheory.SquareClassGroup.Sign
+import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Range
+public import TauCeti.LinearAlgebra.QuadraticForm.DetSquareClass
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+public import TauCeti.Algebra.Order.Ring.Units
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The real spinor norm

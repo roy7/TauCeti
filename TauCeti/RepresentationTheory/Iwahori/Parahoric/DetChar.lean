@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Eigenvector
-public import TauCeti.RepresentationTheory.Iwahori.Parahoric.Character
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Eigenvector
+import TauCeti.RepresentationTheory.Iwahori.Parahoric.Character
 
 import TauCeti.Order.Monotone.FiberCard
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwist.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # `iwahoriOne`-fixed vectors from Hall-algebra determinant-character sums

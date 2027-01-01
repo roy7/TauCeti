@@ -9,6 +9,7 @@ public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
 public import TauCeti.Combinatorics.PlanarMatching.InsertArc
 import TauCeti.Algebra.TemperleyLieb.Category.Augmentation
 import TauCeti.Algebra.TemperleyLieb.SingleClasp
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The recursion for the coefficients of the Jones–Wenzl projections

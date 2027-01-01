@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Smooth.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Solvable.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Reduced
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Borel candidates under field extension

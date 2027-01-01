@@ -13,6 +13,8 @@ import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hopf's boundary-point lemma

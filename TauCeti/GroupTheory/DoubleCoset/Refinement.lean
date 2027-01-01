@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.GroupTheory.DoubleCoset.Fiber
 public import TauCeti.GroupTheory.DoubleCoset.Map
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 import Mathlib.Tactic.Group
+import TauCeti.GroupTheory.DoubleCoset.Finite
+import TauCeti.Data.Setoid.Basic
+public import Mathlib.Algebra.BigOperators.Finprod
 
 /-!
 # Fibres of class-set refinement

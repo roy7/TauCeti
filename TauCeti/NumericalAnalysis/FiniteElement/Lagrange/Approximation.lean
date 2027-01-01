@@ -17,6 +17,13 @@ import Mathlib.Topology.MetricSpace.Thickening
 
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.ScottZhang.Approximation
 import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Zero-boundary and mean-zero approximation by Lagrange elements

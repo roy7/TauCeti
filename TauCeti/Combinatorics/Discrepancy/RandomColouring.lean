@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import TauCeti.Combinatorics.Discrepancy.SetSystem
 import TauCeti.Probability.Distributions.Uniform.Finite.Hoeffding
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The random colouring bound for the discrepancy of a matrix

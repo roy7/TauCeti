@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
-public import TauCeti.Analysis.Normed.Operator.TruncatedNeumann
+import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+import TauCeti.Analysis.Normed.Operator.TruncatedNeumann
+public import TauCeti.Topology.MetricSpace.Contracting
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # The truncated Neumann series of the derivative of a parametrized fixed point

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic-potential regression

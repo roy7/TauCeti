@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.Basic
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Homology.CochainComplex.ExtExactness
+import TauCeti.Algebra.Homology.CochainComplex.ExtExactness
 import TauCeti.Algebra.Category.ModuleCat.Ext.Basic
 
 /-!

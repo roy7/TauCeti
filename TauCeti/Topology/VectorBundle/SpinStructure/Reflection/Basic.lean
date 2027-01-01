@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Reflection
 public import TauCeti.Topology.Algebra.CliffordAlgebra.RealForm
 public import TauCeti.Topology.VectorBundle.Orientation.OrthonormalFrame
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Orientation reversal of `Spinᶜ` structures

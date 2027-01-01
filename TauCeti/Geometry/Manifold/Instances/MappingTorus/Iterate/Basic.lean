@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Mapping tori of integer iterates

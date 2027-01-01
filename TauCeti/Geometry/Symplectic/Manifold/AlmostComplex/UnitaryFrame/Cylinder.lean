@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Truncation
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame.Matching
 import TauCeti.Topology.VectorBundle.Complex.Circle
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unitary frames along a cylinder

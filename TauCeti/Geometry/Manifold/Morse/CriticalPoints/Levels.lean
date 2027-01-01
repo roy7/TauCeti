@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Families of regular levels of a Morse function

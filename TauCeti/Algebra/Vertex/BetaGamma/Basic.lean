@@ -5,12 +5,16 @@ Authors: Leonardo Rastelli, Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Basic
-public import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
 public import Mathlib.RingTheory.Derivation.Lie
-public import TauCeti.Algebra.Vertex.Reconstruction
+import TauCeti.Algebra.Vertex.Reconstruction
 import TauCeti.Algebra.MvPolynomial.EulerOperator
 import TauCeti.RingTheory.MvPolynomial.Harmonic
+public import TauCeti.Algebra.Vertex.Axioms
+public import TauCeti.Algebra.Vertex.NthProduct
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The polynomial beta-gamma vertex algebra

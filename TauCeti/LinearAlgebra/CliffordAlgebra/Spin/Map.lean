@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Action
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Map
-import Mathlib.Algebra.Star.UnitaryStarAlgAut
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Map
+public import Mathlib.Algebra.Star.UnitaryStarAlgAut
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import Mathlib.LinearAlgebra.QuadraticForm.Prod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Functoriality of Spin groups

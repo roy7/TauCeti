@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Coset.CoverMultiplicity
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
+import TauCeti.MeasureTheory.Group.Coset.CoverMultiplicity
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Group.OpenSubgroup.Quotient
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+public import TauCeti.GroupTheory.Coset.CoverMultiplicity
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
 
 /-!
 # Integrals over a quotient as weighted sums over a cut

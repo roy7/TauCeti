@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Decomposition
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Decomposition
+public import TauCeti.Algebra.Group.Primary.Decomposition
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Subgroups and primary decomposition of finite modules

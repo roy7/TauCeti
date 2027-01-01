@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
-public import TauCeti.Analysis.Sobolev.Dilation
-public import TauCeti.Analysis.Sobolev.Wkp.Algebra
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.Sobolev.Dilation
+import TauCeti.Analysis.Sobolev.Wkp.Algebra
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
@@ -19,6 +19,9 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Semiclassical Sobolev norms on the whole space

@@ -11,6 +11,7 @@ public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.QuantumGroups.UqSl2.LadderModule.Schur
+import TauCeti.QuantumGroups.UqSl2.Antipode
 
 /-!
 # Contragredients of the signed ladder modules

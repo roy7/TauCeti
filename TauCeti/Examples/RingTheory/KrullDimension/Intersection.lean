@@ -8,6 +8,19 @@ module
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Intersection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import TauCeti.RingTheory.KrullDimension.Intersection
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Ideal
+import TauCeti.RingTheory.KrullDimension.Presentation
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.Polynomial.Ideal
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Examples of the affine dimension theorem

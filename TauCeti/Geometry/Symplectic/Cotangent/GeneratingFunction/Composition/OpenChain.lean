@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.GeneratedMap
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.GeneratedMap
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Data.Fin.Fold
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Legendre
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elimination of the internal vertices of an open chain of generating functions

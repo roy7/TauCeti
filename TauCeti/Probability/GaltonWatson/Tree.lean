@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.Combinatorics.Tree.Plane.LocalTopology
-public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 import TauCeti.Probability.ProductMeasure
+public import TauCeti.Combinatorics.Tree.Plane.LocallyFinite
 
 /-!
 # The Bienaymé–Galton–Watson tree

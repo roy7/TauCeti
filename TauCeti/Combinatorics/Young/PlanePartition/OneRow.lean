@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.Combinatorics.Young.PlanePartition.Basic
-import Mathlib.Data.List.ToFinsupp
+public import Mathlib.Data.List.ToFinsupp
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 
 /-!
 # Plane partitions with at most one row

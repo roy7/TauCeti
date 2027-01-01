@@ -14,6 +14,8 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Polynomial
 import TauCeti.Analysis.Sobolev.Dilation
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # No `W^{l,∞}` bound in the critical Sobolev embedding

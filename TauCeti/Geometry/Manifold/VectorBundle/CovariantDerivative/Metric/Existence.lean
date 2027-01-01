@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Affine
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Existence
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Affine
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Basic
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 
 /-!
 # Metric-compatible connections on real vector bundles

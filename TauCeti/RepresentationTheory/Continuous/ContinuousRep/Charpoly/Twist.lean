@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Algebra.ScaleRoots
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.Normed.Ring.CompactMonoid
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Characteristic polynomials and approximation under character twists

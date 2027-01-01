@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Nilpotent
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
 

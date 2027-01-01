@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+public import TauCeti.Geometry.Toric.Algebraic.Regular
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # The fan of projective space

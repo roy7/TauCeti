@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.FlatBoundary
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.VariableCoefficient
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.FlatBoundary
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.VariableCoefficient
 import TauCeti.Analysis.Holder.Lp
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Schauder estimates up to a flat boundary for coefficients of small oscillation

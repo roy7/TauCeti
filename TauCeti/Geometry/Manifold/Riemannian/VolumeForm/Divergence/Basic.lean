@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Alternating.Uncurry.Fin
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Divergence
 import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # The divergence and the Riemannian volume form

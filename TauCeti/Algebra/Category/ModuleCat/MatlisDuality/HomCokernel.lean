@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.FiniteLength
 public import TauCeti.CategoryTheory.Linear.HomCokernel.Basic
 import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Matlis duality on Hom cokernels

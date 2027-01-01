@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
+import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import Mathlib.RingTheory.Regular.Flat
@@ -19,6 +19,9 @@ import TauCeti.RingTheory.Depth.Basic
 import TauCeti.RingTheory.Depth.WeaklyRegular
 import TauCeti.RingTheory.Regular.Monomial
 import TauCeti.RingTheory.TensorProduct.Quotient
+public import TauCeti.AlgebraicGeometry.PuncturedSpectrum
+public import Mathlib.RingTheory.Depth.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Sections over the punctured spectrum of a quotient

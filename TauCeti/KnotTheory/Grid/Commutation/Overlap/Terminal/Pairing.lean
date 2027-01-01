@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Marking
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.RectangleMarking
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Marking
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.RectangleMarking
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Right
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Counted partners in the terminal-side self-pairing

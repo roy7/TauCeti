@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Adjacent
-public import TauCeti.Combinatorics.Young.BenderKnuth
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Adjacent
+import TauCeti.Combinatorics.Young.BenderKnuth
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+public import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Schur polynomials are symmetric

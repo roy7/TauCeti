@@ -9,7 +9,8 @@ module
 -- `middleLoopCount_flip`, and `BrauerDiagram.flip_capCup` used in the mirror stacking formulas
 -- below; it re-exports `TauCeti.Combinatorics.Brauer.LoopCount`, which supplies the middle-loop
 -- count the relations below are stated with.
-public import TauCeti.Combinatorics.Brauer.Flip
+import TauCeti.Combinatorics.Brauer.Flip
+public import TauCeti.Combinatorics.Brauer.LoopCount
 
 /-!
 # The Brauer generators and their relations

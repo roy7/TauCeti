@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The positive-form adjoint of a complexified Spin group

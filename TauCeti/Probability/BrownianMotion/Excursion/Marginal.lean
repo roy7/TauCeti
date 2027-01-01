@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.Lp.Complete
 import TauCeti.MeasureTheory.Measure.ContinuousMap
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Topology.UnitInterval.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The one-time marginals of the normalized Brownian excursion

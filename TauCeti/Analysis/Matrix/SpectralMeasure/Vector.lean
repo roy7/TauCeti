@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
 import TauCeti.Analysis.Matrix.Resolvent.Secular
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Scalar spectral measures of Hermitian matrices

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
 public import TauCeti.Analysis.InnerProductSpace.Dual
-public import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
 public import Mathlib.Analysis.InnerProductSpace.Trace
 
 /-!

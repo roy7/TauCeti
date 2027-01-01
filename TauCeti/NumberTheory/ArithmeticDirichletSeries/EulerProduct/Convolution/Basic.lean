@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convolution.Multiplicative
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convolution.Multiplicative
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Data
 import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Norm
 import TauCeti.NumberTheory.ArithmeticFunction.LFunction

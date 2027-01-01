@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
 import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.DotProduct
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Bounded truncated dual bases

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Injective
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Injective
 
 import Mathlib.Data.Fin.Tuple.Sort
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Surjective
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Realization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The realization homeomorphism for barycentric subdivision

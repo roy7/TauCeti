@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.Model
 public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth representatives across a half-space chart

@@ -6,11 +6,21 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
 import TauCeti.Algebra.Lie.Submodule.Finrank
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+public import Mathlib.RingTheory.RingHom.Smooth
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Lie dimensions of kernels of formally smooth group morphisms

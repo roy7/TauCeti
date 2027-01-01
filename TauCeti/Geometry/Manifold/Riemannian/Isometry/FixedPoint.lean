@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Equivariant exponential charts at fixed points of isometric actions

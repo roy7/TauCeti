@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Convergence
-public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Tightness
+import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Convergence
+import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Tightness
 public import TauCeti.Analysis.PDE.Incompressible.StrongEnergyInequality
 import TauCeti.Analysis.PDE.Incompressible.AubinLions
 import TauCeti.Analysis.PDE.Incompressible.WeakCompactness
@@ -18,6 +18,12 @@ import TauCeti.MeasureTheory.Function.Lp.WeakConvergence
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Order.Filter.AtTopBot
+import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Bounds
+public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Solution
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Leray's existence theorem for the Navier–Stokes equations

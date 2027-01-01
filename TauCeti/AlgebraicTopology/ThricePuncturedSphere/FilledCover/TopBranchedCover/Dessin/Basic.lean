@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Invariants
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Invariants
 public import TauCeti.Combinatorics.RibbonGraph.Connected.ClassInvariants
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Classification
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Deck
 
 /-!
 # Dessin classification of topological branched covers of the sphere

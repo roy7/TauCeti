@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.WeightedMaxNorm
-public import TauCeti.Probability.StochasticApproximation.Noise
+import TauCeti.Probability.StochasticApproximation.Noise
+import TauCeti.Analysis.SpecificLimits.Averaging
+public import Mathlib.Probability.Process.Adapted
 
 /-!
 # Asynchronous stochastic approximation

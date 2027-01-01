@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import TauCeti.LinearAlgebra.Dual.Contragredient.Pairing
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Fourier transforms of adelic linear dilations

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.OnRange
-public import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf
+import TauCeti.Algebra.Lie.OnRange
+import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf
 public import TauCeti.Analysis.Calculus.RightLineDeriv.Basic
 
 import TauCeti.Algebra.Lie.Unitary.Complexification
+public import TauCeti.Algebra.Lie.Unitary.Form
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Right derivatives along the unitary Lie algebra of a Hermitian form

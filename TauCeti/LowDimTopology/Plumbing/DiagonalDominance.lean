@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import Mathlib.Combinatorics.SimpleGraph.LapMatrix
-public import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+public import TauCeti.LowDimTopology.Plumbing.IntersectionForm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # A diagonal-dominance criterion for negative-definite plumbings

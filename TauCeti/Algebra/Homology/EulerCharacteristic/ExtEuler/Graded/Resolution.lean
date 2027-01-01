@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Additivity
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Quotient
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Resolution
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Additivity
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Quotient
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Resolution
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.CategoryTheory.Exact.Projective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Graded Ext-Euler admissibility from finite resolutions

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
-public import TauCeti.Geometry.Manifold.TwoForm.Closed
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Geometry.Manifold.TwoForm.Closed
 public import TauCeti.Geometry.Symplectic.Cotangent.StrongDual
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
-public import TauCeti.Geometry.Symplectic.Manifold.StronglyNondegenerate
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Reflexive
+import TauCeti.Geometry.Symplectic.Manifold.StronglyNondegenerate
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Reflexive
 
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Weak and strong nondegeneracy of the canonical form on `V × V*`

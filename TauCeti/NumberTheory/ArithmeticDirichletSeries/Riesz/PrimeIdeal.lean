@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Psi
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Ideal
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Ideal
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
 
 /-!
 # First Riesz sums of the ideal von Mangoldt function

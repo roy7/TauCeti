@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
-public import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
+import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
+import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
 import Mathlib.Analysis.Normed.Group.Tannery
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Diagonal operators in a Hilbert basis

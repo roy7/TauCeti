@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Complex.Norm
 public import Mathlib.Analysis.Matrix.Spectrum
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Adjoint
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Adjoint
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.InnerProduct
 import Mathlib.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Singular-value operator norm bounds for Schur matrices in the Weyl Gram norm

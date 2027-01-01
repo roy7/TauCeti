@@ -8,7 +8,8 @@ module
 import TauCeti.Algebra.MvPolynomial.Division
 import TauCeti.RingTheory.Derivation.Ideal
 public import TauCeti.RingTheory.Derivation.Localization
-public import TauCeti.RingTheory.Kaehler.MvPolynomial
+import TauCeti.RingTheory.Kaehler.MvPolynomial
+public import TauCeti.RingTheory.Kaehler.DualDerivation
 
 /-!
 # Logarithmic derivations

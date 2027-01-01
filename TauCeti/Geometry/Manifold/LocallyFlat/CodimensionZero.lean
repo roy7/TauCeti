@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Codimension-zero embeddings are locally flat

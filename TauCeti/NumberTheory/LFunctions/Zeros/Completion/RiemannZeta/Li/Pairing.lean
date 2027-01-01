@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.DiscLimit
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.DiscLimit
 import TauCeti.Algebra.Field.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Coefficients
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.TestFunction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The pairing of Li's test functions over the zeros

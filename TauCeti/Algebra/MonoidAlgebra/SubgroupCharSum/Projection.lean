@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Ring.Idempotent
 public import Mathlib.GroupTheory.Index
 public import TauCeti.Algebra.MonoidAlgebra.Star
-public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum.Mul
+import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum.Mul
 import Mathlib.Tactic.Abel
 import TauCeti.GroupTheory.Index.Basic
+public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
 
 /-!
 # Differences of subgroup averages

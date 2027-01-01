@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Cubic.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FromSections.FunctionField
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Cubic.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FromSections.FunctionField
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation.Charts
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BirationalGenusOne
 import TauCeti.AlgebraicGeometry.LineBundle.RatioDegree
@@ -14,6 +14,17 @@ import TauCeti.AlgebraicGeometry.Curves.Finite
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation.Coordinates
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cubic morphism on the closed fibre of a genus-one family

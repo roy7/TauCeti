@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.Elliptic
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.Split
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.Unipotent
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.LinearAlgebra.ExponentialPolynomial.Elliptic
+import TauCeti.LinearAlgebra.ExponentialPolynomial.Split
+import TauCeti.LinearAlgebra.ExponentialPolynomial.Unipotent
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.Topology.Connected.TypeTags
+import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
+public import TauCeti.LinearAlgebra.ExponentialPolynomial.MatrixFamily
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import TauCeti.Algebra.ExponentialPolynomial.Characters
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Real multiplicative Jordan decomposition

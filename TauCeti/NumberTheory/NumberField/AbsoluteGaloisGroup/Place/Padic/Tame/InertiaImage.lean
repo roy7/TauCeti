@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.InertiaCharacter
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
+import TauCeti.NumberTheory.LocalField.Tame.InertiaCharacter
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
 import TauCeti.FieldTheory.Kummer.Continuous
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.Valuation.RamificationGroup
+public import TauCeti.NumberTheory.LocalField.Henselian
+public import Mathlib.FieldTheory.KrullTopology
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Characters of inertia at a place of an algebraic closure, killed by a tame exponent

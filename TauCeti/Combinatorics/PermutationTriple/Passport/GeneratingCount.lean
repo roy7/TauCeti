@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PermutationTriple.Passport.SizeFormula
+import TauCeti.Combinatorics.PermutationTriple.Passport.SizeFormula
 public import TauCeti.Combinatorics.PermutationTriple.GeneratingCount
+public import TauCeti.Combinatorics.PermutationTriple.Passport.Count
 
 /-!
 # Passport sizes from generating counts

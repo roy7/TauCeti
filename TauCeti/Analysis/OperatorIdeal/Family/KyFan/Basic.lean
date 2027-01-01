@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.OperatorNorm
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Ky Fan operator-ideal families

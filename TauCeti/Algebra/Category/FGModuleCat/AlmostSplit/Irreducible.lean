@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.IrreducibleMorphism
 public import Mathlib.RingTheory.Artinian.Defs
 import TauCeti.Algebra.Category.FGModuleCat.Injective
 import TauCeti.Algebra.Category.FGModuleCat.Projective
 import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
 import TauCeti.CategoryTheory.AlmostSplit.Components
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Irreducible morphisms of finitely generated modules, among all modules

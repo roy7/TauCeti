@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import TauCeti.Combinatorics.Enumerative.InvolutionTransversal
-public import TauCeti.RingTheory.UniqueFactorizationDomain.SubsetProduct
+import TauCeti.RingTheory.UniqueFactorizationDomain.SubsetProduct
 
 /-!
 # Factoring a product of conjugate primes in a Dedekind domain

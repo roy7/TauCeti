@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Order.UpperLower.Prod
 public import TauCeti.Order.PFilter.Map
+import TauCeti.Order.PFilter
+import TauCeti.Order.Cofinal
 
 /-!
 # Filters on a product of preorders

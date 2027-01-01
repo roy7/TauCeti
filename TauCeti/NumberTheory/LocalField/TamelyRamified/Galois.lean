@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
 public import Mathlib.FieldTheory.KummerExtension
 import TauCeti.NumberTheory.LocalField.Teichmuller
+public import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Galois totally and tamely ramified extensions

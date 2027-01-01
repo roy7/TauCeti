@@ -8,8 +8,8 @@ module
 public import Mathlib.GroupTheory.Nilpotent
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Commutator
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.TensorIdeal
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.TensorIdeal
 
 /-!
 # Central series of closed subgroups of an affine group

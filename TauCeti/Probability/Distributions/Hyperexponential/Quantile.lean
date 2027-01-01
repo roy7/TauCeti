@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hyperexponential.Cdf
+import TauCeti.Probability.Distributions.Hyperexponential.Cdf
 public import TauCeti.Probability.Quantile
 import TauCeti.Probability.Distributions.Exponential.Quantile
+public import TauCeti.Probability.Distributions.Hyperexponential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Quantiles of hyperexponential laws

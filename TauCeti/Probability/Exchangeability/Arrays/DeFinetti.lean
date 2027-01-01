@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
-public import TauCeti.Probability.Exchangeability.Arrays.MixingLaw
-public import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
+import TauCeti.Probability.Exchangeability.Arrays.MixingLaw
+import TauCeti.Probability.DeFinetti.Theorem
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Process.Array.Block
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # De Finetti's theorem for exchangeable arrays

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.NoncommSymmetricFunction.Grading
 import TauCeti.Combinatorics.Enumerative.Composition.Refinement
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The ribbon basis of the noncommutative symmetric functions

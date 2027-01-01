@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Integral.Integrable
-public import TauCeti.Probability.Finance.SimpleStrategy.Refinement
-public import TauCeti.Probability.Process.ElementaryDensity
-public import TauCeti.Probability.Process.Predictable.Measure
+import TauCeti.Probability.Finance.SimpleStrategy.Refinement
+import TauCeti.Probability.Process.ElementaryDensity
+import TauCeti.Probability.Process.Predictable.Measure
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 import TauCeti.MeasureTheory.Integral.Lebesgue.Norm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Subsequence
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Approximation by bounded finite-grid holdings

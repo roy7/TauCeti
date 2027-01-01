@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LambdaRing.Binomial
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import TauCeti.RingTheory.LambdaRing.Binomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The evaluations `ev_a : Λ_ℤ → A` at small elements of λ-rings

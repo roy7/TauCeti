@@ -11,6 +11,10 @@ import TauCeti.Dynamics.Flow.ConnectingOrbit
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.TrajectoryBall
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.ZeroIndex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cancelling critical points along gradient trajectories

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Comparison
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Comparison
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Crossing
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Sign
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The gluing direction at a broken trajectory points outward

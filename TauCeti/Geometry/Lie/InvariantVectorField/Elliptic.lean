@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Interior
-public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
 public import TauCeti.Geometry.Manifold.VectorField.ComplexDerivation
 public import TauCeti.LinearAlgebra.BilinearForm.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
 import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 import TauCeti.Geometry.Lie.Tangent.LieEquiv

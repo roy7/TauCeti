@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Matrix.EckartYoung
 public import TauCeti.Analysis.Matrix.EuclideanLin.Projection
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The deterministic error bound of the randomized range finder

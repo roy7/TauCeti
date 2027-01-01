@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Symplectic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Symplectic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Subbundle
 import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Polar
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compatible complex structures and symplectic connections on the symplectic normal bundle

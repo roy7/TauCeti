@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.FubiniStudy
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.FubiniStudy
+public import TauCeti.Analysis.InnerProductSpace.FubiniStudy.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Charts
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Normalization checks for the Fubini–Study Hermitian form

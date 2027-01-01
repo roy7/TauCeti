@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
 import TauCeti.Probability.Process.Array.AldousHoover.NoiseSplit
 import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
 import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.CommonCoding
 import TauCeti.Probability.Exchangeability.Arrays.Strip.VertexCoding
+public import TauCeti.Probability.Process.Array.AldousHoover.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+import TauCeti.Probability.Kernel.Randomization
 
 /-!
 # The Aldous--Hoover representation of a separately exchangeable array

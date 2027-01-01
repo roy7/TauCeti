@@ -11,6 +11,9 @@ public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.UniversalProperty
 public import TauCeti.CategoryTheory.Aut.CategoricalQuotient
 import TauCeti.AlgebraicGeometry.Morphisms.Integral.TargetLocal
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quotients of schemes by finite groups with an invariant affine open cover

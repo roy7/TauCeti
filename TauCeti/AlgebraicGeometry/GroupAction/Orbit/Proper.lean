@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
-public import TauCeti.AlgebraicGeometry.GroupAction.ClosedOrbit
+import TauCeti.AlgebraicGeometry.GroupAction.ClosedOrbit
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!

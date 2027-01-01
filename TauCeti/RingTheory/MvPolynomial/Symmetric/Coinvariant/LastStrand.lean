@@ -7,6 +7,13 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A tensor product model for the last strand

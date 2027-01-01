@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Interval.OneEndpoint
+import TauCeti.Analysis.Sobolev.W1p.Interval.OneEndpoint
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import TauCeti.Analysis.Sobolev.W1p.Interval.Energy
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 
 /-!
 # The mixed problem for `-u''` on an interval

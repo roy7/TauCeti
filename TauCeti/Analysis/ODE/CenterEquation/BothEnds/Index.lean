@@ -20,6 +20,10 @@ import TauCeti.Analysis.ODE.CenterEquation.SemiFredholm
 import TauCeti.Analysis.ODE.CenterEquation.TailEstimateDirection
 import TauCeti.Analysis.ODE.CenterEquation.Truncation
 import TauCeti.Analysis.ODE.TrajectoryOperator.SolutionDecay
+import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the linearized operator at two degenerate ends

@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Group.Prod
 public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
 import Mathlib.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Group.Prod
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Product Haar measure on factor-set extensions

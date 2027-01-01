@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Norm
-public import TauCeti.NumberTheory.DedekindDomain.RelNorm
+import TauCeti.NumberTheory.DedekindDomain.RelNorm
 public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
 import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import Mathlib.RingTheory.Ideal.Norm.RelNorm
 
 /-!
 # Norm-principality for quadratic conjugation

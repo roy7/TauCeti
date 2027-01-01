@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.MinusculeWeight
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The type `E₆` diagram automorphism on the pinned root datum

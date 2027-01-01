@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.Data.Fin.VecNotation
 import Mathlib.LinearAlgebra.Matrix.Adjugate
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
+public import Mathlib.Algebra.Polynomial.Homogenize
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Homogeneous substitution on univariate polynomials

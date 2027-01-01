@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.MeasurableSpace
 public import TauCeti.Probability.FreeProbability.Distribution.Convergence
 public import TauCeti.Probability.FreeProbability.Variables
 import Mathlib.MeasureTheory.Group.Prod
@@ -24,6 +24,7 @@ import TauCeti.Probability.RandomMatrices.HaarConjugation.Fluctuation
 import TauCeti.Probability.RandomMatrices.HaarConjugation.Word
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.Algebra.UnitaryGroup
+public import Mathlib.Analysis.Matrix.MeasurableSpace
 
 /-!
 # Asymptotic freeness of Haar conjugated matrices

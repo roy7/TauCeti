@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.ExchangeableSigma.Basic
-public import TauCeti.Probability.Process.Tail.Comap
+import TauCeti.Probability.DeFinetti.ExchangeableSigma.Basic
+import TauCeti.Probability.Process.Tail.Comap
 -- Non-public: the generic comparison of conditional expectations is used only in proofs.
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
+public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Process tails and pullbacks of the exchangeable σ-algebra

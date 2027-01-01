@@ -7,6 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat
 public import TauCeti.AlgebraicTopology.Quasicategory.Core
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # Comparing the two homotopy categories of a quasicategory

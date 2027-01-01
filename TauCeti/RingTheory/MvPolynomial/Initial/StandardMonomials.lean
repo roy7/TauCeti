@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Initial.Ideal
 public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
-import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 import TauCeti.RingTheory.MvPolynomial.Initial.Degeneration
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+public import TauCeti.Data.Finsupp.MonomialOrder.Refinement
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The quotient by the weight-initial ideal

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Augmentation.BaseChange
+import TauCeti.RepresentationTheory.Augmentation.BaseChange
 public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
 import Mathlib.GroupTheory.GroupAction.Period
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.RepresentationTheory.OfMulAction.Charpoly
+public import TauCeti.RepresentationTheory.Augmentation.Basic
+public import TauCeti.GroupTheory.Perm.Partition
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Brauer characters of permutation modules

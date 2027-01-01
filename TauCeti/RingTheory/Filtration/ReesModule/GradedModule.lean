@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Filtration.ReesModule
-public import TauCeti.RingTheory.ReesAlgebra.Grading
+import TauCeti.RingTheory.ReesAlgebra.Grading
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Polynomial.Module.Basic
 
 /-!
 # The Rees module as a graded module over the Rees algebra

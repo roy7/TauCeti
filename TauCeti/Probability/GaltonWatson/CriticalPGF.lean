@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Moments.Variance
 public import TauCeti.Probability.GaltonWatson.Kernel
-public import TauCeti.Probability.GeneratingFunction.Endpoint
+import TauCeti.Probability.GeneratingFunction.Endpoint
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 /-!

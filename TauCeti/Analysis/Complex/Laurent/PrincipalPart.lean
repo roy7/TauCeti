@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Laurent.Expansion
+import TauCeti.Analysis.Complex.Laurent.Expansion
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.RegularEval
 import TauCeti.Topology.Algebra.Polynomial.HasSum
+public import TauCeti.Analysis.Complex.Laurent.Series
 
 /-!
 # Circle Laurent coefficients and principal parts of meromorphic germs

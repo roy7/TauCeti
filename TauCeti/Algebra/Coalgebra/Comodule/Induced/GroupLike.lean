@@ -9,13 +9,14 @@ public import Mathlib.RingTheory.Bialgebra.GroupLike
 public import Mathlib.RingTheory.Bialgebra.Hom
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
-public import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+import TauCeti.Algebra.Coalgebra.Comodule.Inverse
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.Coalgebra.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Functional
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 
 /-!
 # Induction of a character

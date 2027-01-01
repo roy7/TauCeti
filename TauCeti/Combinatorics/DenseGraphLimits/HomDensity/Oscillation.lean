@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+import TauCeti.Combinatorics.SimpleGraph.Counting
 
 /-!
 # Changing a host graph at one vertex

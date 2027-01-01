@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
 public import TauCeti.RepresentationTheory.Homological.Augmentation.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The Tate dimension shift along the augmentation sequence

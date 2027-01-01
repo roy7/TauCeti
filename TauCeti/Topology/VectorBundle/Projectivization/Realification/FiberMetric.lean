@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Projectivization.Realification.StiefelWhitney
+import TauCeti.Topology.VectorBundle.Projectivization.Realification.StiefelWhitney
 public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
 import TauCeti.Topology.VectorBundle.ConstantRank
 import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
 import TauCeti.Topology.VectorBundle.TrivialEmbedding
 import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
+public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stiefel–Whitney classes of a complex bundle with a chosen real metric

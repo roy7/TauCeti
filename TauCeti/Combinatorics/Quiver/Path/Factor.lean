@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Quiver.TotalPath
+public import Mathlib.Combinatorics.Quiver.Cast
 
 /-!
 # Contiguous factors of quiver paths

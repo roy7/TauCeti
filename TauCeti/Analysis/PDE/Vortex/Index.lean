@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Fredholm
+import TauCeti.Analysis.PDE.Vortex.Fredholm
 public import TauCeti.Analysis.PDE.Vortex.WeakKernel
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import Mathlib.Algebra.Module.Submodule.Equiv
-import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gauge-fixed vortex operator on `H¹` has index `2m`

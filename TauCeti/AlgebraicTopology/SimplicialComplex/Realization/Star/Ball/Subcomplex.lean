@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Ball.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Subcomplex
 
 /-!
 # Ball models of closed-star pairs

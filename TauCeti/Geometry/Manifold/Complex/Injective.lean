@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.InverseFunction
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.Complex.InverseFunction
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Analysis.Complex.Injective
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Injective holomorphic maps of complex manifolds

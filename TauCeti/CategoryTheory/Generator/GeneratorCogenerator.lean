@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Generator.Preadditive
-public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 public import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
+import Mathlib.CategoryTheory.Limits.Shapes.RegularMono
 
 /-!
 # Generator-cogenerators

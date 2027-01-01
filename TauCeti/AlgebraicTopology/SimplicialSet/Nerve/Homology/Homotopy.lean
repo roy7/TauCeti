@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 
 /-!
 # Functors joined by natural transformations and the homology of nerves

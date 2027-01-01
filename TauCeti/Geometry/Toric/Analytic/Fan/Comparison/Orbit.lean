@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
 public import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Complex
+import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Torus orbits in the algebraic–analytic comparison

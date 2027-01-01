@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Cerf.BirthDeath.Chart
+import TauCeti.Analysis.Calculus.Morse.Cerf.BirthDeath.Chart
 public import TauCeti.Geometry.Manifold.Morse.Cerf.Basic
-public import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Manifold.Morse.Index
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 -- Private: used only inside proofs.
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cerf's normal form of a birth–death point on a manifold

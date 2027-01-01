@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Isoperimetric
-public import TauCeti.Analysis.Complex.PlaneSeparation.Perimeter
+import TauCeti.Analysis.Complex.PlaneSeparation.Isoperimetric
+import TauCeti.Analysis.Complex.PlaneSeparation.Perimeter
 public import TauCeti.Analysis.SpecialFunctions.CantorFunction
 import TauCeti.Analysis.Contour.Curve.Circle.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Circle
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+import TauCeti.Analysis.Green.Examples.CurveArea.Jordan
+public import TauCeti.Analysis.Green.Examples.CurveArea.RectifiableSignedArea
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+import TauCeti.MeasureTheory.Measure.Lebesgue.CantorSet
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A circle parametrized through the Cantor function

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.VectorMeasure.SetIntegral
-public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
+import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
 public import TauCeti.Probability.Process.SimpleProcess.Basic
 public import TauCeti.Probability.Process.Variation

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.LieChart
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Endomorphism
-public import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.BaseChange
 
 /-!
 # Base change of Lie charts

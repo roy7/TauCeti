@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.ULift
-public import TauCeti.Algebra.CrossedProduct.RingCongr
+import TauCeti.Algebra.CrossedProduct.RingCongr
+public import TauCeti.Algebra.CrossedProduct.Basic
 
 /-!
 # Crossed products under simultaneous universe lifting

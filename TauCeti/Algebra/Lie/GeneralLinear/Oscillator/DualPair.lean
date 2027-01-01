@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Prod
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.BlockDiagonal
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.BlockDiagonal
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Basic
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.Algebra.MvPolynomial.Coeff
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 /-!
 # The Fock module of the dual pair `(U(p, q), U(r, s))`

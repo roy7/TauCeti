@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
 public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
-public import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.Modular.Orbits
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-public import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+public import Mathlib.NumberTheory.ModularForms.ArithmeticSubgroups
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Orders of the point stabilisers of the modular group

@@ -7,6 +7,9 @@ module
 
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.FirstCongruence
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.PeterWeyl
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regression example: the algebraic Peter–Weyl theorem on `G₁^m`

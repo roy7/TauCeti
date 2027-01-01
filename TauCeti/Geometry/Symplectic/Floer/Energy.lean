@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.FDeriv.Mul
@@ -23,6 +23,9 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import TauCeti.Geometry.Symplectic.Duality
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+public import TauCeti.Geometry.Symplectic.SymplecticTransport
 
 /-!
 # Curvature of Hamiltonian perturbations and the Floer energy identity

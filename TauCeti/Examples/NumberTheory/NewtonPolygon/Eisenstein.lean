@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.NumberTheory.LocalField.DiscreteValuation
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.NewtonPolygon.Ramification
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+import TauCeti.NumberTheory.LocalField.DiscreteValuation
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.NewtonPolygon.Ramification
 public import TauCeti.NumberTheory.Padics.LogGauge
-public import TauCeti.RingTheory.Valuation.Denominator
+import TauCeti.RingTheory.Valuation.Denominator
 import Mathlib.Data.Nat.Choose.Dvd
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Eisenstein Newton polygons over `ℚ_[p]`

@@ -9,6 +9,15 @@ public import TauCeti.CategoryTheory.ObjectProperty.Cosemisimple
 public import TauCeti.CategoryTheory.ObjectProperty.Rejective.Transport
 import TauCeti.CategoryTheory.ObjectProperty.Approximation.FullSubcategory
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
+public import TauCeti.CategoryTheory.ObjectProperty.Rejective
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Quotient.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Total rejective chains

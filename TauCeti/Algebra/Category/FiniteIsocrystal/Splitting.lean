@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
+import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
 import TauCeti.Algebra.Category.FiniteIsocrystal.InternalHom
 import TauCeti.GroupTheory.FixedSubgroup.Lang
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
+import TauCeti.LinearAlgebra.FiniteDimensional.Semilinear
 
 /-!
 # Splitting finite isocrystal epimorphisms

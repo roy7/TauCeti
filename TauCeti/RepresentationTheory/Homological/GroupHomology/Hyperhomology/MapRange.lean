@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Configuration
 import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation.MapRange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Classes of group homology which come from a map of groups

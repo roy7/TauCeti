@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.ContinuousLinearMap
-public import TauCeti.Analysis.Sobolev.Trace.Kernel
+import TauCeti.Analysis.Sobolev.Trace.Kernel
 import Mathlib.Tactic.Module
 import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Odd reflection of zero-trace Sobolev functions

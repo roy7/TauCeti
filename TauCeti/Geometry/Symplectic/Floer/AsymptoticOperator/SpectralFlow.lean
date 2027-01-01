@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ConleyZehnder
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
+import TauCeti.Topology.Instances.AddCircle.Coe
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The spectral flow of the weighted asymptotic operators is a Conley–Zehnder difference

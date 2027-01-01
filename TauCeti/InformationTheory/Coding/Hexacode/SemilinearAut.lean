@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Hexacode.Basic
 public import TauCeti.InformationTheory.Coding.Semilinear.Aut
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # A semilinear automorphism of the hexacode

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flat.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Exact
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.RightExact
 import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
 import TauCeti.RingTheory.Flat.Extensions
 import TauCeti.RingTheory.Flat.IsBaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # Flatness over the base in short exact sequences of quasi-coherent sheaves

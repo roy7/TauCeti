@@ -12,6 +12,7 @@ import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
 import TauCeti.RingTheory.MvPolynomial.Ideal.IrrelevantSaturated
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective equations in a single degree

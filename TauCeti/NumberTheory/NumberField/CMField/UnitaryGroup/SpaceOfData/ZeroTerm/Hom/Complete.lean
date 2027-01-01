@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.NormalForm
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.AdelicIwasawa
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Matrix slices and zero terms of a complete isotropic splitting

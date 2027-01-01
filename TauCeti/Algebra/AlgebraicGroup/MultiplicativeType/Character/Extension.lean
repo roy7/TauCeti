@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+import TauCeti.Algebra.Bialgebra.GroupLike.Lift
 
 /-!
 # Extending geometric character maps

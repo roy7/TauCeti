@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Checks for the coarea formula: equal dimensions

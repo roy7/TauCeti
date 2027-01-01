@@ -8,6 +8,8 @@ module
 public import Mathlib.InformationTheory.Hamming
 public import TauCeti.Analysis.Matrix.Coherence
 public import TauCeti.Statistics.HighDimensional.SparseRecovery.MatchingPursuit
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orthogonal matching pursuit under the coherence condition

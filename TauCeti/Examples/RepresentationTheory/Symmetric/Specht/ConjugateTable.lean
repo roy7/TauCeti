@@ -8,6 +8,86 @@ module
 public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 public import TauCeti.RepresentationTheory.Symmetric.Specht.ConjugateTable
 public import TauCeti.RepresentationTheory.Symmetric.Specht.SingletonSecondRow
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import TauCeti.RepresentationTheory.Symmetric.Specht.SignTranspose
+import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Irreducible
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.Algebra.MonoidAlgebra.Trace
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+import TauCeti.RingTheory.Semisimple.CentralCharacter
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation
+import TauCeti.RingTheory.IntegralClosure.Rat
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+import TauCeti.RepresentationTheory.Symmetric.Specht.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.SimpleModuleCount
+import TauCeti.RingTheory.Semisimple.CenterDimension
+import TauCeti.RepresentationTheory.Symmetric.Specht.Distinctness
+import TauCeti.RepresentationTheory.Symmetric.Specht.Dominance
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.RepresentationTheory.Symmetric.Dominance
+import TauCeti.Combinatorics.Young.Dominance
+import TauCeti.RepresentationTheory.Symmetric.Factorization
+import TauCeti.RepresentationTheory.SubgroupCharSum
+import TauCeti.RingTheory.Semisimple.NilpotentIdeal
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.Projection
+import TauCeti.RepresentationTheory.Induction.Transitivity
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.Data.List.Lex
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Perm.SwapFactors
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Algebra.MonoidAlgebra.Antipode
+import TauCeti.Algebra.Order.BigOperators.Sum.Min
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.Algebra.Matrix.Pi
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.LinearAlgebra.End.FiniteOrder
+import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.LinearAlgebra.Trace.Idempotent
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # The sign-transpose identity on the character tables of `S₃` and `S₄`

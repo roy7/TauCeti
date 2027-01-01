@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Real.Sqrt
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
-public import TauCeti.Probability.Distributions.Semicircle.Moments
-public import TauCeti.Probability.FreeProbability.Cumulant.Bounds
-public import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Probability.Distributions.Semicircle.Moments
+import TauCeti.Probability.FreeProbability.Cumulant.Bounds
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+public import TauCeti.Probability.FreeProbability.Variables
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # The free central limit theorem

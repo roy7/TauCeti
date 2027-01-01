@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.LocalField
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.AnisotropicQuaternary
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
 
 /-!
 # Kummer cup products over `ℚ_2`

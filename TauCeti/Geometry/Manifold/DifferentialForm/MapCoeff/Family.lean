@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Applying a smooth family of linear maps to the coefficients of a form

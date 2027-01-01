@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Domain
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Connected sets of orders, Taylor expansions and domains

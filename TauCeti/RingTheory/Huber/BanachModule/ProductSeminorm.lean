@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.CountableType
+import TauCeti.Analysis.Normed.Module.Bases.CountableType
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 public import TauCeti.RingTheory.Huber.BanachModule.CompletedTensor
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Analysis.Normed.Operator.BoundedLinearMaps
+public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The nonarchimedean product seminorm on tensor products

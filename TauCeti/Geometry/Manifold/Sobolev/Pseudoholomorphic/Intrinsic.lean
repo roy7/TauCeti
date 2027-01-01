@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Basic
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Locality
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Calculus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The intrinsic weak pseudoholomorphic equation

@@ -11,6 +11,11 @@ public import TauCeti.RingTheory.Perfectoid.BDeRham.QuotientPow
 
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.RingTheory.Ideal.Quotient.PowTransition
+public import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The period Vector Spaces `B_dR⁺`, `B_m` and `B_dR`

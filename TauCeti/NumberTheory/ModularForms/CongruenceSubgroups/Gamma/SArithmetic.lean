@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.Over
 public import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.CongruenceProperty
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The congruence subgroup property of `Γ_N(ℤ[1/p])`

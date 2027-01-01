@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Quiver.Reachable
+import TauCeti.Combinatorics.Quiver.Reachable
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+public import Mathlib.Combinatorics.Quiver.Symmetric
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reidemeister moves as data, and words of moves

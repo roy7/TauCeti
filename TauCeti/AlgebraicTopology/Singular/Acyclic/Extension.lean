@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Acyclic.FundamentalGroup
+import TauCeti.AlgebraicTopology.Singular.Acyclic.FundamentalGroup
 import TauCeti.AlgebraicTopology.PathComponent
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
 import TauCeti.AlgebraicTopology.Singular.Acyclic.HomotopyPushout
+public import TauCeti.AlgebraicTopology.Singular.Acyclic.Map
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+public import TauCeti.Topology.CWComplex.Classical.CWType
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Topology.PathComponent
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Extending maps along acyclic maps

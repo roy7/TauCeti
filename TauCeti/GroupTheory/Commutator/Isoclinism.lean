@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.Commutator.Map
 public import TauCeti.GroupTheory.QuotientGroup.Prod
 public import TauCeti.GroupTheory.Solvable.DerivedLength
 import TauCeti.GroupTheory.Nilpotent.LowerCentralSeries
+public import TauCeti.GroupTheory.Commutator.Basic
 
 /-!
 # Isoclinism of groups

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
-public import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Diam
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Combinatorics.SimpleGraph.Diam
 
 /-!
 # Distance graphs and antipodal graphs

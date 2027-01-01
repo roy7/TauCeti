@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.TestFunction.Continuity
-public import TauCeti.Topology.Algebra.Group.Metrizable
+import TauCeti.Geometry.Lie.TestFunction.Continuity
+import TauCeti.Topology.Algebra.Group.Metrizable
+public import TauCeti.Geometry.Lie.TestFunction.Topology
 
 /-!
 # Fixed-support spaces of test functions are metrizable

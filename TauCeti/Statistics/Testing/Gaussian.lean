@@ -6,12 +6,14 @@ Authors: Codex
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Statistics.Testing.MonotoneLikelihoodRatio
-public import TauCeti.Statistics.Testing.Threshold
-public import TauCeti.Statistics.Testing.Unbiased
+import TauCeti.Statistics.Testing.MonotoneLikelihoodRatio
+import TauCeti.Statistics.Testing.Threshold
+import TauCeti.Statistics.Testing.Unbiased
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Distributions.Tilted
+public import TauCeti.Statistics.Experiments.Tests
+public import TauCeti.Probability.Quantile
 
 /-!
 # Optimal Gaussian z-tests

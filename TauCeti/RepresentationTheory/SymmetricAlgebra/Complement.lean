@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Graded.Complement
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
+import TauCeti.RepresentationTheory.Graded.Complement
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Homogeneous invariant coinvariant complements

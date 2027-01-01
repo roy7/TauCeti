@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.PiTensorProduct.Projective.Completion
-public import TauCeti.Analysis.LocallyConvex.Multilinear
+import TauCeti.Analysis.LocallyConvex.Multilinear
 
 /-!
 # Continuous universal properties of projective tensor products

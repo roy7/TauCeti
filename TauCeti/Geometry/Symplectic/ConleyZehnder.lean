@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.Analysis.ODE.DysonSeries.Path
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Naturality
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Naturality
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Topology.Algebra.SymplecticGroup
 
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
@@ -24,6 +24,10 @@ import TauCeti.LinearAlgebra.Eigenspace.Det
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.Signature
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # The Conley–Zehnder index of a path of linear symplectic maps

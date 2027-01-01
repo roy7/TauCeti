@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.EnergyEstimate
-public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Euler
+import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.EnergyEstimate
+import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Euler
 import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Existence
+public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution
 
 /-!
 # The continuation criterion for `Hˢ` solutions of the Navier–Stokes and Euler equations

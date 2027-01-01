@@ -11,9 +11,11 @@ public import Mathlib.Order.Minimal
 public import Mathlib.Order.UpperLower.Basic
 public import Mathlib.RingTheory.MvPowerSeries.Order
 public import TauCeti.Data.Finsupp.Diagram
-public import TauCeti.RingTheory.MvPowerSeries.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 import Mathlib.RingTheory.MvPowerSeries.Inverse
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Initial exponents and diagrams of initial exponents of multivariate power series

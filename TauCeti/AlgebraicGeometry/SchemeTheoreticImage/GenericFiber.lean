@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import Mathlib.AlgebraicGeometry.FunctionField
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Closures of closed subschemes of the generic fibre

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Henselization.ValuedField
 public import TauCeti.RingTheory.Valuation.PValuation.Basic
+import TauCeti.RingTheory.Henselization.Local
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The henselization of a p-valued field

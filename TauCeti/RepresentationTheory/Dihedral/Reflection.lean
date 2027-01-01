@@ -7,11 +7,14 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
 import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Involution
 import TauCeti.LinearAlgebra.Eigenspace.Trace
 import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Reflections in the irreducible representations of a dihedral group

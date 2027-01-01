@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Limit
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Limit
+import TauCeti.Topology.VectorBundle.Trivialization
 
 import TauCeti.Topology.MetricSpace.Closeds
+public import Mathlib.Topology.UniformSpace.Closeds
+public import Mathlib.Topology.VectorBundle.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # An empty limit zero set forces the twisting line bundle to be trivial

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Continuation
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
 import TauCeti.Algebra.MonoidAlgebra.Units
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component at the maximum under continuation maps along a map

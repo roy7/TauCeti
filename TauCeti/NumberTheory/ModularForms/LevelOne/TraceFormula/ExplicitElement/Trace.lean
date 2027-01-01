@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ExchangeRelations
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.TraceReduction
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.TraceReduction
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
 
 /-!
 # Assembling the trace of Popa–Zagier's explicit element

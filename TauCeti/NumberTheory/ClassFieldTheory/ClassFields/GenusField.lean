@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.D
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.InfinitePlace
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # When a quadratic genus field is the Hilbert class field

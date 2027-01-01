@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.PathIntegral
 public import TauCeti.Geometry.Manifold.DifferentialOperator.BundleTest.Cotangent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ContMDiffMap
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 import TauCeti.Geometry.Manifold.DifferentialForm.ParametricIntegral
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WeakWhitney
 import TauCeti.Topology.Algebra.Group.OpenQuotient

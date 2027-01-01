@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.GrothendieckGroup.Split
+import TauCeti.CategoryTheory.GrothendieckGroup.Split
 
 /-!
 # The projective `K₀` of a ring

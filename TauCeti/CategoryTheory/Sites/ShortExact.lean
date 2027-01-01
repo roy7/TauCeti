@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.CategoryTheory.Sites.LocallySurjective
-public import TauCeti.CategoryTheory.Exact.KernelCokernelPair
-public import TauCeti.CategoryTheory.Sites.Limits
-public import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Exact.KernelCokernelPair
+import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Whiskering
 
 /-!
 # Short exact sequences of abelian sheaves without sheafification

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.FiniteCover
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Power
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coordinate powers of the projective line and the fields `k(xⁿ) ⊆ k(x)`

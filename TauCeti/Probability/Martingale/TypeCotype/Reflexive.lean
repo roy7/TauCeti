@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
-public import TauCeti.Probability.Martingale.TypeCotype.Duality
-public import TauCeti.Probability.Martingale.TypeCotype.FiniteRepresentability
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Probability.Martingale.TypeCotype.Duality
+import TauCeti.Probability.Martingale.TypeCotype.FiniteRepresentability
 import TauCeti.Probability.Martingale.TreeAverage.SeparatedHulls
 import TauCeti.Probability.Martingale.TypeCotype.ChangeExponent
+public import TauCeti.Probability.Martingale.TypeCotype
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Superreflexivity from martingale type and cotype

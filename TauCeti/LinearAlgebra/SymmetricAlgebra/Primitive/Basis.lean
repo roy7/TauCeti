@@ -9,9 +9,13 @@ public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
-public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
 public import TauCeti.Algebra.MvPolynomial.Additive
-public import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Primitive elements of the symmetric algebra of a free module

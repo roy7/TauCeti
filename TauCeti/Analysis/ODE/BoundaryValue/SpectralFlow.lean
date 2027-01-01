@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.RegularCrossings
-public import TauCeti.Analysis.ODE.BoundaryValue.Rellich
-public import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
-public import TauCeti.Analysis.ODE.DysonSeries.Parameter
+import TauCeti.Analysis.ODE.BoundaryValue.Rellich
+import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
+import TauCeti.Analysis.ODE.DysonSeries.Parameter
 public import TauCeti.Geometry.Symplectic.Lagrangian.Crossing
 import Mathlib.Analysis.Real.Cardinality
 import Mathlib.LinearAlgebra.QuadraticForm.Radical
@@ -20,6 +20,8 @@ import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Deriv
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.ODE.BoundaryValue.Sobolev
+import TauCeti.Analysis.ODE.BoundaryValue
 
 /-!
 # The spectral flow of the asymptotic operators of a family of chords

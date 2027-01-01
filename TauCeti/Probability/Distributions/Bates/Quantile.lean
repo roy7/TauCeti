@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Bates.Basic
-public import TauCeti.Probability.Distributions.IrwinHall.Quantile
+import TauCeti.Probability.Distributions.IrwinHall.Quantile
 
 /-!
 # Quantiles of Bates laws

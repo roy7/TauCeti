@@ -12,6 +12,8 @@ import Mathlib.Analysis.Calculus.Deriv.ZPow
 import TauCeti.Analysis.Analytic.MultiIndex.Homogeneous
 import TauCeti.Analysis.Complex.Hartogs
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.Algebra.GroupWithZero.Fin.Tuple
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Holomorphic sections of `𝒪(k)` on complex projective space

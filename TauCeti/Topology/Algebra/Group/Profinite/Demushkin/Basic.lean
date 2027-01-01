@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Empty
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.ULift
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Empty
+import TauCeti.Topology.Algebra.Group.Profinite.Free.ULift
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # Demushkin groups

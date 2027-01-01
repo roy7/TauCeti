@@ -7,6 +7,11 @@ module
 
 public import TauCeti.NoncommutativeGeometry.SmoothTorus.Derivation
 public import TauCeti.RingTheory.Connection.Right.CurvatureTrace
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Curvature of connections on projective modules over the smooth noncommutative torus

@@ -10,6 +10,13 @@ public import TauCeti.Algebra.AlgebraicGroup.OppositeRootRelation
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
 import TauCeti.Algebra.Group.RankOne.Gauss
 import TauCeti.RingTheory.AdjoinRoot.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The relation of `SL₂` between opposite root groups

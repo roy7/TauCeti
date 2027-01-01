@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Connected
+import TauCeti.CategoryTheory.Tannaka.Reconstruction.Connected
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.FiniteType
-public import TauCeti.CategoryTheory.Tannaka.Reconstruction.LinearlyReductive
+import TauCeti.CategoryTheory.Tannaka.Reconstruction.LinearlyReductive
 public import TauCeti.LinearAlgebra.RootSystem.Dominance.Monoid
 import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
+public import TauCeti.CategoryTheory.Tannaka.Reconstruction.HopfAlgebra
+import TauCeti.RingTheory.Flat.Semisimple
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Reductivity of the group of a rigid neutral Tannakian category

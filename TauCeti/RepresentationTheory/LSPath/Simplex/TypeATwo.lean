@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.MinimalCosetRep
 public import TauCeti.RepresentationTheory.LSPath.Simplex.BruhatComplex
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The `A₂` Bruhat-chain realization and its four maximal tetrahedra

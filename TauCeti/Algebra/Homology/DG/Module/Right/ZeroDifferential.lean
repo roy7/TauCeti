@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Homology
+import TauCeti.Algebra.Homology.DG.Module.Right.Homology
+public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
 
 /-!
 # The cohomology of a DG right module with zero differential

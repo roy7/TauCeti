@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Frobenius
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Frobenius-fixed points of the pinned Geck carrier are its points over the fixed subring

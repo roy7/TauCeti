@@ -9,6 +9,7 @@ public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Basic
 import TauCeti.Geometry.ScatteringDiagram.Path.CentralDifference.BCH
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.Geometry.ScatteringDiagram.Path.Escape
+import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
 
 /-!
 # Uniqueness of outgoing completions

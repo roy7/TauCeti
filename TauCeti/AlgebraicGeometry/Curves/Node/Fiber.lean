@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
 public import Mathlib.AlgebraicGeometry.Fiber
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Fiber
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import TauCeti.AlgebraicGeometry.Fibers
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Nodality of syntomic curves is detected on fibres

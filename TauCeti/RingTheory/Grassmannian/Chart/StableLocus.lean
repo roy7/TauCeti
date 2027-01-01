@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Grassmannian.Chart.Locus
+import TauCeti.RingTheory.Grassmannian.Chart.Locus
 public import TauCeti.RingTheory.Grassmannian.StableLocus
+public import TauCeti.RingTheory.Grassmannian.Chart.Basic
 
 /-!
 # The lines stable under a nilpotent Jordan block

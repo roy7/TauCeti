@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.IsLocalHomeomorph.Lifting
+import TauCeti.Topology.IsLocalHomeomorph.Lifting
 import Mathlib.Topology.Compactness.Compact
+public import Mathlib.Topology.IsLocalHomeomorph
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Order.Basic
 
 /-!
 # Compact continuation of interval lifts

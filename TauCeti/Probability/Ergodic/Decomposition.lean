@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Invariant
-public import TauCeti.Probability.Ergodic.PointwiseErgodic
+import TauCeti.Probability.Kernel.Invariant
+import TauCeti.Probability.Ergodic.PointwiseErgodic
 import TauCeti.Probability.Ergodic.InvariantSigma
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
 import TauCeti.Probability.Kernel.ConditionalExpectation
+public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+public import Mathlib.Dynamics.Ergodic.Ergodic
+public import Mathlib.Probability.Kernel.Condexp
 
 /-!
 # Ergodic decomposition of a measurable endomorphism

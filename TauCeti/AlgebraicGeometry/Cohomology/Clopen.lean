@@ -5,9 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
+import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
 public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
-public import TauCeti.AlgebraicGeometry.Modules.Clopen
+import TauCeti.AlgebraicGeometry.Modules.Clopen
 public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Modules.Biprod
 

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # General linear groups of degree at least two and rings without zero divisors

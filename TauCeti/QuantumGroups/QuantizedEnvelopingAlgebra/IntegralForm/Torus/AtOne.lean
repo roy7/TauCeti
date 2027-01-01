@@ -17,6 +17,7 @@ import TauCeti.Algebra.Polynomial.Laurent.AlgebraMap
 import TauCeti.Data.Finsupp.Choose
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The torus of Lusztig's integral form at `v = 1`

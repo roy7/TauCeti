@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.MeasureTheory.Integral.FullSimplex
 import TauCeti.Probability.Distributions.Dirichlet.Density
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Dirichlet's and Liouville's integrals

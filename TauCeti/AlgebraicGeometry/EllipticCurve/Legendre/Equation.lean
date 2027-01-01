@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.FreyCurve.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
 -- Proof-only: `Point.cast_some`, the coordinates of a point transported along `AddEquiv.cast`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
 
 /-!
 # The Legendre equation and its scaled form

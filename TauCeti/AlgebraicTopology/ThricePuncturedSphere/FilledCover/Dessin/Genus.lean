@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Dessin.Basic
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Genus
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Genus
+public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Euler characteristic and genus comparisons for analytic dessins

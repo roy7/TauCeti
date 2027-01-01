@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Continuation
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.UnitQuotient
+import TauCeti.Analysis.Meromorphic.Continuation
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.UnitQuotient
 public import TauCeti.NumberTheory.LFunctions.Theta.Mellin.Pair
-public import TauCeti.NumberTheory.LFunctions.Theta.UnitCone
+import TauCeti.NumberTheory.LFunctions.Theta.UnitCone
 public import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.Meromorphic.Order
@@ -19,6 +19,11 @@ import TauCeti.NumberTheory.LFunctions.Theta.GammaIntegral
 import TauCeti.RingTheory.ClassGroup.Basic
 import TauCeti.RingTheory.FractionalIdeal.Norm
 import TauCeti.Topology.ContinuousOn.PuncturedNhds
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.PartialZeta.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FundamentalCone
+public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Cone
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
 
 /-!
 # Completed partial zeta functions of ideal classes

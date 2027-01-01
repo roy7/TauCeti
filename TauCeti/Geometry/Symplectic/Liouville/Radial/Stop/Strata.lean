@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Normed.Module.Normalize.Prod
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Stop.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The three strata of a radial product stop

@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.FiniteBiproducts
-public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.RestrictedYoneda
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.FiniteBiproducts
+import TauCeti.CategoryTheory.FinitelyPresentedFunctor.RestrictedYoneda
+public import TauCeti.CategoryTheory.ObjectProperty.Presented
+public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
+public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
 
 /-!
 # Finitely presented modules as finitely presented functors

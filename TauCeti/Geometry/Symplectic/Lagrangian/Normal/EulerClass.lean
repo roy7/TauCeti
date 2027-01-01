@@ -7,16 +7,27 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.EulerClass
-public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
-public import TauCeti.Geometry.Symplectic.Lagrangian.Normal.Orientation
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.Topology.VectorBundle.Orientation.Comap
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.EulerClass
+import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import TauCeti.Geometry.Symplectic.Lagrangian.Normal.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Topology.VectorBundle.Orientation.Comap
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal Euler number of a Lagrangian submanifold

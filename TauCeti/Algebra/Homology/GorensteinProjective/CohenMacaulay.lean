@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
+import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
 public import TauCeti.RingTheory.CohenMacaulay.Ring
 import Mathlib.RingTheory.LocalRing.Module
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Depth and Cohen–Macaulayness of Gorenstein-projective modules

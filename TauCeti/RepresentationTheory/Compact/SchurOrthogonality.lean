@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
-public import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Schur
 public import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Schur orthogonality for irreducible compact-group representations

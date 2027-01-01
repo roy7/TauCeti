@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TraceWord.Connected
-public import TauCeti.Probability.RandomMatrix.MomentBounds
+import TauCeti.Combinatorics.TraceWord.Connected
+import TauCeti.Probability.RandomMatrix.MomentBounds
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Probability.RandomMatrix.Wigner.Trace.Integrability
+import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
+import TauCeti.LinearAlgebra.Matrix.Trace.Pow
 
 /-!
 # Connected two-trace expansion and covariance bounds for Wigner words

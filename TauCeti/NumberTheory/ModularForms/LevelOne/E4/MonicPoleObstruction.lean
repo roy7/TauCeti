@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
-public import TauCeti.Analysis.Contour.Residue.Quotient
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import TauCeti.Analysis.Contour.Residue.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 public import Mathlib.NumberTheory.ModularForms.RamanujanFormula
 public import Mathlib.Analysis.Meromorphic.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The pole obstruction for the monic first-order equation of `E₄`

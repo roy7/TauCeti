@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Subfunctor.Basic
 public import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
 public import TauCeti.RingTheory.WittVector.Units
 import TauCeti.Algebra.Module.ProjectiveLattice.Descent
-import TauCeti.RingTheory.WittVector.MapEquiv
+public import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Quotient
 
 /-!

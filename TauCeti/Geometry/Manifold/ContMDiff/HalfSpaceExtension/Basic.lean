@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 public import Mathlib.Topology.Compactness.SigmaCompact
 import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extending smooth functions on `B × [0, ∞)` across the boundary

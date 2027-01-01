@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
+public import TauCeti.AlgebraicGeometry.FormalScheme.Modules
+public import TauCeti.AlgebraicGeometry.FormalScheme.Noetherian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Inverse images of coherent modules on formal schemes

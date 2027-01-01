@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Basic
 public import TauCeti.Probability.Martingale.Difference.Finite
-public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Process.Filtration.Comp
 public import TauCeti.Probability.Martingale.Transform.Basic
 
 /-!

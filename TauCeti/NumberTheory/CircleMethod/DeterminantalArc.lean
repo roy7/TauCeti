@@ -9,8 +9,8 @@ public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 public import Mathlib.RingTheory.Nullstellensatz
 public import TauCeti.NumberTheory.CircleMethod.HankelArc
-public import TauCeti.RingTheory.FittingIdeal.Matrix
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.FittingIdeal.Matrix
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.Matrix.Rank.Closed
 import TauCeti.RingTheory.FittingIdeal.Span
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.Nullstellensatz
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The determinantal model of the Hankel-rank arcs

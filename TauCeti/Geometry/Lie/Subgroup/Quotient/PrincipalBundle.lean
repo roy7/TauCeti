@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Quotient
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Submersion.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Submersion.Basic
 public import TauCeti.GroupTheory.Subgroup.RightMulAction
+public import TauCeti.Topology.FiberBundle.MapFiber
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # A Lie group is a principal bundle over its homogeneous spaces

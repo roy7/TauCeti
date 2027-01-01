@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.Involution.Dual
 public import TauCeti.Algebra.Module.Involution.FormDual
+public import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Transporting coefficient duality to the opposite ring

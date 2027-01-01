@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Bruhat
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Bruhat
 public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Generation
 import TauCeti.LinearAlgebra.RootSystem.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.Opposition.BasedAut
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Based
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The unipotent fixed points of a graph–Frobenius map

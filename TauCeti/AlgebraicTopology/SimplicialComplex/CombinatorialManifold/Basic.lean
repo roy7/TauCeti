@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Equivalence
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
 import Mathlib.Data.Nat.Cast.Order.Basic
 import Mathlib.Tactic.NormNum.Basic
 

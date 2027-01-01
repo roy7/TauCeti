@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Sum
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Subtraction
+import TauCeti.AlgebraicGeometry.IdealSheaf.Flat
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
 
 /-!
 # Residual divisors of fixed degree

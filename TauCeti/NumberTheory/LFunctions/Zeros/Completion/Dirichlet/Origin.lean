@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Meromorphic.LogDeriv
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.LogDeriv
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 import TauCeti.Analysis.Contour.Residue.LogDeriv
 import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.Analysis.Meromorphic.Continuation
@@ -16,6 +16,9 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.LogDeriv
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Laurent data of a Dirichlet L-function at the origin

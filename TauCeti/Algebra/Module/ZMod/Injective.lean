@@ -9,7 +9,9 @@ public import Mathlib.Algebra.EuclideanDomain.Int
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.Data.ZMod.QuotientRing
-public import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
+import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # `ℤ/nℤ` is an injective module over itself

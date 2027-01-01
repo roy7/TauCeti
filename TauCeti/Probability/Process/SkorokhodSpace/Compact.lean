@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.StepPath
+import TauCeti.Probability.Process.SkorokhodSpace.StepPath
 public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 public import TauCeti.Topology.Order.Cadlag.Modulus
 
@@ -18,6 +18,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
 import TauCeti.Probability.Process.SkorokhodSpace.Modulus
 import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.Sequences
+import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
 
 /-!
 # Relative compactness in the Skorokhod space

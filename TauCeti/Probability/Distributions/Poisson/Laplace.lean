@@ -6,7 +6,7 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Poisson.Basic
-public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
+import TauCeti.Analysis.SpecialFunctions.Exp.Negative
 
 /-!
 # Extended nonnegative Laplace transform of a Poisson count

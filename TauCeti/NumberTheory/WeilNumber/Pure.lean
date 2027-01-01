@@ -9,15 +9,18 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
 public import TauCeti.NumberTheory.WeilNumber.Basic
-public import TauCeti.LinearAlgebra.Charpoly.Roots
-public import TauCeti.LinearAlgebra.Charpoly.ExteriorPower
-public import TauCeti.LinearAlgebra.Charpoly.TensorProduct
-public import TauCeti.LinearAlgebra.SymmetricPower.Charpoly
+import TauCeti.LinearAlgebra.Charpoly.Roots
+import TauCeti.LinearAlgebra.Charpoly.ExteriorPower
+import TauCeti.LinearAlgebra.Charpoly.TensorProduct
+import TauCeti.LinearAlgebra.SymmetricPower.Charpoly
 
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import TauCeti.Algebra.Polynomial.Splits
 import Mathlib.LinearAlgebra.Semisimple
 import TauCeti.LinearAlgebra.Charpoly.Quotient
+public import TauCeti.LinearAlgebra.SymmetricPower.Basic
+public import Mathlib.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Pure endomorphisms

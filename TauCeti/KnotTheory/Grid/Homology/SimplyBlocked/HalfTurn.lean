@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Intertwining
 public import TauCeti.KnotTheory.Grid.SimplyBlocked.HalfTurn
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The half-turn on simply blocked grid homology

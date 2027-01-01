@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
 public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
 import TauCeti.Algebra.Lie.Reductive.AdjointClosed
 import TauCeti.Algebra.Lie.Solvable.Basic
+public import TauCeti.Algebra.Lie.Matrix.NegConjTranspose
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Lie algebras of matrices closed under conjugate transpose are reductive

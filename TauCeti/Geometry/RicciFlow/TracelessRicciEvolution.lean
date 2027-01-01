@@ -5,10 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.RicciEvolution
-public import TauCeti.Geometry.RicciFlow.Scalar.Evolution
+import TauCeti.Geometry.RicciFlow.RicciEvolution
+import TauCeti.Geometry.RicciFlow.Scalar.Evolution
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Family
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Bilinear
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Endomorphism
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Riemann
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+public import TauCeti.Topology.Algebra.Module.Trace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Traceless Ricci evolution with spatially constant metric forcing

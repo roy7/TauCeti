@@ -10,6 +10,9 @@ import TauCeti.Algebra.Module.Lattice.GaloisStable.Basic
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trace filtration of a Galois-stable lattice

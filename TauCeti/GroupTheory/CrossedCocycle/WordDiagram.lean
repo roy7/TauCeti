@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
-public import TauCeti.Algebra.Category.Grp.Dense
+import TauCeti.Algebra.Category.Grp.Dense
+public import Mathlib.Algebra.Category.Grp.Basic
+public import Mathlib.CategoryTheory.Comma.StructuredArrow.Basic
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Crossed cocycles and the diagram of finite free groups

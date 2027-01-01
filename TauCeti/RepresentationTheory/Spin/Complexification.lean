@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Span
 -- Private: the irreducibility theorems for groups spanning the even Clifford algebra are used only
 -- inside proofs.
 import TauCeti.RepresentationTheory.Spin.Irreducible
+import TauCeti.RepresentationTheory.Spin.OddStructure
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Real Spin groups acting on complex spinors

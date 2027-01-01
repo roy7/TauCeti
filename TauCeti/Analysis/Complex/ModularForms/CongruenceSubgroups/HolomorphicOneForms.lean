@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Twist
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Twist
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Existence
 import TauCeti.Topology.ContinuousOn.PuncturedNhds
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.Reference.Basic
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cusp forms of weight two are the holomorphic differentials

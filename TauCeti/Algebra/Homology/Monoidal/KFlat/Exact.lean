@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
 public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
 import TauCeti.Algebra.Homology.CyclesComplex
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
+import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
+import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 /-!
 # K-flat complexes when the tensor product is exact

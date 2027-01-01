@@ -5,11 +5,11 @@ Authors: Tau Ceti Contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Units
-public import TauCeti.Algebra.MonoidAlgebra.Smooth
-public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.MonoidAlgebra.Smooth
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 public import TauCeti.AlgebraicGeometry.AffineSpace.CoordinateHyperplane
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Basic
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Fan
@@ -20,6 +20,12 @@ import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.RingHom.Etale
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+public import TauCeti.Algebra.MonoidAlgebra.MixedPolynomial
+import TauCeti.Algebra.MonoidAlgebra.Localization
+public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # Regular toric charts, smoothness, and boundary coordinates

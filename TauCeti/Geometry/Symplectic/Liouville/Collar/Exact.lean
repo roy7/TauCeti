@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
+public import TauCeti.Geometry.Contact.Symplectization.Basic
+public import TauCeti.Geometry.Manifold.VectorField.Transverse
+public import TauCeti.Geometry.Manifold.Flow.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville collars in the convention `ω = -dθ`

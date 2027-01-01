@@ -9,11 +9,15 @@ public import TauCeti.AlgebraicTopology.Singular.Basic
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.Bockstein
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 public import TauCeti.Topology.Homotopy.HSpace
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.RingTheory.Regular.Category
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.Topology.Category.TopCat.MonObj
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Pontryagin product on the homology of an H-space

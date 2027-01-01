@@ -10,6 +10,8 @@ public import TauCeti.Probability.LevyProcesses.Jump.Compensation
 import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
 import TauCeti.Probability.LevyProcesses.ContinuousPaths
 import TauCeti.Topology.Instances.NNReal.UniformGrid
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Examples: the compensation formula for the jumps of a Lévy process

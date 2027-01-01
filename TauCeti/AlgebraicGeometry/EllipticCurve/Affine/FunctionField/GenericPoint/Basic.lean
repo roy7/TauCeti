@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 -- Proof-only: extensionality for ring homomorphisms out of the coordinate ring.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 -- Proof-only: `polynomialY_ne_zero`, that `W_Y` is a nonzero polynomial once `Δ ≠ 0`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Derivative
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The generic point of an affine Weierstrass curve

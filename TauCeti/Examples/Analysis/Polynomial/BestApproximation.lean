@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Polynomial.BestApproximation
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Interpolation
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Interpolation
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Extremal
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Nodal
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Roots
+public import Mathlib.LinearAlgebra.Lagrange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exact errors of best polynomial approximation on `[-1, 1]`

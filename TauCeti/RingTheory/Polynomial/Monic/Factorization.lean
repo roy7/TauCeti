@@ -10,12 +10,14 @@ public import Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors
 public import Mathlib.Algebra.Order.Antidiag.Finsupp
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import Mathlib.Algebra.Polynomial.BigOperators
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.RingTheory.Multiplicity
 import TauCeti.RingTheory.UniqueFactorizationDomain.NormalizedFactors
 import TauCeti.RingTheory.UniqueFactorizationDomain.SubsetProduct
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # Squarefree monic polynomials are products of distinct monic irreducibles

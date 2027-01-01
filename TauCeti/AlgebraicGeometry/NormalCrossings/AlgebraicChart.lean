@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
 public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Basic
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Reduced
@@ -17,9 +17,12 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 import TauCeti.AlgebraicGeometry.IdealSheaf.Smooth.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
-public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Stalk
+import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Stalk
 import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.RelativeTransversality
 import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Algebraic normal crossings charts of absolute and relative normal crossings divisors

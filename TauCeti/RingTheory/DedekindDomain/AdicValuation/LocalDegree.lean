@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.InertiaDegree
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.InertiaDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
 import TauCeti.RingTheory.RamificationInertia.Bijective
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The local degree of a completion is `e · f`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 /-!
 # The Rademacher maximal norm of a finite family

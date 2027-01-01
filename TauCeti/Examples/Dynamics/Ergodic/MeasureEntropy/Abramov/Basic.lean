@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 public import TauCeti.Dynamics.Ergodic.InducedMap
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 import TauCeti.MeasureTheory.Measure.Restrict.Singleton

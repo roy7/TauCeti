@@ -32,6 +32,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Moments of the normal slices of a closed two-form

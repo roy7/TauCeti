@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.SymbolicDynamics.FiniteType.RuelleOperator.Eigentriple
-public import TauCeti.Examples.Dynamics.SymbolicDynamics.RuelleOperator.Basic
+import TauCeti.Examples.Dynamics.SymbolicDynamics.RuelleOperator.Basic
+public import TauCeti.Examples.Dynamics.Entropy.FiniteType
 
 /-!
 # Worked examples: eigentriples of the Ruelle operator

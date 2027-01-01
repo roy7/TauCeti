@@ -16,6 +16,7 @@ import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.LeviDecomposition.Abelian
 import TauCeti.Algebra.Lie.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Whitehead's lemmas

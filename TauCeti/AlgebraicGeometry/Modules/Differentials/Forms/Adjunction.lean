@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Dual
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Dual
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
 public import TauCeti.AlgebraicGeometry.NormalCone.Regular.Basic
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
@@ -15,6 +15,7 @@ public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Regular
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal
 import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
 
 /-!
 # Adjunction for a regular immersion into a smooth scheme

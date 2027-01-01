@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
 import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.NumberTheory.HilbertSymbol.Binary
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Binary quadratic forms over a local field

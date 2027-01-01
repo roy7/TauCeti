@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.UpperSupport.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.UpperSupport.Basic
 import TauCeti.Analysis.Normed.Module.SqrtExpansion
 import TauCeti.Analysis.Normed.Module.Ball
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import TauCeti.Analysis.InnerProductSpace.Trace.Continuous
 
 /-!
 # Smooth touching upper supports from square-root inequalities

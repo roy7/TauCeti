@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Inverse lifts of sections

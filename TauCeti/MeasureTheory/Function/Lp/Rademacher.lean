@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
-public import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
+import TauCeti.MeasureTheory.Function.Lp.Curry
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.Probability.Distributions.Rademacher.Moment
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Rademacher sums in Bochner spaces

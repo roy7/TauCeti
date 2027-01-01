@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HochschildSerreEdge.Cup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Comm
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HochschildSerreEdge.Cup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Comm
 import TauCeti.RepresentationTheory.Homological.ContCohomology.HochschildSerreEdge.Exact
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.HochschildSerreEdge.Basic
+public import TauCeti.Topology.Algebra.Group.Hom
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.Algebra.Group.Hom.Instances
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue along a degree-one class

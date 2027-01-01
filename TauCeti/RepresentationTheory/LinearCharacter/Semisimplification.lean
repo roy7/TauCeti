@@ -13,6 +13,9 @@ import TauCeti.RepresentationTheory.LinearCharacter.WeightSpace
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Semisimplifications that are sums of two linear characters

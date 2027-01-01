@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Detection
+import TauCeti.RingTheory.FormalGlueing.Detection
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 import TauCeti.RingTheory.Flat.Amitsur.Basic
+import TauCeti.RingTheory.FormalGlueing.Torsion
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Lifting compatible elements in formal glueing

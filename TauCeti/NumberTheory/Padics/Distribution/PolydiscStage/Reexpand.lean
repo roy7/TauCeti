@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Distribution.PolydiscStage
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Re-expansion of power series on polydiscs along affine maps

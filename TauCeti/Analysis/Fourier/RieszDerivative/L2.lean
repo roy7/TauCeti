@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Fourier.RieszDerivative.Basic
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.SingularWeight
+import TauCeti.Analysis.Fourier.LpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Riesz derivatives in `L²`

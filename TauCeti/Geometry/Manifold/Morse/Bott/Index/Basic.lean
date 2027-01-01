@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The critical value and the index of a Morse–Bott critical submanifold

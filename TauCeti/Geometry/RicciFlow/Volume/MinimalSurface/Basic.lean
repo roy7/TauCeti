@@ -5,16 +5,23 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.Slope
+import TauCeti.Analysis.Calculus.Deriv.Slope
 public import TauCeti.Geometry.Manifold.Morse.CWModel
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.MinimalSurface
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.MinimalSurface
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Volume
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.RicciFlow.Volume.Immersion
+import TauCeti.Geometry.RicciFlow.Volume.Immersion
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.GaussBonnet.Closed.OrientationCover
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.TangentialTrace.Ricci
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Area decay of compact minimal surfaces under Ricci flow

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Topology.VectorBundle.FiberCast
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
 import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
 import TauCeti.Topology.VectorBundle.Frame.Transport
 import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Periodic and twisted frames along loops

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gompertz.Cdf
-public import TauCeti.Probability.Distributions.Exponential.Quantile
+import TauCeti.Probability.Distributions.Gompertz.Cdf
+import TauCeti.Probability.Distributions.Exponential.Quantile
 import TauCeti.Probability.Quantile.Map
+public import TauCeti.Probability.Distributions.Gompertz.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Gompertz quantiles

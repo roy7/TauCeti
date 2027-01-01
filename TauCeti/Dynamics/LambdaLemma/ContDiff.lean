@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Dynamics.LambdaLemma.Nonlinear
+import TauCeti.Dynamics.LambdaLemma.Nonlinear
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.FDeriv.Prod

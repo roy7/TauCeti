@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
-public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.RingTheory.Artinian.Defs
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Injective cogenerators over a commutative local ring

@@ -9,6 +9,10 @@ public import TauCeti.FieldTheory.GaloisGroups.Certificate.Evidence
 public import TauCeti.FieldTheory.GaloisGroups.Label
 
 import TauCeti.FieldTheory.GaloisGroups.Certificate.Routes
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Quintic Galois-group certificates and their soundness

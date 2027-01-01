@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.StarAlgebra.GNS.Bounded
+import TauCeti.Analysis.StarAlgebra.GNS.Bounded
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import TauCeti.Analysis.StarAlgebra.GNS.Basic
 
 /-!
 # Unitary matrix entries in algebraic GNS

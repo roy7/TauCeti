@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import TauCeti.LinearAlgebra.Matrix.PrimitiveFrame
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 
 /-!
 # Integral left inverses for saturated adelic frames

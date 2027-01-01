@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LawOfTheIteratedLogarithm.UpperHalf
+import TauCeti.Probability.LawOfTheIteratedLogarithm.UpperHalf
 import TauCeti.Analysis.SpecialFunctions.Log.LogLog
 import TauCeti.Analysis.SpecificLimits.FloorPow
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Probability.Independence.BorelCantelli
 import TauCeti.Probability.LawOfTheIteratedLogarithm.BoundedParts
 import TauCeti.Probability.LawOfTheIteratedLogarithm.Kolmogorov
+import TauCeti.Probability.LawOfTheIteratedLogarithm.TruncationRemainder
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # The lower half of the Hartman–Wintner law of the iterated logarithm

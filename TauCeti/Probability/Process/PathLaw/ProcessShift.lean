@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Process shift operation

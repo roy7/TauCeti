@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Complexification
-public import TauCeti.Analysis.PDE.Incompressible.MildSolution.LerayHopf
+import TauCeti.Analysis.InnerProductSpace.Complexification
+import TauCeti.Analysis.PDE.Incompressible.MildSolution.LerayHopf
 public import TauCeti.Analysis.PDE.Incompressible.StrongSolution
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.FujitaKato
 import TauCeti.Analysis.PDE.Incompressible.ProdiSerrinRegularity
 import TauCeti.MeasureTheory.Function.LpSeminorm.HilbertSchmidt
+public import TauCeti.Analysis.PDE.Incompressible.MildSolution.Basic
+public import TauCeti.Analysis.Sobolev.GraphStep.SobolevEmbedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fujita–Kato solutions with initial values in `H¹` are strong

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Archimedean
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Archimedean
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.InfiniteIdeles
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Pi
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Pi
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Herbrand quotient of the infinite ideles

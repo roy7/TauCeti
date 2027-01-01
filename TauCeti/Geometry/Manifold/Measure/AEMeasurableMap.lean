@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Measure.Atlas
+import TauCeti.Geometry.Manifold.Measure.Atlas
 public import TauCeti.Geometry.Manifold.Measure.MemLpLoc
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.ExtChartAt.ExtendCoordChange
 import TauCeti.MeasureTheory.Measure.Haar.Submersion
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Chart almost-everywhere measurable maps on a manifold

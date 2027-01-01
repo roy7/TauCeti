@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Parameter
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 import TauCeti.Analysis.Calculus.FDeriv.Remainder
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Function.LocallyIntegrable

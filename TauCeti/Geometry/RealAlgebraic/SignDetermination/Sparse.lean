@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Adapted
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Adapted
 import Mathlib.Basic.Sign.Basic
 import Mathlib.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
 import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sample
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+import TauCeti.Data.Matrix.OccCount
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Sparse reconstruction of sign counts
 

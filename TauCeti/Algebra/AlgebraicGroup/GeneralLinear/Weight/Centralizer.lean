@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
 import TauCeti.LinearAlgebra.Matrix.MonoidAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 /-!
 # Schematic centralizers of weight tori

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Gluing morphisms along the pointed Weierstrass charts of an elliptic curve

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 
 /-!
 # Taming forms for complex structures with a complex-linear projection

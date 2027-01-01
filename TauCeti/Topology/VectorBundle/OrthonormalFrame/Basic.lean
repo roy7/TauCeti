@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Topology.Algebra.Star.Unitary
-public import TauCeti.Topology.FiberBundle.Proper
+import TauCeti.Topology.FiberBundle.Proper
 public import TauCeti.Topology.VectorBundle.GramSchmidt
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates

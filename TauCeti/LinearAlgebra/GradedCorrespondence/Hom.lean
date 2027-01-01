@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.LinearAlgebra.GradedCorrespondence.Basic
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Morphisms of homogeneous correspondences

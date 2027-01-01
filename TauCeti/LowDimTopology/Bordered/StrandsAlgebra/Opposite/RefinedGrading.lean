@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Opposite.Basic
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Opposite.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.RefinedGrading
 import TauCeti.Algebra.Group.Subgroup.Pointwise
+public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Reverse
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The refined grading under orientation reversal

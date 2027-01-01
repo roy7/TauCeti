@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import TauCeti.KnotTheory.Khovanov.Homology
-public import TauCeti.KnotTheory.Khovanov.Resolution.Support
-public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Adequate
+import TauCeti.KnotTheory.Khovanov.Resolution.Support
+import TauCeti.KnotTheory.PDCode.ResolvedCircle.Adequate
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Khovanov homology of adequate diagrams in the extreme degrees

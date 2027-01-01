@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Continuity
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrix-valued chart symbols of pseudodifferential operators between bundles

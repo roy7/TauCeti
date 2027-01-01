@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Existence
+import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Existence
 import TauCeti.Analysis.Calculus.Deriv.OfComp
+public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution
 
 /-!
 # Time regularity of inviscid solutions in `Hˢ`

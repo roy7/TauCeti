@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Integral
-public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Integral
+import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Integral
+import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Integral
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.NumberTheory.ModularForms.GeodesicIntegral.BetweenCusps
+public import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Basic
 
 /-!
 # The transformation law of the Eichler integral

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Affine
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Affine
 import TauCeti.Analysis.Distribution.Flat.Simplex.Subdivision.Basic
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Affine
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Subdivision of chart-local simplex currents

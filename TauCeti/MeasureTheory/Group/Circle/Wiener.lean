@@ -12,6 +12,10 @@ import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.MeasureTheory.Measure.Prod
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Wiener's lemma on the circle

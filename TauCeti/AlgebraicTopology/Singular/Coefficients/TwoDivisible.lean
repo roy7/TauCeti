@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Basic
 public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
-public import TauCeti.Algebra.Category.ModuleCat.ZModCoefficientSequence
+import TauCeti.Algebra.Category.ModuleCat.ZModCoefficientSequence
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 import TauCeti.AlgebraicTopology.Singular.Coefficients.PrimeField
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Mod-two vanishing and integral homology

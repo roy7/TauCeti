@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Hoffman
-public import TauCeti.Combinatorics.Network.MinimumCut.Residual
+import TauCeti.Combinatorics.Network.Hoffman
+import TauCeti.Combinatorics.Network.MinimumCut.Residual
 import Mathlib.Tactic.NormNum
+public import TauCeti.Combinatorics.Network.MinimumCut.Basic
+import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.AugmentingPath
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # The interval of feasible bounded terminal values

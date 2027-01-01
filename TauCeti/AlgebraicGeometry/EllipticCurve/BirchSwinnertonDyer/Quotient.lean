@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.RealPeriod
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.FinitelyGenerated
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.Regulator.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Tamagawa.Product
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Birch–Swinnerton-Dyer quotient of an elliptic curve over `ℚ`

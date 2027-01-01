@@ -9,6 +9,7 @@ public import TauCeti.Algebra.TensorProduct.BaseChange
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Flat
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lower ramification groups after flat scalar extension

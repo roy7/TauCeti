@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Geometry.Symplectic.Weinstein.Handle.Basic
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.LocallyCompact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The subcritical part of the skeleton of a Weinstein manifold

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
+import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Unramified.Locus
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Check: Hermite's finiteness needs `S` to be finite

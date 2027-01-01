@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPai
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.Cyclic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Weight
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Holomorphic coefficients on the image of a Weyl module

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.HNegOne
-public import TauCeti.Topology.Discrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.HNegOne
+import TauCeti.Topology.Discrete
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-isomorphism invariance of the cohomology of a crossed module

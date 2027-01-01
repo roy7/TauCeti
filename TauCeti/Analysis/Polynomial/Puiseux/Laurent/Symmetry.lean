@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Factorization
-public import TauCeti.Analysis.Analytic.Laurent.Conjugation
+import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Factorization
+import TauCeti.Analysis.Analytic.Laurent.Conjugation
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Polynomial.Puiseux.RootPermutation
+import TauCeti.Analysis.Complex.RemovableSingularity
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Conjugation symmetry of constructed Laurent factorizations

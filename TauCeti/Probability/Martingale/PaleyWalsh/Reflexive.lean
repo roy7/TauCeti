@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 import TauCeti.Probability.Martingale.TreeAverage.SeparatedHulls
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.SeparatedHulls
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Reflexivity from cotype on sign cubes

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Embedding.Basic
+import TauCeti.Logic.Embedding.Basic
 public import TauCeti.RepresentationTheory.KLR.Presentation
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
 import Mathlib.Algebra.GroupWithZero.Indicator
 import TauCeti.Data.Set.Pi
 import TauCeti.Logic.Function.Extend
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Restricting the colours of a quiver Hecke algebra

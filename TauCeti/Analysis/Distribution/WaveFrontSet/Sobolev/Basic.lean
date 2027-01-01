@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Function.Lp.Dilation
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Sobolev wave front sets

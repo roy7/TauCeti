@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Parametrized
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Parametrized
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Right and left fibrations over Kan complexes

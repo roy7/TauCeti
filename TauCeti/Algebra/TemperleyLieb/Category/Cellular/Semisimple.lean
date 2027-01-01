@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cellular.Semisimple
+import TauCeti.Algebra.Cellular.Semisimple
 public import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Basic
 
 /-!

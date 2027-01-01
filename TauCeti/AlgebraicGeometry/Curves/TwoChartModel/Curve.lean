@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model is a curve

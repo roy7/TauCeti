@@ -5,8 +5,8 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Determinant
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Determinant
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
 public import Mathlib.LinearAlgebra.Matrix.Bilinear
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import Mathlib.LinearAlgebra.Matrix.Rank
@@ -14,9 +14,11 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Matrix.Transvection
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
-public import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.LinearAlgebra.Matrix.Congruence
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
+public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
+import TauCeti.Analysis.Matrix.PosDef.Measurable
 
 /-!
 # Congruence and the change of variables on the symmetric subspace

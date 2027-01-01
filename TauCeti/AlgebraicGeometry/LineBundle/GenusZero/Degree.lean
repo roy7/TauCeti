@@ -6,8 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 import TauCeti.AlgebraicGeometry.Curves.Degree.Power
-public import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.GenusZero.Basic
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.GenusZero.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
 import TauCeti.AlgebraicGeometry.Curves.Differentials
@@ -15,6 +15,21 @@ import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Basic
 import TauCeti.AlgebraicGeometry.Curves.Degree.RationalPoint
 import Mathlib.Algebra.Ring.Int.Parity
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.Curves.Degree.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The image of degree on a smooth curve of genus zero

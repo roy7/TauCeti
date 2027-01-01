@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.TypeAA.TypeDBox
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the box tensor products of a type `AA` bimodule

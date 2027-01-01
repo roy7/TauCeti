@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Extension.SquareZero.QuotientSq
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Thickening
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The square-zero extension on the second Fontaine thickening

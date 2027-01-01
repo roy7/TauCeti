@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.FrameTrivialization
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
 public import TauCeti.Geometry.Symplectic.ConleyZehnder.FrameChange
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 import TauCeti.Geometry.Symplectic.ConleyZehnder.Parity
 import TauCeti.Geometry.Symplectic.ExistsCompatible
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.Eigenspace.Det
 import TauCeti.Topology.VectorBundle.Contractible
+public import TauCeti.Analysis.Complex.NormalizedDeterminant
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index of a path along a capped loop

@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 public import TauCeti.LinearAlgebra.Projectivization.Product
-public import TauCeti.Topology.Algebra.Projectivization
-public import TauCeti.Topology.Algebra.Projectivization.Projector
+import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization.Projector
 public import TauCeti.Topology.Instances.Matrix
-public import TauCeti.Topology.PiCurry
+import TauCeti.Topology.PiCurry
+public import Mathlib.Topology.Algebra.Projectivization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Topology of multiprojective spaces: standard product affine charts and product projector embedding

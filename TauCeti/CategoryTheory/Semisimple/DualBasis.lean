@@ -10,8 +10,10 @@ public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 public import TauCeti.CategoryTheory.Preadditive.Schur
-public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
+import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
 public import TauCeti.CategoryTheory.Simple.Classes
+public import TauCeti.CategoryTheory.Semisimple.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 
 /-!
 # Dual bases of morphisms out of simple objects

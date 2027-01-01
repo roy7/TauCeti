@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
-public import TauCeti.CategoryTheory.Exact.YonedaExt.LongExact
+import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
+import TauCeti.CategoryTheory.Exact.YonedaExt.LongExact
 public import TauCeti.CategoryTheory.Exact.YonedaExt.TrivialIdeal
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
 
 /-!
 # `Ext¹` and the injectively trivial ideal through a conflation with injective middle term

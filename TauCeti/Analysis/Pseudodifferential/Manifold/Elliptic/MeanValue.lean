@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
 import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # Mean value property of the solutions of an elliptic equation

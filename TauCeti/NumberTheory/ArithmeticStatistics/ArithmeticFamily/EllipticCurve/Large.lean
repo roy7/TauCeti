@@ -9,6 +9,7 @@ public import TauCeti.Data.Nat.Prime.Basic
 public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.LocalInvariants
 public import TauCeti.NumberTheory.ArithmeticStatistics.LocalConditions
 import TauCeti.NumberTheory.Padics.PadicInt.CoprimeApprox
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 
 /-!
 # Elliptic families defined by congruence conditions, and largeness

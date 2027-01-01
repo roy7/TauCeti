@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.Data.Set.Image
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Order.Disjoint
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Realizing finite distributions on atomless spaces

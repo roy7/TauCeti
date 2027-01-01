@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.HigherPole.Smoothed.Limit
+import TauCeti.NumberTheory.LSeries.HigherPole.Smoothed.Limit
+public import TauCeti.NumberTheory.LSeries.HigherPole.DelangeWeight
+public import TauCeti.NumberTheory.LSeries.HigherPole.PoleBoundary
+public import TauCeti.NumberTheory.LSeries.HigherPole.SquaredSinc
+public import TauCeti.Analysis.LaplaceTransform.Basic
 
 /-!
 # Monotone unsmoothing and Delange's theorem for poles of integer order

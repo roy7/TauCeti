@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.CharacterModule
-public import TauCeti.Algebra.AddCircle
-public import TauCeti.RingTheory.ZMod.UnitsTwoPow
+import TauCeti.Algebra.Module.CharacterModule
+import TauCeti.Algebra.AddCircle
+import TauCeti.RingTheory.ZMod.UnitsTwoPow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.ZMod.UnitsCyclic
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Characters of units modulo powers of two

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.AlgebraicTopology.Sphere.TwoFieldFamily
 public import TauCeti.Geometry.Manifold.FiberBundle.LocallyTrivial
 public import TauCeti.Geometry.Sphere.Quaternion
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The space of equators of two orthonormal tangent fields is a closed oriented manifold

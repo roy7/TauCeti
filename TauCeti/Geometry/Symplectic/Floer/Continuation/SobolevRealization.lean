@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.TrajectoryIndex
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator of a continuation cylinder on `W^{1,2}`

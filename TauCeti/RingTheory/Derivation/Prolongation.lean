@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Length
-public import TauCeti.RingTheory.Derivation.Ideal
-public import TauCeti.RingTheory.Derivation.Localization
-public import TauCeti.RingTheory.Derivation.MinimalPrime
+import TauCeti.RingTheory.Derivation.Ideal
+import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.Derivation.MinimalPrime
 import TauCeti.RingTheory.Artinian.Quotient
+public import Mathlib.RingTheory.Derivation.Basic
+public import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-!
 # Prolongation of ideals along one derivation

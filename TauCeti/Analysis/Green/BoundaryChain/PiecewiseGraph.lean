@@ -11,6 +11,10 @@ public import TauCeti.Analysis.Green.BoundaryChain.Graph
 import TauCeti.Analysis.Calculus.Deriv.Path
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Topology.Piecewise
+import TauCeti.Analysis.Green.GraphIntegral
+import TauCeti.Analysis.Calculus.Deriv.Projection
+import TauCeti.Analysis.BoxIntegral.FundThmCalculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite graph-piece boundary arcs

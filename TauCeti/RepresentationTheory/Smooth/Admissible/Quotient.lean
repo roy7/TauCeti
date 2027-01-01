@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Admissible
-public import TauCeti.RepresentationTheory.Smooth.Averaging
+import TauCeti.RepresentationTheory.Smooth.Averaging
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 
 /-!
 # Quotients of admissible representations

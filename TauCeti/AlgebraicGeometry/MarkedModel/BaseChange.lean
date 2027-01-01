@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Limits.Proper
+import TauCeti.AlgebraicGeometry.Limits.Proper
 public import TauCeti.AlgebraicGeometry.MarkedModel.Basic
-public import TauCeti.AlgebraicGeometry.MarkedModel.DVR
-public import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import TauCeti.AlgebraicGeometry.MarkedModel.DVR
+import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 public import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Base change, localization, and local properness for marked models

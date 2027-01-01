@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.Cyclic
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic
+import TauCeti.KnotTheory.BraidWord.Cyclic
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic
 import Mathlib.Tactic.FinCases
+public import TauCeti.KnotTheory.BraidWord.PDCode
+public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The braid relation in braid-word closures

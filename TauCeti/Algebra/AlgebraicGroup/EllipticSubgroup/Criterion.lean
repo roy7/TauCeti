@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
@@ -28,6 +28,19 @@ import TauCeti.FieldTheory.IsAlgClosed.Units
 import TauCeti.GroupTheory.Divisible.Basic
 import TauCeti.RepresentationTheory.Invariants.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Elliptic subgroups are those contained in no proper Levi or parabolic subgroup

@@ -15,6 +15,8 @@ import TauCeti.GroupTheory.Torsion.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.AdicCompletion.Pi
 import TauCeti.RingTheory.RootsOfUnity.Congruence
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Torsion-free congruence subgroups of `GL n`

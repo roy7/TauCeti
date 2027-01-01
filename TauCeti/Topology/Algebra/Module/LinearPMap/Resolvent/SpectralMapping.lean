@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
 public import Mathlib.Tactic.Module
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Spectral mapping for the resolvent of a partial linear map

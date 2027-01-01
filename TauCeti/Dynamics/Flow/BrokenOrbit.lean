@@ -14,6 +14,7 @@ import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Order.Interval.Finite
 import TauCeti.Topology.Sequences.Basic
 import TauCeti.Topology.Sequences.Levels
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Convergence of connecting orbits to a broken orbit

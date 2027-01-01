@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.RingTheory.Ideal.Maps
-public import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
 public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
 
 /-!

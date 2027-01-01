@@ -12,11 +12,13 @@ public import Mathlib.Topology.Algebra.IsUniformGroup.Constructions
 public import Mathlib.Topology.Algebra.LinearTopology
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Topology.Algebra.Ring.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 public import TauCeti.GroupTheory.QuotientGroup.Map
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The completed group algebra of a profinite group

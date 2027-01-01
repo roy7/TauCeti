@@ -15,6 +15,7 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.RingTheory.KrullDimension.Fiber
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Polynomial.ResidueField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dimension inequality

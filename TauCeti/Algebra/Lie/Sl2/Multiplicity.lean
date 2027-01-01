@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Character
-public import TauCeti.Algebra.Lie.Sl2.HighestWeight
+import TauCeti.Algebra.Lie.Sl2.Character
+import TauCeti.Algebra.Lie.Sl2.HighestWeight
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
+public import TauCeti.Algebra.Lie.Multiplicity
+public import TauCeti.Algebra.Lie.Sl2.Standard
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The multiplicity of `V(n)` from the eigenspaces of `h`

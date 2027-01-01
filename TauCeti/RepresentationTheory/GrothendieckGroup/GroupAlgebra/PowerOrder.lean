@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Finrank
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Unipotent.PowerOrder
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Unipotent.PowerOrder
+import TauCeti.RepresentationTheory.OfModule
 public import TauCeti.RepresentationTheory.AsModule
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Grothendieck classes of representations with `p`-power-order image

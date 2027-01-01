@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Ample
+import TauCeti.AlgebraicGeometry.Curves.Degree.Ample
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Ample
 import TauCeti.AlgebraicGeometry.Curves.Normalization
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Cohomology
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Curves.Degree.Power
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.RingTheory.Nagata
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.AlgebraicGeometry.Noetherian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree criterion for ampleness on integral projective curves

@@ -12,6 +12,9 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Signed
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Mahler's criterion for the adelic unitary group

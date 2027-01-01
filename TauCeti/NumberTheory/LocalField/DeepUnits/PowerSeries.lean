@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.DeepUnits.Basic
+import TauCeti.NumberTheory.LocalField.DeepUnits.Basic
 public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.NumberTheory.LocalField.ExpLog
+import TauCeti.NumberTheory.LocalField.Exponential
+import TauCeti.NumberTheory.LocalField.Logarithm
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.RingTheory.PowerSeries.Exp
 
 /-!
 # Power series interpolating powers of deep units

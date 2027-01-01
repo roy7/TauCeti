@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.Map
-public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Basic
-public import TauCeti.Topology.Algebra.Quaternion.ModuleTopology
+import TauCeti.Topology.Algebra.Quaternion.ModuleTopology
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Algebra.Group.Units
 import Mathlib.Topology.Baire.LocallyCompactRegular
@@ -22,6 +22,11 @@ import TauCeti.NumberTheory.Quaternion.Adelic.Commutator
 import TauCeti.NumberTheory.Quaternion.Adelic.NormImage
 import TauCeti.NumberTheory.Quaternion.NormImage
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # One-dimensional automorphic representations of a quaternion algebra

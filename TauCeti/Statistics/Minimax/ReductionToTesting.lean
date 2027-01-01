@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Probability.Decision.Risk.Defs
 public import Mathlib.Probability.Kernel.Composition.MeasureComp
-public import TauCeti.MeasureTheory.MeasurableSpace.Metric
+import TauCeti.MeasureTheory.MeasurableSpace.Metric
 
 import TauCeti.MeasureTheory.Integral.Lebesgue.Dist
+public import TauCeti.Topology.MetricSpace.SeparatedBalls
 
 /-!
 # Reduction of estimation to testing

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Uncurry
+import TauCeti.Analysis.Calculus.FDeriv.Uncurry
 public import TauCeti.Analysis.ODE.PeriodicAveraging.AveragedField
 public import TauCeti.Analysis.ODE.PeriodicAveraging.Primitive
 import TauCeti.Analysis.Calculus.PeriodicDeriv

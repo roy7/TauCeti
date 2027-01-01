@@ -10,11 +10,12 @@ public import Mathlib.NumberTheory.NumberField.FractionalIdeal
 public import Mathlib.RingTheory.ClassGroup.Basic
 public import Mathlib.RingTheory.FractionalIdeal.Norm
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.RingTheory.FractionalIdeal.Section
 import Mathlib.RingTheory.Norm.Basic
 import TauCeti.RingTheory.ClassGroup.Basic
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # The index of one fractional ideal in another, and clearing denominators

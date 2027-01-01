@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Projection
-public import TauCeti.AlgebraicGeometry.Normalization.Finite
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Projection
+import TauCeti.AlgebraicGeometry.Normalization.Finite
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Basic
+import Mathlib.RingTheory.Radical.NatInt
+public import TauCeti.RingTheory.UniversallyJapanese
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.AlgebraicGeometry.Normalization
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Normalization of the modular plane

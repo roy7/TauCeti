@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.Basic
-public import TauCeti.RepresentationTheory.Lattice
+import TauCeti.RepresentationTheory.Lattice
 import TauCeti.LinearAlgebra.Charpoly.Degree
 import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.RepresentationTheory.BaseChange.Charpoly
+public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.Algebra.Module.Generator
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reductions of stable lattices in the non-modular case

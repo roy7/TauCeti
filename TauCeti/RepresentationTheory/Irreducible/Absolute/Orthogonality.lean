@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 import Mathlib.Algebra.Central.Matrix
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Averaging over an absolutely irreducible representation

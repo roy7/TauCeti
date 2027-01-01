@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
+import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 

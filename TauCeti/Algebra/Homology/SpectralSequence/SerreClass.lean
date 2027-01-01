@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.SpectralSequence.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.SerreClass
+import TauCeti.Algebra.Homology.ShortComplex.SerreClass
 
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
+import TauCeti.CategoryTheory.ObjectProperty.Homology
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Spectral sequences modulo a Serre class

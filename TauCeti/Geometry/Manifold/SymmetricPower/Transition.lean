@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.RootSum
+import TauCeti.Analysis.Polynomial.RootSum
 public import TauCeti.Geometry.Manifold.SymmetricPower
-public import TauCeti.Topology.PiCurry.Analytic
+import TauCeti.Topology.PiCurry.Analytic
+import TauCeti.Analysis.Analytic.Multiset
+import TauCeti.Data.Multiset.Filter
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Holomorphic transitions between elementary-symmetric charts

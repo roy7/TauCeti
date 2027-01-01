@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Ideal
-public import TauCeti.RingTheory.AdicCompletion.Principal
-public import TauCeti.RingTheory.AdicCompletion.Quotient
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Quotient
 public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
 public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import TauCeti.RingTheory.WittVector.Complete
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The quotient of the Witt vectors by a distinguished element

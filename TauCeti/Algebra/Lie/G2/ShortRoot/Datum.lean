@@ -12,6 +12,7 @@ import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Killing
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Chevalley
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The seven-dimensional Chevalley datum of type G₂

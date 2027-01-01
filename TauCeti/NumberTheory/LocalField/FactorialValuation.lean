@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Factorial valuations in mixed-characteristic local fields

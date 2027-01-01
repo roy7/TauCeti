@@ -11,6 +11,8 @@ import TauCeti.AlgebraicGeometry.Descent.Immersion
 import TauCeti.AlgebraicGeometry.Descent.QuasiFinite.Representable
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Sites.MorphismProperty
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 
 /-!
 # Quotients of schemes covered by open slices

@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Gluing.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Orientation
-public import TauCeti.Geometry.Manifold.Orientation.Glue
-public import TauCeti.Geometry.Manifold.Orientation.Interior
+import TauCeti.Geometry.Manifold.Orientation.Glue
+import TauCeti.Geometry.Manifold.Orientation.Interior
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
 import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Orientation.Pullback
 
 /-!
 # Orientations of manifolds glued along their boundaries

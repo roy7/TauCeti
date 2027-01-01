@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Split.ConjugacyClass
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
+import TauCeti.NumberTheory.BinaryQuadraticForm.Split.ConjugacyClass
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
+public import TauCeti.NumberTheory.ModularForms.BinaryForms
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # The fixed-trace split contribution

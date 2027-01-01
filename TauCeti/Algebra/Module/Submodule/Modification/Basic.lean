@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Ideal.Maps
 import TauCeti.Algebra.Module.LocalizedModule.Saturation
 import TauCeti.RingTheory.Ideal.Colon
 import TauCeti.RingTheory.Ideal.Operations
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Modifications of submodules along an ideal

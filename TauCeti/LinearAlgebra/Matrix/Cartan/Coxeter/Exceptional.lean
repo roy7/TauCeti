@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Data.List.OneDegenerateOrder
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Basic
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Cyclotomic
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Cyclotomic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Coxeter elements of the exceptional types

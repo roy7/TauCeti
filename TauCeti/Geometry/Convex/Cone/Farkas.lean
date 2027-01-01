@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.Geometry.Convex.Cone.Alternative
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.LinearAlgebra.Matrix.Dual
@@ -15,6 +15,8 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Data.Rat.Cast.CharZero
 
 /-!
 # Farkas certificates for finite systems of linear inequalities and equations

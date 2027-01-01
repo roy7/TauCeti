@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import Mathlib.RingTheory.KrullDimension.Basic
-public import TauCeti.RingTheory.Polynomial.Ideal
+import TauCeti.RingTheory.Polynomial.Ideal
 import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.RingTheory.Localization.Ideal
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Ideals of multivariate polynomial rings

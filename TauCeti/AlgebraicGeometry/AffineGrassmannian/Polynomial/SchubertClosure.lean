@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.GrassmannianOrbit
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.GrassmannianOrbit
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Polynomial.LatticeChart
 public import TauCeti.RingTheory.AffineGrassmannian.Polynomial.DiagonalLattice
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.UnitGroup
 import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.WeilRestriction
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.RingTheory.WeilRestriction.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.StandardComodule
+public import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.Closure
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.BaseChange
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.RingTheory.Smooth.Flat
+public import TauCeti.RingTheory.TensorProduct.Pi
 
 /-!
 # Schematic closures of split Schubert bounds in the polynomial Grassmannian

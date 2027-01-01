@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Process.FiniteVariation
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Probability.Process.LocalProperty
 
 /-!
 # Processes of integrable and locally integrable variation

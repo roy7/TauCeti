@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.Energy
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Energy
 public import TauCeti.Analysis.PDE.Yamabe.SphereConstant
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Sobolev quotient of the Yamabe bubbles

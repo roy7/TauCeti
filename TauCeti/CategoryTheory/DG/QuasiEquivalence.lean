@@ -9,9 +9,11 @@ public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import TauCeti.CategoryTheory.DG.FullSubcategory
-public import TauCeti.CategoryTheory.DG.Opposite.Functor
+import TauCeti.CategoryTheory.DG.Opposite.Functor
 
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import TauCeti.CategoryTheory.Enriched.OppositeFunctor
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
 
 /-!
 # Quasi-equivalences of differential graded categories

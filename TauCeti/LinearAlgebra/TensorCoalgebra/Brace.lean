@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.NatAntidiagonal
-public import TauCeti.LinearAlgebra.TensorCoalgebra.OddSquare
+import TauCeti.LinearAlgebra.TensorCoalgebra.OddSquare
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 
 /-!
 # The brace and the Gerstenhaber bracket of suspended Hochschild cochains

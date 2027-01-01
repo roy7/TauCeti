@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.RingTheory.FilteredAlgebra.AlgHom
-public import TauCeti.RingTheory.TensorProduct.Filtration
+import TauCeti.RingTheory.TensorProduct.Filtration
 public import Mathlib.RingTheory.TensorProduct.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Tail
 
 /-!
 # Completed tensor products of filtered algebras

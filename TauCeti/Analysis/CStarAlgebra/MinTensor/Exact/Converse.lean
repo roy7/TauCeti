@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Subalgebra
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Tensor
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Subalgebra
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Tensor
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Matrix.Basic
+public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 /-!
 # Exactness of a tensor factor and of the matrix coefficients

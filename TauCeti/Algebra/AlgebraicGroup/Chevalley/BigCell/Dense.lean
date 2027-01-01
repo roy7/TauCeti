@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.OrderedProduct
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.OrderedProduct
 public import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Algebra.Hom
@@ -15,6 +15,9 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantMultiplication
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.RingTheory.MvPolynomial.AwayTensorProduct
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Uniqueness
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The big cell is schematically dense in a Chevalley group scheme

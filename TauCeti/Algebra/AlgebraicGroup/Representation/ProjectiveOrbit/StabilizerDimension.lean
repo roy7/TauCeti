@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Flat
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Flat
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedOrbit
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Dimension
@@ -16,6 +16,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Generalizing.Dimension
 import TauCeti.Data.ENat.Monoid
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Homogeneous
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dimension of a projective orbit

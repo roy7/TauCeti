@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Action.Pointwise.Finset
-public import TauCeti.Combinatorics.Additive.Expansion
-public import TauCeti.GroupTheory.Amenable.Average
+import TauCeti.Algebra.Group.Action.Pointwise.Finset
+import TauCeti.Combinatorics.Additive.Expansion
+import TauCeti.GroupTheory.Amenable.Average
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Expansion in groups without Følner sets

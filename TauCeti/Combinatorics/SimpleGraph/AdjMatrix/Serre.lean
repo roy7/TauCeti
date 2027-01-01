@@ -12,6 +12,7 @@ import Mathlib.Data.Nat.Choose.Central
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.Real.Sqrt.NatCastSubOne
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Serre's theorem on the eigenvalues of regular graphs

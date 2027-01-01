@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Moments.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Sub-exponential random variables

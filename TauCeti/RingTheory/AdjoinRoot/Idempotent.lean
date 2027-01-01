@@ -10,6 +10,7 @@ import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.RingTheory.Idempotents.Nakayama
 import TauCeti.RingTheory.Idempotents.Projective
+import Mathlib.RingTheory.Jacobson.Ideal
 
 /-!
 # Simple roots modulo an ideal and idempotents of `R[X]/(f)`

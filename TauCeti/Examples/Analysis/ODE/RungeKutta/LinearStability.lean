@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Analysis.ODE.RungeKutta.ClassicalRK4
-public import TauCeti.Analysis.ODE.RungeKutta.LinearStability
+import TauCeti.Analysis.ODE.RungeKutta.ClassicalRK4
+import TauCeti.Analysis.ODE.RungeKutta.LinearStability
 public import TauCeti.Examples.Analysis.ODE.RungeKutta.OrderConditions
+public import TauCeti.Analysis.ODE.RungeKutta.Stability.Function
 
 /-!
 # Checks for stability regions, A-stability and L-stability

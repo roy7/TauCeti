@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.RootDatum
 public import TauCeti.LinearAlgebra.RootSystem.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.Dominance
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The integral weight lattice of the symplectic similitude group

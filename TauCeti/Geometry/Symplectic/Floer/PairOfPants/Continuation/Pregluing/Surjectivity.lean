@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Surjectivity
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Pairs of pants with a continuation neck converging to a broken configuration are glued solutions

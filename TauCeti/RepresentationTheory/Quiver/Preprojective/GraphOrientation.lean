@@ -12,6 +12,9 @@ import Mathlib.Combinatorics.Quiver.Cast
 import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Bipartite
 import TauCeti.RepresentationTheory.Quiver.Zigzag.Connected
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Signless and preprojective relations of an oriented graph

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
 public import TauCeti.Probability.Independence.DisjointBlocks
 -- Non-public: the zero-one law for a self-independent event is used only inside a proof.
 import Mathlib.Probability.Independence.ZeroOne
 import TauCeti.Probability.Independence.Map
+public import TauCeti.Probability.Process.Array.Block
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # Dissociated arrays

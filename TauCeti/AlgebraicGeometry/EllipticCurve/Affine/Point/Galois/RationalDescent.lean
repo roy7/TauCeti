@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Trace
 public import TauCeti.RepresentationTheory.BaseChange
 
 import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rational Galois descent of Mordell–Weil spaces

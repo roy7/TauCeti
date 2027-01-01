@@ -7,9 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.Chains
 public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.PathComponent
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.PathComponent
+import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
 public import TauCeti.Topology.CWComplex.Classical.PathComponent
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homology of a CW complex with local coefficients over its path components

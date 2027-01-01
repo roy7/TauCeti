@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 import TauCeti.Algebra.Group.Action.Quotient
 import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Data.EReal.Inv
 
 /-!
 # First cohomology of topologically cyclic groups

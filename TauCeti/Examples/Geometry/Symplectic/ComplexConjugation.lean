@@ -10,6 +10,7 @@ public import TauCeti.FieldTheory.Galois.Complex
 public import TauCeti.Geometry.Lie.Discrete
 public import TauCeti.Geometry.Symplectic.Complex.Line
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+public import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # Checks: complex conjugation and the preservation clause of Hamiltonian torus data

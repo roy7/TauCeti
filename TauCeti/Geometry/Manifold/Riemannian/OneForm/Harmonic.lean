@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Local harmonic primitives of closed and coclosed one-forms

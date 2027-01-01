@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
+import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: a trivial torus action on a symplectic torus keeps its odd cohomology

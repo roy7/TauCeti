@@ -11,6 +11,12 @@ public import TauCeti.Topology.VectorBundle.Complex.Structure
 import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Analysis.InnerProductSpace.Positive.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Dual
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compatible complex structures on symplectic vector bundles

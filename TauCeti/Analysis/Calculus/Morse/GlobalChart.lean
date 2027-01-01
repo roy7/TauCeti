@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.GraphChart
-public import TauCeti.Analysis.Calculus.Morse.LocalToGlobal
-public import TauCeti.Analysis.Calculus.Morse.Stable
+import TauCeti.Analysis.Calculus.Morse.GraphChart
+import TauCeti.Analysis.Calculus.Morse.LocalToGlobal
+import TauCeti.Analysis.Calculus.Morse.Stable
 -- Private: the gradient and the Fréchet derivative have the same norm.
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.ContDiff.Translation
 import TauCeti.Dynamics.Flow.Chart
+public import TauCeti.Analysis.Calculus.Morse.FlowExistence
+public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global stable and unstable sets are embedded `C^n` submanifolds

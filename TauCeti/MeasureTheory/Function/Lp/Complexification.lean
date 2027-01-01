@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Complexification
 public import TauCeti.MeasureTheory.Function.Lp.Complexify
-public import TauCeti.MeasureTheory.Function.Lp.RCLike
+import TauCeti.MeasureTheory.Function.Lp.RCLike
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex Lebesgue spaces as complexifications of real ones

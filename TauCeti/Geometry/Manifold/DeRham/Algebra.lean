@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Wedge
 public import TauCeti.Geometry.Manifold.DeRham.DegreeZero
-public import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Assoc
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.DirectSum.Algebra
 
 /-!
 # The graded de Rham algebra

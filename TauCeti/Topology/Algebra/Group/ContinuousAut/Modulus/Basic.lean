@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.Index.Ratio
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 import Mathlib.Algebra.Order.Field.Rat
 import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 
 /-!
 # The modulus of an automorphism of a locally profinite group

@@ -5,12 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normal
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normal
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.BaseChange
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Normal subgroups of multiplicative type are central

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Exact
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
+import TauCeti.Geometry.Manifold.DeRham.Integration.Exact
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.DeRham.Integration.Homotopy
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 
 /-!
 # Closed pseudoholomorphic curves in exact regions are constant

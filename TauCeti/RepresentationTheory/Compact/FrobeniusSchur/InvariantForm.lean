@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.Trichotomy
-public import TauCeti.RepresentationTheory.Continuous.Square.BilinearForm
+import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.Trichotomy
+import TauCeti.RepresentationTheory.Continuous.Square.BilinearForm
 -- the fundamental theorem of algebra, for the `IsAlgClosed ℂ` instance that the invariant-form
 -- dichotomy needs; used in proofs only
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.RepresentationTheory.Continuous.Square.Invariants
+public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.Basic
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Frobenius-Schur trichotomy of a compact group, read off invariant forms

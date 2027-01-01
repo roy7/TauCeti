@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Pi
 public import TauCeti.LinearAlgebra.Projectivization.Projector
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Products of projective spaces

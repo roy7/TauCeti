@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeometricMean
-public import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Analysis.Matrix.GeometricMean
+import TauCeti.Probability.Distributions.Gaussian.Affine
 
 import Mathlib.Probability.HasLaw
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.GeometricMean
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 /-!
 # The standard positive matrix between Gaussian laws

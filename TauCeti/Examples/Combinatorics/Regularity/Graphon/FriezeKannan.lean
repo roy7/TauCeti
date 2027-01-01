@@ -7,6 +7,12 @@ module
 
 import TauCeti.Combinatorics.Regularity.Graphon.FriezeKannan
 import Mathlib.Tactic.NormNum
+import TauCeti.Combinatorics.Regularity.Graphon.CutDiscrepancy
+import TauCeti.Combinatorics.Regularity.Graphon.Energy
+import TauCeti.Combinatorics.Regularity.Graph.FriezeKannan
+import TauCeti.MeasureTheory.Integral.Finpartition
+import TauCeti.Combinatorics.SimpleGraph.Counting
+import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
 
 /-!
 # Regression examples: finite and analytic Frieze–Kannan weak regularity

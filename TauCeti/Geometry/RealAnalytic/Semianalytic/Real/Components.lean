@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.Real.Basic
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Geometry.RealAnalytic.Semianalytic.Real.Basic
+import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Components of semianalytic subsets of the real line

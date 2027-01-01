@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Diffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.RadialContraction
 import TauCeti.Topology.Order.Compact
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Embedded balls around backward orbits

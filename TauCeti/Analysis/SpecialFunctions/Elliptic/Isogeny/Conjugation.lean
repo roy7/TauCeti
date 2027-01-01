@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Conjugation
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex conjugation of isogenies of complex tori

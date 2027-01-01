@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Chow.RatEquivClosure
 import TauCeti.AlgebraicGeometry.Chow.TopDimension
 import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
 
 /-!
 # Surjectivity of the pullback of cycles along fibrations with trivial Chow groups

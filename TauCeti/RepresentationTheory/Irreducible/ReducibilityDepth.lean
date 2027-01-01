@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.Data.ENat.LeastBound
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.Residual
-public import TauCeti.RepresentationTheory.QuotSMulTop
+import TauCeti.Data.ENat.LeastBound
+import TauCeti.RepresentationTheory.Irreducible.Absolute.Residual
+import TauCeti.RepresentationTheory.QuotSMulTop
 import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.LocalRing.Module
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # The reducibility depth of a representation

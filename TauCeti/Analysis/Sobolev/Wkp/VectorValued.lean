@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Sobolev.GraphStep.Map
+import TauCeti.Analysis.Sobolev.GraphStep.Map
 import TauCeti.Analysis.Normed.Module.Multilinear.Curry
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.GraphStep.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev spaces with values in a normed space

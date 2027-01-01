@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
 
 import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # Quotients of upper triangular `2 × 2` matrices by left ideals

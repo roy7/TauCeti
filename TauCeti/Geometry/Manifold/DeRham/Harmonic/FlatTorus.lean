@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Isometry
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.Isometry
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.TopDegree
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.CoordinateForm
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.InvariantForm
+import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.DifferentialForm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Harmonic forms and Betti numbers of the flat torus

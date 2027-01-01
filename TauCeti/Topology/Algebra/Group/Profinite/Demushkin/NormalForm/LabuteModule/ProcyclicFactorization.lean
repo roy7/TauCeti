@@ -5,9 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.TwistedUnits
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CharacterDivision
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.RelatorClass
+import TauCeti.NumberTheory.Padics.TwistedUnits
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CharacterDivision
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.RelatorClass
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Factoring a dyadic normal-form relator by a prescribed orientation generator

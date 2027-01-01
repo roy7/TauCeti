@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Translation
-public import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
-public import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
-public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 public import TauCeti.CategoryTheory.FiberedCategory.CoGrothendieck.Aut
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
 
 /-!
 # The theta group of a sheaf of modules on a group scheme

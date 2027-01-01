@@ -11,6 +11,7 @@ import TauCeti.Algebra.Exact.Split
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # The splitting of the Atiyah sequence by a connection

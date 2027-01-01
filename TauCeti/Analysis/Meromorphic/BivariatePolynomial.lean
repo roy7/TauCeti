@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Bivariate
-public import TauCeti.Analysis.Meromorphic.LaurentSeries.Algebraic
+import TauCeti.Analysis.Meromorphic.LaurentSeries.Algebraic
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
 import TauCeti.Order.Filter.Germ.Polynomial
+public import TauCeti.Analysis.Meromorphic.LaurentSeries
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Bivariate polynomials at meromorphic germs

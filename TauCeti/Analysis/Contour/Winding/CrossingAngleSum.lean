@@ -13,6 +13,7 @@ import TauCeti.Analysis.Contour.Crossing.Windows
 import TauCeti.Analysis.Contour.InvSubCPVExistence
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 
 /-!
 # The crossing angles of a closed immersion, modulo an integer

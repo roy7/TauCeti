@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lift
-public import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lift
+import TauCeti.RingTheory.AdicCompletion.Pi
 import TauCeti.LinearAlgebra.SModEq.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Lifting symplectic matrices along an adically complete quotient

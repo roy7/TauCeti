@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Product
+import TauCeti.AlgebraicGeometry.AbelianVariety.Product
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Sha.Basic
 
 /-!

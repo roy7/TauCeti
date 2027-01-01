@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.NumberTheory.NumberField.IntegralSqrt
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The prime-splitting law for a multiquadratic field

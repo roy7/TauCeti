@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Cube
-public import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
+import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
 
 /-!
 # Randomized cube bounds including the initial value

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # The standard complete isotropic flag subgroup of the symplectic group

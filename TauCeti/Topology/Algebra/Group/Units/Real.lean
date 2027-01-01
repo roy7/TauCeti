@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.Algebra.Order.Ring.Units
 public import Mathlib.Topology.Order.Real
 public import Mathlib.Topology.Order.IntermediateValue
 public import Mathlib.Topology.Instances.Real.Lemmas
-public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Ring.Subring.Units
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The identity component of the real unit group

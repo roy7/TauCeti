@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CubicAlgebra.Basic
-public import TauCeti.RingTheory.Etale.Discriminant
+import TauCeti.RingTheory.Etale.Discriminant
 import TauCeti.Algebra.Polynomial.Cubic.Basic
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Étale cubic algebras

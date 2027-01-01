@@ -13,6 +13,8 @@ import TauCeti.GroupTheory.Solvable.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Solvable
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantLine
 
 /-!
 # Checks for the image hypotheses on residual representations

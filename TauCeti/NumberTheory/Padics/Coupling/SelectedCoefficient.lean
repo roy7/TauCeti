@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Coupling.Degrees
-public import TauCeti.NumberTheory.Padics.Coupling.Derivative
+import TauCeti.NumberTheory.Padics.Coupling.Derivative
 public import TauCeti.NumberTheory.Padics.Coupling.SelectedExponents
 public import TauCeti.RingTheory.MvPowerSeries.LowestTerm
 public import TauCeti.Analysis.Normed.Ring.UnitBall
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.Data.Finsupp.Single
+public import TauCeti.NumberTheory.Padics.Coupling.NormalForm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Leading coefficients of products of coupling derivatives

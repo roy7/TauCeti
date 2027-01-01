@@ -9,6 +9,7 @@ public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
 public import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
 import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import TauCeti.GroupTheory.Coset.Card
 
 /-!
 # The finite Hecke function algebra as a group-algebra corner

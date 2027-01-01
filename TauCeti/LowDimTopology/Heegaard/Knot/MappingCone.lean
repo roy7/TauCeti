@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.SquareZero.SurgeryCone
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery
+public import TauCeti.LowDimTopology.Heegaard.Knot.BasepointSwap
+public import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The integer surgery mapping cone of a knot and its truncation

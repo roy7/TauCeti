@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RingTheory.CompositionSeries.Additivity
 public import TauCeti.RepresentationTheory.AsModule
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # Jordan–Hölder multiplicities of subrepresentations

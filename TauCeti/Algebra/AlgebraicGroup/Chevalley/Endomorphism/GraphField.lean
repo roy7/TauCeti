@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Heisenberg
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Positive
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Heisenberg
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Positive
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
 public import TauCeti.Algebra.CharP.Frobenius.Fixed
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.DiagramOrbit
@@ -19,6 +19,12 @@ import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorp
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Orbit
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.DiagramAutomorphism.Root.Fixed
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Unitary.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Twisted root groups of graph–field endomorphisms

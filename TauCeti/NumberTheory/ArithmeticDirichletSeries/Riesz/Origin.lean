@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Contour.Residue.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.NumberTheory.Harmonic.ZetaAsymp
 import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Calculus.LogDeriv
 
 /-!
 # The origin term in the first Riesz explicit formula

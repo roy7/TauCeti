@@ -5,15 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Image
-public import TauCeti.Analysis.Analytic.Submanifold.Product
-public import TauCeti.Analysis.Analytic.Submanifold.Transport
-public import TauCeti.Geometry.RealAlgebraic.Nash.Graph
-public import TauCeti.Geometry.RealAlgebraic.Nash.Relation
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.PartialEquiv
+import TauCeti.Analysis.Analytic.Submanifold.Image
+import TauCeti.Analysis.Analytic.Submanifold.Product
+import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+import TauCeti.Geometry.RealAlgebraic.Nash.Relation
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.PartialEquiv
 import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.Algebra.MvPolynomial.AffineMap
 import TauCeti.Analysis.Analytic.Constructions
+import TauCeti.Geometry.RealAlgebraic.Nash.OfSemialgebraic
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Nash maps on semialgebraic analytic submanifolds

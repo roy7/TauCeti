@@ -15,6 +15,7 @@ public import TauCeti.Topology.CWComplex.Abstract.TwoCellAttachment
 public import TauCeti.Topology.CWComplex.Classical.CWType
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.CWComplex.Classical.CellAttachment
+public import Mathlib.Topology.CWComplex.Abstract.Basic
 
 /-!
 # The plus construction by attaching 2-cells and 3-cells

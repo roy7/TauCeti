@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.LevyConvergence
-public import TauCeti.Probability.Distributions.CompoundPoisson.InfinitelyDivisible
+import TauCeti.Probability.Distributions.CompoundPoisson.InfinitelyDivisible
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
+public import TauCeti.Probability.InfinitelyDivisible.Basic
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Roots of infinitely divisible laws and the compound Poisson approximation

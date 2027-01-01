@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 public import TauCeti.RepresentationTheory.AsModule
 public import TauCeti.RepresentationTheory.Intertwining.DirectSum
 public import Mathlib.RepresentationTheory.Semisimple

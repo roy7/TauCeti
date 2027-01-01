@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 import Mathlib.LinearAlgebra.Dimension.Torsion.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.QuotientGroup
@@ -19,6 +19,7 @@ import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Product
 import TauCeti.Algebra.Group.FreeAbelianCharacter
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Finite
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 
 /-!
 # The split rank of an affine group

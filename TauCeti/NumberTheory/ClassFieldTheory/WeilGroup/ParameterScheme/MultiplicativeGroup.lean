@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.ParameterScheme.Basic
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 import TauCeti.GroupTheory.Index.Map
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Units
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Dual
+import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.Algebra.Group.End
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # The parameter scheme for the multiplicative group is not quasi-compact

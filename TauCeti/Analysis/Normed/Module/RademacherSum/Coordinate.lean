@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
+import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
 public import Mathlib.Probability.Independence.InfinitePi
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Rademacher coordinates in Bochner spaces

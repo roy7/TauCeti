@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Matrix
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Matrix
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
+public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Basic
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Approximate unitary equivalence and projection K-theory

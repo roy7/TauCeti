@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.CategoryTheory.Adjunction.Mates
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.Adjunction
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Functoriality
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Induction.Adjunction
 import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Comparing induction into the Drinfeld centre with induction into a relative centre

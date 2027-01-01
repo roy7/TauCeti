@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Wigner.Truncation.Basic
-public import TauCeti.Probability.RandomMatrix.SpectralMeasure.Perturbation
+import TauCeti.Probability.RandomMatrix.Wigner.Truncation.Basic
+import TauCeti.Probability.RandomMatrix.SpectralMeasure.Perturbation
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import TauCeti.Probability.Moments.CenteredTruncation
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spectral statistics of truncated Wigner corners

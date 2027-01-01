@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.Analysis.Matrix.Polar.Realify
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
-public import TauCeti.Topology.Algebra.Matrix.Realify
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Analysis.Matrix.Polar.Realify
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
+import TauCeti.Topology.Algebra.Matrix.Realify
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+public import TauCeti.LinearAlgebra.Matrix.Realify
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Maximal compact subgroups of the realified general linear group

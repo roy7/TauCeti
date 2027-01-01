@@ -20,6 +20,10 @@ import TauCeti.RingTheory.Smooth.Regular
 import TauCeti.RingTheory.Spectrum.Prime.Point
 import TauCeti.RingTheory.StrictHenselization.AffineResidueField
 import TauCeti.RingTheory.StrictHenselization.Noetherian
+import TauCeti.RingTheory.StrictHenselization.IndEtale
+import TauCeti.RingTheory.StrictHenselization.Henselian
+import TauCeti.RingTheory.StrictHenselization.Local
+import TauCeti.RingTheory.LocalRing.ResidueField.Instances
 
 /-!
 # Abhyankar's lemma for a regular divisor on an affine base

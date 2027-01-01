@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Groupoid
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.Hartogs
-public import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The smooth-or-nodal open of the Weierstrass groupoid

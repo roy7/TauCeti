@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Analysis.Complex.Fuchsian.Polygon.Area
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Disk
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Identification
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Side.Presentation
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Analysis.Complex.Fuchsian.Polygon.Area
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Disk
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Identification
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Side.Presentation
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.MetricSpace.Pseudo.Pi
 import TauCeti.Topology.Separation.InvFunOn
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.CellCount
+import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Polygon
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.Group.Subgroup
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The Euler characteristic of the quotient by a compact fundamental polygon

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Ergodic.Decomposition
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.KernelMixture
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.KernelMixture
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Entropy of the ergodic components

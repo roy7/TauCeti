@@ -6,8 +6,8 @@ Authors: Claude Code, Codex
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Transverse
-public import TauCeti.Analysis.Convex.Intrinsic
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
+import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.Between
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Conormal
 import TauCeti.LinearAlgebra.AffineSpace.Span

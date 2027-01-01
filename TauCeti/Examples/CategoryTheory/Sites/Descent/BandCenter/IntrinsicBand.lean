@@ -6,6 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.IntrinsicBand
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Local
+import TauCeti.CategoryTheory.Sites.Descent.Over
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+import TauCeti.CategoryTheory.Sites.CoverPreserving
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
+import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.GlobalSections
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Limits.Final
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Checks for the intrinsic band of a gerbe with abelian inertia

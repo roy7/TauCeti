@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Symmetrify
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Orientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Orientation
+public import TauCeti.Combinatorics.Quiver.Reorient
 
 /-!
 # The path algebra inside the preprojective algebra

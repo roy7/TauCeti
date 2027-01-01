@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
-public import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Topology.VectorBundle.Coordinates
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 
 /-!

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Orthogonality
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Orthogonality
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Basic
 
 /-!
 # The orthonormal coupled basis

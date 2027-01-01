@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Basic
 public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 public import TauCeti.RingTheory.Node.Jacobian.Locus
+import TauCeti.RingTheory.Node.Differential
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 
 /-!
 # The singular subscheme of a node chart

@@ -12,6 +12,9 @@ import TauCeti.Analysis.Normed.Operator.Spectrum
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.LocallyConstant.Preconnected
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.Fredholm.Spectral.FractionalLinear
+import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The spectral flow of a path of operators on a compactly embedded common domain

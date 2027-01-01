@@ -11,6 +11,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Cylinder
 import TauCeti.MeasureTheory.Measure.Haar.Disintegration
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
 
 /-!
 # Cylinders over Gaussian clusters

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.Gallagher
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Basic
+public import TauCeti.GroupTheory.SemidirectProduct
 
 /-!
 # Gallagher's correspondence for the canonical extension

@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Blowup.Separation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Separating extended markings by blowing up a model

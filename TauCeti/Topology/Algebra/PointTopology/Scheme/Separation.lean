@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.ClosedImmersion
+import TauCeti.Topology.Algebra.PointTopology.Scheme.ClosedImmersion
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
+public import TauCeti.Topology.Algebra.PointTopology.Functoriality
 
 /-!
 # Hausdorff points of separated schemes

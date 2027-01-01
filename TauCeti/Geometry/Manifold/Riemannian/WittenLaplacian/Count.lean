@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.IsometricChart
-public import TauCeti.Geometry.Manifold.Morse.IsometricChart.Normalized
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.LowEnergy
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Quasimode
+import TauCeti.Geometry.Manifold.Morse.IsometricChart.Normalized
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.LowEnergy
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Quasimode
 import TauCeti.Geometry.Manifold.Morse.IsometricChart.Orientation
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Gap
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.NormalizedMetric
+public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The number of low-energy forms of the Witten Laplacian on a closed manifold

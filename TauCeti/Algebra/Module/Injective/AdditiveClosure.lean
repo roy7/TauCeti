@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.RingTheory.Finiteness.Projective
-public import TauCeti.RingTheory.Finiteness.Faithful
+import TauCeti.RingTheory.Finiteness.Faithful
 
 /-!
 # Projective-injective modules over a ring acting on a finitely generated module

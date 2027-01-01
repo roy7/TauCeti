@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.Polynomial.SymmetricPower.Cons
+import TauCeti.Analysis.Polynomial.SymmetricPower.Cons
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.LinearAlgebra.Span.Range
+public import TauCeti.RingTheory.Polynomial.SymmetricPower.Cons
 
 /-!
 # Tangent spaces of products of curves in elementary symmetric coordinates

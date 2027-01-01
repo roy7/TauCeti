@@ -8,8 +8,11 @@ module
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import Mathlib.CategoryTheory.ObjectProperty.CompleteLattice
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Geometric semisimple points of affine groups

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.FieldTheory.Galois.FixingSubgroupModel
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.FieldTheory.Normal.FixedField
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The map of absolute Galois groups induced by a field extension

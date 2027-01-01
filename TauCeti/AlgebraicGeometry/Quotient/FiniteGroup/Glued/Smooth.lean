@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.CategoryTheory.Comma.Over.Basic
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.OverBase
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.OverBase
 import Mathlib.CategoryTheory.Limits.Over
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.FiniteFlatDescent
@@ -18,6 +18,12 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.CategoryTheory.Comma.Over.Aut
 import TauCeti.RingTheory.Invariant.RegularParameter.Flat
 import TauCeti.RingTheory.Smooth.CotangentRank
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smoothness of finite quotients of smooth relative curves

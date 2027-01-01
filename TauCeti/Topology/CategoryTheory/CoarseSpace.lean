@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ComposableArrows.Basic
-public import TauCeti.Topology.CategoryTheory.ComposableArrows
+import TauCeti.CategoryTheory.ComposableArrows.Basic
+import TauCeti.Topology.CategoryTheory.ComposableArrows
 public import TauCeti.Topology.CategoryTheory.Nerve
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The coarse projection of a topological groupoid's classifying space

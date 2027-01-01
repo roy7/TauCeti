@@ -10,9 +10,9 @@ public import Mathlib.GroupTheory.Perm.Fin
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 public import Mathlib.LinearAlgebra.Finsupp.SumProd
 public import Mathlib.LinearAlgebra.Matrix.Permutation
-public import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.Polynomial.Reverse
 public import TauCeti.GroupTheory.Perm.Partition
-public import TauCeti.LinearAlgebra.Finsupp.LMapDomain
+import TauCeti.LinearAlgebra.Finsupp.LMapDomain
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 import TauCeti.LinearAlgebra.Matrix.Permutation
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow

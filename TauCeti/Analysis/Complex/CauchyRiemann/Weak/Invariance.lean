@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
-public import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Complex.RealDeriv
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Function.MemLpLoc.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariance of the planar weak Cauchy–Riemann equation

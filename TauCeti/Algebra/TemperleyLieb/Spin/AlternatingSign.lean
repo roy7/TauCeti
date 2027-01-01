@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
+import TauCeti.Algebra.TemperleyLieb.MarkovTrace
 public import TauCeti.Algebra.TemperleyLieb.Sign
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Action
 public import TauCeti.AlgebraicGeometry.Pullback.Over
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Uniqueness
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Uniqueness
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Orbit schemes under field extensions

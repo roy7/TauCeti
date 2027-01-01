@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Field.UnitBall
 public import Mathlib.Topology.Homotopy.HSpaces
-public import TauCeti.Topology.Constructions.HopfConstruction
+import TauCeti.Topology.Constructions.HopfConstruction
 public import TauCeti.Topology.Sphere.Join
 public import TauCeti.Topology.Sphere.UnreducedSuspension
 

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
-public import TauCeti.Algebra.Group.AddSubgroup.PositiveWeights
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
+import TauCeti.Algebra.Group.AddSubgroup.PositiveWeights
 public import TauCeti.LowDimTopology.Heegaard.Domain
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Group.AddSubgroup.ZMultiplesOne
+import TauCeti.Data.Matrix.DotProduct
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Heegaard triple diagrams: triangle domains and weak admissibility

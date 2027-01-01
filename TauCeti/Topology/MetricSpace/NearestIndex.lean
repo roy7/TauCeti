@@ -9,6 +9,7 @@ public import Mathlib.Data.Fintype.Defs
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 import Mathlib.Data.Fintype.Lattice
 import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Finset.Max
 
 /-!
 # The index of a nearest point among finitely many

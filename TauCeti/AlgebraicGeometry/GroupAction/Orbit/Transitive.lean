@@ -6,8 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Fppf
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.Basic
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Flat
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Transitive actions and orbit covers

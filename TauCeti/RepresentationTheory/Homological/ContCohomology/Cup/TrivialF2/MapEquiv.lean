@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Trivia
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.MapDegreeOne
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.MapDegreeTwo
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Mod-two cup products and transport across universes

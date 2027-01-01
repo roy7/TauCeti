@@ -19,6 +19,7 @@ import TauCeti.Algebra.Field.Subfield.Basic
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.Localization.FractionRing
 import TauCeti.RingTheory.TensorProduct.IsDomain
+import Mathlib.RingTheory.Ideal.GoingUp
 
 /-!
 # Transcendence bases and transcendence degree in towers

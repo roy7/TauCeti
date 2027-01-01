@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.ClassGroup
+import TauCeti.AlgebraicGeometry.CartierDivisor.ClassGroup
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 import TauCeti.AlgebraicGeometry.LineBundle.Epimorphism
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
+public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 /-!
 # Pullback of Cartier divisors

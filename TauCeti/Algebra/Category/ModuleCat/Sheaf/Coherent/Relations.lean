@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 
 /-!
 # Sheaves of modules whose relations are of finite type

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MappingSpace.Based
+import TauCeti.Topology.MappingSpace.Based
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 public import TauCeti.Topology.Sphere.Suspension
+import TauCeti.Topology.ContinuousMap.Precomp
 
 /-!
 # Mapping spaces of the two-sphere as spaces of paths of free loops

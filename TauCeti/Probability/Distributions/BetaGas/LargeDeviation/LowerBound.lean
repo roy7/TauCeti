@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaGas.FreeEnergyLowerBound
-public import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.UpperBound
+import TauCeti.Probability.Distributions.BetaGas.FreeEnergyLowerBound
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.UpperBound
 public import TauCeti.Probability.Distributions.BetaGas.LogarithmicEnergy
 import TauCeti.Analysis.PositiveDefinite.Kernel.Logarithmic
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
@@ -16,6 +16,9 @@ import TauCeti.MeasureTheory.Measure.Prod.Diagonal
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
 import TauCeti.Topology.Instances.EReal.Affine
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Large deviation lower bounds for beta-gas empirical measures

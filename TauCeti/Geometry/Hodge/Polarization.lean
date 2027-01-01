@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Order
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.Geometry.Hodge.BilinearForm
+import TauCeti.Geometry.Hodge.BilinearForm
 public import TauCeti.Geometry.Hodge.Structure
+public import TauCeti.Geometry.Hodge.BaseChange
+public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 
 /-!
 # Polarizations of pure Hodge structures

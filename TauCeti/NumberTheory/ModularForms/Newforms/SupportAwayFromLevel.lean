@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
-public import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CharacterSpace
-public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
+import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CharacterSpace
+import TauCeti.NumberTheory.ModularForms.SturmBound
+public import TauCeti.NumberTheory.ModularForms.Newforms.QSupport
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # Forms supported on multiples of an index prime to the level

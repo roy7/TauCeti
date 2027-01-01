@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.Projectivization
 public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Charts
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Homogeneous
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quaternionic projective space as the projectivization of right lines

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.RibbonGraph.Contraction
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Chord certificates for permutation triples

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.Analysis.Calculus.Deriv.CountableLevels
 import TauCeti.Analysis.Sobolev.WeakDeriv.AddHaar
 import TauCeti.MeasureTheory.Function.Gluing
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # Locality of weak derivatives on equality sets in one dimension

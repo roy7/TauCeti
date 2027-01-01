@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Basic
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.Logic.Function.Fiber
 
 /-!
 # Deck actions and monodromy transport

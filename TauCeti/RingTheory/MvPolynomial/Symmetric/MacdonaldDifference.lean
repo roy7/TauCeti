@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.RingTheory.MvPolynomial.Rescale
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.RingTheory.MvPolynomial.Tower
 import Mathlib.Tactic.ComputeDegree
@@ -18,6 +18,9 @@ import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+import TauCeti.RingTheory.MvPolynomial.Prime
 
 /-!
 # Macdonald's difference operators: symmetry, the alternant form and the kernel identity

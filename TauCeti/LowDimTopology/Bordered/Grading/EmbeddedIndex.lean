@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.Grading.Domain
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Maslov
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Maslov
 import Mathlib.Tactic.Linarith
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The embedded index of domains with Reeb chords

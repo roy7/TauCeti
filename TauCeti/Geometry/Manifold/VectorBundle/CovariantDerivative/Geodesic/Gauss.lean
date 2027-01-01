@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.Bilinear
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.NondegenerateMetric.Variation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.ConstantSpeed
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Gauss lemma for a nondegenerate metric

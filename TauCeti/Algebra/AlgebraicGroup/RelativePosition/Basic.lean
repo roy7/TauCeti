@@ -12,6 +12,14 @@ import TauCeti.GroupTheory.DoubleCoset.Identity
 import TauCeti.GroupTheory.DoubleCoset.Inv
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Relative position with respect to a cocharacter

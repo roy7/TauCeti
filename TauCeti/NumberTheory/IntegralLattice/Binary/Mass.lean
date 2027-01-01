@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Binary.ClassNumber
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Genus
-public import TauCeti.NumberTheory.IntegralLattice.Binary.NormOne
+import TauCeti.NumberTheory.IntegralLattice.Binary.ClassNumber
+import TauCeti.NumberTheory.IntegralLattice.Binary.Genus
+import TauCeti.NumberTheory.IntegralLattice.Binary.NormOne
 public import TauCeti.NumberTheory.IntegralLattice.Mass
+public import TauCeti.NumberTheory.IntegralLattice.Binary.Order
 
 /-!
 # The mass of a definite binary genus

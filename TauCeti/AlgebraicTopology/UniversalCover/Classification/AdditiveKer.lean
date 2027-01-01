@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Bijection
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.DeckGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.DeckGroup
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Torsor
 public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
 
 /-!
 # The cover attached to the kernel of an additive homomorphism on `π₁`

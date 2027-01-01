@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Lefschetz.Basic
 import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Lefschetz decomposition in every degree

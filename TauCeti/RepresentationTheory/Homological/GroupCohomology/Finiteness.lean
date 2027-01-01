@@ -9,6 +9,8 @@ public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Finiteness of the cohomology of a finite group

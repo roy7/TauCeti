@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Flag.Basic
-public import TauCeti.Order.Grade
+import TauCeti.Order.Flag.Basic
+import TauCeti.Order.Grade
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import Mathlib.Data.SetLike.Fintype
 import Mathlib.Order.LatticeIntervals
 import TauCeti.Order.Chain
+public import Mathlib.Order.Grade
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Order.Interval.Finset.Defs
 
 /-!
 # Grades along a flag

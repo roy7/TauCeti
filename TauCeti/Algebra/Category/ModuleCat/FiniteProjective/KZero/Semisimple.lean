@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Pi
 public import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.RingTheory.Idempotents.Matrix
+public import TauCeti.LinearAlgebra.InvariantBasisNumber
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Projective `K₀` of a finite product of matrix rings over division rings

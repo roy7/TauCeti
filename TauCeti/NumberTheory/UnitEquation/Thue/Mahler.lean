@@ -24,6 +24,8 @@ import TauCeti.NumberTheory.NumberField.SUnits.Rat.Structure
 import TauCeti.NumberTheory.UnitEquation.TwoVariables
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # Thue–Mahler equations via unit equations in finitely generated groups

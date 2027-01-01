@@ -10,6 +10,7 @@ public import TauCeti.LowDimTopology.Heegaard.HatDifferential
 import TauCeti.Algebra.BigOperators.Finset.Range
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.IntervalCases
 
 /-!
 # Empty embedded rectangles in a nice Heegaard diagram

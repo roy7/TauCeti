@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Graph.BoundedExtension
+import TauCeti.ModelTheory.Graph.BoundedExtension
 public import TauCeti.ModelTheory.Graph.Random
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Extension
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SentenceProbability
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.ModelTheory.Complexity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The first-order zero–one law for binomial random graphs

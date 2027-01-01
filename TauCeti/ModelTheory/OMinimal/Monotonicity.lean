@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.OMinimal.OneVariable
+import TauCeti.ModelTheory.OMinimal.OneVariable
 import Mathlib.Order.Interval.Set.Infinite
 import TauCeti.Topology.Order.Monotone.Basic
+import TauCeti.ModelTheory.OMinimal.OrderDual
+public import TauCeti.ModelTheory.OMinimal.Basic
+import TauCeti.Topology.Order.NeighborhoodBasis
+public import Mathlib.Topology.Order.Basic
 
 /-!
 # The monotonicity theorem

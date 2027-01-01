@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
 import TauCeti.Topology.VectorBundle.Coordinates.Apply
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Nondegenerate metrics on a manifold

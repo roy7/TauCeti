@@ -5,9 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 import TauCeti.MeasureTheory.Constructions.Pi
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 
 /-!
 # Monotonicity of homomorphism densities

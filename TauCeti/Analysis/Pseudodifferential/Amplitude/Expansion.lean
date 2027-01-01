@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import TauCeti.Analysis.InnerProductSpace.Euclidean.LinearMap
 import TauCeti.Analysis.Real.Pi.Bounds
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The asymptotic expansion of the left symbol of an amplitude

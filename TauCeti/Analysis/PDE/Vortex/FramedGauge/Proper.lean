@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Chart
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.FieldTopology
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.FieldTopology
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.Phase
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Limit
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gauges between convergent framed fields converge in `G_(k+1)`

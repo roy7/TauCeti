@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The orthogonal complement of a pair of null vectors

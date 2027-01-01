@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ExplicitBounds.VerifiedZeros.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Platt's finite-conductor GRH records and exclusion of real zeros

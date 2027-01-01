@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.Dimension.Submodule
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Spreading families of linear maps

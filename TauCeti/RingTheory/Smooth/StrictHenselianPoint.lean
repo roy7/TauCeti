@@ -24,6 +24,7 @@ import TauCeti.RingTheory.Henselian.SmoothSection
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.Smooth.SeparablePoint
 import TauCeti.RingTheory.TensorProduct.Quotient
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Strictly henselian points of smooth algebras

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ComplexAnalyticSpace.Analytification
-public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.UniversalProperty
+import TauCeti.Geometry.ComplexAnalyticSpace.Affine.UniversalProperty
 public import TauCeti.Geometry.ComplexAnalyticSpace.ComplexPoint
 
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic

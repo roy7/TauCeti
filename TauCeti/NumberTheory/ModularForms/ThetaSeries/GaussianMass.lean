@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.GeometryOfNumbers.Gaussian.Mass
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coset theta series on the imaginary axis

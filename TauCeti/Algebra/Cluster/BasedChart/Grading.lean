@@ -11,6 +11,7 @@ public import TauCeti.Algebra.MonoidAlgebra.Twisted.Grading
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Homogeneous components of a based chart

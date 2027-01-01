@@ -7,8 +7,9 @@ module
 
 public import Mathlib.GroupTheory.HNNExtension
 public import TauCeti.GroupTheory.CSA
-public import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.ProperPower
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import TauCeti.Algebra.Group.ProperPower
 
 /-!
 # Conjugating the base group by the stable letter of an HNN extension

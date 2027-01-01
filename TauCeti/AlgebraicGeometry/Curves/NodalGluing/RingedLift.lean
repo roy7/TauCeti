@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.HolomorphicLift
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.IntrinsicNodes
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.HolomorphicLift
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.IntrinsicNodes
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.Connected
 import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.RingedSpace
+import Mathlib.Geometry.RingedSpace.OpenImmersion
 
 /-!
 # Lifting ringed isomorphisms of nodal curves

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.FilteredFrobeniusModule.Basic
 public import TauCeti.LinearAlgebra.DFinsupp
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.Length
 
 /-!
 # The total divided Frobenius map of a filtered Frobenius module

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.AmbientGroup
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.AmbientGroup
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.Graph.Steinberg
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # Graph-twisted Steinberg maps on the canonical ambient group

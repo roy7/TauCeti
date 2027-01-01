@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Differential
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Differential
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
 
 /-!
 # The compact real Spin projection is a local diffeomorphism

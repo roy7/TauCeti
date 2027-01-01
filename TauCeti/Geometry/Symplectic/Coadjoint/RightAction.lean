@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LeftToRight
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LeftToRight
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint orbit as a right space: the opposite sign convention for generators

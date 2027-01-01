@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.PrescribedDerivative
+import TauCeti.Geometry.Contact.PrescribedDerivative
 import TauCeti.Geometry.Contact.Interpolation.Isotropic
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.TubularNeighborhood.PrescribedDifferential
+public import TauCeti.Geometry.Contact.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contact neighbourhood germs of isotropic submanifolds with prescribed differential

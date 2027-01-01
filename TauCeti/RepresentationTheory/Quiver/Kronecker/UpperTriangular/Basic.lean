@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.PathAlgebra
+import TauCeti.RepresentationTheory.Quiver.Kronecker.PathAlgebra
 public import Mathlib.LinearAlgebra.Matrix.Block
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
 
 /-!
 # The path algebra of the `A₂` quiver

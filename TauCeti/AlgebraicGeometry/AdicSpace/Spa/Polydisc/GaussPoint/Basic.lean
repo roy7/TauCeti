@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
-public import TauCeti.RingTheory.PowerSeries.GaussNorm.Valuation
-public import TauCeti.RingTheory.Huber.Restricted.OneVariable
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Valuation
+import TauCeti.RingTheory.Huber.Restricted.OneVariable
 
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.Basic
@@ -15,6 +15,11 @@ import TauCeti.RingTheory.Huber.Continuous.PowerBounded
 import TauCeti.RingTheory.Valuation.LtAddSubgroup
 import Mathlib.RingTheory.Valuation.RankOne
 import Mathlib.Analysis.SpecificLimits.Normed
+import TauCeti.RingTheory.PowerSeries.Restricted
+public import Mathlib.Algebra.Order.Monoid.Prod
+import TauCeti.RingTheory.MvPowerSeries.Rename
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gauss points of the closed unit disc

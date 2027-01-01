@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.BlowUp
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Isotopy
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.BlowUp
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Isotopy
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.BlowUp
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Metric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Small geodesic spheres are concordant to round spheres

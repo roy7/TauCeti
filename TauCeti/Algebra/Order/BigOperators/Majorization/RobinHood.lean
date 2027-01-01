@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Convex.Segment
 public import Mathlib.Order.Monotone.Monovary
-public import TauCeti.Algebra.Order.BigOperators.Majorization.AddSingle
+import TauCeti.Algebra.Order.BigOperators.Majorization.AddSingle
 import Mathlib.Order.Monotone.MonovaryOrder
 import Mathlib.GroupTheory.Perm.Sign
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Order.BigOperators.Sum.Min
 import TauCeti.Data.Fintype.Sort
 import TauCeti.LinearAlgebra.Pi.Swap
+public import TauCeti.Algebra.Order.BigOperators.Majorization
 
 /-!
 # Robin Hood transfers and sums of majorized vectors

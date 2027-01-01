@@ -9,6 +9,9 @@ public import Mathlib.RingTheory.Multiplicity
 public import TauCeti.RingTheory.Ideal.Order.Basic
 import TauCeti.Algebra.BigOperators.Associated
 import TauCeti.RingTheory.Ideal.Order.RegularCentre
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Ideal order and multiplicities of prime elements

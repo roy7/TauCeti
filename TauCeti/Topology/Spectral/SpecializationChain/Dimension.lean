@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Finite
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Finite
+import TauCeti.Topology.KrullDimension.Basic
 public import TauCeti.Topology.Spectral.SpecializationChain.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Dimension
+public import Mathlib.Topology.KrullDimension
 
 /-!
 # Dimension of the simplicial space of specialization chains

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Split.Dickson
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Action
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Dickson invariant of a reflection

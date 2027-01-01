@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Injective
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Complex
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Opposite
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Complex
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Opposite
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
 
 /-!
 # Finite-dimensional preprojective algebras are self-injective

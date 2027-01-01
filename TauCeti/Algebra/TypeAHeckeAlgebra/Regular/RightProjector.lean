@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Projector
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Reverse
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Reverse
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
 public import Mathlib.LinearAlgebra.Matrix.Rank
+import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Matrix
+import TauCeti.Analysis.Real.Sqrt
 
 /-!
 # Continuous right path projections on the regular Hecke carrier

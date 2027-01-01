@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.PowerDecay
+import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.PowerDecay
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Convex.HarnackChain
@@ -21,6 +21,11 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.CompactExhaustion
 import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Euclidean
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Krylov–Safonov estimates for strong solutions

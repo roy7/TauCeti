@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
 public import Mathlib.Analysis.SpecialFunctions.PolarCoord
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
@@ -14,6 +14,10 @@ import TauCeti.MeasureTheory.Integral.PolarCoord
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.MetricSpace.Annulus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # The energy of a PSS plane in a manifold in terms of the capped action of its end

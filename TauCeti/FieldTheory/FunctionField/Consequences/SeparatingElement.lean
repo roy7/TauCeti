@@ -5,13 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.Clifford
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
-public import TauCeti.FieldTheory.FunctionField.Frobenius
-public import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
-public import TauCeti.LinearAlgebra.LinearIndependent.Frobenius
+import TauCeti.FieldTheory.FunctionField.Consequences.Clifford
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Frobenius
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import TauCeti.LinearAlgebra.LinearIndependent.Frobenius
 import TauCeti.FieldTheory.Frobenius.Range
 import TauCeti.RingTheory.Kaehler.PBasis
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separating elements in Riemann–Roch spaces of small degree

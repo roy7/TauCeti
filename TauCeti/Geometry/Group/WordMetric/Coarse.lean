@@ -10,6 +10,8 @@ public import TauCeti.Topology.MetricSpace.Coarse.Embedding
 import Mathlib.Data.Fintype.Order
 import Mathlib.Data.Set.Finite.Lattice
 import TauCeti.GroupTheory.Coset.Fiber
+import TauCeti.Geometry.Group.WordMetric.Basic
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Homomorphisms as coarse maps of word metrics

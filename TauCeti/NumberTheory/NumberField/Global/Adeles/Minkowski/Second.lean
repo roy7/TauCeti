@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FrameLattice
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FrameLattice
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Basic
 public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.Int.Log
@@ -21,6 +21,11 @@ import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 
 /-!
 # Minkowski's second theorem over the adeles

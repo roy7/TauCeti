@@ -7,16 +7,17 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.DualBaseChange
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Map
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Map
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
 public import TauCeti.LinearAlgebra.Unimodular
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FiniteType
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 
 /-!
 # Scalar extension of projective orbit morphisms

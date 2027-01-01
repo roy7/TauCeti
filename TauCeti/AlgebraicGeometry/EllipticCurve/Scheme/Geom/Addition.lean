@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Morphism
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Pointed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The addition morphism of an elliptic curve over a scheme

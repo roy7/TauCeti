@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
+import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
 public import TauCeti.AlgebraicGeometry.Stack.TwoFiberProduct
+import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+public import TauCeti.AlgebraicGeometry.Stack.Representable
+public import TauCeti.AlgebraicGeometry.Stack.Pi
 
 /-!
 # Cancellation for morphisms representable by algebraic spaces

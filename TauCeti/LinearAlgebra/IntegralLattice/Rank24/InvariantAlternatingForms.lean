@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Roots
 public import TauCeti.LinearAlgebra.IntegralLattice.InvariantAlternatingForms
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Niemeier
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Invariant alternating forms of the rootful rank-24 lattices

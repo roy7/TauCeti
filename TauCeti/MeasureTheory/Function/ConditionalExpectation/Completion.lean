@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.MeasurePreserving
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.Completion
-public import TauCeti.MeasureTheory.Measure.NullMeasurable
+import TauCeti.MeasureTheory.Function.ConditionalExpectation
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.MeasurePreserving
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Completion
+import TauCeti.MeasureTheory.Measure.NullMeasurable
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 /-!
 # Conditional expectations across completion

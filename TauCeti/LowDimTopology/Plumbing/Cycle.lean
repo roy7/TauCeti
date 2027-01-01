@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung.Quadratic
-public import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
 
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.LowDimTopology.Plumbing.IntersectionForm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cycles of rational curves

@@ -23,6 +23,9 @@ import TauCeti.Probability.Determinantal.LexChamber
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.RandomMatrices.Ginibre.Density
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.PDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The eigenvalue density of the complex Ginibre ensemble

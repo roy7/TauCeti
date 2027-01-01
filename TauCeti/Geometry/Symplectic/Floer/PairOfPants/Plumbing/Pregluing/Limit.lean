@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Convergence
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Surjectivity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.ThinNeck
 import TauCeti.Analysis.Normed.Group.UniformConvergence
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.SpecialFunctions.Exp.NeckBounds
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Domain
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Linearization
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization.Bounds
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Solutions on plumbed spheres converging to two regular pairs of pants are glued solutions

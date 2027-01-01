@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.StructureConstant.Symmetry
+import TauCeti.Algebra.Lie.Weights.StructureConstant.Symmetry
+public import TauCeti.Algebra.Lie.Weights.StructureConstant.Basic
+import TauCeti.Algebra.Lie.Weights.Killing
 
 /-!
 # The square of a Chevalley structure constant

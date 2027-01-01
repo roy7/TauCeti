@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Exponential.BCH.ModelSpace
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local group law of a commutative Lie group

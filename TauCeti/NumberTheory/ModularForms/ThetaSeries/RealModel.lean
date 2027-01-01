@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.ModelShell
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.Algebra.Module.ZLattice.ModelShell
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import TauCeti.Algebra.Module.ZLattice.RealModel
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
 
 /-!
 # Theta coefficients of a rational lattice's real model

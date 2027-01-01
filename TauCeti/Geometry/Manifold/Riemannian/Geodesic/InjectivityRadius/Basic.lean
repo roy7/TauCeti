@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The injectivity radius of a Riemannian manifold

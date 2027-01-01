@@ -14,6 +14,9 @@ import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.ContDiff.VanishingOnAxes
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Normed.Operator.LowerBound
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Graphs with invariant tangent planes over a pseudoholomorphic map

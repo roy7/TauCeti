@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.Cohomology
+import TauCeti.NumberTheory.LocalField.Tame.Cohomology
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Frobenius
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Frobenius
 public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
 
 import TauCeti.Algebra.Group.Pow
@@ -19,6 +19,10 @@ import TauCeti.NumberTheory.Padics.AlgebraicClosure.RootsOfUnity
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.RootsOfUnity.TateModule
 import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+public import TauCeti.NumberTheory.LocalField.Tame.Character
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.Ramification.Group
 
 /-!
 # Tame inertia and tame generators at `p`-adic places of `Ω`

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.HandlePushout
+import TauCeti.Geometry.Manifold.Morse.Cell.HandlePushout
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.AlgebraicTopology.Disk
 import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Deformation and handle attachment in dimension zero

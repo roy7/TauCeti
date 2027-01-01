@@ -7,15 +7,17 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
+import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
 public import TauCeti.RingTheory.MvPolynomial.Cartier
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.Data.Finsupp.DivMod
 
 /-!
 # Root stages of a polystable block and their projection-trace duality

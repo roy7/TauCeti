@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.InvariantBasisNumber
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.Combinatorics.Additive.Polynomial.MonomialCount.Basic
 import TauCeti.RingTheory.MvPolynomial.Box
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 
 /-!
 # Dimension of reduced bounded-degree polynomial spaces

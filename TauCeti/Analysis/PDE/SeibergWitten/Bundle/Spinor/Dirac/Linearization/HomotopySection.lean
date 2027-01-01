@@ -8,7 +8,10 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation.ComplexLinear
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.ComplexLinear
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Elliptic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.AlmostComplex
+import TauCeti.Geometry.Manifold.VectorBundle.Section.AlmostComplex
+import TauCeti.Geometry.Manifold.DifferentialOperator.DirectSum
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Taubes's path from the linearized Seiberg–Witten equations to a complex-linear operator

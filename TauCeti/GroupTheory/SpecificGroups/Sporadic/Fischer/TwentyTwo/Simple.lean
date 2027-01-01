@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Primitive
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Sylow
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Primitive
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Sylow
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Basic
+public import Mathlib.GroupTheory.Subgroup.Simple
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simplicity of the permutation model of the Fischer group `Fi₂₂`

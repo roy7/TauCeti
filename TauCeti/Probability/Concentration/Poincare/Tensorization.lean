@@ -14,6 +14,11 @@ import TauCeti.MeasureTheory.Integral.WithLp
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
 import TauCeti.Probability.Concentration.EfronStein
 import TauCeti.MeasureTheory.Integral.Entropy.Pi
+import TauCeti.MeasureTheory.Constructions.PiLp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Poincaré and log-Sobolev tensorization on finite Hilbert products

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Integral.CalderonZygmund.Operator
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Local
+import TauCeti.MeasureTheory.Function.Lp.Operator.Local
 import TauCeti.MeasureTheory.Function.Lp.Multiplication.Commutant
 
 /-!

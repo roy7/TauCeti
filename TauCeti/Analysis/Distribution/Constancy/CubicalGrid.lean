@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Constancy.CoordPlane
-public import TauCeti.Analysis.Distribution.Mass.Normal
+import TauCeti.Analysis.Distribution.Mass.Normal
 import TauCeti.Algebra.Group.ZMultiples
 import TauCeti.Algebra.Order.Group.ZMultiples
 import TauCeti.Data.Finset.Card
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Constancy in the skeleta of a cubical grid

@@ -7,11 +7,21 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Labute.RelationModule
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Labute.RelatorCharacter
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Twisted
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.UnitsPlusMinus
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.LabuteModule.NonprocyclicFactorization
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Twisted
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.UnitsPlusMinus
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.LabuteModule.NonprocyclicFactorization
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.RelatorClass
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The class of a Demushkin relator in Labute's module

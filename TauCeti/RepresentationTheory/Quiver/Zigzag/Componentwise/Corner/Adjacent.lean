@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Adjacent vertex corners of the componentwise zigzag algebra

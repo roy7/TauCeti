@@ -8,7 +8,9 @@ module
 public import Mathlib.Analysis.Normed.Operator.NNNorm
 public import Mathlib.LinearAlgebra.Dimension.DivisionRing
 public import Mathlib.Topology.MetricSpace.Lipschitz
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Rank
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Rank
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import Mathlib.LinearAlgebra.Dimension.LinearMap
 
 /-!
 # Approximation numbers of bounded operators

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Bruhat
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Bruhat
 public import TauCeti.Algebra.CharP.Frobenius.Fixed
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.GraphField
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Generation
 import TauCeti.FieldTheory.Finite.SepClosedSubfield
 import TauCeti.GroupTheory.Commutator.Subgroup
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Subsystem
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The derived subgroup of the fixed points of a graph–Frobenius map

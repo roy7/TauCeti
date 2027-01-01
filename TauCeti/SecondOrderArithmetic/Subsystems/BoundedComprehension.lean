@@ -8,6 +8,7 @@ module
 public import TauCeti.SecondOrderArithmetic.Coding.FiniteSet
 import TauCeti.ModelTheory.Semantics
 import TauCeti.SecondOrderArithmetic.Subsystems.Induction
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Bounded `Σ⁰₁` and `Π⁰₁` comprehension in models of `RCA₀`

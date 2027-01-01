@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
-public import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
-public import TauCeti.Topology.VectorBundle.Orientation.Proper
+import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.Proper
 public import TauCeti.Topology.VectorBundle.Orientation.Tautological
 public import TauCeti.Topology.VectorBundle.Thom.Homology
-public import TauCeti.Topology.VectorBundle.Thom.RankZero
+import TauCeti.Topology.VectorBundle.Thom.RankZero
+public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
 
 /-!
 # The Thom class of the tautological orientation and the deck involution

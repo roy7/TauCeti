@@ -5,11 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PeriodSpecialization
-public import TauCeti.Geometry.Symplectic.Manifold.PeriodPerturbation
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Perturbation
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.TaubesCount
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PeriodSpecialization
+import TauCeti.Geometry.Symplectic.Manifold.PeriodPerturbation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Perturbation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.TaubesCount
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Family
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.SquareZeroTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.EmbeddedCount
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PerturbedZeta
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Taubes's count for a degenerate surface map

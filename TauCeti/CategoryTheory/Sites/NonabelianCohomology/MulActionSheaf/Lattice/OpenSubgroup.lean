@@ -7,7 +7,12 @@ module
 
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.CategoryTheory.Sites.Limits
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.ContinuousMap
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.ContinuousMap
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.Fiber
+public import TauCeti.CategoryTheory.Sites.ContinuousMap
+public import TauCeti.Topology.Algebra.Group.Quotient.RightRel
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The transition maps between quotients by open subgroups

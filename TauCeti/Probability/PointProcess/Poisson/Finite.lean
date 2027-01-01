@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 public import Mathlib.Probability.Independence.InfinitePi
 public import Mathlib.Probability.Independence.Integration
-public import TauCeti.Probability.Distributions.CompoundPoisson.RandomSum
-public import TauCeti.Probability.Distributions.Poisson.SizeBias
+import TauCeti.Probability.Distributions.CompoundPoisson.RandomSum
+import TauCeti.Probability.Distributions.Poisson.SizeBias
 public import TauCeti.Probability.RandomMeasure.LaplaceFunctional
 import TauCeti.MeasureTheory.Integral.Lebesgue.ExpNeg
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
 
 /-!
 # Finite Poisson sampling laws

@@ -10,6 +10,10 @@ public import TauCeti.GroupTheory.Subgroup.Elliptic
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.GroupTheory.Index.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Elliptic subgroups lie in no proper Levi subgroup

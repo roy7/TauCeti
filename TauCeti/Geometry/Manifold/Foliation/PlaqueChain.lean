@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Foliation.GoodCover
 public import TauCeti.Geometry.Manifold.Foliation.Sliding.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Plaque chains in a good cover

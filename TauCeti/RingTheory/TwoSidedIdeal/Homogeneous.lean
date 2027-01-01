@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # Two-sided ideals spanned by homogeneous elements

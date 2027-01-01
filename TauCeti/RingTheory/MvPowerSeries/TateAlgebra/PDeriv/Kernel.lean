@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.PDerivKernel
+import TauCeti.RingTheory.MvPowerSeries.PDerivKernel
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Derivative
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.VariableProjection
 

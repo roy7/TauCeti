@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Fourier.Inversion
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Fourier.Inversion
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.NormFiber
 public import TauCeti.NumberTheory.NumberField.CMField.AdelicGaussSum
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt.HermitianPlace
@@ -15,6 +15,13 @@ import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.NumberTheory.NumberField.Global.Adeles.IdealZeta
+import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # The density at a norm splits at a finite set of places

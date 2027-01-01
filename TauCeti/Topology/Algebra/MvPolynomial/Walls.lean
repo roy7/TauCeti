@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Walls
-public import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+public import Mathlib.Topology.Perfect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Antisymmetric polynomials vanishing on relatively open wall pieces

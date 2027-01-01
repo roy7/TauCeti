@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.SerreTensor.Functoriality
+import TauCeti.AlgebraicGeometry.AbelianScheme.SerreTensor.Functoriality
 import TauCeti.RingTheory.Idempotents.Matrix
 import TauCeti.RingTheory.Idempotents.Projective
+public import TauCeti.AlgebraicGeometry.AbelianScheme.SerreTensor.Basic
+import TauCeti.CategoryTheory.Preadditive.BalancedHom.Projective
 
 /-!
 # Examples of the Serre tensor construction

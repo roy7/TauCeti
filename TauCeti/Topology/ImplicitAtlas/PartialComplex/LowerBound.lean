@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.PureKSheaf
-public import TauCeti.Topology.ImplicitAtlas.DeformationSpace.LocalHomology
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.PureKSheaf
+import TauCeti.Topology.ImplicitAtlas.DeformationSpace.LocalHomology
 public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Absolute
-public import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
+import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
 public import TauCeti.Topology.Sheaves.KSheaf.StalkwiseVanishing
 import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
 

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.MeasureTheory.Group.OpenSubgroup.Basic
-public import TauCeti.MeasureTheory.Group.ModularCharacter
-public import TauCeti.MeasureTheory.Integral.ComapSubtype
-public import TauCeti.MeasureTheory.Integral.PeakFunction
-public import TauCeti.MeasureTheory.Measure.Regular
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Integral.ComapSubtype
+import TauCeti.MeasureTheory.Integral.PeakFunction
+import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restricted Haar measures, coset integrals, convolution and peak kernels on open subgroups

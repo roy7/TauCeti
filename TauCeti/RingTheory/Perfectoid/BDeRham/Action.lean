@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Localization.Action
+import TauCeti.RingTheory.Localization.Action
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Map
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group actions on `B_dR⁺` and `B_dR`

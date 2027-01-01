@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.Prod
+import TauCeti.Analysis.Fourier.Multiplier.Prod
 import Mathlib.Algebra.BigOperators.Ring.Finset
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 
 /-!
 # Rectangular frequency projections from Hilbert transforms

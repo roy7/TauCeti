@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ResidueSequence.Basic
 public import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.HighDegree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residue interpolation by global sections on curves

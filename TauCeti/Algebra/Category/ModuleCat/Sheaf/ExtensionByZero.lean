@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 
 import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExtensionByZero

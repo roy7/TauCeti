@@ -11,6 +11,10 @@ import TauCeti.Algebra.Central.TensorProduct
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Current.MaurerCartan.Unipotent
 import TauCeti.LinearAlgebra.End.Exp
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Unipotent loops with coefficients in an algebra fix the centre

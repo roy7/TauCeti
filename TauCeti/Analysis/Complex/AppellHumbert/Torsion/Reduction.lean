@@ -10,6 +10,8 @@ import Mathlib.LinearAlgebra.Span.TensorProduct
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dimension of the reduction of a theta norm ball

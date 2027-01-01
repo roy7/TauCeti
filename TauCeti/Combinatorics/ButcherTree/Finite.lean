@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Combinatorics.ButcherTree.Basic
 public import TauCeti.Data.Finset.Finsupp
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.Multiset
 public import Mathlib.Data.Set.Countable
+public import Mathlib.Data.Finsupp.Multiset
 
 /-!
 # Finiteness of rooted trees of bounded order

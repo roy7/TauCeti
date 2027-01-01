@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.TopColumn
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 import TauCeti.Algebra.Category.ModuleCat.Range

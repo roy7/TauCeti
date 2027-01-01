@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
-public import TauCeti.FieldTheory.FunctionField.Place.Filtration
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.Filtration
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.CoefficientField
 import Mathlib.RingTheory.Localization.NormTrace
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
 import TauCeti.RingTheory.Trace.Quotient
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trace near an unramified place

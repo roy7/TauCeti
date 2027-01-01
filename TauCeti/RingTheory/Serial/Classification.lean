@@ -8,11 +8,18 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
 public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
 public import TauCeti.RingTheory.Serial.Basic
-public import TauCeti.RingTheory.Uniserial.Radical
+import TauCeti.RingTheory.Uniserial.Radical
 import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 import TauCeti.CategoryTheory.Skeletal
 import TauCeti.RingTheory.Serial.Existence
 import TauCeti.RingTheory.Uniserial.Quotient
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+public import TauCeti.RingTheory.Jacobson.Module.Filtration
+public import Mathlib.RingTheory.Length
+import TauCeti.Algebra.Module.Submodule.Superfluous
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Indecomposable modules over Nakayama rings

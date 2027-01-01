@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Constructions.Pi.SolvedMeasure
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.Logic.Equiv.Set
 import TauCeti.Logic.Equiv.Sum
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Solving quadric measures in an identity-row block

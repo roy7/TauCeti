@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Pairing.PartialFourier
+import TauCeti.Analysis.Fourier.Pairing.PartialFourier
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Infinite.Pi
 
 import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The partial Fourier transform on `(ℝ^{r₁} × ℂ^{r₂})^(ι ⊕ κ)`

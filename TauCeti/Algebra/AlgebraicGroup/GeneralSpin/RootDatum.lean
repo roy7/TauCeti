@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
 public import TauCeti.LinearAlgebra.RootSystem.CentralExtension
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.RootDatum
 import TauCeti.LinearAlgebra.RootSystem.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Positive
 
 /-!
 # The based root data of the general spin and similitude groups

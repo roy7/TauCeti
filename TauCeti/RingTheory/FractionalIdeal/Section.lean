@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Torsion.Field
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.FractionalIdeal.Operations
 
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.RingTheory.Finiteness.Basic
 import TauCeti.Algebra.Module.Torsion.Localization
 

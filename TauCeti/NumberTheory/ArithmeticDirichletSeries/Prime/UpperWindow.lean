@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
-public import TauCeti.Analysis.MellinTransform.Windows
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.ErrorTransform
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Rat
+import TauCeti.Analysis.MellinTransform.Windows
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.ErrorTransform
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Rat
 import TauCeti.Analysis.LaplaceTransform.WindowedLandau
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PrimeIdealTheorem
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Rat
 import TauCeti.NumberTheory.LFunctions.Zeros.RiemannHypotheses.HalfPlane
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Basic
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Psi
+public import Mathlib.NumberTheory.Chebyshev
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Upper Chebyshev bounds on scale windows

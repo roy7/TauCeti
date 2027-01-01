@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Gamma1
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.ModularForm
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
 
 /-!
 # The normalisation lemma: the double coset of `diag(1, p)` is the classical `Uₚ`

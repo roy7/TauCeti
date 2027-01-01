@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Component
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Semidirect
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Semidirect
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Alcove
+import TauCeti.GroupTheory.SemidirectProduct
 
 /-!
 # The Iwahori–Weyl group of a root datum: the length-zero subgroup

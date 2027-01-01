@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
 import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
 import TauCeti.Analysis.Sobolev.BesselPotential.Duality
 import TauCeti.Analysis.Sobolev.BesselPotential.RankOneApproximation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact operators between Sobolev spaces of sections as limits of pseudodifferential operators

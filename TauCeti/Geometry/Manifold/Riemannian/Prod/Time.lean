@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.CompTime
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Affine changes of time in families of cylinder metrics

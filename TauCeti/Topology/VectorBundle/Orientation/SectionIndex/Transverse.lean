@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
 
 /-!
 # The local index at a transverse zero is `±1`

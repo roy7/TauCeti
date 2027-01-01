@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Linearization
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Linearization
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import TauCeti.GroupTheory.GroupExtension.Character.Basic
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.SchurMultiplier
 
 /-!
 # Root-of-unity representatives of torsion cohomology classes

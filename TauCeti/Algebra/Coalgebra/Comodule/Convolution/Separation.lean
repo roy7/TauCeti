@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Bialgebra.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Separating families of functionals detect the coaction

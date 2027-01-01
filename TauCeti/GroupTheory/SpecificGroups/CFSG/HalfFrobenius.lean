@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.SpecialIsogeny
-public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Power
+import TauCeti.LinearAlgebra.RootSystem.Isogeny.Power
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The odd half-Frobenius power of a Suzuki--Ree index

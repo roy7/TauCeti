@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Pontryagin.Measure
-public import TauCeti.MeasureTheory.Measure.FiniteMeasure.Ext
+import TauCeti.MeasureTheory.Measure.FiniteMeasure.Ext
 import Mathlib.Algebra.MonoidAlgebra.Basic
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
+public import Mathlib.Topology.ContinuousMap.Bounded.Star
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Uniqueness of Fourier--Stieltjes measures on a Pontryagin dual

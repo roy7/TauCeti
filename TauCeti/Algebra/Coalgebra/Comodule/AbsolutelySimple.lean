@@ -16,6 +16,8 @@ import TauCeti.Algebra.Coalgebra.Comodule.Schur
 import TauCeti.Algebra.Coalgebra.Subcomodule.Convolution
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
+public import Mathlib.RingTheory.Bialgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Absolutely simple comodules

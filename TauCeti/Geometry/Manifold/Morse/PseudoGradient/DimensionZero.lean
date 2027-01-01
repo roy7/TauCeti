@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
 import TauCeti.Dynamics.Flow.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pseudo-gradients in dimension zero

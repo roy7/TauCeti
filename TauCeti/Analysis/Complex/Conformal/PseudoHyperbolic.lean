@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UnitDisc.Basic
-public import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.Basic
 
 /-!
 # The pseudo-hyperbolic expression on the unit disc

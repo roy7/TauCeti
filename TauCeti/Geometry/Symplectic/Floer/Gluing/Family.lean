@@ -7,14 +7,15 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.NeckConstraint
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Geometry.Symplectic.Floer.Gluing.OneParameter
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Truncation
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Continuity
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.InfinitesimalTranslation
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 
 /-!
 # The continuous family of solutions glued from a broken connecting trajectory

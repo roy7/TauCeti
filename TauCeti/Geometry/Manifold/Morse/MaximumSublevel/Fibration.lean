@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.PuncturedBase.Twisted
-public import TauCeti.Geometry.Manifold.Morse.MaximumSublevel
+import TauCeti.AlgebraicTopology.Singular.Fibration.PuncturedBase.Twisted
+import TauCeti.Geometry.Manifold.Morse.MaximumSublevel
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver
+public import TauCeti.Geometry.Manifold.Morse.Basic
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Serre fibrations over a manifold with a nondegenerate strict maximum

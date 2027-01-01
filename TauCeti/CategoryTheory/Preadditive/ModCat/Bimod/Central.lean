@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.OfInt
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.EilenbergWatts
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `R`-central bimodules among all bimodules

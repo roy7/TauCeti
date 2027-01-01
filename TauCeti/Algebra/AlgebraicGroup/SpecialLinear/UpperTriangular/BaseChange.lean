@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Borel
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Borel
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
 
 /-!
 # Base change of the upper-triangular Borel of `SLₙ`

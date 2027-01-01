@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct.Orbit
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct.Orbit
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Coset
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
 
 /-!
 # Contracted products with coset sheaves

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Equiv
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Equiv
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
 
 /-!
 # Naturality of toric boundary components

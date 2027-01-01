@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.VectorWeights
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.CartanWeights
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
+public import TauCeti.RepresentationTheory.Spin.Weight
 
 /-!
 # The type-B spin module is not built from the standard module

@@ -5,17 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 public import TauCeti.RepresentationTheory.WeilDeligne.AlgebraicComposition
 public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.GroupValued
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Basic
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Basic
 public import TauCeti.RepresentationTheory.WeilDeligne.Pure
-public import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
+import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.LinearlyReductive
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.LinearlyReductive
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Tensor.Generator
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Purity of Weil–Deligne parameters with values in an affine group

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Quadratic.Degree
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Quadratic.Degree
 public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
 import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
+import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
+public import TauCeti.RingTheory.Cyclotomic.ComplexField
+import TauCeti.NumberTheory.FundamentalDiscriminant
+public import Mathlib.NumberTheory.FundamentalDiscriminant
 
 /-!
 # Degrees of dyadic host fields

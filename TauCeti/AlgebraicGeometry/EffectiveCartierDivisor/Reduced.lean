@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
 import TauCeti.RingTheory.DiscreteValuationRing.Length
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 
 /-!
 # Reduced principal divisors on locally factorial schemes

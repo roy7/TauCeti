@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Exponential.Independence
-public import TauCeti.Probability.Renewal.Restart.Exponential
-public import TauCeti.Probability.Independence.Process.HasIndepIncrements
+import TauCeti.Probability.Renewal.Exponential.Independence
+import TauCeti.Probability.Renewal.Restart.Exponential
+import TauCeti.Probability.Independence.Process.HasIndepIncrements
 public import TauCeti.Probability.Process.Poisson.Filtered
 import TauCeti.Probability.Independence.Filtration
+import TauCeti.Probability.Renewal.Exponential.Basic
+public import TauCeti.Probability.Renewal.Count
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # The Poisson count-process law of exponential renewals

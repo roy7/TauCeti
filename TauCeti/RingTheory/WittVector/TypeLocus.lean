@@ -8,13 +8,19 @@ module
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 public import Mathlib.RingTheory.Spectrum.Prime.Basic
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 public import TauCeti.RingTheory.FittingIdeal.Basic
 import Mathlib.RingTheory.WittVector.Complete
 import TauCeti.Algebra.Module.DiscreteValuationRing.ElementaryDivisors
 import TauCeti.RingTheory.FittingIdeal.Length
 import TauCeti.RingTheory.FittingIdeal.QuotientSMulTop
 import TauCeti.RingTheory.Length.SMulTop
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.RingTheory.KrullDimension.PID
+import TauCeti.RingTheory.Length
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The locus of Witt modules of type at most `μ`

@@ -9,7 +9,11 @@ import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Decomposition
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Decomposition
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Every admissible lattice has a weight basis

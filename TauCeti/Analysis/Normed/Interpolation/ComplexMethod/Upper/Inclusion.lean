@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Upper.Map
 import TauCeti.Analysis.Complex.HasPrimitives.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+public import Mathlib.Analysis.Complex.HasPrimitives
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # The lower complex method embeds in the upper complex method

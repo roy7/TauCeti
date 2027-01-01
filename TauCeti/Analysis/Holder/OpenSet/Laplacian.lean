@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import TauCeti.Analysis.Holder.OpenSet.Const
 import TauCeti.Analysis.Holder.OpenSet.Comp.Left
-public import TauCeti.Analysis.Holder.OpenSet.FDeriv
+import TauCeti.Analysis.Holder.OpenSet.FDeriv
 public import TauCeti.Analysis.Holder.OpenSet.Zero
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 

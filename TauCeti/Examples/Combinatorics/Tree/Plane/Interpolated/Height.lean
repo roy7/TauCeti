@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Height
-public import TauCeti.Examples.Combinatorics.Tree.Plane.DepthFirstWalk
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Height
+import TauCeti.Examples.Combinatorics.Tree.Plane.DepthFirstWalk
 
 /-!
 # Examples of height functions

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Algebra
-public import TauCeti.GroupTheory.MonoidLocalization.Divisibility
+import TauCeti.GroupTheory.MonoidLocalization.Divisibility
+public import Mathlib.Algebra.Squarefree.Basic
 
 /-!
 # Squarefreeness and relative primality in localizations

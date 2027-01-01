@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.Coefficients
 public import TauCeti.RingTheory.AdicCompletion.BaseChangeCoord
 
 import TauCeti.LinearAlgebra.FreeModule.LinearOrder
+import TauCeti.Topology.Algebra.Valued.NormedValued
 
 /-!
 # PBW series in the completed enveloping algebra with `π` inverted

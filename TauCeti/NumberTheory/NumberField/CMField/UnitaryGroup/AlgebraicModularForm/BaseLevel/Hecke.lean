@@ -6,17 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.BaseLevel.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.EigenformSpanning
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.EigenformSpanning
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Isotypic
 public import TauCeti.LinearAlgebra.End.DiagonalAction
-public import TauCeti.LinearAlgebra.End.FamilyInvariant
-public import TauCeti.Topology.Algebra.Module.End.Preserving
-public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.LinearAlgebra.End.FamilyInvariant
+import TauCeti.Topology.Algebra.Module.End.Preserving
+import TauCeti.Analysis.Normed.Ring.Ultra
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.FiniteDimensional
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 import TauCeti.LinearAlgebra.Submodule.Independent
+public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
+public import TauCeti.LinearAlgebra.End.Preserving
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The Hecke algebra and the operators at places of principal level

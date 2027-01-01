@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Weil representation of a pair of unitary groups

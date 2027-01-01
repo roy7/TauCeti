@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import TauCeti.Geometry.Lie.Subgroup.Units
 import TauCeti.LinearAlgebra.Eigenspace.AlgHom
 import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Basic
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 
 /-!
 # Centrality from a positive eigenbasis for conjugation

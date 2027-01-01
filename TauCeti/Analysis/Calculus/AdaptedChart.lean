@@ -7,9 +7,16 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Analysis.Calculus.NormalExtension.Chart
-public import TauCeti.LinearAlgebra.TotallyReal.Frame
+import TauCeti.Analysis.Calculus.NormalExtension.Chart
+import TauCeti.LinearAlgebra.TotallyReal.Frame
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Calculus.NormalExtension.Basic
+public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Charts adapted to a totally real parametrization

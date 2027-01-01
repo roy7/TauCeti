@@ -8,12 +8,14 @@ module
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.GroupTheory.Abelianization.Defs
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Triangle.Group
-public import TauCeti.NumberTheory.Modular.Amalgam
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Triangle.Group
+import TauCeti.NumberTheory.Modular.Amalgam
 import Mathlib.Data.ZMod.Basic
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.GroupTheory.Abelianization.Cyclic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+public import TauCeti.NumberTheory.Modular.Generators
+import TauCeti.NumberTheory.Modular.Relations
 
 /-!
 # The abelianization of the modular group

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.TensorProduct.AlgEquiv
 
 import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Base change of Hopf–Galois extensions

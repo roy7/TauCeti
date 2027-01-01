@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.B
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The cosets of the level at one place in rank one

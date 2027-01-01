@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ArbitraryBase
 public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.SecondPage
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.LocalCoefficients
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 
 /-!
 # The second page of the Serre spectral sequence over an arbitrary base

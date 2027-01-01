@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Normed
+import TauCeti.Analysis.Holder.Normed
 public import TauCeti.Analysis.Holder.OpenSet.Basic
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Algebra.Order.Ring.MaxOneMul

@@ -32,11 +32,13 @@ SOFTWARE.
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Block
-public import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
+import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Algebra.Order.Field.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg
+public import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
 
 /-!
 # A minor test for lower triangular matrices

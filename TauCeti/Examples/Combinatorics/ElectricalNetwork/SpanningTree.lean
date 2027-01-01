@@ -8,8 +8,11 @@ module
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TransferCurrent
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Voltages through two-component forests on small networks

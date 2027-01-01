@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Functor.Basic
 import TauCeti.CategoryTheory.Functor.ReflectsIso.Exact
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
 
 /-!
 # Pullbacks along an fpqc covering are jointly faithful

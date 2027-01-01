@@ -7,13 +7,17 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.Combinatorics.Young.BetaNumbers.Free
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Multiplier
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Multiplier
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.FieldTheory.IsAlgClosed.InfiniteDegree
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Evaluation
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Expansion
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.EvalMulLeft
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Matrix coefficients of free weights are dense

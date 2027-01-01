@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Logic.Relation
 public import TauCeti.Combinatorics.Young.StandardTableau.Content
-public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
 import TauCeti.Combinatorics.Young.RowStandardTableau.Dominance
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Exchanging consecutive labels connects the standard tableaux of a shape

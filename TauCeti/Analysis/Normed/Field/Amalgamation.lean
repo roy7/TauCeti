@@ -20,6 +20,8 @@ import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 import TauCeti.RingTheory.Huber.TateGauge.MulRingSeminorm
 import TauCeti.RingTheory.Huber.TateGauge.TensorProduct
 import TauCeti.RingTheory.Valuation.Amalgamation
+import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 
 /-!
 # Amalgamation of nonarchimedean normed fields

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.Strict
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Rational
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.Strict
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Rational
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Integral
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Second cohomology of a local field with coefficients in `ℚ/ℤ`

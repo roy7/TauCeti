@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CentralSimple.End
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.Algebra.CentralSimple.End
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 public import TauCeti.LinearAlgebra.Matrix.ToLin
-public import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
 public import TauCeti.RepresentationTheory.Spin.Dimension
 -- Private: `LinearMap.ofIsCompl` and its evaluation lemmas are used only inside proofs.
 import Mathlib.LinearAlgebra.Projection
@@ -16,6 +16,9 @@ import Mathlib.LinearAlgebra.Projection
 import TauCeti.RepresentationTheory.Spin.Polarization.EvenBasis
 -- Private: `IsSimpleRing.of_ringEquiv` is used only inside a proof.
 import Mathlib.RingTheory.SimpleRing.Congr
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+public import Mathlib.FieldTheory.IsSepClosed
+public import Mathlib.Algebra.Central.Defs
 
 /-!
 # The structure theorem for an even-dimensional Clifford algebra

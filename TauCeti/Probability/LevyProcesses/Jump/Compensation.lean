@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Measure.NNReal
 public import TauCeti.Probability.LevyProcesses.Jump.Measure
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 public import TauCeti.Probability.Process.SkorokhodSpace.StopBefore
 import TauCeti.MeasureTheory.Integral.Cadlag
 import TauCeti.Probability.Independence.Completion
@@ -20,6 +20,9 @@ import TauCeti.Probability.PointProcess.Poisson.Intensity
 import TauCeti.Probability.Process.Predictable.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Jump.Restrict
 import TauCeti.Probability.RandomMeasure.Compensation
+public import TauCeti.Probability.LevyProcesses.Basic
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
 
 /-!
 # The compensation formula for the jumps of a Lévy process

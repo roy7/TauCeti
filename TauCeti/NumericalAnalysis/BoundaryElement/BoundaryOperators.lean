@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.BoundaryElement.LayerPotential
-public import TauCeti.NumericalAnalysis.BoundaryElement.WeaklySingular
+import TauCeti.NumericalAnalysis.BoundaryElement.WeaklySingular
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Sobolev.LipschitzDomain.C2Domain.NormalEstimate
 import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Growth
+public import TauCeti.MeasureTheory.Integral.Kernel.ContinuousMap
+public import TauCeti.Analysis.Sobolev.Fractional.Boundary
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.C2Domain.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The double-layer operator on a `C²` boundary and its adjoint

@@ -18,6 +18,7 @@ import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Probability.Process.HittingTime.GeometricTail
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 
 /-!
 # Coalescence times and the exactness theorem of Propp and Wilson

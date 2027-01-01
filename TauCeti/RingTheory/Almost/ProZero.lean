@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 public import TauCeti.CategoryTheory.Functor.ProZero
 public import TauCeti.RingTheory.Almost.RootSetup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Almost-pro-zero diagrams and almost-pro-isomorphisms

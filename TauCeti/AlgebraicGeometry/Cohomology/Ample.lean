@@ -7,11 +7,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Serre
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Serre
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 import Mathlib.Order.Filter.AtTopBot.Finite
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Cohomology
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
@@ -22,6 +22,9 @@ import TauCeti.AlgebraicGeometry.Modules.FiniteType
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Cohomology
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Serre vanishing for ample line bundles, and cohomological criteria for ampleness

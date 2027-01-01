@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.FunctorCategory
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Linear
+import TauCeti.CategoryTheory.Preadditive.FunctorCategory
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Linear
 public import TauCeti.Topology.Sets.Compacts
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 public import TauCeti.Topology.Sheaves.InfFunctor
 public import TauCeti.Topology.Sheaves.SupportedCohomology
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Čech cohomology with supports

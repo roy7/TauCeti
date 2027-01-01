@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.CircleSMul
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Trivial
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Equiv
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth circle-valued maps acting on Sobolev configurations

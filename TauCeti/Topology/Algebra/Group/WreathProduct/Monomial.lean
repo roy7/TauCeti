@@ -7,11 +7,14 @@ module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Monomial
 public import TauCeti.Topology.Algebra.Group.WreathProduct.Basic
-public import TauCeti.Topology.Algebra.Group.Quotient.Basic
-public import TauCeti.Topology.Algebra.Group.TransversalWord
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.Group.TransversalWord
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.GroupTheory.Index.Map
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.Group.Quotient
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuity of the monomial homomorphism

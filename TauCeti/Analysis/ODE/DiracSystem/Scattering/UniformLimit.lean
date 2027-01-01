@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Topology.UniformSpace.UniformConvergence.Complete
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Uniform convergence of Dirac scattering truncations

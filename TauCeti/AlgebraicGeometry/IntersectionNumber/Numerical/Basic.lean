@@ -16,6 +16,14 @@ import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Combinatorics.Enumerative.Inversion
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.RingTheory.MvPolynomial.Evaluation.IntegerLattice
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Numerical intersection numbers in every dimension

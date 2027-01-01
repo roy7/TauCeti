@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet.GaloisCohomology
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet.Torus
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 
 /-!
 # The zero fibre of the Newton map for an unramified torus

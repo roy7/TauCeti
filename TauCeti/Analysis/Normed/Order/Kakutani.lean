@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
-public import TauCeti.Analysis.Normed.Order.StateSpace.Extreme
+import TauCeti.Analysis.Normed.Order.StateSpace.Extreme
 import TauCeti.Algebra.Order.Group.DimensionGroup.OrderIdeal
 import TauCeti.Analysis.Normed.Order.PositiveDual
+public import TauCeti.Analysis.Normed.Order.StateSpace.Basic
+public import Mathlib.Analysis.Convex.Extreme
 
 /-!
 # Kakutani representation of order-unit Banach lattices

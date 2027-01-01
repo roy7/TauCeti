@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.SpectralObject.FirstPage
 public import TauCeti.Algebra.Homology.SpectralObject.Image
-public import TauCeti.Algebra.Homology.SpectralObject.Tower.Basic
-public import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.Algebra.Homology.SpectralObject.Tower.Basic
+import TauCeti.CategoryTheory.Subobject.Image
+public import TauCeti.Algebra.Homology.SpectralSequence.Tower
+import TauCeti.CategoryTheory.Abelian.Subobject
 
 /-!
 # The towers of the spectral sequence of a spectral object through the first page

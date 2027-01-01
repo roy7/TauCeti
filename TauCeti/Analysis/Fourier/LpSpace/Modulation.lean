@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
+import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Analysis.Fourier.FourierCharDeriv
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+public import Mathlib.Analysis.Fourier.LpSpace
+public import TauCeti.MeasureTheory.Function.Lp.Translation
 
 /-!
 # Modulation in L²

@@ -8,12 +8,13 @@ module
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.Topology.Algebra.Valued.NormedValued
-public import TauCeti.NumberTheory.NewtonPolygon.Irreducible
+import TauCeti.NumberTheory.NewtonPolygon.Irreducible
 public import TauCeti.NumberTheory.Padics.LogGauge
 import TauCeti.Analysis.Normed.Field.RootsOfUnity
 import TauCeti.NumberTheory.Padics.NormedAlgebra
 import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 
 /-!
 # A ramified quadratic base extension: `X ^ 2 + 2 X + 2` over `ℚ_[2]` and `ℚ_[2](i)`

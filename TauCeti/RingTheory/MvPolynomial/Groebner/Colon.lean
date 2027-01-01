@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Colon
-public import TauCeti.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Elimination
+import TauCeti.RingTheory.Ideal.Colon
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Groebner.Elimination
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Basic
+public import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.RingTheory.Ideal.Colon
 
 /-!
 # Saturations and colon ideals by Gröbner bases

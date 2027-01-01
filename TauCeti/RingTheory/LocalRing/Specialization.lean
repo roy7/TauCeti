@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.Module
-public import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.LinearAlgebra.Submodule.Compl
 
 /-!

@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 import TauCeti.CategoryTheory.Linear.SplitSimpleFamily.GrothendieckGroup
 import TauCeti.RingTheory.Polynomial.Chebyshev.Basis
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Split `K₀` of a category with the Clebsch–Gordan rule of `SL₂`

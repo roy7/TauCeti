@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 import TauCeti.NumberTheory.NumberField.Global.Adeles.ZhatUnits
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.PrincipalFinite
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # The multiplier of the Hecke elements at a split place

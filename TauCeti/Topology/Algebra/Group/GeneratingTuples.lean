@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.GroupTheory.QuotientGroup.Map
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.GroupTheory.QuotientGroup.Map
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # Generating tuples in quotients by open normal subgroups

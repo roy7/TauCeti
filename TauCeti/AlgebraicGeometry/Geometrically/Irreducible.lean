@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.RingTheory.Spectrum.Prime.Homeomorph
-public import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.RingTheory.TensorProduct.IsDomain
 
 /-!
 # Geometric irreducibility over a separably closed field, images, and dense opens

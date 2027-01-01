@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Topology.Algebra.InfiniteSum.Real
 
 /-!
 # Capped odd geometric series

@@ -13,6 +13,7 @@ import TauCeti.Analysis.Calculus.Clarke.GradientFormula
 import TauCeti.Analysis.Calculus.Clarke.SmoothConvex
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Regular, limiting and horizon subdifferentials

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 public import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.DeGiorgiClass
 import TauCeti.Analysis.PDE.Caccioppoli.Truncation
 import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.Iteration
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local boundedness of weak subsolutions (De Giorgi)

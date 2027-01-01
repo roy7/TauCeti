@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 public import Mathlib.CategoryTheory.Triangulated.Yoneda
-public import TauCeti.Algebra.Homology.DerivedCategory.TStructure
-public import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
+import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
 public import TauCeti.CategoryTheory.Triangulated.TStructure.PostnikovTower
 import Mathlib.Algebra.Category.Grp.Zero
+public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
+public import Mathlib.CategoryTheory.Limits.Constructions.EventuallyConstant
 
 /-!
 # Cohomology of compatible truncation towers

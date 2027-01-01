@@ -15,6 +15,8 @@ import TauCeti.Algebra.Polynomial.Coeff.Basic
 import TauCeti.Algebra.Polynomial.Coeff.SignVariations
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.LinearAlgebra.Matrix.Minor
+import Mathlib.Tactic.NoncommRing
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Normal polynomials over ordered rings

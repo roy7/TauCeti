@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic multiplier on reindexed and block-diagonal elements

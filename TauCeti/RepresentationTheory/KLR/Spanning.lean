@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Presentation
-public import TauCeti.GroupTheory.Coxeter.Filtered
-public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Coxeter.Filtered
+import TauCeti.GroupTheory.Perm.Coxeter
 public import Mathlib.RingTheory.FilteredAlgebra.Basic
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Straightening in quiver Hecke algebras

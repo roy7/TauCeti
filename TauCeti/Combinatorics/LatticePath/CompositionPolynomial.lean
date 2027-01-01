@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.Combinatorics.Enumerative.Composition
 public import Mathlib.Algebra.Polynomial.Div
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.Algebra.Polynomial.RingDivision
@@ -17,6 +17,7 @@ import TauCeti.Combinatorics.Enumerative.Composition.Length
 import TauCeti.Combinatorics.Enumerative.Composition.Refinement
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Data.Fin.Tuple.Basic
+public import Mathlib.Combinatorics.Enumerative.Composition
 
 /-!
 # The lattice-path polynomials of a composition

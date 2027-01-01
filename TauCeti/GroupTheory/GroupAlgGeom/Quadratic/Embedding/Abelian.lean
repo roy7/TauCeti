@@ -7,6 +7,9 @@ module
 
 import TauCeti.GroupTheory.GroupAlgGeom.Abelian
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Solutions
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The quadratic embedding theorem over an abelian group

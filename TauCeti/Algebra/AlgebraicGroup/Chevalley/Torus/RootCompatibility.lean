@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.CharacterMap
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.CharacterMap
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Comparison
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus compatibility from simple-root compatibility

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Trajectory
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Geometry.Manifold.IntegralCurve.Extension
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Spray
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.FiberBundle.Separation
 
 /-!
 # Extending geodesics and smooth geodesic segments

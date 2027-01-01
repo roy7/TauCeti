@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
-public import TauCeti.RepresentationTheory.CharacterTable.Values
-public import TauCeti.RingTheory.RootsOfUnity.Complex
+import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RingTheory.RootsOfUnity.Complex
+public import Mathlib.RepresentationTheory.Character
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # Burnside's vanishing theorem for character values

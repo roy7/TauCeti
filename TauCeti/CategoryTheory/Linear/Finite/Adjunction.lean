@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.Finite.Basic
-public import TauCeti.CategoryTheory.Linear.Finite.Adjoint
+import TauCeti.CategoryTheory.Linear.Finite.Adjoint
 import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
 
 /-!

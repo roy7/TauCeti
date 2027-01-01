@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Plumbing.Weight.Sublevel
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The canonical weight of an all-minus-two plumbing

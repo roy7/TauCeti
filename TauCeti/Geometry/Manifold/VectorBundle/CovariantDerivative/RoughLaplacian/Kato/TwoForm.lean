@@ -7,16 +7,18 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
 import TauCeti.Analysis.InnerProductSpace.AlternatingForm.SkewEndomorphism
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Kato
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.SkewEndomorphism
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kato's inequality for two-forms

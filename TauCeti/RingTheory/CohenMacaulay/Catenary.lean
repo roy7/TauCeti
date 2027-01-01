@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.Catenary
+import TauCeti.RingTheory.Catenary
 public import TauCeti.RingTheory.UniversallyCatenary
 import TauCeti.Order.Hom.Set
 import TauCeti.RingTheory.CohenMacaulay.Flat
 import TauCeti.RingTheory.CohenMacaulay.Height
+import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-!
 # Cohen–Macaulay rings are catenary

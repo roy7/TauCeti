@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.LubinTate
+import TauCeti.NumberTheory.ClassFieldTheory.Local.LubinTate
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Injectivity and valuation of the geometric Artin symbol at a place

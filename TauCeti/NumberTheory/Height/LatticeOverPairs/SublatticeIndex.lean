@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.OfLattice
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.SpanningCompletion
+import TauCeti.NumberTheory.Height.LatticeOverPairs.SpanningCompletion
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.Algebra.Module.Lattice.RelIndex
 import TauCeti.Analysis.SpecialFunctions.Log.ProdPowDvd
 import TauCeti.LinearAlgebra.FreeModule.Int.Relation
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
+public import TauCeti.NumberTheory.Height.IndexOverPairs
 
 /-!
 # Index and the lower bound on the twisted lattice of an integral lattice

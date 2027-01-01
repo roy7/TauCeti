@@ -8,10 +8,13 @@ module
 public import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 public import Mathlib.RingTheory.RootsOfUnity.Complex
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscCoordinate
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
-public import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import Mathlib.RingTheory.IntegralDomain
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Point stabilizers of subgroups of `PSL(2, ℝ)`

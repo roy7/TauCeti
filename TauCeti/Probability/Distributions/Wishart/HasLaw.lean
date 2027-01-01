@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Determinant
-public import TauCeti.Probability.Distributions.Wishart.Moments
+import TauCeti.Probability.Distributions.Wishart.Determinant
+import TauCeti.Probability.Distributions.Wishart.Moments
 
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.Wishart.Transforms
+public import TauCeti.Probability.Distributions.Wishart.Basic
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Random Wishart matrices

@@ -10,6 +10,11 @@ public import Mathlib.Probability.UniformOn
 public import TauCeti.Combinatorics.Optimization.ListSchedule
 public import TauCeti.Probability.BallsIntoBins.Basic
 import TauCeti.Probability.BallsIntoBins.Tails
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The upper threshold for the largest bin load

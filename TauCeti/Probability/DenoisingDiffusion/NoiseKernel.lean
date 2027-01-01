@@ -12,6 +12,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Conditional.BayesUpdate
 
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Variance-preserving Gaussian noising kernels

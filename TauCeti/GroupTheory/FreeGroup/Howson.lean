@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Construction
-public import TauCeti.Combinatorics.Graph.Stallings.Product
+import TauCeti.Combinatorics.Graph.Stallings.Construction
+import TauCeti.Combinatorics.Graph.Stallings.Product
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # The Howson property of free groups

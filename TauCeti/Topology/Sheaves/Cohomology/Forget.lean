@@ -7,14 +7,17 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 public import TauCeti.Algebra.Homology.Single.Kernel
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
-public import TauCeti.Topology.Sheaves.Cohomology.Godement.Basic
-public import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+import TauCeti.Topology.Sheaves.Cohomology.Godement.Basic
+import TauCeti.Topology.Sheaves.Flasque.Basic
 public import TauCeti.Topology.Sheaves.Cohomology.Restriction
 import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 import TauCeti.CategoryTheory.Abelian.RightDerived
 import TauCeti.CategoryTheory.Sites.GlobalSections
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+import TauCeti.Topology.Sheaves.Flasque.Module
+import TauCeti.CategoryTheory.Sites.Whiskering
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Derived global sections of module sheaves and cohomology of the underlying abelian sheaves

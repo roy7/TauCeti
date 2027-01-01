@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Cerf
-public import TauCeti.Analysis.Calculus.Morse.CriticalPointContinuation
-public import TauCeti.Analysis.Calculus.Morse.Splitting
+import TauCeti.Analysis.Calculus.Morse.Cerf
+import TauCeti.Analysis.Calculus.Morse.CriticalPointContinuation
+import TauCeti.Analysis.Calculus.Morse.Splitting
 -- Private: used only inside proofs.
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The splitting lemma at a degenerate critical point of a family with a one-dimensional kernel

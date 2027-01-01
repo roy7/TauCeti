@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.Connectivity
+import TauCeti.Combinatorics.CombinatorialMap.Connectivity
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
 import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
 import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Distances and bridges in small combinatorial maps

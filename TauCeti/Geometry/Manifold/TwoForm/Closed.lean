@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.TwoForm.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Closed smooth differential two-forms

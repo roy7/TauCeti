@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Algebra.MonoidAlgebra.Units
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.RegularChart
-public import TauCeti.Geometry.Toric.Algebraic.DenseTorus
-public import TauCeti.LinearAlgebra.ExteriorPower.RestrictScalars
+import TauCeti.Geometry.Toric.Algebraic.DenseTorus
+import TauCeti.LinearAlgebra.ExteriorPower.RestrictScalars
 public import TauCeti.RingTheory.DeRham.Logarithmic.Basic
 
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
@@ -20,7 +20,7 @@ import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
 import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.LinearAlgebra.ExteriorPower.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.LinearAlgebra.Dual.Basis
 
 /-!
 # Logarithmic differential forms on toric charts and fans

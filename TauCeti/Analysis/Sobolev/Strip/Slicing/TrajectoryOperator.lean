@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.BoundaryValue.Strip
+import TauCeti.Analysis.ODE.BoundaryValue.Strip
 public import TauCeti.Analysis.Sobolev.JetOperator
 public import TauCeti.Analysis.Sobolev.Strip.Slicing
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Strip operators as trajectory operators on paths of paths

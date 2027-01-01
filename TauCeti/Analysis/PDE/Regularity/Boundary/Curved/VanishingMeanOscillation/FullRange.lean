@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Boundary.Curved.VanishingMeanOscillation.Regularity
+import TauCeti.Analysis.PDE.Regularity.Boundary.Curved.VanishingMeanOscillation.Regularity
 import TauCeti.Analysis.Matrix.EuclideanLin.BoundedMeanOscillation
 import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.FullRange
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `W^{1,p}` Dirichlet problem on a `C¹` domain for VMO coefficients, `1 < p < ∞`

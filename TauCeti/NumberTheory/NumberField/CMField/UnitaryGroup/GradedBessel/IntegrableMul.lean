@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Equivariant
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Unimodular
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Unimodular
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Determinant
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Equivariant functions times automorphic forms are integrable over the Bessel quotient

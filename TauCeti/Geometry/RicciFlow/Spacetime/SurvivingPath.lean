@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Spacetime.ReducedAction
-public import TauCeti.Order.Interval.Set.ProjIcc
+import TauCeti.Order.Interval.Set.ProjIcc
 
 /-!
 # Surviving backward paths in the ordinary product

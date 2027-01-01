@@ -12,10 +12,11 @@ public import Mathlib.RingTheory.Finiteness.Descent
 public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.Spectrum.Maximal.Defs
-public import TauCeti.Algebra.Module.Submodule.Union
-public import TauCeti.RingTheory.Invariant.EquivalenceRelation.BaseChange
-public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basis
-public import TauCeti.RingTheory.LocalRing.InfiniteResidueField
+import TauCeti.Algebra.Module.Submodule.Union
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.BaseChange
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basis
+import TauCeti.RingTheory.LocalRing.InfiniteResidueField
+public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
 
 /-!
 # Equivalence relations with a local ring of invariants

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.FormPerm
-public import TauCeti.GroupTheory.Perm.SwapFactors
+import TauCeti.Combinatorics.NoncrossingPartition.FormPerm
+import TauCeti.GroupTheory.Perm.SwapFactors
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 import TauCeti.GroupTheory.Perm.Splice
+public import TauCeti.Order.Partition.FormPerm
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
 
 /-!
 # Noncrossing partitions are the geodesics to the full cycle

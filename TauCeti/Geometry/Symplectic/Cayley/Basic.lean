@@ -8,7 +8,9 @@ module
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.LocallyConvex.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-public import TauCeti.Geometry.Symplectic.TameMetric
+import TauCeti.Geometry.Symplectic.TameMetric
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Algebra.Ring.Units
 
 /-!
 # The Cayley transform of tame and compatible complex structures

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
-public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 public import TauCeti.Algebra.Category.ModuleCat.Lcomp
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Topology
 public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.SelfInjective
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Module.Injective.Hom
 
 /-!
 # The continuous dual of an inverse limit of modules

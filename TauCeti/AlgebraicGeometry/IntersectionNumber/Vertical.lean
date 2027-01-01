@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Cohomology
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Cohomology
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Cycle
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Decomposition
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+import TauCeti.AlgebraicGeometry.SpecialFiber.Decomposition
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
 import TauCeti.AlgebraicGeometry.Curves.Normalization
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Degrees on vertical divisors

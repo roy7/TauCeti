@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.SchurOrthogonality
+import TauCeti.Analysis.Complex.AppellHumbert.SchurOrthogonality
 import TauCeti.Analysis.Complex.Circle.BigOperators
+public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+public import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-!
 # Riemann's theta relation for products of theta functions

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
-public import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
+import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
 public import TauCeti.Probability.Process.SuccessiveVisits
 
 import Mathlib.MeasureTheory.MeasurableSpace.NCard
 import TauCeti.Data.Set.Card
 import TauCeti.Probability.MarkovChain.KilledVisits
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 /-!
 # The number of visits of a Markov chain to a state

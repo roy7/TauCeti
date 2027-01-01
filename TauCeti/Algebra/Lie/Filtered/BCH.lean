@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Action
+import TauCeti.Algebra.Category.ModuleCat.Tower.Action
 public import TauCeti.Algebra.Lie.Filtered.Exponential
-public import TauCeti.Algebra.Lie.Filtered.Module
+import TauCeti.Algebra.Lie.Filtered.Module
 public import TauCeti.Algebra.Lie.Graded.CompletedBCHGroup
-public import TauCeti.RingTheory.FilteredAlgebra.Action.Algebra
+import TauCeti.RingTheory.FilteredAlgebra.Action.Algebra
+public import TauCeti.RingTheory.FilteredAlgebra.Algebra
 
 /-!
 # BCH actions on filtered coefficients

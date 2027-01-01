@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Tensor
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The Brauer–Klimyk and Racah–Speiser formulas

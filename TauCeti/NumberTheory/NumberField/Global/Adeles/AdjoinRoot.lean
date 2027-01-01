@@ -7,10 +7,12 @@ module
 
 public import TauCeti.NumberTheory.NumberField.AdjoinRoot
 public import Mathlib.NumberTheory.NumberField.FiniteAdeleRing
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteBaseChange
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteBaseChange
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
-public import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.RingTheory.Polynomial.Factors
 import TauCeti.RingTheory.AdjoinRoot.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Finite adeles of a field obtained by adjoining a root

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.AddEdge
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
-public import TauCeti.Combinatorics.Graph.Serre.Multigraph
+import TauCeti.Combinatorics.Graph.Serre.AddEdge
+import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
+import TauCeti.Combinatorics.Graph.Serre.Multigraph
 
 /-!
 # Cycle modules of graphs with isolated vertices

@@ -18,6 +18,10 @@ import TauCeti.Algebra.Order.Ring.ULift
 import TauCeti.FieldTheory.RealClosure.Basic
 import TauCeti.FieldTheory.RealClosure.ULift
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Projection
+import TauCeti.FieldTheory.RealClosure.Hom
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transfer of polynomial systems between real closed fields

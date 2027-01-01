@@ -8,6 +8,8 @@ module
 public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.GroupTheory.Coxeter.Liftable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.LinearAlgebra.Basis.SMul
 
 /-!
 # The standard basis of the Coxeter Hecke algebra

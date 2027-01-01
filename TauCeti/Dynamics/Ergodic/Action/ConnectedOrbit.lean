@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.Algebra.Group.Subgroup.Actions
 import TauCeti.Dynamics.Ergodic.Action.AEInvariants
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 import TauCeti.GroupTheory.DoubleCoset.Fiber
 import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # An ergodic measure on a single component orbit

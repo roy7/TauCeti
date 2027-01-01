@@ -11,6 +11,9 @@ import TauCeti.AlgebraicGeometry.VectorBundle.Iwahori.Degree
 import TauCeti.Data.Finset.Basic
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.Order.Lattice.Submodular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The instability of an Iwahori bundle of rank two

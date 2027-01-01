@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.CechClass
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Monodromy
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Duistermaat's criterion with the monodromy and the Lagrangian class

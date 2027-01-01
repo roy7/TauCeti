@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+import TauCeti.AlgebraicGeometry.Blowup.Pullback
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ClosedPoint
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Regular
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
@@ -15,6 +15,13 @@ import TauCeti.AlgebraicGeometry.Blowup.Picard
 import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
 import TauCeti.AlgebraicGeometry.Curves.Normalization
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import TauCeti.RingTheory.Length
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Intersections with exceptional divisors and strict transforms of point blowups

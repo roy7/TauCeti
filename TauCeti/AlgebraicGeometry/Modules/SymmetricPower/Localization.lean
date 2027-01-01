@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Localization
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Localization
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Localization
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-!
 # Symmetric powers of sections on basic affine opens

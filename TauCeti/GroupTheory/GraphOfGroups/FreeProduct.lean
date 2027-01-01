@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.StarRose
 public import TauCeti.GroupTheory.GraphOfGroups.Presentation
-public import TauCeti.GroupTheory.CoprodI
+import TauCeti.GroupTheory.CoprodI
 
 /-!
 # The graph of groups of a free product

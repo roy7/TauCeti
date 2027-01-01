@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.Algebra.Module.Submodule.Finite
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Fundamental.Lattice
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.SimplyConnectedModule
@@ -14,6 +14,9 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgeb
 import TauCeti.Algebra.Lie.DirectSum
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.DirectSum
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The admissible lattice of the full-weight module

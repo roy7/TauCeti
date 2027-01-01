@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.AdjointConnection
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Algebroid
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The algebroid fibre of a regular oper

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
-public import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Smooth complex tensor products over a real base

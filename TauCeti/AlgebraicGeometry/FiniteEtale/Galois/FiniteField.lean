@@ -9,8 +9,12 @@ public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FundamentalGroup
 public import TauCeti.AlgebraicGeometry.Frobenius.GroupScheme
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 public import TauCeti.FieldTheory.Finite.Galois.ZHat
-public import TauCeti.RepresentationTheory.OfMulAction.Trace
+import TauCeti.RepresentationTheory.OfMulAction.Trace
 import TauCeti.AlgebraicGeometry.Frobenius.FieldPoints
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The étale fundamental group of a finite field

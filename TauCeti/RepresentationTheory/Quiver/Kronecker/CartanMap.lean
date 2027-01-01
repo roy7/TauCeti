@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.ResolutionClass
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.ResolutionClass
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Projective
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Inverse Cartan map of the generalized Kronecker quiver

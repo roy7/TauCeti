@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
-public import TauCeti.Analysis.Pseudodifferential.Recovery
-public import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
+import TauCeti.Analysis.Pseudodifferential.Recovery
+import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Duality
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Compactness of quantizations with compact spatial support

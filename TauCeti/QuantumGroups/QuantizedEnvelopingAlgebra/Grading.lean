@@ -11,12 +11,13 @@ public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.QuantumGroups.HalfAlgebra.Grading
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Basic
 public import TauCeti.QuantumGroups.QuantumInteger.CommutatorString
-public import TauCeti.RingTheory.GradedAlgebra.Generators
-public import TauCeti.RingTheory.GradedAlgebra.Rescale
+import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.RingTheory.GradedAlgebra.Rescale
 
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.DirectSum.Supported
 import TauCeti.Algebra.FreeAlgebra
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # Root-lattice grading on a quantized enveloping algebra

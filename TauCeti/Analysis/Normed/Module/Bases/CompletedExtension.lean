@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Splitting
+import TauCeti.Analysis.Normed.Module.Bases.Splitting
 public import TauCeti.RingTheory.Huber.BanachModule.CompletedTensor
 public import Mathlib.Algebra.Exact.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Completed tensoring of countable-type exact sequences

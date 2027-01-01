@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cover
-public import TauCeti.CategoryTheory.Aut.Representable
+import TauCeti.CategoryTheory.Aut.Representable
 import Mathlib.Data.ZMod.Units
 import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 

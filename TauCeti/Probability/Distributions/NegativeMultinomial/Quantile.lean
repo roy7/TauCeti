@@ -5,8 +5,12 @@ Authors: Claude, Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeBinomial.Quantile
-public import TauCeti.Probability.Distributions.NegativeMultinomial.Aggregation
+import TauCeti.Probability.Distributions.NegativeBinomial.Quantile
+import TauCeti.Probability.Distributions.NegativeMultinomial.Aggregation
+public import TauCeti.Probability.Distributions.NegativeMultinomial.Basic
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of negative-multinomial observables

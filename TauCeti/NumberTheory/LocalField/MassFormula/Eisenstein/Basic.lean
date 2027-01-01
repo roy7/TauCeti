@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 import TauCeti.NumberTheory.LocalField.Monogenic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
@@ -19,6 +19,8 @@ import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Polynomial.Eisenstein.Basic
 import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Eisenstein generators of the counted extensions

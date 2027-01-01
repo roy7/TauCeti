@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Finiteness
-public import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
-public import TauCeti.GroupTheory.Solvable.Basic
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+import TauCeti.GroupTheory.Solvable.Basic
 import Mathlib.Data.Set.Finite.Lattice
+public import TauCeti.GroupTheory.NormalSubgroup.Lattice
+public import Mathlib.GroupTheory.Solvable
 
 /-!
 # The solvable radical of a group

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.MaximalUnramified
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Restriction
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Restriction
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.LocalH2Bound
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Tower
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.NumberTheory.LocalField.Unramified.BaseChange
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 
 /-!
 # The local invariant of the Brauer group

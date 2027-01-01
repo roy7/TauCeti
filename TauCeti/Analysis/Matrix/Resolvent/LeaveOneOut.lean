@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
-public import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Leave-one-out formula for Hermitian resolvents

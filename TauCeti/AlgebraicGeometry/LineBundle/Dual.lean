@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
 public import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
 public import TauCeti.AlgebraicGeometry.Modules.Dual
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Abelian
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
-import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+public import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Duals of line bundles

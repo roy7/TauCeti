@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Dynamics.Billiard.PolygonalTable.ReflectionGroup
 public import TauCeti.GroupTheory.GroupAction.MirrorStructure.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Katok–Zemlyakov surface of a polygonal billiard table

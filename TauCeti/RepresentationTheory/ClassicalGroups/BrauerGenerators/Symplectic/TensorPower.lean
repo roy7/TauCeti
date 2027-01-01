@@ -8,10 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 -- `TauCeti.sum_sum_smul_tprod_update_pair_mulVec`, the congruence at two slots the cup
 -- invariance below runs on.
-public import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Expansion
+import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Expansion
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Basic
 -- The entrywise identities for `Matrix.J` the relations below contract with.
 import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The symplectic Brauer arc on a tensor power

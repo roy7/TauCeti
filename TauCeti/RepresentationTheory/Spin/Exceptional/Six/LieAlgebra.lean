@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.Dimension.Basis
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.RepresentationTheory.Spin.Exceptional.Six.HalfSpinDual
 import Mathlib.LinearAlgebra.Matrix.Dual
+import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The half-spin Lie modules of `so₆`: the isomorphism `D₃ ≅ A₃`

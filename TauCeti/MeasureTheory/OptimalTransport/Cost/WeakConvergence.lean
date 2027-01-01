@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Portmanteau
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Partition
+import TauCeti.MeasureTheory.Measure.Portmanteau
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Partition
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 
 /-!
 # Bounded transport costs along weakly convergent marginals

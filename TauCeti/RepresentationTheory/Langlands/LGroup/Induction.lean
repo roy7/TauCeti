@@ -7,10 +7,17 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Induction
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Restriction
-public import TauCeti.RepresentationTheory.WeilDeligne.Local.Geometric.Induction
+import TauCeti.RepresentationTheory.WeilDeligne.Local.Geometric.Induction
 import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Induction
+public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Transfer
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.FiniteIndex
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Points
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Induction of representations of an L-group

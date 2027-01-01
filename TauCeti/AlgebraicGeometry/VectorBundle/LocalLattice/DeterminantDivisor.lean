@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.RegularLocus
 import TauCeti.AlgebraicGeometry.OrderOfVanishing.LengthIndex
+import TauCeti.RingTheory.Length
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinant divisors of rational bundle isomorphisms

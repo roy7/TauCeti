@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.SymplecticGroup.BlockSucc
 public import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
 import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Branching of the symplectic standard representation along the block inclusion

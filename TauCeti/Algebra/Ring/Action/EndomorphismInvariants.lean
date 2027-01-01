@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Ring.Action.Subobjects
 public import Mathlib.Algebra.Ring.Subring.Basic
-public import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.Algebra.Ring.Action.Invariant
+public import Mathlib.Algebra.Algebra.Subalgebra.Operations
 
 /-!
 # Group-invariant subrings under a range-factoring endomorphism

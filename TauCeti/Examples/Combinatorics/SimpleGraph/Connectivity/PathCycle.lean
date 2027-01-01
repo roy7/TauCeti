@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Block
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Connectivity of a path and a cycle

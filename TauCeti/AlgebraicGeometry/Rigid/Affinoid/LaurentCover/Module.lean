@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.LaurentCover.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.RingTheory.Affinoid.Subdomain.Flat
 import Mathlib.RingTheory.Flat.Equalizer
+import TauCeti.RingTheory.Affinoid.Subdomain.Laurent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Laurent sequence for arbitrary modules

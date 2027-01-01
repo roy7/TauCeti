@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.PrelogPushout
 public import TauCeti.RingTheory.DeltaRing.Log.Groupification
-public import TauCeti.RingTheory.WittVector.Truncated.Teichmuller
+import TauCeti.RingTheory.WittVector.Truncated.Teichmuller
 
 import Mathlib.Tactic.FinCases
+import TauCeti.RingTheory.DeltaRing.Log.MonoidFrobenius
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # Extending a `δ_log`-ring along `M ⊆ N ⊆ M^gp`

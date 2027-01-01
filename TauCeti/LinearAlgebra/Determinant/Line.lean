@@ -7,11 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.Ray
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 public import TauCeti.LinearAlgebra.LinearMap.Ker
 public import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Determinant lines of modules and of linear maps

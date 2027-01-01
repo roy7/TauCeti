@@ -15,6 +15,7 @@ import TauCeti.Computability.Primrec.List
 import TauCeti.Computability.SingleOracle.Agreement
 import TauCeti.Computability.SingleOracle.BitString
 import TauCeti.Data.List.Sections
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # The Relativized Simultaneous Cone Avoidance Basis Theorem

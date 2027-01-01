@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Order.BoundedOrder.Basic
 public import TauCeti.Probability.Process.Filtration.Comp
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 public import Mathlib.Order.Interval.Set.ProjIcc
 public import Mathlib.Order.LatticeIntervals
+public import Mathlib.Probability.Process.Predictable
 
 /-!
 # Restriction of a filtration to an interval `[⊥, b]`

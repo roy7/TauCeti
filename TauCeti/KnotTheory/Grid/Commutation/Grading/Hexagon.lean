@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Hexagon
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
 import Mathlib.Tactic.Linarith
+public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The commutation homotopy raises the Maslov grading by one

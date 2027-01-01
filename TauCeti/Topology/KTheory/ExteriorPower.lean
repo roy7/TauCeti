@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Lambda
+import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Lambda
 public import TauCeti.RingTheory.LambdaRing.LocallyConstant
-public import TauCeti.Topology.KTheory.Ring
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ExteriorPower
+import TauCeti.Topology.KTheory.Ring
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ExteriorPower
 import TauCeti.Topology.LocallyConstant.Algebra
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
+public import TauCeti.Topology.KTheory.Pullback
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
+public import TauCeti.Topology.VectorBundle.FiniteRank.ExteriorPower
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Exterior-power operations on topological `K⁰`

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.Basic
-public import TauCeti.RingTheory.Nilpotent.Primitive
+import TauCeti.RingTheory.Nilpotent.Primitive
+public import TauCeti.Algebra.Module.Primitive.Basic
 
 /-!
 # Injective Kostant root parameters

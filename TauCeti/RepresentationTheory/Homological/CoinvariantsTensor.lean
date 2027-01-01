@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
+import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import TauCeti.Algebra.Homology.Embedding.MapExtend
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # Tensor-coinvariant complexes in the coefficient variable

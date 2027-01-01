@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Relative
+import TauCeti.AlgebraicGeometry.PicardFunctor.Relative
 public import Mathlib.CategoryTheory.Sites.CoverLifting
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.CategoryTheory.Adjunction.Representable
-public import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base change of the relative Picard presheaf and fppf sheaf

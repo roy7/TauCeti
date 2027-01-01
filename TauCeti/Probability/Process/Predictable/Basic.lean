@@ -9,7 +9,7 @@ public import Mathlib.Probability.Process.Indistinguishable
 public import Mathlib.MeasureTheory.SetSemiring
 public import Mathlib.Probability.Process.Predictable
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.Order.Interval.Set.Prod
+import TauCeti.Order.Interval.Set.Prod
 public import TauCeti.Order.LeftStep
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
 import TauCeti.Algebra.Notation.Indicator

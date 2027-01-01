@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Int.CardIntervalMod
 import Mathlib.Algebra.Ring.Divisibility.Basic
-import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Finset.Max
 import TauCeti.Algebra.Order.Floor.Abs
 
 /-!

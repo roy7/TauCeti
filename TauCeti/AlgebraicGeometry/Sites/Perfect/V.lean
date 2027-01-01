@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.RingHom.VCover
 import TauCeti.Algebra.Category.Ring.Pushout
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.VCover
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The v-topology on perfect affine schemes

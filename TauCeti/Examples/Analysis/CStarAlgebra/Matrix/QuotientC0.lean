@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Analysis.CStarAlgebra.BoundedProduct
+import TauCeti.Analysis.CStarAlgebra.BoundedProduct
 
 /-!
 # The C⋆-algebra `∏ₙ M_{n+1} / ⊕ₙ M_{n+1}`

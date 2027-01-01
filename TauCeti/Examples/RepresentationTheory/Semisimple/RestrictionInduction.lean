@@ -13,6 +13,34 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
 public import TauCeti.RepresentationTheory.Semisimple.NonSemisimple
 public import TauCeti.RepresentationTheory.Induction.Transitivity
 public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.RingTheory.Nilpotent.Units
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Checks for semisimplicity under restriction and induction

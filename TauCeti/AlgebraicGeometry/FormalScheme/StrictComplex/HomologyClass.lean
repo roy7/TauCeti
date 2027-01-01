@@ -11,6 +11,7 @@ public import TauCeti.CategoryTheory.GrothendieckGroup.QuasiIso.Homology
 
 import TauCeti.Algebra.Homology.CochainComplex.Double
 import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 
 /-!
 # The homology class map of a formal scheme with supports

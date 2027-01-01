@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartPatching
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartPatching
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.UniformSobolev
-public import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
+import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
@@ -18,6 +18,8 @@ import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 import TauCeti.Analysis.Sobolev.BesselPotential.FiniteDimensional
 import TauCeti.Analysis.Sobolev.BesselPotential.LocalizedChangeOfVariables
+public import TauCeti.Geometry.Manifold.Sobolev.Completion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev estimates for pseudodifferential operators between vector bundles

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Grading
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Homogeneous
 
 /-!
 # Stable ideals of a graded algebra are homogeneous ideals

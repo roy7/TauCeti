@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cohomology maps with projective kernels

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Level
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Level
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Floer.Rotation
 import TauCeti.Geometry.Symplectic.Floer.Stationary
 import Mathlib.Geometry.Manifold.WhitneyEmbedding
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The action along the ends of a Floer cylinder in a weakly exact manifold

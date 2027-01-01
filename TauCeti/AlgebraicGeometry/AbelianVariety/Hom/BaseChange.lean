@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.MorphismGroup
-public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base change of abelian-variety homomorphisms

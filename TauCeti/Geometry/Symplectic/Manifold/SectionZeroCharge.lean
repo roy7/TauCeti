@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Basic
-public import TauCeti.Analysis.Complex.UnitDisc.Retraction
+import TauCeti.Analysis.Complex.UnitDisc.Retraction
 public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
+import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
 public import Mathlib.Topology.VectorBundle.Riemannian
 public import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Topology.Circle.Normalize
@@ -17,6 +17,9 @@ import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.VectorBundle.Contractible
 import TauCeti.Topology.VectorBundle.Riemannian.FrameCoord
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The zero charges of discs for a section of a complex line bundle

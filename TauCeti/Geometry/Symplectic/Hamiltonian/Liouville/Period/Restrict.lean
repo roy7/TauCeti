@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Gluing
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Naturality
-public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Gluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Naturality
+import TauCeti.Geometry.Symplectic.Manifold.Opens
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Topology.Connected.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restricting a regular Lagrangian torus fibration to an open subset of the base

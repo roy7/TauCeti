@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.Quotient.Isometry
+import TauCeti.Analysis.Normed.Ring.Quotient.Isometry
 public import TauCeti.RingTheory.Dagger.ClosedIdeal
-public import TauCeti.Analysis.Normed.Algebra.Completion
+import TauCeti.Analysis.Normed.Algebra.Completion
+public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+public import Mathlib.Analysis.Normed.Group.Completion
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Residue norms and completions of dagger presentation quotients

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
+import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
+import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.AlternatingForm
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # The complexified de Rham complex as a complex of classical pseudodifferential operators

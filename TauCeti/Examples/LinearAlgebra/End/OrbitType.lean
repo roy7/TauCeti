@@ -9,6 +9,7 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.Algebra.Polynomial.XPow.SubC
 import TauCeti.LinearAlgebra.End.OrbitType.Charpoly
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples of orbit types of endomorphisms

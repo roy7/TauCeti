@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.GroupTheory.Subgroup.AdditiveRank
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Specializing finite families of unit-equation solutions

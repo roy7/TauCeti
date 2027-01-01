@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Commutation.Bigraded
-public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.ColumnChange
-public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Transpose
+import TauCeti.KnotTheory.Grid.Homology.Commutation.Bigraded
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.ColumnChange
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Transpose
 public import TauCeti.KnotTheory.Grid.Move.Components
 public import TauCeti.KnotTheory.Grid.Move.Stabilization
-public import TauCeti.KnotTheory.Grid.Stabilization.NorthEast.SimplyBlocked
-public import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Bigraded
+import TauCeti.KnotTheory.Grid.Stabilization.NorthEast.SimplyBlocked
+import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Bigraded
 
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+public import TauCeti.KnotTheory.Grid.Stabilization.Components
+public import TauCeti.KnotTheory.Grid.Commutation.Components
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariance of the bigraded simply blocked grid homology `G-hat` under grid moves

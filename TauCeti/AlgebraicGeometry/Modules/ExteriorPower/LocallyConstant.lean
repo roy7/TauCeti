@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Products
+import TauCeti.AlgebraicGeometry.Modules.Products
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 public import TauCeti.Topology.LocallyConstant.Fiber
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Exterior powers of `𝒪_X`-modules in a locally constant degree

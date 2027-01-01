@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import Mathlib.RingTheory.Nilpotent.Exp
 
 /-!
 # Exponential twists of a representation

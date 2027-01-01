@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Data
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Deriv
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Data
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Deriv
 
 import Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PowerIndex
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The logarithmic derivative of an ideal Euler product

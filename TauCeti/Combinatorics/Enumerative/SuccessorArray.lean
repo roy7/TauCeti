@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.TransitionCount
-public import TauCeti.Data.Nat.Nth
+import TauCeti.Combinatorics.Enumerative.TransitionCount
+import TauCeti.Data.Nat.Nth
+public import Mathlib.Data.Nat.Nth
+public import TauCeti.Data.Fintype.Fiber.Basic
+public import Mathlib.Order.Filter.AtTopBot.Defs
+public import Mathlib.Algebra.Notation.Indicator
 
 /-!
 # The successor array of a sequence

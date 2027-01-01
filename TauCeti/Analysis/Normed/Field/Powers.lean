@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Group.Subgroup.Even
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Topology.Algebra.Constructions
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.Algebra.Group.PowMonoidHom
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Normed.Field.Lemmas
 import Mathlib.Topology.Algebra.OpenSubgroup

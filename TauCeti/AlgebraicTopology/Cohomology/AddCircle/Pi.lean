@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Exterior
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Prod
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # The degree-`q` integral cohomology of a torus is the `q`-th exterior power of its `H¹`

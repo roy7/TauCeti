@@ -7,12 +7,17 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Kahler
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis.CovariantDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis.CovariantDerivative
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.AlmostKahler
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parallel complex structures and Kähler metrics

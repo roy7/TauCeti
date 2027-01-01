@@ -10,6 +10,8 @@ public import Mathlib.Order.Interval.Finset.Fin
 public import Mathlib.Topology.MetricSpace.Basic
 
 import TauCeti.Data.Fin.PartialProd
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weak and strong specification

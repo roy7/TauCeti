@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Complex.Projection
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Eigenbundle.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The type projections onto the eigenbundles of an almost complex structure

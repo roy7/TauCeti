@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
 import TauCeti.Data.List.ProdOfFn
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.DoubleCoset.Inv
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Double coset indicators and powers in the Hecke function algebra

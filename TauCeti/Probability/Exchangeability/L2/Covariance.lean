@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.Contractability
 import TauCeti.Probability.Moments.Covariance.Sum
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # The covariance structure of a contractable L² sequence

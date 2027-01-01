@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 import TauCeti.Analysis.Matrix.EuclideanLin.QuadraticForm
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Uniform ellipticity for divergence-form PDE coefficients

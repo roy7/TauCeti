@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.Hom.Basic
 import TauCeti.RingTheory.FormalGroup.AdditiveSeries
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Endomorphisms of the additive formal group without additive torsion

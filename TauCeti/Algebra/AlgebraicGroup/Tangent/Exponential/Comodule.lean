@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nilpotent.Exp
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Basic
 import Mathlib.RingTheory.Finiteness.Nilpotent
 

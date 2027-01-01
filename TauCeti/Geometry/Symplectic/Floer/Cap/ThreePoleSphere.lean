@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.CutHeight
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.CutHeight
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.OutputPlane
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Center
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Groupoid.VertexGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a map of the three-pole sphere

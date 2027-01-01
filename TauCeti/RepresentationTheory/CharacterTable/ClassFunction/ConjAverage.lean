@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Ring.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugacy averaging and class-function pairings

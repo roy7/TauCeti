@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.ContMDiffMap.SubtypeVal
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Opens
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pullback
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Pulling back sets of covectors to an open subset

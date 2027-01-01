@@ -10,6 +10,7 @@ import TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic
 import TauCeti.Analysis.PDE.Parabolic.Existence
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The solution operator of a linear parabolic equation

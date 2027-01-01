@@ -8,12 +8,15 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
 import Mathlib.RingTheory.DedekindDomain.Different
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
-import TauCeti.Data.DFinsupp.Basic
+public import TauCeti.Data.DFinsupp.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Unramified
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The localization map and the sum of the local invariants

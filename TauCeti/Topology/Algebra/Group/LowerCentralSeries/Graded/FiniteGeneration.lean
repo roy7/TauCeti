@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Closed
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.ClosedSpan
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.ClosedSpan
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite generation of closed lower central series graded pieces

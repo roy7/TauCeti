@@ -12,6 +12,7 @@ import Mathlib.Topology.Algebra.MvPolynomial
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.Topology.Compactness.Normed
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Dilations of a multivariate polynomial

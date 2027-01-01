@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Continuation
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
 
 /-!
 # The comparison theorem for row-finite continuation maps

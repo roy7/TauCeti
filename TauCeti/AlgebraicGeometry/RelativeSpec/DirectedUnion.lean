@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Connected
-public import TauCeti.Algebra.Category.Ring.DirectedUnion
-public import TauCeti.AlgebraicGeometry.Limits.OpenCover
+import TauCeti.Algebra.Category.Ring.DirectedUnion
+import TauCeti.AlgebraicGeometry.Limits.OpenCover
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SubalgebraPresheaf
 
 /-!

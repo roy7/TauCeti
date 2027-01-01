@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Action
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Rigidity
+import TauCeti.Geometry.Symplectic.Cotangent.Action
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Rigidity
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.Geometry.Symplectic.Cotangent.Liouville
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphic discs with boundary on an exact cotangent graph

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.TopologicallyNilpotent
-public import TauCeti.RingTheory.MvPowerSeries.Primitive.Iterate
+import TauCeti.RingTheory.MvPowerSeries.Primitive.Iterate
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Derivative
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Order.Filter.Cofinite.Basic
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.VariableProjection
+public import TauCeti.RingTheory.MvPowerSeries.Primitive.Basic
 
 /-!
 # Images of iterated partial derivatives on closed polydiscs

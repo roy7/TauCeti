@@ -10,6 +10,9 @@ public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Algebra.Lie.GeneralLinear.TwoRho
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.PositiveMonoid
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Block
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The block Levi embedding twisted by a central cocharacter

@@ -13,6 +13,10 @@ import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Diagonal
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Unipotent
 import TauCeti.MeasureTheory.Integral.Lebesgue.Support
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Floor forms, majorants and pairing kernels of cut Bessel functions

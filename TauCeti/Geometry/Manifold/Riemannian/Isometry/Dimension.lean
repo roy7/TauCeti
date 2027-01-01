@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
-public import TauCeti.Analysis.InnerProductSpace.SkewPart
-public import TauCeti.Analysis.Normed.Ring.Units
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LieGroup
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Continuous
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.Analysis.InnerProductSpace.SkewPart
+import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LieGroup
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Continuous
 import TauCeti.Algebra.BigOperators.Finset.Pairs
+public import TauCeti.Topology.MetricSpace.Isometry.Group
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The dimension of the isometry group of a compact Riemannian manifold

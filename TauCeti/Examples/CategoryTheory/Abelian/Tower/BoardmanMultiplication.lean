@@ -9,8 +9,12 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Limits
 public import TauCeti.Algebra.Category.ModuleCat.Replete
 public import TauCeti.CategoryTheory.Abelian.Tower.Boardman
-public import TauCeti.Examples.CategoryTheory.Preadditive.Tower.Lim
+import TauCeti.Examples.CategoryTheory.Preadditive.Tower.Lim
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks: Boardman's sequence for modules, and for the tower `ℤ ← ℤ ← ⋯` with transitions `×p`

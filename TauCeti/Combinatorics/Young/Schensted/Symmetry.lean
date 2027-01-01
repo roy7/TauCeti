@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.RSK
-public import TauCeti.Combinatorics.Young.Schensted.Growth
-public import TauCeti.Combinatorics.Young.Schensted.Standardize
-public import TauCeti.Data.Fin.Tuple.Sort
-public import TauCeti.Data.List.FindIdx
+import TauCeti.Combinatorics.Young.Schensted.Growth
+import TauCeti.Combinatorics.Young.Schensted.Standardize
+import TauCeti.Data.Fin.Tuple.Sort
+import TauCeti.Data.List.FindIdx
+public import TauCeti.Combinatorics.Young.KnuthCorrespondence
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Data.List.Sort
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The symmetry of the Robinson--Schensted correspondence

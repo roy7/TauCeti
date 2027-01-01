@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull
-public import TauCeti.Dynamics.Ergodic.Factor
+import TauCeti.Dynamics.Ergodic.Factor
 public import TauCeti.Dynamics.Ergodic.SuspensionFlow.Measure
 import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 import TauCeti.Dynamics.Ergodic.MeasurePreserving

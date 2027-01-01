@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Data.DFinsupp.Sigma
+public import Mathlib.Algebra.DirectSum.Module
 
 /-!
 # Regrouping and refining direct sums

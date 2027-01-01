@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
 public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
 
 import TauCeti.RepresentationTheory.Induction.FiniteDimensional.LeftCoset
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Geometric representations under induction

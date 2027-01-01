@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.CharacterAnnihilator
-public import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
+import TauCeti.Analysis.Fourier.CharacterAnnihilator
+import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
 public import TauCeti.NumberTheory.LocalField.Haar.Character
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
-public import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.LocallyConstant.CompactSupport
 import TauCeti.Analysis.Fourier.Dilation
 import TauCeti.NumberTheory.LocalField.AddChar.Fourier
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.NumberTheory.LocalField.AddChar.Conductor
+import TauCeti.Topology.Algebra.AddChar
+public import Mathlib.Analysis.Fourier.FourierTransform
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # The self-dual Haar measure of an additive character of a nonarchimedean local field

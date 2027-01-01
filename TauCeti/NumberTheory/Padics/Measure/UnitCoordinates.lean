@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.JointFiniteProjection
-public import TauCeti.NumberTheory.Padics.CongruenceQuotients
+import TauCeti.NumberTheory.Padics.CongruenceQuotients
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import Mathlib.Topology.ContinuousMap.LocallyConstant
 public import Mathlib.Topology.ContinuousMap.Compact
@@ -14,6 +14,9 @@ import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 import Mathlib.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Operator.Extend
 import TauCeti.Topology.ContinuousMap.LocallyConstant
+public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integral measures from finite coordinates on the p-adic units

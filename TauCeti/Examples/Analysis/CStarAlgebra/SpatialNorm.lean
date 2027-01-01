@@ -12,6 +12,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.Analysis.CStarAlgebra.SpatialNorm
 import TauCeti.Analysis.CStarAlgebra.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The spatial norm on `M₂(ℂ) ⊙ M₂(ℂ)`

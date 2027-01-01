@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Common cycles in vertex-connected multigraphs

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Subdomain.Cover
+import TauCeti.RingTheory.Affinoid.Subdomain.Cover
+public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The family of rational domains of a classical affinoid spectrum

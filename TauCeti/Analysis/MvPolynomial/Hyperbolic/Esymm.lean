@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.MvPolynomial.Hyperbolic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Hyperbolicity of the elementary symmetric polynomials and their Gårding cones

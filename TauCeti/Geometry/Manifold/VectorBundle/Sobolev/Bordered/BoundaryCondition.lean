@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Interior
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Morrey
 import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections with boundary values in a subbundle

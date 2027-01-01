@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 public import TauCeti.AlgebraicGeometry.IdealSheaf.ReesAlgebra.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Sections
-public import TauCeti.RingTheory.ReesAlgebra.Map
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Sections
+import TauCeti.RingTheory.ReesAlgebra.Map
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.DirectSum
 
 /-!
 # Sections of the total Rees algebra

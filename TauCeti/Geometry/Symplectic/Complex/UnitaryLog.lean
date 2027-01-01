@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
-public import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Unitary
 import TauCeti.Analysis.Normed.Operator.Exponential
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Logarithms of unitary maps of an orthogonal complex structure

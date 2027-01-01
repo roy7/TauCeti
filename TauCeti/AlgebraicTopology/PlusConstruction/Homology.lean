@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicTopology.Homotopy.Relative.Hurewicz
 public import TauCeti.AlgebraicTopology.Singular.Triple
 import TauCeti.AlgebraicTopology.Cellular.AttachCells
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.TwoCellAttachment
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The plus construction preserves homology

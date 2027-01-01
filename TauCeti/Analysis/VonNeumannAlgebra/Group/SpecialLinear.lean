@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Group.Factor
-public import TauCeti.GroupTheory.SemidirectProduct.SpecialLinear
+import TauCeti.Analysis.VonNeumannAlgebra.Group.Factor
+import TauCeti.GroupTheory.SemidirectProduct.SpecialLinear
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Action
+public import TauCeti.Analysis.VonNeumannAlgebra.Group.Basic
+public import TauCeti.Analysis.VonNeumannAlgebra.Factor
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The group von Neumann algebra of `ℤ² ⋊ G` is a factor

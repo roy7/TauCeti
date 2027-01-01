@@ -9,8 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Split
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Base
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Over
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.WeylGroup.Scheme
-import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
-import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
 
 /-!
 # The absolute root datum of the special linear group

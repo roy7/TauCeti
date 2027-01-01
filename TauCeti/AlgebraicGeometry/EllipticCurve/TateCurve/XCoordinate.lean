@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Product
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Product
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Uniformization
 import TauCeti.Analysis.Normed.Module.InfiniteSum
 import TauCeti.Analysis.SpecificLimits.Normed
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.Data.Int.MulPred
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Coefficients
 
 /-!
 # The fibres of the first Tate coordinate

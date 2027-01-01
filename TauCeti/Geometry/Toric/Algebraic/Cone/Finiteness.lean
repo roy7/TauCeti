@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
 import TauCeti.Algebra.Group.Submonoid.Finiteness
 import TauCeti.Geometry.Convex.Cone.Saturation
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
+public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
 
 /-!
 # Finite generation of lattice points in rational cones

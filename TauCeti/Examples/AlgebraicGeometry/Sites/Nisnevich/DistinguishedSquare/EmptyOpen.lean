@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.EmptyOpen
+import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.EmptyOpen
 import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare
 
 /-!
 # Examples: morphisms that are not the `p` of a square with empty open part

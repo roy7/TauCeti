@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
-public import TauCeti.Topology.Algebra.OpenMapping.Henkel
-public import TauCeti.Topology.Algebra.Module.Bounded
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Topology.Algebra.OpenMapping.Henkel
+import TauCeti.Topology.Algebra.Module.Bounded
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.Group.FirstCountable
+public import Mathlib.Topology.Metrizable.CompletelyMetrizable
 
 /-!
 # The open mapping theorem over a Tate ring

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Fredholm.CommonRestriction
 import TauCeti.Analysis.Sobolev.Cylinder.SobolevEmbedding
 import TauCeti.Analysis.Sobolev.JetOperator.Couple
 import TauCeti.Analysis.Sobolev.Strip.LowerExponent
+import TauCeti.Algebra.Module.LinearMap.Index
 
 /-!
 # The kernel and cokernel of an elliptic operator on the cylinder do not depend on the exponent

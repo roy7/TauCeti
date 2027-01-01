@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.Dispersive
-public import TauCeti.Analysis.PDE.Strichartz.TTStar
+import TauCeti.Analysis.PDE.Schrodinger.Dispersive
+import TauCeti.Analysis.PDE.Strichartz.TTStar
 import TauCeti.Data.ENNReal.Finrank
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Analysis.PDE.Schrodinger.Basic
 
 /-!
 # Strichartz estimates for the Schrödinger equation

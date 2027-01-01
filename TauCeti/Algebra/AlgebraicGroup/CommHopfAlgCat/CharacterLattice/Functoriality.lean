@@ -9,8 +9,8 @@ public import Mathlib.RepresentationTheory.Rep.Basic
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Basic
+import TauCeti.Algebra.Bialgebra.GroupLike.Map
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Continuous
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.Smooth.Dual.Basic

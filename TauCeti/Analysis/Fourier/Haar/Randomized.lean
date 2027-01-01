@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Localized
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Averaging
+import TauCeti.Analysis.Fourier.Haar.Localized
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Averaging
 import Mathlib.Analysis.Real.Pi.Bounds
+import TauCeti.Analysis.Fourier.Haar.Reciprocal
+import TauCeti.Analysis.Fourier.Haar.Fourier
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
+public import TauCeti.Analysis.Fourier.Haar.Basic
+public import Mathlib.MeasureTheory.Group.Circle
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Randomized reciprocal Haar cutoffs

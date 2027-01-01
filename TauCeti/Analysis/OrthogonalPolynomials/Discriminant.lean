@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OrthogonalPolynomials.Zeros
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The discriminant of an orthogonal polynomial

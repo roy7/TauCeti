@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.BraidWord.Equivalence
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 import TauCeti.KnotTheory.BraidWord.Cyclic
 import TauCeti.KnotTheory.BraidWord.FreeCancellation.Clasp
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Braid closures depend only on the braid

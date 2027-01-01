@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.RelativelyAmple
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Projective morphisms to the spectrum of a ring

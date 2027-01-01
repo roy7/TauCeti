@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
 import TauCeti.AlgebraicTopology.Cohomology.Slant
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Geometry.Manifold.DeRham.Map
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # De Rham cohomology of a product with an acyclic factor

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.CriticalLine
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Complex.Rectangle
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A certified list of zeros on the critical line

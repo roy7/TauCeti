@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Lattice
+import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Lattice
+public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Basic
+public import TauCeti.Combinatorics.Tiling.Lozenge.Flip
 
 /-!
 # Checks: the lattice of height functions and flips of heights

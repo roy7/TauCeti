@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Counting.Morley
-public import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Thinness of back-and-forth scattered sets

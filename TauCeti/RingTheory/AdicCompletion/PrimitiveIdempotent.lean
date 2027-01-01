@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Idempotent
+import TauCeti.RingTheory.AdicCompletion.Idempotent
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Primitive idempotents in adically complete algebras

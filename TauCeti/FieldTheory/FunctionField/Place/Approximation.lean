@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Basic
-public import TauCeti.RingTheory.Valuation.Approximation
+import TauCeti.RingTheory.Valuation.Approximation
 
 /-!
 # Weak approximation for the places of an algebraic function field

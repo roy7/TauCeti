@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import TauCeti.Analysis.Normed.Group.CompactSupport
 import TauCeti.Analysis.InnerProductSpace.NormPow
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.Analysis.Normed.MulAction
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # The divergence theorem on a ball and on a spherical shell

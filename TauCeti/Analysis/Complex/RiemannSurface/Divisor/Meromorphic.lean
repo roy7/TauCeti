@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sheaf
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
-public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.Degree
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
 

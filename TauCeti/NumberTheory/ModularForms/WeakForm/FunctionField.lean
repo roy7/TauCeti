@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Bivariate
-public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Meromorphic
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
+import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Meromorphic
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
 public import TauCeti.NumberTheory.ModularForms.QExpansion.FunctionField
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.BivariatePolynomial
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.PointSeparation
 import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.FieldTheory.IsAlgClosed.Factor
 import TauCeti.FieldTheory.RatFunc.Polynomial.Relation
+import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.NumberTheory.ModularForms.Basic
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Weight-zero weak forms as meromorphic functions on `X_H`

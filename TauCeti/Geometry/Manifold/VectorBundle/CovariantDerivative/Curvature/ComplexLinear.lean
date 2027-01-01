@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvatu
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexLinear
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hom
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The curvature of a complex linear connection

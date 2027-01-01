@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
-public import TauCeti.Geometry.Lie.Functor
+import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.Functor
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import TauCeti.Geometry.Lie.Tangent.Differential
+public import TauCeti.Geometry.Lie.Basic
 
 /-!
 # The tangent Lie algebra of an isomorphism of topological groups

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.Norm
-public import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
 public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.MeasureTheory.Measure.Real
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Optimal type and cotype constants at a prescribed moment

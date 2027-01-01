@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Modules.Derived.Locality
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
 import TauCeti.CategoryTheory.Retract.Basic
 import TauCeti.CategoryTheory.Shift.Adjunction
+import TauCeti.AlgebraicGeometry.Modules.Derived.BaseChange
 
 /-!
 # Gluing generators of the derived category of quasi-coherent complexes

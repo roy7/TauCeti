@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.PDCode.DisjointUnion.Basic
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Saddle
 public import TauCeti.KnotTheory.PDCode.RotateCrossing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Transport of the circles of a smoothed PD-code

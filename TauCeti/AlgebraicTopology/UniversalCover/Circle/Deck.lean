@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.AddCircle
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.UniversalCover
 public import TauCeti.Topology.Instances.AddCircle.LocallyPathConnected
+public import Mathlib.Topology.Covering.FundamentalGroupCircle
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # The deck transformations of the universal cover of a circle

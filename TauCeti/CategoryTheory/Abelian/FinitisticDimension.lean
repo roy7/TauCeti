@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Abelian.GlobalDimension
 
 import TauCeti.Algebra.Homology.Ext.Equivalence
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 
 /-!
 # Small finitistic dimension of an abelian category

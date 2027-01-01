@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.FixedPointIndex
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PeriodCutoff
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.FixedPointIndex
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PeriodCutoff
 import TauCeti.Geometry.Manifold.EuclideanNeighborhoodRetract
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Hopf
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Taubes's count on a symplectic suspension and the Lefschetz zeta function

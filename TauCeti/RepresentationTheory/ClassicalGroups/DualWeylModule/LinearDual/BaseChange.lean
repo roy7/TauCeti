@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.BaseChange
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LinearDual
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Base change of the Weyl module and matrix actions

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.Basic.Complex.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Even powers of `η(τ / m)` are weak forms

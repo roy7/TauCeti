@@ -9,6 +9,8 @@ public import Mathlib.Topology.Order.LocalExtr
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import Mathlib.Tactic.TypeStar
+import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariance of domain for Jordan curves

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Topology.CWComplex.Classical.Subcomplex
 public import TauCeti.Topology.Category.CompactlyGenerated.CWComplex
-public import TauCeti.Topology.CWComplex.Classical.Map
+import TauCeti.Topology.CWComplex.Classical.Map
 public import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Subcomplexes, maps and locally compact factors of the Kelley product

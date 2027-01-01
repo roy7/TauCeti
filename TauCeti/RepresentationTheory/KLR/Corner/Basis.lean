@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Idempotents.Corner.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RepresentationTheory.KLR.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Bases of sequence corners of quiver Hecke algebras

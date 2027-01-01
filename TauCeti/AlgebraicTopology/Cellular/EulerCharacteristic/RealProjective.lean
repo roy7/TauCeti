@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Euler characteristic of real projective space

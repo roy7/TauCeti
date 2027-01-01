@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FixedLocus
 import TauCeti.Topology.Algebra.Module.RealAdditive
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
 
 /-!
 # Fréchet spaces of bundle tests and the closed graph theorem

@@ -7,6 +7,26 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Finite
+import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import TauCeti.Topology.Algebra.RestrictedProduct.Sum
+import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.Noetherian.Countable
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # `GL₁` of the adeles and the ideles

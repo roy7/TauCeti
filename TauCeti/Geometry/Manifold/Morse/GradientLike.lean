@@ -18,6 +18,12 @@ import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero.Immersion
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Dynamics.Flow.Conjugacy
+public import Mathlib.Dynamics.Flow
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stable manifolds of gradient-like vector fields

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Tangent
+import TauCeti.Analysis.Normed.Module.UMD.Tangent
 import TauCeti.Analysis.Normed.Module.UMD.ScalarField
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.Probability.Martingale.OnCover.Copy
 import TauCeti.Probability.Martingale.OnCover.Independent
+public import TauCeti.Probability.IdentDistrib.Conditional
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Terminal comparison for tangent martingales

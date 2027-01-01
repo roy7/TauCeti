@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Valuation.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BruhatTits.Valuation
 import TauCeti.GroupTheory.BruhatTits.Iwasawa
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Iwasawa decomposition of a Chevalley group

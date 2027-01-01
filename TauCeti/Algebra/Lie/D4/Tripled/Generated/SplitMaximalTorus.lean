@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.D4.Tripled.Generated.MaximalTorus
+import TauCeti.Algebra.Lie.D4.Tripled.Generated.MaximalTorus
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
+public import TauCeti.Algebra.Lie.D4.Tripled.Generated.WeightTorus
 
 /-!
 # A chosen split maximal torus of the generated tripled D₄ group

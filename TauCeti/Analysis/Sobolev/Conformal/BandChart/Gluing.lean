@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart
-public import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
+import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 
 /-!
 # Gluing a cylinder operator into the end of an operator on a domain with a band chart

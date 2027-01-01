@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.Cube
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
 public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
 import TauCeti.Probability.Independence.FairBits
+public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 
 /-!
 # Absorbing the initial value of a Paley–Walsh process

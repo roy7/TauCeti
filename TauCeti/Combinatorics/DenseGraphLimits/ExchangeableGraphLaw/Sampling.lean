@@ -6,9 +6,12 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Dissociated
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Consistency
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Unbiased
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Consistency
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Unbiased
 import TauCeti.MeasureTheory.Measure.WellFoundedOrder
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
 
 /-!
 # The sampling laws of a graphon form an exchangeable graph law

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SkewAdjoint.OfPair
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.InvariantForm
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.InvariantForm
 import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.Algebra.Lie.ToEndPow
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Skew-adjoint operators of pairs of primitive vectors

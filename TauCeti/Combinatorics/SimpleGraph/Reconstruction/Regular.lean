@@ -8,6 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.Combinatorics.SimpleGraph.Reconstruction.Basic
 import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Combinatorics.SimpleGraph.Finite
 
 /-!
 # Regular graphs are reconstructible

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
-public import TauCeti.LinearAlgebra.CliffordAlgebra.BottPeriodicity
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+import TauCeti.LinearAlgebra.CliffordAlgebra.BottPeriodicity
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 
 /-!
 # The Lorentzian four-dimensional real even Clifford algebra

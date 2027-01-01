@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The promoted pentagon of a common-initial-side overlap carries no new marking

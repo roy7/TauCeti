@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 import TauCeti.Geometry.Manifold.Complex.InverseFunction
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # A compact connected commutative complex Lie group is a complex torus

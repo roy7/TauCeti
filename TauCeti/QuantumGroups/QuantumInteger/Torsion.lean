@@ -7,7 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 public import TauCeti.QuantumGroups.QuantumInteger.QuantumOrder
-public import TauCeti.QuantumGroups.QuantumInteger.RootOfUnity
+import TauCeti.QuantumGroups.QuantumInteger.RootOfUnity
 
 import Mathlib.Algebra.Field.ZMod
 

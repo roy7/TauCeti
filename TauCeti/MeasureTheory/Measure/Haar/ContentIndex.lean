@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
-public import TauCeti.MeasureTheory.Integral.Lebesgue.SubmoduleZeta
+import TauCeti.MeasureTheory.Integral.Lebesgue.SubmoduleZeta
 public import TauCeti.RingTheory.Valuation.Pair
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.MeasureTheory.Group.Measure
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
 import TauCeti.MeasureTheory.Measure.Haar.ResidueClass
 import TauCeti.RingTheory.Subring.Basic
+public import TauCeti.LinearAlgebra.Submodule.Zeta
 
 /-!
 # Content indices and their integrals by the ideal zeta sum

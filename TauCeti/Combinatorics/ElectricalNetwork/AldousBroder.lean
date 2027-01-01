@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.FirstEntranceTree
+import TauCeti.Combinatorics.ElectricalNetwork.FirstEntranceTree
 public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
 import Mathlib.MeasureTheory.Integral.Indicator
 import TauCeti.Combinatorics.ElectricalNetwork.RootedTreeChain
+public import TauCeti.Combinatorics.SimpleGraph.FirstEntranceTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.MarkovChain.Reachability
+public import TauCeti.Probability.Process.Markov.Chain
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Aldous–Broder theorem

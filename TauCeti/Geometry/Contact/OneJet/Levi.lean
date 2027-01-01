@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.OneJet.Cartan
+import TauCeti.Geometry.Contact.OneJet.Cartan
 import TauCeti.Geometry.Contact.Levi
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Cartan
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Distribution.Levi
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Levi form of the Cartan distribution of a first-jet bundle

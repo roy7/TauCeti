@@ -7,10 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.GradedObject.MonObj
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.GradedRing
-public import TauCeti.RingTheory.GradedAlgebra.DirectSum
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.GradedRing
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import Mathlib.RingTheory.GradedAlgebra.RingHom
+public import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Graded rings of sections of graded algebras

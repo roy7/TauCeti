@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.ValuationPair
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
 import TauCeti.MeasureTheory.Measure.Haar.ResidueClass
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # The Haar character of the general linear group over a ring with a compact open valuation pair

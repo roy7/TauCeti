@@ -13,6 +13,7 @@ public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeSheafSections
 
 import Mathlib.Algebra.Category.Grp.Zero
 import TauCeti.CategoryTheory.Sites.FreeYoneda
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Free abelian sheaves on universe-lifted representables

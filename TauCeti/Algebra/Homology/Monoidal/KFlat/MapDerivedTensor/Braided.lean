@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.LeftDeriv
 public import TauCeti.CategoryTheory.Monoidal.Subcategory
 import TauCeti.CategoryTheory.Monoidal.Functor.Restriction
 import TauCeti.CategoryTheory.Monoidal.Whiskering
+public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Left derived functors of monoidal functors are monoidal

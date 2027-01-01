@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.BoundedEval
-public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.Topology.Algebra.Ring.Ideal
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Polynomial reduction of normed restricted power series modulo open ideals

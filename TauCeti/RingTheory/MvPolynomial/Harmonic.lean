@@ -8,9 +8,9 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 public import TauCeti.Algebra.MvPolynomial.Equiv
-public import TauCeti.Data.Nat.Choose.Monotone
-public import TauCeti.RingTheory.MvPolynomial.Finrank
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Data.Nat.Choose.Monotone
+import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.Polynomial.Monic
 import Mathlib.Tactic.LinearCombination

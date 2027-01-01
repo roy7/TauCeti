@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Young.YoungDiagram
-public import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.Combinatorics.Young.Diagram
+public import TauCeti.Data.Finset.Inversions
+public import Mathlib.GroupTheory.Perm.Sign
 
 /-!
 # The shuffle of a Young diagram in a box

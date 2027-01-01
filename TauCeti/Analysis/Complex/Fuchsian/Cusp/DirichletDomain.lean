@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Complex.UpperHalfPlane.Translation
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Finite Dirichlet constraints near a cusp

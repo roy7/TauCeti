@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 
 /-!

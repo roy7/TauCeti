@@ -5,7 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Noncollapsing.Einstein
+import TauCeti.Geometry.RicciFlow.Noncollapsing.Einstein
+public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
+public import TauCeti.Geometry.RicciFlow.Einstein
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
 
 /-!
 # The round shrinking sphere is noncollapsed

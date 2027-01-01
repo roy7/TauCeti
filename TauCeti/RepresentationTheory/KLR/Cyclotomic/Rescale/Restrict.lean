@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Restrict.Basic
 import TauCeti.RepresentationTheory.KLR.Rescale.Restrict
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rescaling and colour restriction of cyclotomic quiver Hecke algebras

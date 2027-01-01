@@ -10,6 +10,17 @@ import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Probability.MarkovChain.LogSobolev.Redraw
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.Probability.MarkovChain.HeatSemigroup
+public import TauCeti.Probability.MarkovChain.LogSobolev.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.LpNorm
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.MeasureTheory.Integral.Lebesgue.SetOfEqZero
+import TauCeti.Probability.Moments.Mixture
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Mixing of a finite Markov chain from its logarithmic Sobolev constant

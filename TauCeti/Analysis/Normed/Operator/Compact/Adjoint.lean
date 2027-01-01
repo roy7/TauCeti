@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.DoubleDual
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Functoriality
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Schauder's theorem: compactness of the adjoint

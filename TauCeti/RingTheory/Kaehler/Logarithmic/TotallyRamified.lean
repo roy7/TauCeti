@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerBasis
-public import TauCeti.RingTheory.Kaehler.Logarithmic.DiscreteValuationRing
+import TauCeti.RingTheory.Kaehler.Logarithmic.DiscreteValuationRing
 import TauCeti.RingTheory.DiscreteValuationRing.TotallyRamified
 import TauCeti.RingTheory.Kaehler.Basic
 import TauCeti.RingTheory.Kaehler.DiscreteValuationRing
 import TauCeti.RingTheory.Kaehler.Hypersurface
+public import TauCeti.RingTheory.Kaehler.Logarithmic.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Logarithmic differentials of a totally ramified extension

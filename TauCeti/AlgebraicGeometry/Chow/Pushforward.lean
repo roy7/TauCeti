@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
 public import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Pushforward of cycles over a field

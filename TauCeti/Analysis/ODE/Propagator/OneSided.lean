@@ -9,6 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Analysis.ODE.Propagator
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.ODE.Gronwall
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # One-sided growth bounds for linear evolution equations

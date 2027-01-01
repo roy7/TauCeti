@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Algebra.Lie.Weights.Eigenvector
-public import TauCeti.LinearAlgebra.Submodule.EqOn
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.LinearAlgebra.Submodule.EqOn
 import TauCeti.LinearAlgebra.Eigenspace.BaseChange
 import TauCeti.LinearAlgebra.End.DiagonalAction
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import Mathlib.Algebra.Lie.BaseChange
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The grading automorphisms attached to an integral semisimple element

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Compare
-public import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
+import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
 public import TauCeti.RingTheory.WittVector.Truncated.Basic
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
@@ -14,6 +14,9 @@ import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
 import TauCeti.RingTheory.WittVector.Units
+public import TauCeti.RingTheory.WittVector.PadicConstants
+import TauCeti.FieldTheory.Finite.FrobeniusFixed
+public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 
 /-!
 # The Artin–Schreier–Witt operator and the groups `Q_n`

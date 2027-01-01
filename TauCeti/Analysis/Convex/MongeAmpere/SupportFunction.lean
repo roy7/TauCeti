@@ -9,6 +9,12 @@ public import TauCeti.Analysis.Convex.MongeAmpere.Basic
 public import TauCeti.Analysis.Convex.SupportFunction
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Convex.Subdifferential.SupportFunction
+import TauCeti.Analysis.Convex.Hessian
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.Convex.Measure
+import Mathlib.Analysis.Convex.Continuous
 
 /-!
 # The volume of a convex set as a total Monge–Ampère mass

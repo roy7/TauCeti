@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration
 public import TauCeti.Dynamics.Ergodic.Action.Joining
-public import TauCeti.MeasureTheory.MeasurableSpace.Graph
+import TauCeti.MeasureTheory.MeasurableSpace.Graph
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # The relatively independent product over a common factor

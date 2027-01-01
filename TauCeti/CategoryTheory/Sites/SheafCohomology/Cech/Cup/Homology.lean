@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
-public import TauCeti.Algebra.Homology.ModuleCat.Single
+import TauCeti.Algebra.Homology.ModuleCat.Bilinear
+import TauCeti.Algebra.Homology.ModuleCat.Single
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cup.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The cup product on the Čech cohomology of a family

@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sec
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.SobolevCoefficient
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Topology.DenseRange
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The curvature of a Sobolev connection under Sobolev gauge transformations

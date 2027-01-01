@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ClosedMap
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ClosedMap
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Closedness of edgewise realization maps

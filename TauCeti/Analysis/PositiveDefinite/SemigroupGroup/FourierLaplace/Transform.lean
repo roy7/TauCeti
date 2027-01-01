@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Product
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Laplace--Fourier transform of a measure on `ℝ≥0 × V`

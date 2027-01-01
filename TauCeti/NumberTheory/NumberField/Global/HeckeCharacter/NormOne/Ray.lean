@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.CM
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.CM
 import TauCeti.Analysis.Complex.Circle.CharacterExtension
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Finiteness of CM norm-one characters with prescribed restriction

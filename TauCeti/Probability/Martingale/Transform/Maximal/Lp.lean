@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.GoodLambda
+import TauCeti.Probability.Martingale.Transform.GoodLambda
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.MeasureTheory.Integral.LayerCake
+public import TauCeti.Probability.Martingale.Transform.StartedDistribution
 
 /-!
 # `Lᵖ` bounds for maximal martingale transforms with a predictable majorant

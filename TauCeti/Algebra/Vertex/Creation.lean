@@ -5,7 +5,9 @@ Authors: Fedor K. Popov, Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Dong
+import TauCeti.Algebra.Vertex.Dong
+public import TauCeti.Algebra.Vertex.Derivative
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Translation from state differentiation and a zero-mode witness

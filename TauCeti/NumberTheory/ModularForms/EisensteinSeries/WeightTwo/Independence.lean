@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Divisors
+import TauCeti.NumberTheory.Divisors
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ModularForms.NormTrace
+import Mathlib.RingTheory.Radical.NatInt
 
 /-!
 # Linear independence of corrected weight-two Eisenstein series

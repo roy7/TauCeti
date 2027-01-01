@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 public import TauCeti.Topology.EMetricSpace.MetricCoupling
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
 
 /-!
 # Sturm's transportation distance between metric-measure spaces

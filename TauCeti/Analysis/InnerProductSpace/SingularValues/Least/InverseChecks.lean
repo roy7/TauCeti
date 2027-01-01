@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for the minimal stretch: inverses and coordinate swaps

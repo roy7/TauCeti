@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.OfHomeomorph
-public import TauCeti.Geometry.Manifold.Corners.Model
-public import TauCeti.Topology.Order.MinCoord
+import TauCeti.Geometry.Manifold.Boundary.OfHomeomorph
+import TauCeti.Geometry.Manifold.Corners.Model
+import TauCeti.Topology.Order.MinCoord
+public import TauCeti.Order.MinCoord
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a manifold with corners is a topological manifold

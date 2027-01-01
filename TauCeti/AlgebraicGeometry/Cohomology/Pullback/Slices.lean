@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FieldProduct.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Detection
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FieldProduct.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Detection
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Degree-one cohomology of a product over a field is detected on two slices

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.BaseChange
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Similitude
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of the even Clifford algebra of the standard split form

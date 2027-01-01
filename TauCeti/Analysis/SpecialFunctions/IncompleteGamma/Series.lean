@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
 import TauCeti.Analysis.Analytic.Binomial
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.SpecialValues
 import TauCeti.RingTheory.Binomial
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Lower
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Upper
 
 /-!
 # Series expansions of the complex incomplete Gamma functions

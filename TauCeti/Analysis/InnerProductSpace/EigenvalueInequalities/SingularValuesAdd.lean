@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 
 import TauCeti.Analysis.Convex.Monotone
 import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.RealPart
 import TauCeti.Analysis.InnerProductSpace.Positive.Superadditive
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Rotfel'd's inequality for the singular values of a sum

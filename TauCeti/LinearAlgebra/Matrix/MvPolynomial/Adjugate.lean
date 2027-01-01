@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
-public import TauCeti.RingTheory.UniqueFactorizationDomain.Euclid
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.RingTheory.UniqueFactorizationDomain.Euclid
 
 /-!
 # The adjugate of the generic matrix

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.InversePentagon
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.PentagonCoefficients
+import TauCeti.CategoryTheory.Monoidal.FSymbols.InversePentagon
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.PentagonCoefficients
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Defs
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Tensor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The pentagon for the F-symbol model

@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Delta
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
-public import TauCeti.Analysis.Semigroups.Basic
+import TauCeti.Analysis.Semigroups.Basic
 public import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.PDE.HeatKernel.FrequencyLocalized
 import TauCeti.Topology.Order.Squeeze
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat semigroup on Besov spaces

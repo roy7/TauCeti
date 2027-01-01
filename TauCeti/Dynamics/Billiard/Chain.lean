@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Chain
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Periodic billiard trajectories and critical inscribed polygons

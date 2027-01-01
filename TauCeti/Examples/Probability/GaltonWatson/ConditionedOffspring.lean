@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.OffspringSum.Conditioning
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.GaltonWatson.OffspringSum.Conditioning
+import TauCeti.Probability.Distributions.Geometric.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.Analysis.PSeries.Shifted
@@ -16,6 +16,9 @@ import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
 import TauCeti.Probability.Distributions.Geometric.ConvolutionPower
 import TauCeti.Probability.GaltonWatson.OffspringSum.LowerBound
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Probability.GaltonWatson.Kernel
+public import Mathlib.Probability.Distributions.Geometric
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Examples: offspring numbers conditioned on their sum

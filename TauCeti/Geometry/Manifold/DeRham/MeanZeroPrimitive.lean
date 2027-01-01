@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Primitive
 import TauCeti.MeasureTheory.Integral.ConnectedComponent
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 
 /-!
 # Mean-zero primitives of exact one-forms

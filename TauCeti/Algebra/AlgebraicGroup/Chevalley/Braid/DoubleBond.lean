@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 import TauCeti.Algebra.Lie.Presentation.Serre.DoubleBond
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Braid.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The double-bond braid relation in Chevalley data

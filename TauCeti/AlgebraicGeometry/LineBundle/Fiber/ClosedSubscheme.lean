@@ -18,6 +18,12 @@ import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.JacobsonRadical
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Extending a trivialization from a closed subscheme and the closed fibres

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
 
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Derivative bounds for the transformed principal coefficient

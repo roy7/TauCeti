@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
-public import TauCeti.Geometry.Symplectic.Manifold.Rescale
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import Mathlib.LinearAlgebra.CrossProduct
 import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
 import TauCeti.Geometry.Symplectic.Manifold.Surface
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The volume form of a two-sphere is symplectic

@@ -9,6 +9,10 @@ public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.HoffmanWielandt
 import TauCeti.Data.Fin.PrefixCount
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Spectrum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Best positive semidefinite approximation of bounded rank

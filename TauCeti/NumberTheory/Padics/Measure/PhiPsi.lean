@@ -8,13 +8,15 @@ module
 public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
 public import Mathlib.RingTheory.PowerSeries.Substitution
 public import TauCeti.NumberTheory.Padics.Division
-public import TauCeti.NumberTheory.Padics.Measure.Moments
-public import TauCeti.NumberTheory.Padics.Measure.Multiples
-public import TauCeti.NumberTheory.Padics.Measure.Pushforward
+import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Multiples
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
 public import TauCeti.NumberTheory.Padics.Measure.Residue
 import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.PowerSeries.Order
+public import Mathlib.RingTheory.PowerSeries.Binomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The operators `φ` and `ψ` on measures on `ℤ_p`

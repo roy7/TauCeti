@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
+import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Unitary restriction for a pair of general linear groups

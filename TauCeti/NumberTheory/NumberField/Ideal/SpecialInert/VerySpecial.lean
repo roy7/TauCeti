@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Closure
-public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert.Completion
+import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert.Completion
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.RingTheory.RamificationInertia.Bijective
+public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert
+import TauCeti.NumberTheory.Padics.AdicCompletion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Very special inert primes

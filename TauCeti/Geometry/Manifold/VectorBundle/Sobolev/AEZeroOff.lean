@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Operator.Banach
 public import TauCeti.Analysis.Sobolev.Wkp.Zero
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SMul
 import TauCeti.MeasureTheory.Function.Lp.Closed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections vanishing off a set, and extension by zero from one chart

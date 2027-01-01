@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The comparison principle and Dirichlet uniqueness for the Laplacian

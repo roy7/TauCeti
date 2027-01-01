@@ -8,7 +8,8 @@ module
 public import Mathlib.Order.Int.ConditionallyCompleteOrder
 public import TauCeti.Algebra.Module.GradedModule.Polynomial
 public import TauCeti.Algebra.Module.GradedModule.Shift
-public import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Maximal non-torsion degree of a graded `k[X]`-module

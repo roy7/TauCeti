@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.Polynomial.Laurent.Smooth
-public import TauCeti.Algebra.Polynomial.Smooth
+import TauCeti.Algebra.Polynomial.Laurent.Smooth
+import TauCeti.Algebra.Polynomial.Smooth
 public import TauCeti.Topology.Algebra.PointTopology.Localization
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Analysis.Calculus.Deriv.Inv
-public import TauCeti.Topology.Algebra.PointTopology.Smooth.Group.TangentSpace
+import TauCeti.Topology.Algebra.PointTopology.Smooth.Group.TangentSpace
+public import TauCeti.Topology.Algebra.PointTopology.AnalyticChart
+import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 
 /-!
 # Examples of analytic charts and tangent spaces of points

@@ -9,6 +9,9 @@ public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.UnitaryLift
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.ComplexStructure
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Determinant
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical `Spinᶜ` structure of a complex structure on a rank-four bundle

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.EMetricSpace.Diam
-public import TauCeti.Analysis.Normed.Order.ScalarQuotient
+import TauCeti.Analysis.Normed.Order.ScalarQuotient
 public import TauCeti.Analysis.QuantumMetric.Topology
 import TauCeti.LinearAlgebra.Dual.Line
+public import Mathlib.Analysis.Normed.Group.Quotient
 
 /-!
 # The radius of the state space

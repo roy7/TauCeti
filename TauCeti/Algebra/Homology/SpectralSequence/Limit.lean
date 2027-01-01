@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.SpectralSequence.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Limit
+import TauCeti.Algebra.Homology.ShortComplex.Limit
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Limits of spectral sequences

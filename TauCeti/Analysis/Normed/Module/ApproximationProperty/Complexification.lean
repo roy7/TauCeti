@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Normed.Module.ApproximationProperty.Basic
 public import TauCeti.Analysis.Normed.Module.Complexification
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Approximation properties and complexification

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Points
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # The L-group of a group action on an affine group, and its finite forms

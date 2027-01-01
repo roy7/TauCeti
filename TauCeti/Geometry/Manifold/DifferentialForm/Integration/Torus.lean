@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 public import TauCeti.Geometry.Manifold.Orientation.Torus
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Integral
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
 
 /-!
 # Integration of top forms over a torus

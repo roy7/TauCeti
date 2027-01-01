@@ -13,6 +13,8 @@ import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Homology.Ext.Retract
 import TauCeti.Data.Finsupp.Weight.Single
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.Data.Finsupp.DivMod
+import TauCeti.Algebra.MvPolynomial.Monomial
 
 /-!
 # Character decomposition of the root stages of a polystable block

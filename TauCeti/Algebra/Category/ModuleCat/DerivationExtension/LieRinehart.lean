@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Fiber
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Fiber
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Outer
+public import TauCeti.Algebra.Lie.Derivation.OuterCenter
+public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Basic
 
 /-!
 # Self-extensions attached to a morphism to the outer derivations

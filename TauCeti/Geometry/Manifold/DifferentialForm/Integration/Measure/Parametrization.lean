@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The measure of a top form in a parametrization

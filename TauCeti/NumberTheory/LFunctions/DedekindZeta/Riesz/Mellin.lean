@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.EulerKronecker
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.DedekindZeta
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Mellin
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
 
 /-!
 # The Mellin transform of the first Dedekind zeta Riesz remainder

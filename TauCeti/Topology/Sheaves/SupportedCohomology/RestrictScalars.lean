@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Sections
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.CategoryTheory.Sites.CoefficientEquivalence
-public import TauCeti.CategoryTheory.Sites.Preadditive
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Sites.CoefficientEquivalence
+import TauCeti.CategoryTheory.Sites.Preadditive
+import TauCeti.CategoryTheory.Abelian.RightDerived
+public import Mathlib.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Scalar change for supported sections

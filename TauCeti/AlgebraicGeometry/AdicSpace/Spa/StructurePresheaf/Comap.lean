@@ -9,6 +9,7 @@ public import Mathlib.Topology.Sheaves.SheafCondition.Sites
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.GlobalSections
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Cofinality
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
 
 /-!
 # The morphism of structure presheaves induced by a homomorphism of Huber pairs

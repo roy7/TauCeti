@@ -9,7 +9,8 @@ public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
 public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomp
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Restriction
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
-public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The sheaf of modifications between strong transformations

@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Interval
 import TauCeti.Combinatorics.Quiver.CyclicLabeling
 import TauCeti.Combinatorics.Quiver.Path.Weight
 import TauCeti.Combinatorics.Quiver.Prefunctor
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lattice paths with right and down steps

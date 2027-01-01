@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Torus
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Torus
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.DiagonalTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Basic
+import TauCeti.LinearAlgebra.RootSystem.Reduced
 
 /-!
 # The adjoint type-A datum on the projective diagonal torus

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Functor
-public import TauCeti.Data.ENat.LeastBound
+import TauCeti.Data.ENat.LeastBound
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Good filtration dimension relative to a family of comodules

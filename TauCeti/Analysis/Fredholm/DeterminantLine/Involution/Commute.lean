@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Involution.Complex
+import TauCeti.Analysis.Fredholm.DeterminantLine.Involution.Complex
+public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Involution
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # Complex orientations for two commuting almost complex structures

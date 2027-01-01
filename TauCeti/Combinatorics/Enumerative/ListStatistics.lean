@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Descent
-public import TauCeti.Data.Finset.Inversions
+import TauCeti.Data.Finset.Inversions
 public import TauCeti.Data.List.BlockRotation
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Fin

@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Function.L2Space
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Periodization
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.TestFunction
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # The hyperbolic Laplacian on periodized test functions in `L²(Γ \ ℍ)`

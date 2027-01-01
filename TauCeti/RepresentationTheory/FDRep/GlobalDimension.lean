@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
-public import TauCeti.RepresentationTheory.FDRep.Pivotal
+import TauCeti.RepresentationTheory.FDRep.Pivotal
 import TauCeti.RepresentationTheory.FDRep.SimpleClasses
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The global dimension of the representations of a finite group

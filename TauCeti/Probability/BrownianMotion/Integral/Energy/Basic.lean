@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Elementary
-public import TauCeti.Probability.Finance.SimpleStrategy.Energy
+import TauCeti.Probability.BrownianMotion.Integral.Elementary
+import TauCeti.Probability.Finance.SimpleStrategy.Energy
 import TauCeti.Analysis.Normed.Group.Real
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.Order.Monotone.Basic
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+public import TauCeti.Probability.Process.Predictable.Measure
+public import TauCeti.Probability.BrownianMotion.Filtered
 
 /-!
 # Elementary Brownian isometry in the predictable energy measure

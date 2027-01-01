@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Parametric
+import TauCeti.Analysis.Fredholm.LevelSet.Parametric
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Global parametric transversality for Fredholm equations

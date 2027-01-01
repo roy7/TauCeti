@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Cyclotomic
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Cyclotomic
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Primitive
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # The Aramata quotient between cyclotomic levels

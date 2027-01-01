@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
+import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
 public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+public import Mathlib.RingTheory.Length
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Matlis duality for modules of finite length

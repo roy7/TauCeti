@@ -8,12 +8,15 @@ module
 public import TauCeti.GroupTheory.GroupAction.Orbit.Card
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.Topology.Algebra.Group.Basic
-public import TauCeti.Topology.Algebra.Group.TransversalWord
+import TauCeti.Topology.Algebra.Group.TransversalWord
 
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.GroupTheory.Index
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import TauCeti.GroupTheory.TransversalWord
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction in degrees zero, one and two

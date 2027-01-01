@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.CanonicalSpecialization
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.CanonicalSpecialization
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.ShilovPoint
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Rank
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.GaussPoint.Unit
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Shilov point of the closed polydisc

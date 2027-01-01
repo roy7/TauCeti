@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import TauCeti.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Manifold.Corners.Depth
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 /-!
 # The depth strata of a manifold with corners

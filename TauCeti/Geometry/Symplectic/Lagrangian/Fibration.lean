@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Flow.Complete
-public import TauCeti.Geometry.Manifold.Submersion.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Flow
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Flow
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
 import TauCeti.Geometry.Manifold.IntegralCurve.Submersion
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lagrangian fibrations

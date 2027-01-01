@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Padics.VanDerPut.Basic
 public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changing between Mahler and van der Put coordinates

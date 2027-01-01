@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Moments.SubGaussian
-public import TauCeti.Probability.RandomField.GaussianField.SudakovMinoration
+import TauCeti.Probability.RandomField.GaussianField.SudakovMinoration
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
@@ -14,6 +14,9 @@ import TauCeti.Probability.Moments.SubGaussian.Basic
 import TauCeti.Probability.Moments.SubGaussian.Maximum
 import TauCeti.Probability.RandomField.GaussianField.Basic
 import TauCeti.Probability.RandomField.GaussianField.BorellTIS
+public import TauCeti.Probability.RandomField.CanonicalDist
+public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Talagrand's growth lemma for Gaussian fields

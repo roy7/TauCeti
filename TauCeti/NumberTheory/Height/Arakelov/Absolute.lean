@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.Comparison
-public import TauCeti.NumberTheory.Height.Arakelov.Extension
+import TauCeti.NumberTheory.Height.Arakelov.Comparison
+import TauCeti.NumberTheory.Height.Arakelov.Extension
 import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.NumberTheory.NumberField.AdjoinPair
+public import TauCeti.NumberTheory.Height.Arakelov.Basic
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
 
 /-!
 # Absolute Euclidean heights of algebraic tuples

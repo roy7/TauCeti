@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.Lie.E6.DoubledMinuscule.MaximalTorus
 import TauCeti.Algebra.Lie.E6.DoubledMinuscule.PointsFunctor
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.BaseChange
 
 /-!
 # The intrinsic diagonal torus of the doubled E₆ carrier

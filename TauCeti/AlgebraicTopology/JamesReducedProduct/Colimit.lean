@@ -5,12 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.JamesReducedProduct.Homotopy
-public import TauCeti.AlgebraicTopology.Singular.CompactApproximation
+import TauCeti.AlgebraicTopology.JamesReducedProduct.Homotopy
+import TauCeti.AlgebraicTopology.Singular.CompactApproximation
 public import TauCeti.Topology.Category.TopCat.Limits.Basic
 public import TauCeti.Topology.Homotopy.Extension.NeighborhoodDeformation
-public import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
 import Mathlib.Topology.Semicontinuity.Basic
+public import TauCeti.AlgebraicTopology.JamesReducedProduct.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Topology.Homotopy.CompactApproximation
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The James reduced product is the colimit of its stages

@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Ideal.SchematicClosure
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import Mathlib.RingTheory.Localization.Away.AdjoinRoot
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks for the schematic closure

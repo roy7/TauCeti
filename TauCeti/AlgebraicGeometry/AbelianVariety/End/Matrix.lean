@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Product
-public import TauCeti.Algebra.Matrix.BaseChange
+import TauCeti.Algebra.Matrix.BaseChange
 import Mathlib.RingTheory.TensorProduct.Pi
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
 
 /-!
 # Endomorphisms of a power of an abelian variety are matrices

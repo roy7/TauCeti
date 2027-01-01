@@ -10,6 +10,7 @@ public import TauCeti.Topology.Triangulable.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Basic
 import TauCeti.Topology.TameDisc.RegularCell
 import TauCeti.Topology.Triangulable.RegularCell
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Compact surfaces can be triangulated

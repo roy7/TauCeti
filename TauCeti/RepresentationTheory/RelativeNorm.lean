@@ -7,14 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RepresentationTheory.Coinvariants
-public import TauCeti.RepresentationTheory.Coset
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.RepresentationTheory.Coset
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.Algebra.Module.NatInt
 import TauCeti.GroupTheory.FiniteAbelian.SubgroupAverage
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.RepresentationTheory.Intertwining
+public import Mathlib.RepresentationTheory.Invariants
+public import TauCeti.Algebra.Group.Subgroup.Finite
 
 /-!
 # The relative norm and the relative transfer of a subgroup

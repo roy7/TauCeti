@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Analysis.Semigroups.ExponentialShift
 public import TauCeti.Analysis.Semigroups.Generation.Form
-public import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
+import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
 import TauCeti.Analysis.Semigroups.CauchyProblem.Inhomogeneous
 import TauCeti.Analysis.Semigroups.Generator.ExponentialShift
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak solutions of autonomous parabolic equations and Duhamel's formula

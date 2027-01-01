@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Iwasawa.CompletedCoordinate
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.FiniteModule
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.FiniteModule
 
 import Mathlib.Algebra.CharP.Quotient
 import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.RingTheory.PowerSeries.OneAddXPow
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # The topology of the Iwasawa coordinate

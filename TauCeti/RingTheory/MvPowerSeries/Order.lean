@@ -18,6 +18,7 @@ import TauCeti.Data.Finsupp.Weight
 import Mathlib.Tactic.LinearCombination
 
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
+import TauCeti.Data.Finsupp.MapDomain
 
 /-!
 # Lowest-degree homogeneous components of powers, products and substitutions

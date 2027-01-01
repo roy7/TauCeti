@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import TauCeti.LinearAlgebra.RootSystem.DynkinType
 public import TauCeti.QuantumGroups.Frobenius.OrderData
 
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
 import TauCeti.QuantumGroups.Frobenius.FiniteType
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Symmetrizable
 
 /-!
 # The types and orders at which Lusztig's conditions fail

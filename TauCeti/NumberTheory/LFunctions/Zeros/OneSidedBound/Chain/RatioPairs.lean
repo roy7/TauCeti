@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.MainPair
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.MainPair
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
 
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Admissible
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LiftWeightCompatibility
+public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.Basic
 
 /-!
 # Ramified pairs of quotients and products of lift characters

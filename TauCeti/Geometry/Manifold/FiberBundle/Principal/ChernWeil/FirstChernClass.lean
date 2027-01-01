@@ -9,7 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
-public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 import TauCeti.Geometry.Lie.MaurerCartan.Circle
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
@@ -20,6 +20,12 @@ import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Classifyi
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Generator
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine.FirstChernClass
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Basic
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rank-one Chern–Weil: the integrals of the curvature form are the values of the first Chern class

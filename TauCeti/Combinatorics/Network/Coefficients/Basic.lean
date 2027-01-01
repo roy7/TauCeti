@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Hom.Monoid
-public import TauCeti.Combinatorics.Network.AugmentingPath
+import TauCeti.Combinatorics.Network.AugmentingPath
 public import TauCeti.Combinatorics.Network.Shift
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # Change of coefficients for networks and flows

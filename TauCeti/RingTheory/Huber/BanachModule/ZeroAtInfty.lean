@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.Huber.BanachModule.BaseChange
 public import TauCeti.RingTheory.Huber.BanachModule.ProductSeminorm
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
 import Mathlib.Analysis.Normed.Group.InfiniteSum
+import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completed base change of the model space `C₀(I, R)`

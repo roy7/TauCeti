@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Strict
-public import TauCeti.CategoryTheory.AInfinity.Stasheff
+import TauCeti.CategoryTheory.AInfinity.Stasheff
 public import TauCeti.CategoryTheory.AInfinity.Unit
-public import TauCeti.CategoryTheory.Graded.InducedQuiver
+import TauCeti.CategoryTheory.Graded.InducedQuiver
 
 /-!
 # A-infinity categories induced along a map of objects

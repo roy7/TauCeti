@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Lp
-public import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Space
+import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Space
 public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Seminorm
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
@@ -16,6 +16,13 @@ import TauCeti.MeasureTheory.Function.L2Space.BilinForm
 import TauCeti.NumericalAnalysis.FiniteElement.CellwiseEnergy
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interpolation
 import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Basic
+import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
+import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lifting polynomial moments by cell bubbles

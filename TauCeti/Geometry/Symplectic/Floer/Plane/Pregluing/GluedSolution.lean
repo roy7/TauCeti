@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Gluing
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Error
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # The glued PSS planes are transversal and locally unique

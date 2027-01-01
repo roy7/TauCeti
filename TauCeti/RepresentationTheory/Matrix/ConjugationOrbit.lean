@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.GroupAction.ConjAct
 public import Mathlib.RepresentationTheory.Intertwining
 import TauCeti.LinearAlgebra.GeneralLinearGroup.ConjAct
 public import TauCeti.LinearAlgebra.Basis.FamilyCoordinates
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Conjugation orbits of matrix representations

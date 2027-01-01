@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Comap
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
+import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField.UpperHalfPlane
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The second modular invariant on the compactified modular curve of level Γ₀

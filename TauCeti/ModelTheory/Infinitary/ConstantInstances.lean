@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.FormationClosed
-public import TauCeti.ModelTheory.Infinitary.Subst.Bounds
+import TauCeti.ModelTheory.Infinitary.Subst.Bounds
 public import TauCeti.ModelTheory.Infinitary.Theory
-public import TauCeti.ModelTheory.Term.Constants
+import TauCeti.ModelTheory.Term.Constants
 import Mathlib.Data.Set.Finite.Lemmas
 
 /-!

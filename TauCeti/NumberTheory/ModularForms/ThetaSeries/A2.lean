@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.RealModel
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.RealModel
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Nebentypus
-public import TauCeti.Algebra.Module.ZLattice.RootLattice
+import TauCeti.Algebra.Module.ZLattice.RootLattice
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Normalized
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.ConstantTerm
@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.GeneralLevel
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The theta series of A₂

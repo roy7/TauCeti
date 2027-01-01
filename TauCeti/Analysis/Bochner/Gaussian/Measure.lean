@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Bochner.BochnerTheorem
-public import TauCeti.Analysis.Bochner.Gaussian.Basic
+import TauCeti.Analysis.Bochner.Gaussian.Basic
 import TauCeti.Analysis.Bochner.Fourier.Convention
 import TauCeti.Analysis.PositiveDefinite.Strict
 import TauCeti.Probability.Distributions.Gaussian.Density
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Bochner measure of a Gaussian

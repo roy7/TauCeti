@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Action
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Action
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.VectorExtension
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Linearity
 import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Section
 import TauCeti.Algebra.Coalgebra.Comodule.Yoneda
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 
 /-!
 # The action of the quotient on the kernel of a vector extension

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Sard.Projection
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Trans
+import TauCeti.Analysis.Calculus.Sard.Projection
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Trans
 import TauCeti.Geometry.Manifold.SmoothIsotopy.Extension
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.Deriv.Projection
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Calculus.Deriv.EqLine
 import TauCeti.Geometry.Manifold.SmoothEmbedding.EqLine
 import TauCeti.Analysis.Normed.Module.Dual.Submodule
 import TauCeti.LinearAlgebra.Projection
+public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth arcs in dimension at least four are unknotted

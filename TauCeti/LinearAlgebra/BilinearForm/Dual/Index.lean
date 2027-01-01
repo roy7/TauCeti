@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
+public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The index of an integral lattice in its dual

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.Unipotent
+import TauCeti.RepresentationTheory.Irreducible.Absolute.Unipotent
 import Mathlib.RingTheory.Flat.Basic
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
 
 /-!
 # Restriction of ramified representations with unipotent inertia

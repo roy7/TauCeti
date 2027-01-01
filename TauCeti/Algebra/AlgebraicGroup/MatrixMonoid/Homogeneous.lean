@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.Bialgebra
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
-public import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Homogeneous matrix-coordinate coalgebras

@@ -17,6 +17,13 @@ import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Poincare
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Integration by parts for the shifted complex Ginibre resolvent

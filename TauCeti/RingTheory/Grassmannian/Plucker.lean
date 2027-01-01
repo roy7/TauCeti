@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 public import TauCeti.RingTheory.Grassmannian.BaseChange
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import Mathlib.RingTheory.PicardGroup
 import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 
 /-!
 # The Plücker map on points of the Grassmannian

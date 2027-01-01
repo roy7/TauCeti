@@ -16,6 +16,7 @@ import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
 import TauCeti.Geometry.Lie.MaurerCartan.Circle
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The connection of the Hopf bundle

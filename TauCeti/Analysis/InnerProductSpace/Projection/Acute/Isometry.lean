@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors, Jon Crall, GPT 5.6 High, OpenAI GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
 public import TauCeti.Analysis.InnerProductSpace.Projection.Acute.Basic
 
 /-!

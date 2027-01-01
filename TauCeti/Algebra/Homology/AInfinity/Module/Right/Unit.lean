@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Free
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Strict units for right A-infinity modules

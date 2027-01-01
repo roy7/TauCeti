@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.DeltaRing.Free
 public import TauCeti.RingTheory.MvPolynomial.Triangular
 public import Mathlib.Algebra.MvPolynomial.Supported
 public import Mathlib.RingTheory.MvPolynomial.Localization
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Frobenius coordinates on the free δ-ring after inverting p

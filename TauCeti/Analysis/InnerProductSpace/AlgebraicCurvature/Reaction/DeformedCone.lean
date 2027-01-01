@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Cone
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Cone
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Discrepancy
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.ODE
 import TauCeti.Analysis.Calculus.TangentCone.Convex
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Böhm–Wilking deformations of invariant cones

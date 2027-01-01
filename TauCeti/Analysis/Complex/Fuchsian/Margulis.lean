@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Trigonometric
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Complex.Fuchsian.Jorgensen
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
 import TauCeti.Analysis.Complex.UpperHalfPlane.Displacement
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # The Margulis lemma for Fuchsian groups

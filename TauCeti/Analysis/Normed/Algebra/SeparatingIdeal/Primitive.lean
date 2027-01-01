@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Basic
-public import TauCeti.Analysis.Normed.Module.Simple
-public import TauCeti.Analysis.Normed.Module.Simple.Existence
+import TauCeti.Analysis.Normed.Module.Simple
+import TauCeti.Analysis.Normed.Module.Simple.Existence
 public import TauCeti.RingTheory.Ideal.Primitive
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Separating ideals and primitive ideals

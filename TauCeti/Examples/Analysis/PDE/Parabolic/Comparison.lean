@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
 import TauCeti.Analysis.InnerProductSpace.Laplacian.PlaneWave
+import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The comparison bound on a growing plane wave

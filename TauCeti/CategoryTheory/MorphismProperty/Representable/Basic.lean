@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Descent
 public import Mathlib.CategoryTheory.MorphismProperty.Representable
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 public import TauCeti.CategoryTheory.EquivalenceRelation
 
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks

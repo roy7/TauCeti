@@ -11,6 +11,8 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Calculus.Deriv.Inverse
 import TauCeti.Analysis.Complex.PowSubstitution
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # `C¹` descent of rotation-invariant functions with a parameter

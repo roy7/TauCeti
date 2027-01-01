@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Exhaustion
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Exhaustion
 import Mathlib.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 
 /-!
 # Distance comparison across coordinate annuli

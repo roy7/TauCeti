@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Measure
-public import TauCeti.MeasureTheory.Measure.Vague
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Measure.Vague
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 /-!
 # Interval masses of constant vague renewal limits

@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
-public import TauCeti.Geometry.Lie.Subgroup.CompactSymplectic
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Lie.Subgroup.Units
+import TauCeti.Analysis.Matrix.Normed
+import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.Subgroup.CompactSymplectic
+import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.Subgroup.Units
 public import TauCeti.Topology.Algebra.Matrix.Realify
 import TauCeti.Analysis.Matrix.Exponential.Realify
 import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Realification as an embedding of Lie groups

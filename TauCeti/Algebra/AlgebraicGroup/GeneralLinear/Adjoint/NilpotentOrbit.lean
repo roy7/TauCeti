@@ -5,11 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
-public import TauCeti.LinearAlgebra.End.Nilpotent.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
+import TauCeti.LinearAlgebra.End.Nilpotent.Centralizer
 import TauCeti.Algebra.Lie.AdjointAction.Regular
 import TauCeti.Algebra.Lie.GeneralLinear.NilpotentOrbit
 import TauCeti.Combinatorics.Enumerative.Partition.ColumnSquares
+public import TauCeti.LinearAlgebra.End.JordanChain.Partition
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.PicardGroup
+public import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Centralizers and adjoint orbits of nilpotent matrices in the general linear group

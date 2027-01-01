@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Separation of integral rational vectors

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Hadamard
-public import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Basic
+import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Basic
 public import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Translate
 import TauCeti.Analysis.Complex.Radial.Poisson
 import TauCeti.Analysis.Complex.VerticalStrip.Basic

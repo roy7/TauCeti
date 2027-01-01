@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Box
+import TauCeti.Analysis.InnerProductSpace.Projection.Box
 public import TauCeti.Analysis.Optimization.Online.FollowTheRegularizedLeader
 public import TauCeti.Analysis.Optimization.Online.GradientDescent
 public import TauCeti.Analysis.Optimization.Online.MirrorDescent
 
 import TauCeti.Order.Filter.Extr
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The Euclidean regularizer

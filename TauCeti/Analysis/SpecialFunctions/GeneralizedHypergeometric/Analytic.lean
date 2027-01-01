@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Analytic
+public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Basic
 
 /-!
 # Holomorphy of the generalized hypergeometric function in its parameters

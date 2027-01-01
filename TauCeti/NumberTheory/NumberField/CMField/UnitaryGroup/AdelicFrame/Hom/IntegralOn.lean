@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent.Kronecker
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The action of a pair on `Hom(S, T)` at a set of finite places

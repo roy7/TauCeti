@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Basis
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Algebra.MvPolynomial.Monomial
 public import TauCeti.RingTheory.PiTensorProduct.Restricted
 
 /-!

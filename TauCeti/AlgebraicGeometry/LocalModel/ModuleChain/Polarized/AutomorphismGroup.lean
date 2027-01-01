@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Similitude
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.AutomorphismGroup
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.EndOrder
 public import TauCeti.RingTheory.PicardGroup.LinearMap
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group scheme of the standard polarized chain

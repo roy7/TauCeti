@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Category
+import TauCeti.RepresentationTheory.Smooth.Category
 public import TauCeti.RepresentationTheory.Smooth.Character
 
 /-!

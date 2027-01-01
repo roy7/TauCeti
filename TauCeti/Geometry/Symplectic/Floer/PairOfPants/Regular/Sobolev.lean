@@ -14,6 +14,8 @@ import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CylindricalEnd
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Decay
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # Floer pairs of pants from Sobolev perturbations

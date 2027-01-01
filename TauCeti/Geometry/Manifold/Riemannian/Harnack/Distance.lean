@@ -10,9 +10,11 @@ import TauCeti.Geometry.Manifold.Riemannian.RicciFlow.MetricComparison
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.RicciBounds
 import TauCeti.Order.Filter.AtTopBot.Field
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Harnack.Trace
+import TauCeti.Geometry.Manifold.Riemannian.Harnack.Trace
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Intrinsic distance in trace Harnack comparisons

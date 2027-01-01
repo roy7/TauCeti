@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Interpolation.PCClass
-public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
+import TauCeti.ModelTheory.Interpolation.PCClass
+import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
 public import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
 public import TauCeti.ModelTheory.RelationalConfiguration.PCSentence
-public import TauCeti.ModelTheory.RelationalConfiguration.Topology
-public import TauCeti.ModelTheory.Infinitary.Symbols
+import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.Infinitary.Symbols
+import TauCeti.ModelTheory.LanguageMap
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Projective classes of codes are analytic

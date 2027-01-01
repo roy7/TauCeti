@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Smoothness
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Smoothness
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.VectorValued
-public import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
+import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
 public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Elliptic
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
 public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
@@ -17,6 +17,15 @@ import TauCeti.Analysis.Pseudodifferential.EllipticRegularity.Basic
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Analysis.LocallyConvex.PointwiseConvergence
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic regularity of properly supported pseudodifferential operators on distributions

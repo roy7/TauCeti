@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.MaximalTorus
+import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.MaximalTorus
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Eigenvalue
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Eigenvalue
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
@@ -15,6 +15,11 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Commuti
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Eigenvalue
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
 import TauCeti.Algebra.Module.Torsion.Hom
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The real part of a conjugacy class in a disconnected group

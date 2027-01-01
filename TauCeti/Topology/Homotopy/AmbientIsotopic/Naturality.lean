@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.AmbientIsotopic.Basic
-public import TauCeti.Topology.Homotopy.AmbientIsotopyConj
+import TauCeti.Topology.Homotopy.AmbientIsotopyConj
 
 /-!
 # Naturality of ambient isotopy under coordinate changes

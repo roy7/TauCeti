@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
+import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
+public import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 
 /-!
 # Gram–Schmidt bounds for Bessel frames

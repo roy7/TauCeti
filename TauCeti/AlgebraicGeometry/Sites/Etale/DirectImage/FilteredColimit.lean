@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FilteredColimit
+import TauCeti.AlgebraicGeometry.Sites.Etale.FilteredColimit
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.HigherDirectImage
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 
 /-!
 # Filtered colimits and higher direct images on the small étale site

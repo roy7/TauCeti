@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Inflation
 public import TauCeti.Algebra.GroupAction.Equiv
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Classes with a central restriction to a normal subgroup

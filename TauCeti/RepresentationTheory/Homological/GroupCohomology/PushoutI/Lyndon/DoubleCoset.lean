@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestric
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PushoutI.Lyndon
 import TauCeti.GroupTheory.PushoutI.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.PushoutI.Lyndon.Corestriction
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Double cosets acting on the Lyndon sequence of an amalgam

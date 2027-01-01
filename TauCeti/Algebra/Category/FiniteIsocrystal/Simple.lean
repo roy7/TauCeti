@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Schur
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
+import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
 
 /-!
 # Simple finite isocrystals

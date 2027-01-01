@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
 public import TauCeti.Analysis.HeisenbergModel.Transport
 import TauCeti.Analysis.Complex.RingHomIsometric
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Products of data and changes of coordinates

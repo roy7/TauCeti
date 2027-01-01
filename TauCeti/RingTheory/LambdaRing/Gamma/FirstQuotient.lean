@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
 import TauCeti.Data.Nat.Choose.Sum
 import TauCeti.RingTheory.FilteredAlgebra.Basic
 import TauCeti.RingTheory.LambdaRing.Binomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The λ- and Adams operations on the first γ-graded quotient

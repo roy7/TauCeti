@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Pattern
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.GlueWord
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Decoding Conway--Sloane glue-generator patterns

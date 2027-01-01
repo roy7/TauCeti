@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Basis
 public import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Triangular
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Triangular
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Amice's theorem on the analytic stages

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.TrilinearForm
 public import TauCeti.RepresentationTheory.Spin.Triality.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trilinear form on the concrete type-D4 modules

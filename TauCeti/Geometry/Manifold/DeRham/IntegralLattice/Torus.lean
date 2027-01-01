@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod.Torus
 public import TauCeti.Geometry.Manifold.DeRham.IntegralLattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The integral lattice of the first de Rham cohomology of a torus

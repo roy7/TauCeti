@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.FlatTrace
-public import TauCeti.Analysis.Sobolev.Trace.IntegrationByParts
+import TauCeti.Analysis.Sobolev.Trace.IntegrationByParts
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.SurfaceMeasure
+import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
+import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flat-segment Gauss–Green formula on the half-disc

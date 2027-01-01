@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
 public import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
@@ -14,6 +14,8 @@ import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LocalizedChangeOfVariables
 import TauCeti.Analysis.Sobolev.BesselPotential.LocalizedChangeOfVariables
 import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # Changing the chart of a Sobolev or Besov reading of a function on a manifold

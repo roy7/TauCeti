@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.ChaosMoments.Complex
-public import TauCeti.Probability.IndependentSeries.GaussianExpSquare
+import TauCeti.Probability.IndependentSeries.ChaosMoments.Complex
+import TauCeti.Probability.IndependentSeries.GaussianExpSquare
 import Mathlib.Probability.Independence.InfinitePi
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.LinearAlgebra.Complex.Module
@@ -17,6 +17,11 @@ import TauCeti.Probability.Distributions.Gaussian.Series
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Constructions
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential square integrability of circular Gaussian series

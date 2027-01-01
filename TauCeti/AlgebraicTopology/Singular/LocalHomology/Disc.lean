@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Winding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Winding
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
+import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Boundary degrees of maps of round discs

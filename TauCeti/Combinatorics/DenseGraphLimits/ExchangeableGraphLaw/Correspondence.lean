@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Existence
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Existence
 import TauCeti.Combinatorics.DenseGraphLimits.Separation.Inverse
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Ext
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Mixture
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Compact
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Complete
 
 /-!
 # Exchangeable graph laws correspond to mixing measures on graphon space

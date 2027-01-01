@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.MvPolynomial.ContDiff
 public import TauCeti.RingTheory.Polynomial.Resultant.Subdiscriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 
 /-!
 # Regularity of the Sylvester matrix, of the discriminant and of the subdiscriminants

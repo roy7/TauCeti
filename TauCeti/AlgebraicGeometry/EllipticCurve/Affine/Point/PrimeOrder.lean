@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GammaOneThreeForm
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GammaOneThreeForm
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TateNormalForm
-public import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DeuringNormalForm
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples
+import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX
+import TauCeti.AlgebraicGeometry.EllipticCurve.DeuringNormalForm
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples
 
 /-!
 # Rational points of order `2`, `3`, `5` and `7` on elliptic curves

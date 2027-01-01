@@ -7,9 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
 public import TauCeti.CategoryTheory.Monoidal.Opposite.Linear
-public import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.CategoryTheory.Functor.Trifunctor
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
+public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Two-sided tensoring through the Deligne product

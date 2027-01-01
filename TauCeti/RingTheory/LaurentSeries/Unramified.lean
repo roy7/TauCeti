@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.Unramified.Basic
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import TauCeti.Algebra.Ring.Hom
 import TauCeti.RingTheory.HahnSeries.Ideal
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
 import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.RingTheory.Unramified.AdicCompletion
 import TauCeti.RingTheory.Unramified.Epi
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Unramified algebras over power series subrings of Laurent series

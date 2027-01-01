@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Equiv.Pi
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.InformationTheory.Coding.Puncture.Basic
 public import TauCeti.InformationTheory.Coding.Reindex
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Coordinate coherence of puncturing and shortening

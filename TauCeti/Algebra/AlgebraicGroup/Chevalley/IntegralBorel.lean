@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Blocks
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Positive
 import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus and Borel points of a Chevalley group with integral entries

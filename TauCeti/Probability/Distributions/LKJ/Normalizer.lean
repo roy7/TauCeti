@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Probability.Distributions.Beta.Measurability
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The LKJ normalizing constant

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.OrderFiltration
-public import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.Analysis.Meromorphic.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
 
 /-!
 # Residues on meromorphic germs

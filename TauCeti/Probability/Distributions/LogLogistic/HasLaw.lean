@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.LogLogistic.Moments
+import TauCeti.Probability.Distributions.LogLogistic.Moments
 
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.LogLogistic.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Observable formulas for log-logistic random variables

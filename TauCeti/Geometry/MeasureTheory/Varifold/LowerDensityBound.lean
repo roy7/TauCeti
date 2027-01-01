@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
-public import TauCeti.Geometry.MeasureTheory.Varifold.Density
+import TauCeti.Geometry.MeasureTheory.Varifold.Density
 import TauCeti.Analysis.Distribution.Mass.Basic
 import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
 import TauCeti.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
+public import TauCeti.Geometry.MeasureTheory.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Lower density bounds pass to varifold limits

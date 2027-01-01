@@ -13,6 +13,7 @@ import Mathlib.Algebra.BigOperators.Field
 import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.LinearAlgebra.Unimodular.MinorsIdeal
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Forms vanishing at two primitive points

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Roots
-public import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
-public import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
+import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
+import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
+import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.NumberTheory.ArithmeticFunction.DedekindPsi
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
 
 /-!
 # The polynomial of an `SL(2, ℤ)`-invariant function over the cyclic `n`-isogenies

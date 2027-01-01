@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Order.Hom.PowersetCard
+import TauCeti.Order.Hom.PowersetCard
 
 /-!
 # Action and trace formulas in exterior-power bases

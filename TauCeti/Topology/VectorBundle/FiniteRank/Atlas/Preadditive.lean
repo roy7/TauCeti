@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Category
-public import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Topology.VectorBundle.Section.Basic
 public import Mathlib.CategoryTheory.Linear.Basic
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import Mathlib.Topology.ContinuousMap.Algebra
 
 import TauCeti.Topology.VectorBundle.Smul
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Additive structure on variable-rank bundle atlases

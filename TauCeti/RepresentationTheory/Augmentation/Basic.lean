@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Basis
-public import TauCeti.LinearAlgebra.Basis.SumCoords
-public import TauCeti.LinearAlgebra.Charpoly.Quotient
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.RepresentationTheory.FDRep.Basic
 public import TauCeti.RepresentationTheory.Rep.OfMulAction
 public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 import TauCeti.LinearAlgebra.Charpoly.Trace
 import TauCeti.RepresentationTheory.Rep.Ihom
+public import Mathlib.RepresentationTheory.Character
 
 /-!
 # The augmentation subrepresentation of a free-module action

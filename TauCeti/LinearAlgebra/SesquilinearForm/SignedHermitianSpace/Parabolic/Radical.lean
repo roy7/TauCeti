@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.LinearAlgebra.Matrix.Congruence
 public import TauCeti.LinearAlgebra.Prod.Shear
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Parabolic.Levi
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Radical elements and the Levi decomposition of the Siegel parabolic subgroup

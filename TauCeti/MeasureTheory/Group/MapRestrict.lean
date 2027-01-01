@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Pushing a restricted invariant measure forward along a homomorphism

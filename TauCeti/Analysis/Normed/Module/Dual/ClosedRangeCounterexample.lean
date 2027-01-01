@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import TauCeti.Analysis.Normed.Lp.Finsupp
-public import TauCeti.Analysis.Normed.Module.Dual.Submodule
+import TauCeti.Analysis.Normed.Module.Dual.Submodule
 
 /-!
 # An incomplete-domain counterexample to the closed-range theorem

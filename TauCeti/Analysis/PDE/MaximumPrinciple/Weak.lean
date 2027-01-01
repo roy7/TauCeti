@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.DirichletProblem
-public import TauCeti.Analysis.Sobolev.W1p.Truncation
+import TauCeti.Analysis.Sobolev.W1p.Truncation
 import TauCeti.Algebra.Order.Ring.Basic
 import TauCeti.Analysis.PDE.EnergyForm.Garding
+import TauCeti.Analysis.Sobolev.Poincare.W1p0
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak maximum and comparison principles

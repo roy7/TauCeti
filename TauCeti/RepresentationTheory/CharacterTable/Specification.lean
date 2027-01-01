@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Eigenrow
+import TauCeti.Algebra.Group.ConjFinite
 
 /-!
 # The specification a character table satisfies, and the labeled uniqueness it forces

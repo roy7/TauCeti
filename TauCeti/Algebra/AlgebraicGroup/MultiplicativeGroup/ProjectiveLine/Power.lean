@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.ProjectiveLine.Basic
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.ProjectiveOrbit
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.ProjectiveOrbit
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Power-twisted scaling has the same projective orbits

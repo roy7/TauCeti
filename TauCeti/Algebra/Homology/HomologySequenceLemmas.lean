@@ -8,8 +8,9 @@ module
 import Mathlib.CategoryTheory.Abelian.Refinements
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 /-!
 # Lemmas on the homology sequence of a short exact sequence of complexes

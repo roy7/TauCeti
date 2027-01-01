@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Parabolic elements and compact Fuchsian quotients

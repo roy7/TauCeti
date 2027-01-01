@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Basic
 public import TauCeti.Topology.MappingTorus.Section
-public import TauCeti.Topology.VectorBundle.Complex.FreeLoop
+import TauCeti.Topology.VectorBundle.Complex.FreeLoop
+public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.TorusClass
 
 /-!
 # The Chern transgression of loops of seamed paths

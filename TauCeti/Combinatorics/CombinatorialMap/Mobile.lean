@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
+import TauCeti.Combinatorics.CombinatorialMap.Bipartite
 public import TauCeti.Combinatorics.CombinatorialMap.IsTree
 public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Successor
 

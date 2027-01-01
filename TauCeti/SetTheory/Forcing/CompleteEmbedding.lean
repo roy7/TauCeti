@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Cofinal
-public import TauCeti.Order.PFilter.Generic
+import TauCeti.Order.Cofinal
+import TauCeti.Order.PFilter.Generic
 public import TauCeti.SetTheory.Forcing.RegularCompletion
+import TauCeti.Order.PFilter
 
 /-!
 # Complete embeddings of preorders of forcing conditions

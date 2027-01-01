@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.One
+import TauCeti.NumberTheory.HeckeRing.One
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CharRing
 
 /-!

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.DifferentialOperator
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.AdjointBundle.Gauge
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint.Parallel
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gauge covariance of the formal adjoints on forms with values in the adjoint bundle

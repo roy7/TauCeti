@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
 public import TauCeti.CategoryTheory.Abelian.SerreClass.BoundedTorsion
 public import TauCeti.RingTheory.WittVector.Ideal.Basic
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.WittVector.Units
 
 /-!
 # Witt vectors of a ring map up to bounded torsion

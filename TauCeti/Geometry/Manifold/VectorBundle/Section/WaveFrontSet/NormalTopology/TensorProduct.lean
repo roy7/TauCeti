@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.TensorProduct
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.TensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.TensorProduct.Cone
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity and hypocontinuity of the tensor product of scalar distributions on manifolds

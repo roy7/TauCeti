@@ -9,6 +9,8 @@ public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
 import TauCeti.Combinatorics.Quiver.Path.OfFn
 import TauCeti.LinearAlgebra.AffineSpace.Codimension
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Common admissible paths for countably many wall families

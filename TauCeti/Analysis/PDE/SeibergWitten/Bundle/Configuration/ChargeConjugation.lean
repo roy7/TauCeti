@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.ConjugateD
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.ChargeConjugation
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.ChargeConjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Charge conjugation of Seiberg–Witten solutions and solution quotients

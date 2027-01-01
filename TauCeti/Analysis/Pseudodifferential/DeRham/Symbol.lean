@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Complexification
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.Analysis.InnerProductSpace.Complexification
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
 public import TauCeti.Analysis.Pseudodifferential.HodgeLaplacian
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
+import TauCeti.Analysis.Normed.Operator.Banach
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # The symbol complex of the de Rham complex

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
 public import TauCeti.Analysis.Pseudodifferential.CharacteristicSet
-public import TauCeti.Analysis.Pseudodifferential.Microlocality
+import TauCeti.Analysis.Pseudodifferential.Microlocality
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
 public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
 import TauCeti.Algebra.Module.Conic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
@@ -21,6 +21,13 @@ import TauCeti.Analysis.Pseudodifferential.Microlocal
 import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
 import TauCeti.Analysis.Pseudodifferential.ProperSupport.LocalSobolev
 import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.Analysis.Pseudodifferential.MicrolocalCutoff
+import TauCeti.Analysis.Distribution.WaveFrontSet.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocality and elliptic regularity of properly supported pseudodifferential operators

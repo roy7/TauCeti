@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Action
 public import Mathlib.Algebra.Lie.Matrix
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus weights of the modular short-root adjoint representation

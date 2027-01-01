@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.IrreducibleOfUnramified
+import TauCeti.NumberTheory.NumberField.Cyclotomic.IrreducibleOfUnramified
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisAction
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.ClassGroup
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Eigenclasses of units and of `S`-units

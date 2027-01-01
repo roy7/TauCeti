@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Naturality in relative simplicial homology

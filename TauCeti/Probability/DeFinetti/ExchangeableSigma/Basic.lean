@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.ExchangeableSigma
-public import TauCeti.Probability.DeFinetti.ViaKoopman.Theorem
-public import TauCeti.Probability.DeFinetti.ViaL2.ConditionallyIID
+import TauCeti.Probability.Exchangeability.ConditionallyIID.ExchangeableSigma
+import TauCeti.Probability.DeFinetti.ViaKoopman.Theorem
+import TauCeti.Probability.DeFinetti.ViaL2.ConditionallyIID
 -- Non-public: the generic comparison of conditional expectations on σ-algebras that agree up to
 -- null sets is used only inside proofs.
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
+public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The exchangeable, tail and shift-invariant σ-algebras agree up to null sets

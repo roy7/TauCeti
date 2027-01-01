@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Generic.Universal.Differential
+import TauCeti.Geometry.Manifold.Morse.Generic.Universal.Differential
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Banach
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.ExtChartAt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Genericity of Morse functions by the Sard–Smale theorem

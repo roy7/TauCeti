@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Sheaf
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Equivalence
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Over
 public import TauCeti.AlgebraicGeometry.Stack.SigmaOver
-public import TauCeti.CategoryTheory.Sites.Descent.Transport
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+import TauCeti.CategoryTheory.Sites.Descent.Transport
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.Transport
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The classifying stack of an affine group scheme

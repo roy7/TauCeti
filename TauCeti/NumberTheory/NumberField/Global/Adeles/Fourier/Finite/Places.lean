@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Integral
+import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Integral
 public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Pi
 public import TauCeti.NumberTheory.LocalField.AddChar.PairingSelfDual
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Complex.Circle.BigOperators
@@ -18,6 +18,11 @@ import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ProductFormula
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Finite.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.SelfDualHaar
+import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
+import TauCeti.Algebra.Group.AddChar.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The finite-adele Fourier transform of a product over the places

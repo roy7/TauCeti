@@ -10,9 +10,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import TauCeti.Algebra.Homology.Embedding.TruncLE
-public import TauCeti.Algebra.Homology.Monoidal.Summand
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 import TauCeti.Algebra.Homology.ComplexShape.Signs
+import TauCeti.Algebra.Homology.Embedding.Boundary
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # The good truncation is lax monoidal

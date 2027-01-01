@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Operations
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Operations
 public import TauCeti.Geometry.Manifold.Orientation.Lift
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basis
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 
 /-!
 # Chart integrals against actual orientation lifts

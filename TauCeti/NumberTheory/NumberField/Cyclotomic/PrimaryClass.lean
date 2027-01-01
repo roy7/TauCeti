@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassGroup.Primary
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.ClassGroupAction
+public import TauCeti.NumberTheory.Padics.TensorPrimaryComponent
 
 /-!
 # Cyclotomic action on the primary class module

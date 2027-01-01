@@ -11,6 +11,10 @@ import Mathlib.Algebra.BigOperators.Field
 import TauCeti.RingTheory.LaurentSeries.RatFunc
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Recurrence
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The generating series of weighted moments and its rational form

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Convex.SupportFunction
 import TauCeti.Analysis.Convex.Extreme
+import TauCeti.Analysis.Convex.FenchelMoreau
+import TauCeti.Analysis.InnerProductSpace.Continuous
 
 /-!
 # The subdifferential of a support function

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.LaurentSeries.HahnModuleDerivative
 public import Mathlib.Algebra.Lie.OfAssociative
 import TauCeti.Data.Nat.Choose.Sum
 import Mathlib.Tactic.Module
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Formal derivatives of vertex operators

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.DirectSum
+import TauCeti.MeasureTheory.Function.LpSeminorm.DirectSum
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.Normed.Lp.Reindex
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Optimal UMD constants of ℓᵖ direct sums

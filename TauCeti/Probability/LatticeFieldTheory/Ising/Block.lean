@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LatticeFieldTheory.BlockSpin
-public import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
 public import Mathlib.MeasureTheory.Group.Convolution
 
 import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.Probability.LatticeFieldTheory.SingleSite
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Ising-block measures and block spins

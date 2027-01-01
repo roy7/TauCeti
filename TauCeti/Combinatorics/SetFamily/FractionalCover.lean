@@ -17,6 +17,7 @@ import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Analysis.Convex.Polyhedron.LinearProgram
 import TauCeti.Geometry.Convex.Cone.Farkas
 import TauCeti.Geometry.Convex.LinearProgramming.Duality
+public import Mathlib.Data.Rat.Cast.CharZero
 
 /-!
 # Fractional covers of finite set systems

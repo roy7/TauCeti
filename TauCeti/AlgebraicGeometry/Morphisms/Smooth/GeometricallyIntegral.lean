@@ -10,6 +10,9 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Irreducible
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Geometric integrality of smooth, geometrically connected morphisms

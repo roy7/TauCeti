@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
-public import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
+import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
 public import TauCeti.Analysis.Complex.Sqrt.OfReal
-public import TauCeti.CategoryTheory.Dagger.QSystem.Rescale
+import TauCeti.CategoryTheory.Dagger.QSystem.Rescale
 import TauCeti.Analysis.CStarAlgebra.Category.Order
 import TauCeti.CategoryTheory.Monoidal.Mon
+public import TauCeti.CategoryTheory.Dagger.QSystem.Basic
+public import TauCeti.CategoryTheory.Monoidal.Mon.Rescale
 
 /-!
 # Q-systems in C*-tensor categories

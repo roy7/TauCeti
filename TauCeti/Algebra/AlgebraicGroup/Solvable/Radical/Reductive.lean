@@ -6,10 +6,16 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.Solvable
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Solvable
 import TauCeti.Algebra.AlgebraicGroup.Reductive.NormalSubgroup
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Normal
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The radical of a reductive group

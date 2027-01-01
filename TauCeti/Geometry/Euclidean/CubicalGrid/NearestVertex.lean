@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Round
+import TauCeti.Algebra.Order.Round
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
 
 /-!

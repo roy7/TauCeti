@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Hermitian.Signature.Matrix
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
+public import TauCeti.Analysis.Matrix.Cayley
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The crossing form formula for the Maslov index of a path of graphs

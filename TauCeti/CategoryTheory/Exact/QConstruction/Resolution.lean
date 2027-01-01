@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
 public import TauCeti.CategoryTheory.Exact.QConstruction.Functor
 public import TauCeti.CategoryTheory.Exact.Resolving.Dimension
 import Mathlib.CategoryTheory.MorphismProperty.Comma
@@ -17,6 +17,15 @@ import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.MappingSp
 import TauCeti.CategoryTheory.EssentialImage
 import TauCeti.CategoryTheory.Exact.QConstruction.DirectedUnion
 import TauCeti.CategoryTheory.Exact.QConstruction.Opposite
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Resolution theorem for the Q-construction

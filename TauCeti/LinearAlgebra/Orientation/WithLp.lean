@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Lp.WithLp
 public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Symmetry and associativity of product orientations on `WithLp`

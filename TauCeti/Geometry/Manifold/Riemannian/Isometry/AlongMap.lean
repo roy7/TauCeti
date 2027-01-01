@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Covariant differentiation along maps under local Riemannian isometries

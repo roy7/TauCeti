@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Wishart.Basic
 
 import TauCeti.MeasureTheory.Measure.ProductKernel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parameter measurability of the Gaussian-Gram Wishart family

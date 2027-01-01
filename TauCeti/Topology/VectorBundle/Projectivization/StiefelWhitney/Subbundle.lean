@@ -8,6 +8,9 @@ module
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Total
 public import TauCeti.Topology.VectorBundle.Subbundle.Map
 public import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
+import Mathlib.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Stiefel–Whitney class of a subbundle

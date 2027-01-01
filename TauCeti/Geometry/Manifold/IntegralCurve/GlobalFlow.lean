@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Diffeomorph
+import TauCeti.Dynamics.Flow.Diffeomorph
 public import TauCeti.Geometry.Manifold.Flow.Complete
 public import Mathlib.Dynamics.Flow
 public import Mathlib.Geometry.Manifold.Diffeomorph
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.Flow.Locality
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.IntegralCurve.Flow
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flow of a complete vector field

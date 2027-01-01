@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Nat.PrimeFin
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-public import TauCeti.Data.Nat.ModEq
+import TauCeti.Data.Nat.ModEq
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Algebra.Group.Pow
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol

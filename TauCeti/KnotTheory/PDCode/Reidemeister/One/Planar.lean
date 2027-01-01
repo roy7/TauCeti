@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.PDCode.Reidemeister.One.Basic
 public import TauCeti.KnotTheory.PDCode.Planar
 import TauCeti.Data.Fin.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Planarity of arc kink insertion

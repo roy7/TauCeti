@@ -9,6 +9,8 @@ public import TauCeti.KnotTheory.PDCode.Reidemeister.Three.Basic
 public import TauCeti.KnotTheory.PDCode.Planar
 import TauCeti.KnotTheory.PDCode.Reidemeister.Three.Local
 import TauCeti.Data.Fin.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Planarity under the third Reidemeister move

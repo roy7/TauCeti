@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Sphere.SphericalCoordinates
 public import TauCeti.RepresentationTheory.SU2.Euler.Basic
 public import TauCeti.RepresentationTheory.SU2.Rotations
-public import TauCeti.RepresentationTheory.SU2.RotationTorus
+import TauCeti.RepresentationTheory.SU2.RotationTorus
 
 /-!
 # Euler angles for SO(3)

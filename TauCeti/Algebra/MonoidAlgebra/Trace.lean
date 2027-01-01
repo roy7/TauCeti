@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.MonoidAlgebra.Basis
 public import TauCeti.RingTheory.Trace.Regular
 
 import TauCeti.LinearAlgebra.Trace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The trace of multiplication by an element of a finite monoid algebra

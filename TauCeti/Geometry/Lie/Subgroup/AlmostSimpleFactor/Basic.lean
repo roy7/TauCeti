@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Centralizer
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Centralizer
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Algebra.Lie.Basic
@@ -15,6 +15,15 @@ import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.GroupTheory.NoncommPiCoprod.Kernel
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.SigmaCompact
 import TauCeti.Topology.Algebra.Monoid
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Normal
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
+import TauCeti.Algebra.Lie.Ideal
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+public import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.Algebra.Lie.Semisimple.Basic
 
 /-!
 # Almost-simple factors of a semisimple Lie group

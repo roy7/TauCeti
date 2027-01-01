@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.Norm
 public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.VectorAction
-public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Scalar
+import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Scalar
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.LowRank
 import TauCeti.LinearAlgebra.Span.Pi
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The scalars `𝔾_m ⟶ GSpin(q)` and the kernel of the vector action

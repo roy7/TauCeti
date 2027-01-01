@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Chamber
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Chamber
 public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.RootPlane
+import TauCeti.Algebra.Lie.Unitary.Killing
+public import TauCeti.Geometry.Convex.Cone.ClosedChamber
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The centre of `U(n)` and its closed Weyl chambers

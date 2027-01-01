@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
-public import TauCeti.RingTheory.Finiteness.Cofinite
+import TauCeti.RingTheory.Finiteness.Cofinite
 import TauCeti.Algebra.Lie.UniversalEnveloping.CenterFinite
 import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module

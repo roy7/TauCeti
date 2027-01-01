@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.ExpIntegralSeries
 import TauCeti.Analysis.SpecialFunctions.Integrals.LogMulExpNeg
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+import TauCeti.Analysis.SpecialFunctions.Exp.DividedDifference
 
 /-!
 # The unoffset logarithmic integral

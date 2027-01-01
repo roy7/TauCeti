@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
 import Mathlib.RingTheory.FiniteType
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The power sums generate the symmetric polynomials over a `ℚ`-algebra

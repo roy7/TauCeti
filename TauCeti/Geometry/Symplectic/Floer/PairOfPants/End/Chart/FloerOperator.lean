@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Floer operator of the pair of pants in the end charts

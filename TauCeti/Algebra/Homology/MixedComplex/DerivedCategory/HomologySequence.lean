@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.MixedComplex.DerivedCategory.Totalization
 public import TauCeti.Algebra.Homology.MixedComplex.NormSequence
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The SBI and norm sequences on the derived category of mixed complexes

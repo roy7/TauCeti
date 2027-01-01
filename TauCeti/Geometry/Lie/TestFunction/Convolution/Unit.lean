@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.TestFunction.ApproximateIdentity
+import TauCeti.Geometry.Lie.TestFunction.ApproximateIdentity
 public import TauCeti.Geometry.Lie.TestFunction.Convolution.Basic
-public import TauCeti.Geometry.Lie.TestFunction.Discrete
+import TauCeti.Geometry.Lie.TestFunction.Discrete
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
+import TauCeti.Geometry.Lie.Basic
 
 /-!
 # When does convolution of Lie test functions have a unit?

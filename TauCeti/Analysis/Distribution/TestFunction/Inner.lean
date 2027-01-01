@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Distribution.TestFunction
 public import Mathlib.Analysis.InnerProductSpace.Dual
 public import Mathlib.Analysis.Normed.Affine.MazurUlam
 public import Mathlib.MeasureTheory.Measure.OpenPos
-public import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Function.L2Space

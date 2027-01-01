@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FiberMultiset
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Analysis.Complex.RiemannSurface.FiberMultiset
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import Mathlib.Analysis.Complex.Circle
 import Mathlib.Geometry.Manifold.Complex
 import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
@@ -15,6 +15,13 @@ import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.Polynomial.Vieta
 import TauCeti.Topology.Discrete
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Compact holomorphic curves in a flat line over a complex torus

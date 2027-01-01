@@ -11,6 +11,12 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.ScottZhang.Approximation
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
 import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+import TauCeti.NumericalAnalysis.FiniteElement.Conformity
+import Mathlib.Geometry.Euclidean.Volume.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Fortin operator of the MINI element

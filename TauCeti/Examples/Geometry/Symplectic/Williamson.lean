@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint.Williamson
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.FocusFocus
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.FocusFocus
 public import TauCeti.Geometry.Symplectic.Darboux.EuclideanBasis
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Analysis.Calculus.FDeriv.QuadraticMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: elliptic, hyperbolic, focus–focus and degenerate rank-zero points

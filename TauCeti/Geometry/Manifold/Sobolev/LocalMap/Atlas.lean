@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.ExtChartAt.ExtendCoordChange
 import TauCeti.Geometry.Manifold.Sobolev.ChartTransition
+import Mathlib.Geometry.Manifold.Algebra.Monoid
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart calculus for local Sobolev maps of order at most one

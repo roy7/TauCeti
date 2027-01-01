@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.AtlasRelation
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.AtlasRelation
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Yoneda
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleEquivRel
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-!
 # Quotients of schemes by étale equivalence relations

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.Relation
 public import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.OfRelation
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Adjunction.Doctrinal
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Adjunction.Doctrinal
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Adjunction.OplaxLax
 
 /-!
 # The span–relation adjunction

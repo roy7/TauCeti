@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Brauer.Flip
+import TauCeti.Combinatorics.Brauer.Flip
+public import TauCeti.Combinatorics.Brauer.LoopCount
 
 /-!
 # The middle loops of a stack of three Brauer diagrams

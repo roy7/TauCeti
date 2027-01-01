@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Boundary
+import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Boundary
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Involution
 import TauCeti.NumberTheory.HeckeRing.GL2.Sigma0.Action
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hecke operators and the involution on boundary and Eisenstein symbols

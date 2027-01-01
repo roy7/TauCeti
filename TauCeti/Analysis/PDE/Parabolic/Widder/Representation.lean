@@ -14,6 +14,7 @@ import TauCeti.Analysis.PDE.Parabolic.TychonoffRepresentation
 import TauCeti.Analysis.PDE.Parabolic.Widder.Uniqueness
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Widder's representation theorem for nonnegative solutions of the heat equation

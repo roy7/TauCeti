@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 import TauCeti.Algebra.Module.Projective.Complement
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The standard resolution of a module over a path algebra

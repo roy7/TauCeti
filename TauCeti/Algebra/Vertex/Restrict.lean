@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Derivative
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restricting fields to stable submodules

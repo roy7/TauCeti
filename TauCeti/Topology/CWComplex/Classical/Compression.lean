@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Homotopy
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Homotopy
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The compression lemma

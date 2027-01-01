@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 
 /-!
 # Slice presentations along equivariant maps

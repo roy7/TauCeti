@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Quasiregular.Basic
-public import TauCeti.Geometry.Manifold.Sobolev.Map.Lipschitz
+import TauCeti.Geometry.Manifold.Sobolev.Map.Lipschitz
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
 
 /-!
 # Quasiregularity of locally Lipschitz maps

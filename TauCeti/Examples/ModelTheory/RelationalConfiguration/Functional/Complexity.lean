@@ -12,6 +12,9 @@ import Mathlib.Algebra.MonoidAlgebra.Cardinal
 import Mathlib.FieldTheory.RatFunc.Basic
 import Mathlib.ModelTheory.Algebra.Field.CharP
 import Mathlib.ModelTheory.Graph
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Models of first-order theories in the functional coding space

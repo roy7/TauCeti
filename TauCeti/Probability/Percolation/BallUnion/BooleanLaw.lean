@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Probability.Percolation.BallUnion.Cluster
-public import TauCeti.Probability.PointProcess.Poisson.Superposition.Law
+import TauCeti.Probability.PointProcess.Poisson.Superposition.Law
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import TauCeti.Probability.PointProcess.Poisson.Acceptance
+public import TauCeti.Probability.PointProcess.Poisson.Construction
 
 /-!
 # The Poisson Boolean model with random radii

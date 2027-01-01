@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PELData
+import TauCeti.NumberTheory.NumberField.CMField.PELData
 import TauCeti.LinearAlgebra.SesquilinearForm.Isotropic.Basic
 import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Self-annihilating subgroups for the pairing of PEL data

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.LinearAlgebra.Matrix.Hermitian.Similitude
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Similitude
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic

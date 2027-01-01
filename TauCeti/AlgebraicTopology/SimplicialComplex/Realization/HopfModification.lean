@@ -7,13 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Retract
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.OpenSimplex.Chart
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.SimplicialApproximation
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.SimplicialApproximation
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.LocalDegree
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.EuclideanNeighborhoodRetract
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Skeleton
 import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 
 /-!
 # Hopf's modification of a self-map of a polyhedron

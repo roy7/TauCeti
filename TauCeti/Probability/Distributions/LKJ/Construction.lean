@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.LKJ.Cholesky.Basic
+import TauCeti.Probability.Distributions.LKJ.Cholesky.Basic
 import TauCeti.Probability.Distributions.Beta.Symmetric
 import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
+public import TauCeti.Probability.Distributions.LKJ.Basic
+public import TauCeti.Probability.Distributions.LKJ.CoordinateIntegral
 
 /-!
 # Constructing LKJ matrices from independent Beta variables

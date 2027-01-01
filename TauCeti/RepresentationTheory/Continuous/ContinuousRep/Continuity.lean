@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Continuity constructors and discrete comparison for continuous representations

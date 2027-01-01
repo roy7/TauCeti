@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Positive.Basic
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Quotient
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.StandardComodule
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.StandardComodule
 
 /-!
 # Invariant subspaces of the positive doubled E₆ subgroup

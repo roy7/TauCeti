@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FinitePointIntegrality
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FourierInversion
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus.Coefficient
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FinitePointIntegrality
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FourierInversion
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus.Coefficient
 import TauCeti.Algebra.Group.AddChar.Valuation
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RealTheta
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaDictionary
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar.Residue
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Expanding periodic vectors in data modulo an ideal

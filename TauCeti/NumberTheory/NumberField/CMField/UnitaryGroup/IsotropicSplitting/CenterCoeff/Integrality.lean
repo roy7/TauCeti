@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Support
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Support
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.SiegelBracket
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Algebra.Subalgebra.Matrix
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Fourier coefficients along the centre at a set of places, and the Siegel bracket

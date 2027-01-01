@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
+public import TauCeti.Geometry.Manifold.DeRham.Map
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # Equivariant homotopies on orbit spaces

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.CoveringLift
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.CoveringLift
+import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Topology.Connected.LocallyPathConnected
+import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # Simply connected groups over discrete quotients

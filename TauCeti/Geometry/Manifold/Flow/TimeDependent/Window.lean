@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Flow.Ordered
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent
 import TauCeti.Analysis.Calculus.Deriv.Const
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Time-dependent flows across windows of rescaled autonomous fields

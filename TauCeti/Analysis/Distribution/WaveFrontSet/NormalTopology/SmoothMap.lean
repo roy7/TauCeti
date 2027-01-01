@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Pullback
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Pushforward
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Submersion
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Pullback
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Pushforward
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Submersion
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.SmoothMap
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Analysis.Calculus.ProjectionGraph
+public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
+import TauCeti.Analysis.InnerProductSpace.ProdL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pullback and the pushforward along a smooth map in the normal topology

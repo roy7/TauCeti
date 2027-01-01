@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 import Mathlib.NumberTheory.RamificationInertia.Unramified
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Roots
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Check: a cube root of `2` lies in `ℚ_S` for `S = {2, 3}`, and `3` cannot be omitted

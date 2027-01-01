@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Minimal
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.TwoSided
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Analysis.Normed.Lp.ProdLp
@@ -18,6 +18,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten.Sphere
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.TangentBundle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Products of two spheres in a sphere

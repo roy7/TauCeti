@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.Abelian
 public import Mathlib.Algebra.Lie.Subalgebra
 public import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Algebra.Lie.Restricted.Jacobson
-import TauCeti.Algebra.Lie.AdjointAction.Frobenius
+public import TauCeti.Algebra.Lie.AdjointAction.Frobenius
 
 /-!
 # Restricted Lie algebras

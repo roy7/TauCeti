@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.MahlerMeasure.ChangeOfVariables
-public import TauCeti.Analysis.MvPolynomial.MahlerMeasure.CoeffBound
-public import TauCeti.Analysis.MvPolynomial.MahlerMeasure.Integer
-public import TauCeti.Analysis.MvPolynomial.MahlerMeasure.Jensen
-public import TauCeti.Analysis.MvPolynomial.MahlerMeasure.Landau
-public import TauCeti.Algebra.MvPolynomial.Support
+import TauCeti.Analysis.MvPolynomial.MahlerMeasure.ChangeOfVariables
+import TauCeti.Analysis.MvPolynomial.MahlerMeasure.CoeffBound
+import TauCeti.Analysis.MvPolynomial.MahlerMeasure.Integer
+import TauCeti.Analysis.MvPolynomial.MahlerMeasure.Jensen
+import TauCeti.Analysis.MvPolynomial.MahlerMeasure.Landau
+import TauCeti.Algebra.MvPolynomial.Support
+public import TauCeti.Analysis.MvPolynomial.MahlerMeasure
 
 /-!
 # Checks for the Mahler measure in several variables

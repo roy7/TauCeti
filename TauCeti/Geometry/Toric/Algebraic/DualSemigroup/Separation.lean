@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Alternative
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Face
+import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Face
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+public import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Basic
 
 /-!
 # The separation lemma for toric cones

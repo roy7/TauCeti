@@ -7,13 +7,19 @@ module
 
 public import Mathlib.Topology.Homotopy.Contractible
 public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Diffeomorphism.Sphere.Frame
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Iwasawa
+import TauCeti.Geometry.Diffeomorphism.Sphere.Frame
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Iwasawa
 import TauCeti.Geometry.Diffeomorphism.Inversion
 import Mathlib.Topology.Algebra.Star.Unitary
 import TauCeti.Topology.Algebra.GroupAction.EquivariantSplitting
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Geometry.Manifold.Instances.Sphere.Frame
+import TauCeti.Geometry.Diffeomorphism.Composition
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orthogonal retraction of the diffeomorphism group of a sphere

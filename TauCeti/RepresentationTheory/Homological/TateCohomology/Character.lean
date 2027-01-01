@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.DimensionShift
 public import TauCeti.RepresentationTheory.Rep.Trivial.Basic
 import TauCeti.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The connecting class of a character

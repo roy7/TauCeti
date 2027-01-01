@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Trace
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.LeftDual
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Trace
+import TauCeti.CategoryTheory.Monoidal.Pivotal.LeftDual
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Pivotal
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
+public import Mathlib.RingTheory.Bialgebra.GroupLike
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The trivial-pivot spherical structure for cocommutative Hopf algebras

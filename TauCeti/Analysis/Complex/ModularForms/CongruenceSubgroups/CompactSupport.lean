@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Periodiz
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.TestFunction
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Topology.Compactness.LocallyCompact
+import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Compactly supported smooth functions on `Γ \ ℍ` are periodizations

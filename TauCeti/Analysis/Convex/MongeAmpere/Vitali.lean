@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
+import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
 import Mathlib.MeasureTheory.Covering.Vitali
+import TauCeti.Analysis.Convex.MongeAmpere.Section
+public import TauCeti.Analysis.Convex.Section.Basic
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.Subgradient.Image
 
 /-!
 # The Vitali covering lemma for sections of Monge–Ampère solutions

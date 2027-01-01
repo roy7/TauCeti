@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Grp.Limits
-public import TauCeti.CategoryTheory.CofilteredSystem
-public import TauCeti.CategoryTheory.Pro.Hom
+import TauCeti.Algebra.Category.Grp.Limits
+import TauCeti.CategoryTheory.CofilteredSystem
+import TauCeti.CategoryTheory.Pro.Hom
+public import TauCeti.CategoryTheory.Pro.Basic
+public import Mathlib.Algebra.Category.Grp.Basic
+public import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-!
 # Cofiltered systems of finite sets or finite groups with finite limit are pro-constant

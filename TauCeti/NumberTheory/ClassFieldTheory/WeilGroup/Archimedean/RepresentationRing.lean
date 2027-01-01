@@ -10,6 +10,9 @@ public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import Mathlib.LinearAlgebra.StdBasis
 import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The real Weil representation ring

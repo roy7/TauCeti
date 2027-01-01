@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.TracePairing.Basic
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.UnitalTracePairing
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.UnitalTracePairing
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.TracePairing
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The pairing of positive tracial functionals with the nonunital `K₀`-group

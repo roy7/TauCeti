@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.CategoryAlgebra.Free
-public import TauCeti.CategoryTheory.Preadditive.ModCat.CategoryAlgebra
+import TauCeti.CategoryTheory.Preadditive.ModCat.CategoryAlgebra
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Matrix
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.UpperTriangular.Basic
+import TauCeti.RepresentationTheory.Quiver.Kronecker.UpperTriangular.Basic
 
 /-!
 # Tests: the category algebra of the `k`-linear quiver `0 → 1`

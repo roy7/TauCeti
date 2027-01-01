@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ProductFormula
-public import TauCeti.RingTheory.Valuation.Discrete.Order
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ProductFormula
+import TauCeti.RingTheory.Valuation.Discrete.Order
 import TauCeti.NumberTheory.LocalField.Uniformizer
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The product formula on valuations

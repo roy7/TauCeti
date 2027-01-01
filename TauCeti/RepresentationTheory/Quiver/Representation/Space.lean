@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.CategoryTheory.PathCategory.MorphismProperty
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Representation spaces of a quiver

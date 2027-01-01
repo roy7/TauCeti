@@ -5,12 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Square
+import TauCeti.Probability.Distributions.Beta.Square
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Distributions.Beta.Reflection
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import Mathlib.MeasureTheory.Integral.Pi
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Weighted moments of centered symmetric Beta laws

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
-public import TauCeti.Topology.Algebra.Ring.MaximalIdeals
+import TauCeti.Topology.Algebra.Ring.MaximalIdeals
 
 /-!
 # Isometries and bounded inverses on ideal quotients

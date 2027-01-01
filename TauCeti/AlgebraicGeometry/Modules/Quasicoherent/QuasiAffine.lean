@@ -11,6 +11,8 @@ public import Mathlib.AlgebraicGeometry.QuasiAffine
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
 import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Global presentations on quasi-affine schemes

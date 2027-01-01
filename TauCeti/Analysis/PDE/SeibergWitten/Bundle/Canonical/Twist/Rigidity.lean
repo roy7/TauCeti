@@ -7,13 +7,24 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Twist
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Twist
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Analysis.PDE.SeibergWitten.AreaBound
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Twist.AreaBound
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Solution
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.HalfSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Large-parameter solutions on `s_ω ⊗ E` for a label of nonpositive area

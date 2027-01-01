@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
 public import Mathlib.Analysis.Complex.Periodic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 -- Supplies the continuous PSL action required by `Homeomorph.smul`.
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
 public import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
 import Mathlib.Analysis.Complex.CoveringMap
 import TauCeti.Analysis.Complex.Periodic.Basic

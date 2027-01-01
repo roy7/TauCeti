@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
+import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.RiemannSphere
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.RiemannSphere
+import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 public import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of a pseudoholomorphic sphere is the area of its class

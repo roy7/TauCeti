@@ -20,6 +20,8 @@ import TauCeti.GroupTheory.Perm.FinThree.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 -- Non-public: `TauCeti.commutatorSet_pow_subset_commutator`, in one proof only.
 import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The commutator subgroup of the general linear group

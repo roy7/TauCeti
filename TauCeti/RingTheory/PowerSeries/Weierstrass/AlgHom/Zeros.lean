@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
 
 import TauCeti.RingTheory.PowerSeries.Evaluation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Finitely many zeros of a power series over a discrete valuation ring

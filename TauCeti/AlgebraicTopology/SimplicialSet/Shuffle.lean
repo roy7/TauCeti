@@ -10,11 +10,14 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.Order.Fin.Tuple
 public import Mathlib.AlgebraicTopology.SimplicialSet.ProdStdSimplexOne
-public import TauCeti.Algebra.Homology.Monoidal.Summand
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 import Mathlib.Tactic.FinCases
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # The shuffle map

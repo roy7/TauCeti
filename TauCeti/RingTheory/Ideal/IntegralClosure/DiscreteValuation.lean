@@ -7,10 +7,12 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.EssentialFiniteness
-public import TauCeti.RingTheory.Ideal.IntegralClosure.Valuation
+import TauCeti.RingTheory.Ideal.IntegralClosure.Valuation
 import TauCeti.RingTheory.DiscreteValuationRing.Domination
 import TauCeti.RingTheory.Ideal.IntegralClosure.MinimalPrimes
 import TauCeti.RingTheory.Valuation.Ideal.Map
+public import TauCeti.RingTheory.Ideal.IntegralClosure
+public import TauCeti.RingTheory.Valuation.Center
 
 /-!
 # The valuative criterion for integral closure over a Noetherian ring

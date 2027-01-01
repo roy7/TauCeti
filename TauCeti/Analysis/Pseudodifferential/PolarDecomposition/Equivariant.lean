@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.PolarDecomposition
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Equivariance of the polar decomposition of a homogeneous symbol

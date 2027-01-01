@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Solver
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
+import TauCeti.Data.ZMod.ValMinAbs
 
 /-!
 # The rational Dixon computation for the cyclic group of order two

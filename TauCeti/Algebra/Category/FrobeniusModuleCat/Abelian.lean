@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.CategoryTheory.Preadditive.EndoFunctor
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Limits
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
-public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.AbelianImages
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import Mathlib.RingTheory.Finiteness.Prod
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The abelian category of difference modules

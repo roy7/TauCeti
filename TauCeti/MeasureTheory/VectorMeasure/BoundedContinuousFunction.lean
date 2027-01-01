@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 public import Mathlib.Analysis.RCLike.Lemmas
 public import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Scalar measures as functionals on bounded continuous functions

@@ -6,11 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Basic
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Basic
+import TauCeti.FieldTheory.KrullTopology
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
 import TauCeti.AlgebraicGeometry.EllipticCurve.Integrality
 import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import TauCeti.Algebra.Module.Torsion.TateModule
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Star.Basic
 
 /-!
 # The `ℓ`-adic Galois representation of an elliptic curve

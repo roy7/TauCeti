@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Lift
+import TauCeti.RingTheory.Perfectoid.PreTilt.Lift
 
 import TauCeti.Algebra.Algebra.Hom.RingHom
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maps into the tilts of `p`-adic tests are corepresentable

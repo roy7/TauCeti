@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Differential
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.WeightTorus
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Serre
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Coroot differentials of the short-root F₄ carrier over 𝔽₂

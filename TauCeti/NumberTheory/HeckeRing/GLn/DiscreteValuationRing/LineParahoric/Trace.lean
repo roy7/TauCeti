@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.LineParahoric.HeckeOperator
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.LineParahoric.HeckeOperator
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-import TauCeti.RepresentationTheory.HeckeOperator.Basic
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
 import TauCeti.Analysis.InnerProductSpace.LineRelation
 import TauCeti.RepresentationTheory.Stabilizer
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.LineParahoric.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Traces on spherical vectors from traces on the vectors fixed by the stabiliser of a line

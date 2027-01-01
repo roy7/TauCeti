@@ -8,8 +8,12 @@ module
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Triangular
 public import TauCeti.RepresentationTheory.MillerGroup
-public import TauCeti.RepresentationTheory.Multiplier.Rep
+import TauCeti.RepresentationTheory.Multiplier.Rep
 import TauCeti.MeasureTheory.Measure.Real
+public import TauCeti.RepresentationTheory.Multiplier.Basic
+public import TauCeti.MeasureTheory.Group.QuasiInvariant
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+public import Mathlib.MeasureTheory.Function.L2Space
 
 /-!
 # The representations `T_χ` of the triangular group

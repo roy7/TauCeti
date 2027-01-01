@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveExactOrder.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.TateNormalForm
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveExactOrder.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.TateNormalForm
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass
 public import TauCeti.AlgebraicGeometry.ModularCurve.NaiveLevel
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import Mathlib.AlgebraicGeometry.Restrict
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveLevel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveLevel
 public import TauCeti.AlgebraicGeometry.ModularCurve.TatePoint
 
 /-!

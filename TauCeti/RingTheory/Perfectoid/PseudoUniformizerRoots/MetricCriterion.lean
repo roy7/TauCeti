@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Gauge
 
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.RingTheory.Perfectoid.Plus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The metric criterion for perfectoid Tate rings

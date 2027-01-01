@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.LocalField
-public import TauCeti.NumberTheory.LocalField.RingHom.Basic
+import TauCeti.NumberTheory.LocalField.RingHom.Basic
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.Padics.FractionField
 

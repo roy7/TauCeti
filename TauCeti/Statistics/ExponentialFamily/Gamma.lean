@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Gamma
 public import TauCeti.Statistics.Completeness.Basic
-public import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
+import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
 public import TauCeti.Statistics.Sufficiency.Basic
 
 import TauCeti.MeasureTheory.Measure.Tilted
@@ -18,6 +18,7 @@ import TauCeti.Probability.Distributions.Tilted
 import TauCeti.Statistics.ExponentialFamily.Completeness
 import TauCeti.Statistics.ExponentialFamily.Mean.Parametrization
 import TauCeti.Statistics.ExponentialFamily.Sufficiency
+public import TauCeti.Statistics.ExponentialFamily.Basic
 
 /-!
 # The Gamma natural exponential family with known shape

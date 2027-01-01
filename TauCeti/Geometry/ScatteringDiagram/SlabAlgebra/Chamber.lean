@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Grading
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import TauCeti.LinearAlgebra.GradedCorrespondence.Hom
 public import TauCeti.LinearAlgebra.GradedCorrespondence.RestrictScalars
 public import TauCeti.RingTheory.Node.NormalForm

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.AbsoluteGaloisGroup
+import TauCeti.NumberTheory.NumberField.LocalGlobal.AbsoluteGaloisGroup
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
+public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite ramification of continuous first Galois cohomology

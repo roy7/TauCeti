@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Transfer.Diagonal
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.TwoSheets
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.TwoSheets
 public import TauCeti.Geometry.Manifold.Orientation.Cover.LivesOver
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.LocalHomeomorph
 
 /-!
 # The fundamental class of the orientation cover with pulled-back orientation coefficients

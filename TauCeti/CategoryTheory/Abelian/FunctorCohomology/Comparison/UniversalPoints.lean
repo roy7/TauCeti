@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.Corepresentable
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.Corepresentable
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
 public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+public import TauCeti.CategoryTheory.Subfunctor.RelativeFree
 
 /-!
 # Fibre and universal-point criteria for bijective Ext comparisons

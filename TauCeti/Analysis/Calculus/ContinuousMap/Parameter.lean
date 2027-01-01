@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContinuousMap.Local
+import TauCeti.Analysis.Calculus.ContinuousMap.Local
 public import TauCeti.Topology.ContinuousMap.ConstProd
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.Topology.ContinuousMap.MkD
+public import TauCeti.Analysis.Calculus.ContinuousMap.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Superposition on continuous maps with an outer map depending on a parameter

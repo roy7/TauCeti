@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The invariant exterior algebra of a Lie algebra with nondegenerate Killing form

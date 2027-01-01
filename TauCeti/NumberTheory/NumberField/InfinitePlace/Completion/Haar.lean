@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 
 /-!
 # Haar scaling at infinite places

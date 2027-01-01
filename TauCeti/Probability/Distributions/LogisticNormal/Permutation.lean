@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.LogisticNormal.Basic
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Relabeling the categories of a logistic-normal law

@@ -5,13 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Basic
 public import TauCeti.Analysis.Semigroups.Similarity
 import TauCeti.Analysis.InnerProductSpace.Parseval
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.Semigroups.Generator.Similarity
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Semigroup evolution in a basis of generator eigenvectors

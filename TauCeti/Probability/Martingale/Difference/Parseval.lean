@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.L2Space
 public import TauCeti.Probability.Martingale.OnCover
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homotopy
-public import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Instances.Icc
 
 /-!
 # Time reparametrization, reversal and concatenation of diffeotopies

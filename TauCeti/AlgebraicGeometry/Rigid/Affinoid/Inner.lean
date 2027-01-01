@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.SupSeminorm
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.SupSeminorm
 public import TauCeti.RingTheory.Affinoid.Pushout.Basic
 public import TauCeti.RingTheory.Affinoid.Restricted
 public import TauCeti.RingTheory.Affinoid.SupSeminorm
@@ -15,6 +15,10 @@ import TauCeti.RingTheory.Affinoid.MaximumModulus
 import TauCeti.RingTheory.Affinoid.PowerBounded
 import TauCeti.RingTheory.Affinoid.QuotientNorm
 import TauCeti.RingTheory.Affinoid.ValueGroup
+public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Presheaf
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relatively compact affinoid subdomains

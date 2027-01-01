@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 
 /-!
 # The support of the distributional section of a section

@@ -5,14 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Decomposition
-public import TauCeti.Probability.Distributions.Stable.IntegrableExpMul
+import TauCeti.Probability.Distributions.Stable.Decomposition
+import TauCeti.Probability.Distributions.Stable.IntegrableExpMul
 import TauCeti.Probability.Distributions.Stable.Operations
 import TauCeti.Probability.Distributions.Stable.Transforms
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.CompoundPoisson.Transforms
 import TauCeti.Probability.Distributions.Pareto.Basic
 import TauCeti.Probability.Moments.Basic
+public import TauCeti.Probability.Distributions.Stable.Basic
 
 /-!
 # Exact exponential domains of scalar stable laws

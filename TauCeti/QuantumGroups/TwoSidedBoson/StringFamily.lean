@@ -9,6 +9,9 @@ public import TauCeti.QuantumGroups.TwoSidedBoson.Decomposition
 public import TauCeti.QuantumGroups.TwoSidedBoson.Lattice
 import TauCeti.RingTheory.Ideal.Operations.LinearMap
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.FiniteOrder
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lattices stable under Kashiwara's operators on both sides

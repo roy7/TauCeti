@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Closure
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Closure
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Projective models by closure in projective space

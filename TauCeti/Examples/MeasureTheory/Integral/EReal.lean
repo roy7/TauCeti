@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Integral.EReal.Linear
+import TauCeti.MeasureTheory.Integral.EReal.Linear
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.SpecialFunctions.Integrability.Rpow
+public import TauCeti.MeasureTheory.Integral.EReal.Basic
 
 /-!
 # The extended-real integral of `x⁻¹` on `(-1, 1)`

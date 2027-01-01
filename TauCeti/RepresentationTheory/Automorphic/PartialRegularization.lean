@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Basis.NonnegRepr.Incidence
 public import TauCeti.RepresentationTheory.Automorphic.Regularization
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Topology.Algebra.Module.Baire
+public import TauCeti.RepresentationTheory.Automorphic.ArthurFamily
 
 /-!
 # Partial regularization over a closed face

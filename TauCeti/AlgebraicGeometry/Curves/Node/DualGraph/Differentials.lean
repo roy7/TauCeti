@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Genus
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Genus
 public import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Differentials
 import TauCeti.AlgebraicGeometry.Curves.Differentials
+public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.RingTheory.Nagata
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Differentials of the normalization twisted by the points over the nodes: degrees

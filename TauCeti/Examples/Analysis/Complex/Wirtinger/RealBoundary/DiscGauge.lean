@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.RealBoundary.DiscGauge
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Disc
-public import TauCeti.Analysis.Sobolev.W1p.Infinity
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Disc
+import TauCeti.Analysis.Sobolev.W1p.Infinity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Endpoint checks for the real-trace disc kernel

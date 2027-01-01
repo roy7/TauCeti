@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
 public import TauCeti.Algebra.TemperleyLieb.NormalForm
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The single-clasp recursion

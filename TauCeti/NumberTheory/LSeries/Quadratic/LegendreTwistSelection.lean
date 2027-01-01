@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.LegendreTwist
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.LegendreTwist
 public import TauCeti.NumberTheory.LSeries.Quadratic.TwistSelection
+public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.LegendreTwist
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # Bad-prime counts for Legendre twists

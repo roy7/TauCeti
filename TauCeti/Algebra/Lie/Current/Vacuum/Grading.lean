@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Current.Grading
 public import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Grading
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Eigenspace.Separation
 
 /-!
 # Natural creation-degree grading of affine vacuum modules

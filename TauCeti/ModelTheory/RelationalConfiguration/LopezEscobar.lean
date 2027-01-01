@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Basic
-public import TauCeti.ModelTheory.Interpolation.Craig
-public import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.Interpolation.Craig
+import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
 import Mathlib.Topology.MetricSpace.PiNat
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The López–Escobar theorem and sentence separation

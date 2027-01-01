@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Smooth
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Smooth
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.HopfAlgebroid
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Smooth projections of the affine Weierstrass groupoid

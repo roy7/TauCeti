@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import Mathlib.CategoryTheory.Abelian.Ext
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.Embedding.MapExtend
 public import TauCeti.Algebra.Homology.LinearYoneda
 
 /-!

@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.AInfinity.Bimodule.OfUngraded
 import TauCeti.Algebra.BigOperators.Fin.SplitAt
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer gradings of morphisms and homotopies of ungraded `A∞` bimodules in characteristic two

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Conjugation
 public import TauCeti.Analysis.Normed.Operator.IntrinsicStar
-public import TauCeti.Analysis.Pseudodifferential.Elliptic
+import TauCeti.Analysis.Pseudodifferential.Elliptic
 public import TauCeti.Analysis.Pseudodifferential.LinearChange
-public import TauCeti.Analysis.Pseudodifferential.Quantization
+import TauCeti.Analysis.Pseudodifferential.Quantization
 import TauCeti.Analysis.InnerProductSpace.Adjoint.Scalar
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Complex conjugation of quantizations

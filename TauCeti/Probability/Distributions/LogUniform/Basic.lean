@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Basic
-public import TauCeti.Probability.Distributions.Uniform.Quantile
-public import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.Uniform.Quantile
+import TauCeti.Probability.Quantile.Map
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.Probability.Quantile
 
 /-!
 # The log-uniform distribution

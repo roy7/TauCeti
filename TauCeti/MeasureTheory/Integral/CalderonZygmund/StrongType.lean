@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Adjoint
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.WeakType
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.General
+import TauCeti.MeasureTheory.Function.Lp.Adjoint
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.WeakType
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.General
 import TauCeti.Data.ENNReal.Inv
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Singular integral operators of strong type `(p, p)` for `1 < p < ∞`

@@ -8,10 +8,12 @@ module
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.Topology.Sets.Closeds
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Supported kernels of coherent modules

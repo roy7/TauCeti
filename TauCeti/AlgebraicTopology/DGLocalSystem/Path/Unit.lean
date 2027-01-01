@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint along the paths from a point to itself

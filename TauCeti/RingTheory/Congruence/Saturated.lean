@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Congruence.Subtractive
+import TauCeti.RingTheory.Congruence.Subtractive
+public import TauCeti.Algebra.Module.Submodule.Subtractive
+public import TauCeti.RingTheory.Congruence.Ideal
 
 /-! # Ideals saturated for a congruence
 

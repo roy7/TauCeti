@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.DeltaRing.QDividedPower
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Module.Rat
 import TauCeti.RingTheory.PowerSeries.QInteger
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The `q`-divided power operation on power series

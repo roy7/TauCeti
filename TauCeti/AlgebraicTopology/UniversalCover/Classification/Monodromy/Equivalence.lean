@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Reconstruction
-public import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Reconstruction
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
 public import TauCeti.Topology.Covering.Monodromy.Transitive
+import TauCeti.Topology.Covering.Monodromy.Full
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Covers are classified by fundamental-groupoid actions

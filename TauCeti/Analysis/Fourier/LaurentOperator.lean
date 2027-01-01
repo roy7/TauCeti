@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Multiplier
+import TauCeti.MeasureTheory.Function.LpSeminorm.Multiplier
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # Laurent operators on circle `L²`

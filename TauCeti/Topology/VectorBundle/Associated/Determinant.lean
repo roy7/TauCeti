@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Topology.VectorBundle.Associated.Basic
 public import TauCeti.Topology.VectorBundle.Determinant
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Determinant lines of associated vector bundles

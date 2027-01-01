@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Rigidity
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Rigidity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Minimization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.PiecewisePath
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Uniqueness of constant-speed minimizers in a normal neighbourhood

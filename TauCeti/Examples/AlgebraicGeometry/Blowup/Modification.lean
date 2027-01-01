@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.AlgebraicGeometry.Blowup.IsoLocus
-public import TauCeti.AlgebraicGeometry.Blowup.Modification
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
+import TauCeti.AlgebraicGeometry.Blowup.IsoLocus
+import TauCeti.AlgebraicGeometry.Blowup.Modification
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 
 /-!
 # Examples: the blowup of the affine plane at the origin is a modification

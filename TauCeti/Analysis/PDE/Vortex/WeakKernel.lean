@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
-public import TauCeti.Analysis.PDE.Vortex.Sobolev.Scale
+import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+import TauCeti.Analysis.PDE.Vortex.Sobolev.Scale
 import TauCeti.Analysis.Distribution.TestFunction.Approximation
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.MeasureTheory.Function.L2Space
 import Mathlib.Algebra.Module.Submodule.Equiv
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+public import TauCeti.Analysis.PDE.Vortex.RightInverse
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weak `L²` kernel of the gauge-fixed vortex operator

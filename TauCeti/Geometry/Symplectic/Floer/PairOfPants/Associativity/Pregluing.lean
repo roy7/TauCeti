@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Adjoint
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.MovingEnds
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pre-gluing a Floer cylinder at the ends of the associativity family

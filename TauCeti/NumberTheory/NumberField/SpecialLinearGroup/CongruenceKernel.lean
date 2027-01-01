@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Kernel
 import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Mennicke
 import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Kubota
+import TauCeti.NumberTheory.NumberField.Units.Torsion.Basic
 
 /-!
 # The congruence subgroup property fails over totally complex number fields

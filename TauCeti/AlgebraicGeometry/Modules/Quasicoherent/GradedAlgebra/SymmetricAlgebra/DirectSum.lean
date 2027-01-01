@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Algebra.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.AlgebraicGeometry.Modules.Algebra.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.CategoryTheory.Monoidal.EqToHom
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.DirectSum
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The symmetric algebra of a quasicoherent sheaf is free

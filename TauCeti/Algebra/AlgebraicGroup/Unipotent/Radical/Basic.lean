@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Augmentation
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.Trivial
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Candidates for the unipotent radical

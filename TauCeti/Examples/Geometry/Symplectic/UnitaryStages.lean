@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Determinant
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Stages
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: reduction in stages for `T*U(n)`

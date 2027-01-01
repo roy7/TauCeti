@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Standard
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Based
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Based
 
 /-!
 # Graph–Frobenius Steinberg endomorphisms are based

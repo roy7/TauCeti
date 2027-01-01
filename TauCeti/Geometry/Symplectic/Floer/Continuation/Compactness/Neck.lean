@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The continuation cylinder breaking off along a long continuation neck in a closed manifold

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.OfFn
-public import TauCeti.Geometry.Neuromanifold.Convolution.Composition
+import TauCeti.Geometry.Neuromanifold.Convolution.Composition
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Degree.Lemmas
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.Polynomial.OfFn
+public import TauCeti.Geometry.Neuromanifold.Convolution.Chain
+public import Mathlib.Tactic.Continuity
 
 /-!
 # A linear convolutional network is one convolution

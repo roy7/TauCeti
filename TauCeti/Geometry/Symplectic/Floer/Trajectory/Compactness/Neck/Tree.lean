@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.BrokenLimit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.BrokenLimit
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Germ
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Tree
 import TauCeti.Topology.MetricSpace.Pseudo.Prod
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Regularity
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bubble trees on the levels breaking off along a long neck

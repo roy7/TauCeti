@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.Offset
+import TauCeti.Algebra.Homology.CochainComplex.Offset
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Dual
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Complex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationSystem
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.LinearAlgebra.Pi
 
 /-!
 # Morse cochains with values in a local system

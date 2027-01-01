@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.SimpleRing.Defs
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.Algebra.Azumaya.BaseChange
+import TauCeti.Algebra.Azumaya.BaseChange
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Flat.LocallyFree
 import Mathlib.RingTheory.SimpleRing.Congr
 import TauCeti.RingTheory.LocalProperties.Fiber
+public import Mathlib.Algebra.Azumaya.Defs
 
 /-!
 # Homomorphisms out of an Azumaya algebra

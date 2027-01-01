@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.RingTheory.RingHom.Etale
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Kaehler
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Kaehler
 import Mathlib.Algebra.Category.Ring.Epi
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Regularity
 import TauCeti.RingTheory.Etale.KaehlerRank
 import TauCeti.RingTheory.Unramified.Epi
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Differentials of smooth affine groups and étale epimorphisms

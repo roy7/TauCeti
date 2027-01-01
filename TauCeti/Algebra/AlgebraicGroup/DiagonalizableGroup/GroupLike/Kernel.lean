@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Kernel
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.GroupLikeEvaluation
+import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 
 /-!
 # Kernels in intrinsic character coordinates

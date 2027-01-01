@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Coordinate
 -- Non-public: the commutant coordinates of a `2 × 2` matrix, in the proofs only.
 import TauCeti.LinearAlgebra.Matrix.Commute
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The centralizer in `GL₂` of a matrix with nonzero lower-left entry

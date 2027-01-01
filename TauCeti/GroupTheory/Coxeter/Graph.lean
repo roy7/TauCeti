@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Coxeter.Artin
 public import TauCeti.GroupTheory.Coxeter.Matrix
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
+import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # The simply laced Artin presentation of a graph

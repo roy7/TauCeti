@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.H1
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.Twist
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fibres of `H¹(G, H) → H¹(G, T → H)`

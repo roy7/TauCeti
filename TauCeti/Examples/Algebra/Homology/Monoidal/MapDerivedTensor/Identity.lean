@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Identity
+public import Mathlib.Data.Int.Notation
 
 /-!
 # Identity check for the canonical derived tensor comparison

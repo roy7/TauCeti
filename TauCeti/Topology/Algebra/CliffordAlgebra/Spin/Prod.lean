@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Prod
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # Continuity of the Spin homomorphism on orthogonal sums

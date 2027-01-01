@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Integral
-public import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.Analysis.Fourier.Multiplier.Extension
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
 import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Basic
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
@@ -15,6 +15,10 @@ import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+import TauCeti.Analysis.Fourier.Haar.UMDBound
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.PrincipalValue
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Norm convergence of annular Hilbert integrals

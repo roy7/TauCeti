@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.RootSubgroup
 import TauCeti.Algebra.Ring.Commutator
 import TauCeti.LinearAlgebra.Matrix.Step
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The adjacent-long-root Chevalley relation in the short-root F₄ carrier

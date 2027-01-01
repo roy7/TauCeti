@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Distributions.Exponential
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # An exponential variable and an independent variable

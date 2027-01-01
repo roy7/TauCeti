@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.TwoSidedBoson.Transition
+import TauCeti.QuantumGroups.TwoSidedBoson.Transition
 import Mathlib.RingTheory.Nakayama
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RingTheory.Ideal.Operations.LinearMap
 import TauCeti.RingTheory.Ideal.Operations.SMul
+public import TauCeti.QuantumGroups.TwoSidedBoson.Basic
+public import Mathlib.RingTheory.Localization.Submodule
+public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
+public import Mathlib.RingTheory.Jacobson.Radical
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The lattice of a primitive vector and Kashiwara's operators on its two sides

@@ -6,7 +6,7 @@ Authors: Claude
 module
 
 public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
-public import TauCeti.MeasureTheory.Measure.AEMeasurable
+import TauCeti.MeasureTheory.Measure.AEMeasurable
 
 /-!
 # The density of a set upstairs, seen on the base of a measure-preserving map

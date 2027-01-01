@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
 import TauCeti.Algebra.Homology.CochainComplex.Antidiagonal
 import TauCeti.Algebra.Ring.Parity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Poincaré duality for the integral Morse complex

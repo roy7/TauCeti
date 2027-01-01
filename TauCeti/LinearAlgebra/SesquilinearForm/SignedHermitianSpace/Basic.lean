@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
-public import TauCeti.Algebra.Ring.Int.Units
-public import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm

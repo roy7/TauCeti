@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 
-import TauCeti.LinearAlgebra.End.Restrict
+public import TauCeti.LinearAlgebra.End.Restrict
 import TauCeti.RingTheory.Ideal.Extended
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The multiplier ring of a submodule of an algebra

@@ -5,12 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Thom.Isomorphism
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Thom.Isomorphism
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
 import TauCeti.Geometry.Manifold.Morse.Deformation.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
+public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
+public import TauCeti.Topology.VectorBundle.EulerClass
+public import TauCeti.Topology.Order.Sublevel
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+public import TauCeti.Topology.VectorBundle.Subbundle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cohomology across a Morse–Bott level from the Thom isomorphism of the negative normal bundle

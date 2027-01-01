@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Coordinates
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Gap
-public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Euclidean
+import TauCeti.Analysis.Calculus.WittenLaplacian.Coordinates
+import TauCeti.Analysis.Calculus.WittenLaplacian.Gap
+import TauCeti.Geometry.Manifold.DeRham.CompactSupport
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Euclidean
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Basis
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Coordinates
+public import TauCeti.Analysis.Calculus.WittenLaplacian.Quadratic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The harmonic-oscillator model of the Witten Laplacian of a Euclidean space

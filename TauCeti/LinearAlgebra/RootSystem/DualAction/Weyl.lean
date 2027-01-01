@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.DualAction.Cocharacter
+import TauCeti.LinearAlgebra.RootSystem.DualAction.Cocharacter
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.FixedWeylGroup
+public import TauCeti.LinearAlgebra.RootSystem.Cocharacter
+public import TauCeti.Algebra.Group.Action.End
 
 /-!
 # The Weyl group action on the coweight space

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Subalgebra.Rationalization
+import TauCeti.Algebra.Lie.Subalgebra.Rationalization
 public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Rationalizing the Chevalley Lie lattice

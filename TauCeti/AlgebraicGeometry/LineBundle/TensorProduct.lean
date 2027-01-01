@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.TensorProduct.Closure
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Associator
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.TensorProduct.Closure
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Associator
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import TauCeti.CategoryTheory.Monoidal.Epi
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 
 /-!
 # Tensor products of line bundles

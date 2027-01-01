@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Tensor.Tucker
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.LinearAlgebra.Matrix.Rank.Closed
 import TauCeti.LinearAlgebra.Matrix.Rank.Factorization
+import TauCeti.Analysis.Matrix.Frobenius
 
 /-!
 # The tensor-train format

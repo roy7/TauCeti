@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
 public import TauCeti.RepresentationTheory.Smooth.Admissible
 import TauCeti.Topology.Algebra.Group.FiniteType
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Admissibility of smooth coinduced representations

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.Topology.Algebra.Polynomial.Basic
 public import Mathlib.Algebra.Polynomial.Taylor
 public import Mathlib.Algebra.Polynomial.Roots
 import TauCeti.Algebra.Polynomial.Taylor
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Topology.LocallyConstant.Basic
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # Multiplicities along continuous polynomial sections

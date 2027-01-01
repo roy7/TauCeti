@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Tail
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Tail
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Basic
 import Mathlib.Algebra.Order.Field.Pointwise
 import TauCeti.LinearAlgebra.Matrix.Pfaffian.Determinant
@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Integral.Determinant.DeBruijn
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Pfaffian
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Dilation
+public import TauCeti.MeasureTheory.Function.L2Space.HalfLineTranslate
 
 /-!
 # The largest particle of the Hermite ensemble at `β = 1`

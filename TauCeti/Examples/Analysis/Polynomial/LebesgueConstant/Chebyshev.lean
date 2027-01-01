@@ -11,6 +11,7 @@ import Mathlib.Tactic.Inclusion.Extension.IntervalDyadicReal.Division
 import Mathlib.Tactic.Inclusion.Extension.IntervalDyadicReal.Sin
 import Mathlib.Tactic.Inclusion.Extension.IntervalDyadicReal.Tactic
 import TauCeti.Analysis.Polynomial.LebesgueConstant.Chebyshev
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Small Lebesgue constants of Chebyshev points

@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spatial metric of a spacetime

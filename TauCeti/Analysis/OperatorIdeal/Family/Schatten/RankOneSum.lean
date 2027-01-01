@@ -9,6 +9,8 @@ public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
 import TauCeti.Analysis.InnerProductSpace.Operator.OrthogonalSum
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Schmidt
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Pinching
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schatten gauges of finite sums of orthogonal rank-one operators

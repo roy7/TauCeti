@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Prod
+import TauCeti.Algebra.Algebra.Prod
 public import Mathlib.Algebra.Star.Module
 public import Mathlib.Data.Set.Card
 public import Mathlib.RingTheory.Idempotents

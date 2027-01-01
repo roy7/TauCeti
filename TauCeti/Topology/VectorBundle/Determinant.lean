@@ -8,13 +8,16 @@ module
 public import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
 public import TauCeti.LinearAlgebra.Determinant.Line
 public import TauCeti.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.FiberBundle.Trivialization
 public import TauCeti.Topology.VectorBundle.FiniteRank.ExteriorPower
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 public import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+public import Mathlib.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The determinant line bundle of a vector bundle

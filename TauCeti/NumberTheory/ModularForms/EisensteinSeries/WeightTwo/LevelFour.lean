@@ -12,6 +12,8 @@ import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
 import TauCeti.NumberTheory.Divisors
 import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-two form `∑_{n odd} σ(n) qⁿ` on `Γ₀(4)`

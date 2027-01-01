@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.ContinuousCohomology
-public import TauCeti.Algebra.Lie.Current.Perfect
+import TauCeti.Algebra.Lie.Current.ContinuousCohomology
+import TauCeti.Algebra.Lie.Current.Perfect
 public import TauCeti.Algebra.Lie.Extension.Topology
-public import TauCeti.Algebra.Lie.Perfect
+import TauCeti.Algebra.Lie.Perfect
 
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Killing.Perfect
+public import TauCeti.Algebra.Lie.Current.ResidueCocycle
+public import TauCeti.Algebra.Lie.Current.Topology
+import TauCeti.Algebra.Lie.Killing.InvariantForm
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # Universal maps from residue extensions

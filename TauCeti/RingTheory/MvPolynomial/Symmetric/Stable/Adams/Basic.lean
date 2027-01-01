@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Map
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Adams operations on the symmetric functions

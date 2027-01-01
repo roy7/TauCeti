@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Extension
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Extension
 import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
 import TauCeti.Algebra.Homology.ModuleCat.Extend
 import Mathlib.LinearAlgebra.TensorProduct.Prod
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.DerivedCochains
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Complex
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Euler characteristic of the derived cohomology of the tame group

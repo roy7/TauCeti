@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Ba
 
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 
 /-!
 # Relative group homology as the homology of a quotient complex

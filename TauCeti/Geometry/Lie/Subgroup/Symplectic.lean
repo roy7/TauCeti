@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Exponential.Matrix.Symplectic
+import TauCeti.Geometry.Lie.Exponential.Matrix.Symplectic
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.Geometry.Lie.Subgroup.Units
+import TauCeti.Topology.Algebra.SymplecticGroup
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The Lie algebra of the symplectic group, and its exponential

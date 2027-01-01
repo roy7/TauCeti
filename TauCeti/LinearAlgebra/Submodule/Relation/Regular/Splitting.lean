@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Submodule.Relation.Projective
+import TauCeti.LinearAlgebra.Submodule.Relation.Projective
 public import TauCeti.LinearAlgebra.Submodule.Relation.Regular.Basic
 import TauCeti.LinearAlgebra.LinearMap.Comp
 import Mathlib.Tactic.Abel
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Compatible lifts of the regular quotient of a linear relation

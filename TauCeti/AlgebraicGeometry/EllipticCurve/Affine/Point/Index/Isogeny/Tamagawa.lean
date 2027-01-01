@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Ratio
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AdicCompletion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AdicCompletion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.ObstructionExponent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Tamagawa.Product
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FinitePoint
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Index
@@ -18,6 +18,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Isogeny
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.NumberTheory.LocalField.MaximalPrime
+import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralReduction
+import TauCeti.NumberTheory.LocalField.Henselian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The local Kummer ratio at a finite place, through Tamagawa numbers

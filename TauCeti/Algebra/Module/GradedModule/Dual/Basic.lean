@@ -7,9 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.Dual.Defs
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Algebra.Module.GradedModule.Trivial
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.LinearMap
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.DirectSum.Component
 

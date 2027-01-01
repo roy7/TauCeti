@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Grassmannian.StableLocus
+import TauCeti.RingTheory.Grassmannian.StableLocus
 public import TauCeti.RingTheory.Grassmannian.Localization
 public import TauCeti.RingTheory.Spectrum.Prime.Rank.Fiber
 

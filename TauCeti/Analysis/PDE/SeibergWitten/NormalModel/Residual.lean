@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.MovingVortex
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 
 /-!
 # The residual of the physical section at a moving family of plane vortices

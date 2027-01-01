@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Product.NoOppositeCovectors
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import TauCeti.Algebra.Module.Conic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
@@ -14,6 +14,12 @@ import TauCeti.Analysis.Convolution.ConeDecay
 import TauCeti.Analysis.Distribution.TestFunction.FourierAtom
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Analysis.Normed.Module.OppositeCones
+import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
+public import TauCeti.Analysis.Distribution.SingularSupport
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Analysis.Distribution.Gluing
+import TauCeti.Analysis.Distribution.Support
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of distributions under the wave front condition

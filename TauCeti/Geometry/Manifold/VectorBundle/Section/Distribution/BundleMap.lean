@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Contract
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
-public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 

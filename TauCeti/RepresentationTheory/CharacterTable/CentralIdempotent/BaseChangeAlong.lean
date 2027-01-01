@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.BaseChange.Along
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
 import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent.Split
 import TauCeti.RepresentationTheory.Intertwining.Semilinear
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Normalized character sums under extension of scalars along a ring homomorphism

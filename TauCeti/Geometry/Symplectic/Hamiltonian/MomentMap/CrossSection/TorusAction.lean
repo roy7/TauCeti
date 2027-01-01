@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
+import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Submanifold
-public import TauCeti.Geometry.Manifold.GroupAction.Restrict
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
+import TauCeti.Geometry.Manifold.GroupAction.Restrict
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The torus action on the symplectic cross-section `{x ∈ U | μ x ∈ 𝔪°}`

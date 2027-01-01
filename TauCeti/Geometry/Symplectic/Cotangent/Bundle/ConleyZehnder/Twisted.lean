@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Standard.Rotation
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry.ApplyEq
 import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.Lagrangian
 import TauCeti.Topology.UnitInterval.Contractible
+public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.Cylinder
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+public import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index in twisted vertical frames of a cotangent bundle

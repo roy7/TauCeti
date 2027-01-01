@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.NormedSpace
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.NormedSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 
 /-!
 # Radial calculus on open subsets of the real line

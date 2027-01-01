@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.ProfileBases
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.ProfileBases
 public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
 import Mathlib.MeasureTheory.MeasurableSpace.NCard
 import TauCeti.Data.Matrix.Countable
@@ -19,6 +19,13 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.ProfileBases
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Finite volume of the arithmetic quotients of adelic unitary groups

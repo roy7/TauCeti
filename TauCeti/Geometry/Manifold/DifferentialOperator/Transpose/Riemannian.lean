@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Existence
-public import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Existence
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Exp
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Formal transposes with respect to the Riemannian volume

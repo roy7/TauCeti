@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.WittenIntegral
 import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
 import TauCeti.Geometry.Manifold.Morse.Stable.ClosedOneForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integration map in degree one detects exactness

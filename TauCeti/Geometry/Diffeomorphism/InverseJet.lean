@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Evaluation
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
-public import TauCeti.Topology.Homeomorph.Family
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+import TauCeti.Topology.Homeomorph.Family
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuity of inverse evaluation and first coordinate derivatives

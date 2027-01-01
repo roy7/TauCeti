@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.HilbertIdeal
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
 import TauCeti.RingTheory.GradedAlgebra.Subalgebra
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # The Hilbert ideal of a linear group action

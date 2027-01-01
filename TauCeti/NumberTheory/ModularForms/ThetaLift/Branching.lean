@@ -8,6 +8,10 @@ module
 public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Columns
 public import TauCeti.NumberTheory.ThetaLift.LiftDiagram
 import Mathlib.Tactic.Ring
+import Mathlib.Order.SuccPred.Nat
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Tactic.Positivity.Basic
 
 /-!
 # The branching exponent of a definite theta-lift chain

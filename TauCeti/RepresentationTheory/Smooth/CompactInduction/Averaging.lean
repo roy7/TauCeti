@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Action
 public import TauCeti.RepresentationTheory.Smooth.Induction.Invariants
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Averaging vectors into a compact induction

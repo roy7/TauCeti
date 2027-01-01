@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HoffmanWielandt.Basic
-public import TauCeti.Analysis.InnerProductSpace.HoffmanWielandt.Singular
+import TauCeti.Analysis.InnerProductSpace.HoffmanWielandt.Basic
+import TauCeti.Analysis.InnerProductSpace.HoffmanWielandt.Singular
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hoffman–Wielandt inequality for Hermitian matrices

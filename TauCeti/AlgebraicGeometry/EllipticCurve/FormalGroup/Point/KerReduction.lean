@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Range
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Range
 -- Proof-only: `O_u` is Henselian.
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.AdicCompletion
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The formal group is the kernel of reduction

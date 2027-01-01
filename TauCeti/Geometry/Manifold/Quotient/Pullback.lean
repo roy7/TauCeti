@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Covering.Equivariant
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # Manifold comparison with the pullback of an orbit space

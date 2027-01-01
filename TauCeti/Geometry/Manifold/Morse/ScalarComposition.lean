@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Inv
-public import TauCeti.Analysis.Calculus.Morse.ScalarComposition
-public import TauCeti.Geometry.Manifold.Morse.Index
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Analysis.Calculus.Morse.ScalarComposition
+import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Scalar reparametrization of manifold Morse functions

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.SpectralSequence.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Colimits of spectral sequences

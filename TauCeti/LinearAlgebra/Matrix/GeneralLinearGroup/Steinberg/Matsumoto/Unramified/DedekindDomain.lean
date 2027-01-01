@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumot
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Extension
 
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
 
 /-!
 # The unramified subgroup of `K₂` of the fraction field of a Dedekind domain

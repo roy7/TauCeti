@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Bott
-public import TauCeti.Analysis.InnerProductSpace.Hemisphere
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Dynamics.Flow.Stable
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
+import TauCeti.Geometry.Manifold.Morse.Sphere.Bott
+import TauCeti.Analysis.InnerProductSpace.Hemisphere
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Dynamics.Flow.Stable
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Dynamics.Flow.FixedLevel
 import TauCeti.Topology.Homeomorph.SetCongr
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
@@ -18,6 +18,14 @@ import TauCeti.Topology.Order.IntermediateValue
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Geometry.Manifold.Morse.Trajectory
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Trajectory
+import TauCeti.Geometry.Manifold.Morse.Sphere.Degenerate
+import TauCeti.Geometry.Manifold.Morse.GradientFlow
+public import TauCeti.Dynamics.Flow.ConnectingOrbit
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gradient trajectories of functions of the height run along meridians

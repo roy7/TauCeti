@@ -9,6 +9,13 @@ public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interpolation
+import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nodal interpolation of products with a cutoff function

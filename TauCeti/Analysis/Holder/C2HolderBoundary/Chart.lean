@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.Holder.MeanValue
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Graph charts of a domain with `C^{2,α}` boundary

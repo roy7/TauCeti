@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Exit.Exhaustion
+import TauCeti.Probability.Process.Exit.Exhaustion
 public import TauCeti.Probability.BrownianMotion.Geometric.Basic
+public import Mathlib.Dynamics.HittingTime
 
 /-!
 # Expanding spot-domain exits

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Averaging.Basic
-public import TauCeti.Analysis.Pseudodifferential.Integral.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Integral.Sobolev
 public import TauCeti.Analysis.Sobolev.BesselPotential.ChangeOfVariables
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # Averaged symbols as Bochner integrals of Sobolev operators

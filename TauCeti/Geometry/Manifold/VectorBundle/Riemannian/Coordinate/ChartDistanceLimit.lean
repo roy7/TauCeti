@@ -5,11 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Gluing.ChartDistance
-public import TauCeti.Geometry.Manifold.Gluing.RiemannianMetric
+import TauCeti.Geometry.Manifold.Gluing.ChartDistance
+import TauCeti.Geometry.Manifold.Gluing.RiemannianMetric
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Bilinear
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.Gluing.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Riemannian metrics on realized chart-distance limits

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors, Jon Crall, GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.SpanProjection
-public import TauCeti.Analysis.InnerProductSpace.Projection.PrincipalAngle
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.SpanProjection
+import TauCeti.Analysis.InnerProductSpace.Projection.PrincipalAngle
 public import TauCeti.Analysis.InnerProductSpace.Projection.FrobeniusSine
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+public import TauCeti.Analysis.InnerProductSpace.Frame.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The overlap operator of two finite families and their principal cosines

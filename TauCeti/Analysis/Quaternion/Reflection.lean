@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.Algebra.Quaternion.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Reflection and real affine changes of Fueter regular functions

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Meromorphic.Order
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import Mathlib.NumberTheory.LSeries.Linearity
 import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Complex
 import TauCeti.NumberTheory.LSeries.Convergence
@@ -16,6 +16,11 @@ import TauCeti.NumberTheory.LSeries.RiemannZeta.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
 import TauCeti.NumberTheory.ModularForms.LFunction.Abscissa
 import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.NumberTheory.LSeries.Convergence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Checks for the abscissa of convergence

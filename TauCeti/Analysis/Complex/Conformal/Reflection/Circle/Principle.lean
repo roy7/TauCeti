@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Reflection.Circle.Conjugate
-public import TauCeti.Analysis.Complex.Conformal.Removability.Circle
+import TauCeti.Analysis.Complex.Conformal.Removability.Circle
+import TauCeti.Geometry.Euclidean.Inversion
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Schwarz reflection principle across a circle

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.PowerBounded
-public import TauCeti.RingTheory.Affinoid.ValueGroup
+import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Affinoid.ValueGroup
 public import Mathlib.Analysis.Normed.Unbundled.SmoothingSeminorm
 
 import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
 
 /-!
 # The supremum seminorm as a spectral radius

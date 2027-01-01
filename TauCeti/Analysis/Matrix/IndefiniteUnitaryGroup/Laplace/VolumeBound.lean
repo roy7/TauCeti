@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NormBall
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NormBall
 import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.MeasureTheory.Integral.Bochner.ReCone
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Volumes of norm balls bounded by an integral

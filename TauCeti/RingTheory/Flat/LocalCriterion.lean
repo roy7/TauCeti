@@ -34,6 +34,9 @@ import TauCeti.RingTheory.Ideal.ArtinRees
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.TensorProduct.Finite
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The local criterion for flatness

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Free.Cover
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kernel
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Ideal
+import TauCeti.Algebra.Lie.Free.Cover
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kernel
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Ideal
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Map
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Powers
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # Injectivity of PBW symmetrization

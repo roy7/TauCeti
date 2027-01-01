@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
-public import TauCeti.Combinatorics.PermutationTriple.IsoClass
+import TauCeti.Combinatorics.PermutationTriple.IsoClass
 import all TauCeti.Algebra.GroupAction.PermutationRepresentation
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
 
 /-!
 # Associated covers of permutation triples

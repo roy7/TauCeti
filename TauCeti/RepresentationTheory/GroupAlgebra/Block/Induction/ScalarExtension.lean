@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.ScalarExtension
+public import TauCeti.Algebra.MonoidAlgebra.Center
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Block induction under scalar extension

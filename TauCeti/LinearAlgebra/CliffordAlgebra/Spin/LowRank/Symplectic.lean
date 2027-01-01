@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Five
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Five
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Symplectic
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.Algebra.CentralSimple.SeparablyClosed

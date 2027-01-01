@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
-public import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
+import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
 
 /-!
 # Modular functions integral over the coefficients and the modular invariant

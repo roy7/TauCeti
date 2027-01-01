@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Torsion
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Torsion
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.LinearAlgebra.Determinant.IdSub
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.LinearAlgebra.Determinant
+import TauCeti.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The first cohomology of a mapping torus

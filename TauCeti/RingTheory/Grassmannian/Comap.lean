@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Grassmannian.StableLocus
-public import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.LinearAlgebra.Submodule.Quotient
 
 import TauCeti.LinearAlgebra.Quotient.Basic
 

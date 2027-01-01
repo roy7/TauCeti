@@ -8,14 +8,19 @@ module
 import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
 public import TauCeti.LinearAlgebra.IntegralLattice.Enriques.NumericalLattice
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.MultiplicativeType
-public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Rank
-public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.NegativeChain
-public import TauCeti.LinearAlgebra.IntegralLattice.Unit
+import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Rank
+import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.NegativeChain
+import TauCeti.LinearAlgebra.IntegralLattice.Unit
 
 import TauCeti.NumberTheory.IntegralLattice.Dyadic.Unimodular
 import TauCeti.LinearAlgebra.Matrix.Cartan.EChainOrder
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Quotient
+import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Numerical classification of square-zero cycles in rank-ten lattices

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Invariants
+import TauCeti.Algebra.Category.ModuleCat.Invariants
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Kronecker
 public import TauCeti.AlgebraicTopology.Singular.Invariants
 public import TauCeti.AlgebraicTopology.Singular.Transfer.Sign
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The Thom isomorphism with coefficients in the orientation local system

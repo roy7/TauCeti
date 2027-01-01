@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Rational
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Rational
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.GaloisModule
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Split tori and the Galois action on characters and cocharacters

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TwoSidedIdeal.Basic
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.PolynomialExtension
+import TauCeti.LinearAlgebra.Matrix.Charpoly.PolynomialExtension
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Amitsur
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Ribet's polynomial

@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.RingTheory.Smooth.Regular
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Connected affine groups are irreducible

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Chains
-public import TauCeti.Order.Filter.Basic
+import TauCeti.Order.Filter.Basic
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 
 /-!
 # Local homology of a set as a colimit over its neighbourhoods

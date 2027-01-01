@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.Geometry.Manifold.DeRham.Wedge
-public import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
 import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Cross.Product
@@ -17,6 +17,13 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.IntegralClass
 import TauCeti.Geometry.Manifold.SmoothSingular.Cross.Torus
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Wedge products of closed two-forms and cup products of integral classes

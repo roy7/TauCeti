@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ImplicitAtlas.LocalHomeomorph
-public import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.Basic
+import TauCeti.Topology.ImplicitAtlas.LocalHomeomorph
+import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.Basic
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Slice.Basic
-import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import TauCeti.Topology.ImplicitAtlas.Basic
+public import TauCeti.Topology.Homeomorph.Action
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # The normal directions of a coordinate change of an implicit atlas

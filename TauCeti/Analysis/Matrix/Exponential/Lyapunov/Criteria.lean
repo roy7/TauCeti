@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Lyapunov.Basic
+import TauCeti.Analysis.Matrix.Exponential.Lyapunov.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import TauCeti.Analysis.Matrix.PositivelyStable
+import TauCeti.LinearAlgebra.Matrix.Lyapunov
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # Lyapunov stability criteria for real matrices

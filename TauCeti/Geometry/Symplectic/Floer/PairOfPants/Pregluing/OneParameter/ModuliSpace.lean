@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.VectorSpace.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.InfinitesimalTranslation
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.InfinitesimalTranslation
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.OneParameter.End
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Decay
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Perturbation
 import TauCeti.Topology.UniformSpace.UniformConvergence.Periodic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.OneParameter.Basic
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
+public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # A regular broken pair of pants is an end of the moduli space

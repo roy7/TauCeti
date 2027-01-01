@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
-public import TauCeti.Topology.VectorBundle.Orientation.Subbundle
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+import TauCeti.Topology.VectorBundle.Orientation.Subbundle
 public import TauCeti.Geometry.Symplectic.Orientation
 public import TauCeti.Geometry.Manifold.Complex.EulerClass
 import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
@@ -17,6 +17,10 @@ import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Comparison
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler number of the generalized tangent bundle

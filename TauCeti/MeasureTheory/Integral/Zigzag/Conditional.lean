@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Zigzag.Basic
+import TauCeti.MeasureTheory.Integral.Zigzag.Basic
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+import TauCeti.MeasureTheory.Integral.Bochner.SimpleFunc
+public import TauCeti.Analysis.Convex.Zigzag
 
 /-!
 # Conditional Jensen inequalities for simple zigzag increments

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
-public import TauCeti.Geometry.Diffeomorphism.Evaluation
-public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Topology
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Topology
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Diffeomorphism.Inversion
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The smooth mapping class group

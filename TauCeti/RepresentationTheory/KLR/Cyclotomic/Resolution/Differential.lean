@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Modules
-public import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
+import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
 import TauCeti.Data.List.TakeDrop
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The differential of the cyclotomic induction resolution

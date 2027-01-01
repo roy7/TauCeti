@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Condensation.SubexponentialMass
+import TauCeti.Probability.Condensation.SubexponentialMass
 import Mathlib.NumberTheory.LSeries.Dirichlet
 import TauCeti.Analysis.SpecificLimits.ReciprocalSeries
 import TauCeti.Probability.Distributions.Zipf.Basic

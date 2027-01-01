@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.B
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 import Mathlib.Algebra.Group.Torsion
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # One-row bideterminants, Gram matrix, hook number, and multinomial span

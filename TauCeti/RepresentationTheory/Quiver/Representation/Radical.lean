@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
-public import TauCeti.RepresentationTheory.Quiver.Representation.KrullSchmidt
-public import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
-public import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
+import TauCeti.RepresentationTheory.Quiver.Representation.KrullSchmidt
+import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
+import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 
 /-!
 # Dimensions of quiver morphisms modulo the radical

@@ -8,7 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Plane.XDy
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Magnetic
 public import TauCeti.Geometry.Symplectic.Cotangent.Fiberwise
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: the magnetic fibre translation on `T*ℝ` and `T*ℝ²`

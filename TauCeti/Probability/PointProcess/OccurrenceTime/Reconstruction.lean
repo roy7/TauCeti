@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Probability.PointProcess.OccurrenceTime.Basic
 public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 public import Mathlib.Probability.IdentDistrib
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import TauCeti.Probability.IdentDistrib.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Reconstruction from ordered occurrence times

@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
 
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Chebyshev centers of sums of Dirac masses

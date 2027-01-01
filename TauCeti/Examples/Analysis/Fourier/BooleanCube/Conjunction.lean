@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.LinearityTest
+import TauCeti.Analysis.Fourier.BooleanCube.LinearityTest
 public import TauCeti.Examples.Analysis.Fourier.BooleanCube.Subcube
 
 /-!

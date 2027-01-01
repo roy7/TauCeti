@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
 import Mathlib.Topology.Baire.CompleteMetrizable
 import Mathlib.Topology.MetricSpace.Polish
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Complete metrizability of spaces of smooth almost complex structures

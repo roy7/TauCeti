@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
 public import TauCeti.NumberTheory.Padics.HeightOneSpectrum.PrimesDividing
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # Local units above a rational integer

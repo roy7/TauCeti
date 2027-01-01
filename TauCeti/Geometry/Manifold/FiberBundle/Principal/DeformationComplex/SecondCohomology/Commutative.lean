@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Commutative
+import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Commutative
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.SecondCohomology.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Components
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The second cohomology of the deformation complex for a commutative structure group

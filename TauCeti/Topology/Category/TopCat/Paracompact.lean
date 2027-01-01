@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.Lindelof
-public import TauCeti.Topology.Category.TopCat.Normal
-public import TauCeti.Topology.Compactness.Paracompact
+import TauCeti.Topology.Category.TopCat.Lindelof
+import TauCeti.Topology.Category.TopCat.Normal
+import TauCeti.Topology.Compactness.Paracompact
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Category.Preorder
+public import Mathlib.CategoryTheory.Limits.IsLimit
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Paracompact sequential colimits

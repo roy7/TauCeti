@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
-public import TauCeti.Data.Finsupp.MonomialOrder.Weight
+import TauCeti.Data.Finsupp.MonomialOrder.Weight
 public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.ToricIdeal.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # The Rees presentation of a weight degeneration of a subalgebra

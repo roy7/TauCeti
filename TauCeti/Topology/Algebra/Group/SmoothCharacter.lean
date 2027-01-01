@@ -10,6 +10,8 @@ public import Mathlib.Topology.LocallyConstant.Algebra
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Smooth characters

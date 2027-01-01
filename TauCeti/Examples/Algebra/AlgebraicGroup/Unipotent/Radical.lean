@@ -12,6 +12,7 @@ public import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Characteristic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for unipotent radicals

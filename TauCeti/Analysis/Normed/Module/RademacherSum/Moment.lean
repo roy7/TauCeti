@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.PiLp
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 import Mathlib.Analysis.MeanInequalitiesPow
 import TauCeti.Algebra.BigOperators.Fin

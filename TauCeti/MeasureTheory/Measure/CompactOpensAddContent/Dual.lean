@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Integral
 import TauCeti.Topology.Sets.CompactOpens
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Distributions are finitely additive functions on compact open sets

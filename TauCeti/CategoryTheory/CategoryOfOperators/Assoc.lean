@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
 public import Mathlib.Logic.Equiv.Fin.Basic
 public import TauCeti.CategoryTheory.Category.Pointed.Fin
-public import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
 
 /-!
 # The category of operators of the associative operad

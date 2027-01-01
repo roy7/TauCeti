@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.LocalLogDeriv
+import TauCeti.Analysis.Complex.LocalLogDeriv
 import Mathlib.Analysis.Complex.Liouville
 import TauCeti.Analysis.Calculus.IteratedDeriv.PartialFractions
 import TauCeti.Analysis.Complex.CanonicalFactor
 import TauCeti.Analysis.Meromorphic.Divisor
+public import Mathlib.Analysis.Meromorphic.Divisor
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Taylor coefficients of a logarithmic derivative

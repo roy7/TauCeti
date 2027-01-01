@@ -9,6 +9,8 @@ public import TauCeti.Probability.Distributions.HalfStudentT.Basic
 import TauCeti.Probability.Distributions.BetaPrime.Moments
 import TauCeti.Probability.Distributions.StudentT.Moments
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import Mathlib.Probability.Moments.IntegrableExpMul
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Moments of half-Student t laws

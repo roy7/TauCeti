@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
-public import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Basic
+import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Basic
 public import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Convolution
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Analysis.InnerProductSpace.Trace.Free
@@ -16,6 +16,9 @@ import TauCeti.Analysis.PDE.HeatKernel.TimeIntegral
 import TauCeti.Analysis.PDE.Incompressible.Convolution
 import TauCeti.Analysis.PDE.Incompressible.HelmholtzWeyl
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.IntegrationByParts
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Oseen kernel and the Leray projection

@@ -8,8 +8,8 @@ module
 public import Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction
 public import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
 public import Mathlib.CategoryTheory.Monoidal.Closed.Ideal
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
 
 /-!
 # The essential image of the nerve

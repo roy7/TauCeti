@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.Profinite.AsLimit
-public import TauCeti.CategoryTheory.Limits.Connected
+import TauCeti.CategoryTheory.Limits.Connected
 import Mathlib.CategoryTheory.Filtered.Connected
 
 /-!

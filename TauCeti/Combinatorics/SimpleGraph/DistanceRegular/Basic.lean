@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Diam
-public import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import Mathlib.Order.SuccPred.Archimedean
+public import Mathlib.Combinatorics.SimpleGraph.Diam
 
 /-!
 # Distance-regular graphs

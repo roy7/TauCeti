@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Lazy
+import TauCeti.Probability.Kernel.Lazy
 public import TauCeti.Probability.MarkovChain.Harmonic
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 import Mathlib.Analysis.SpecialFunctions.Sigmoid
 import Mathlib.MeasureTheory.Constructions.UnitInterval
 import TauCeti.Probability.MarkovChain.Lazy
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.Process.Tail.Basic
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Tail events of a lazy Markov chain are invariant events

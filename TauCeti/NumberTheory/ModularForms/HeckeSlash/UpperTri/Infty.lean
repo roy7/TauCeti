@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
+import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
-public import TauCeti.NumberTheory.ModularForms.SlashActionRat
-public import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.NumberTheory.ModularForms.SlashActionRat
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Slashing by an upper-triangular representative preserves behaviour at `i∞`

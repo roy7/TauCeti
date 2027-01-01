@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.Poincare.Linear
+import TauCeti.Probability.Concentration.Poincare.Linear
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Concentration.Poincare.CompactSupport
 import TauCeti.Probability.Concentration.Poincare.Tensorization
 import TauCeti.Probability.Concentration.Poincare.Transport
 import TauCeti.Probability.Distributions.Gaussian.Poincare
+public import TauCeti.Probability.Concentration.Poincare.LogSobolev
+import Mathlib.Probability.Distributions.Gaussian.Fernique
 
 /-!
 # The canonical Gaussian Poincaré inequality

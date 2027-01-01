@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
-public import TauCeti.Data.Nat.Choose.Dvd
+import TauCeti.Data.Nat.Choose.Dvd
 public import TauCeti.RingTheory.DeltaRing.Basic
 
 /-!

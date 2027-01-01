@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
+import TauCeti.CategoryTheory.Preadditive.LeftPerfect
 public import TauCeti.RingTheory.GlobalDimension.Weak
 
 import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.GlobalDimension
+public import TauCeti.RingTheory.Jacobson.LeftPerfect
 
 /-!
 # Global dimension of left perfect rings

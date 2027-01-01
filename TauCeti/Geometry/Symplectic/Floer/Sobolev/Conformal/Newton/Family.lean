@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Puncture
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Puncture
 import TauCeti.Analysis.Normed.Operator.ApproximateInverse
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # The Newton iteration along a family of approximate solutions

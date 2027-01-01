@@ -16,6 +16,11 @@ import TauCeti.RingTheory.Semisimple.Multiplicity
 import TauCeti.RepresentationTheory.Maschke
 import Mathlib.RepresentationTheory.Equiv
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Intrinsic multiplicities of the irreducible representations

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.StableSubmodule
-public import TauCeti.LinearAlgebra.LinearEquiv.CyclicVector
+import TauCeti.Algebra.Category.FrobeniusModuleCat.StableSubmodule
+import TauCeti.LinearAlgebra.LinearEquiv.CyclicVector
+public import TauCeti.LinearAlgebra.CyclicVector
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+public import Mathlib.CategoryTheory.Simple
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cyclic bases of difference modules

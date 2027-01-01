@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChartDerivative
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChartDerivative
 import TauCeti.Analysis.ODE.ExponentialDichotomy
 import TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace
+public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
+import TauCeti.Analysis.ODE.ExponentialDichotomy.Hyperbolic
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
+public import TauCeti.Geometry.Manifold.Morse.Index
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential dichotomy of the negative gradient at a nondegenerate critical point

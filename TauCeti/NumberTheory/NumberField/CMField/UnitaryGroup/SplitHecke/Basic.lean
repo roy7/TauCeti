@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
+import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
 public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
@@ -16,6 +16,10 @@ import TauCeti.RepresentationTheory.HeckeOperator.Retraction
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ValuationSubring
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.Topology.Algebra.ValuationSubring
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.GroupTheory.DoubleCoset.Identity
 
 /-!
 # Hecke operators of the finite adelic unitary group at a split place

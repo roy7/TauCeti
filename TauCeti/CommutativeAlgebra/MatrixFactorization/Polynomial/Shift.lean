@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Cokernel
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Cokernel
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Shift
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Cyclic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
 
 /-!
 # Parity shift of polynomial matrix factorizations

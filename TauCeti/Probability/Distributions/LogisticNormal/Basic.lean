@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Simplex logistic-normal laws

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Order
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Subgroup.Basic
-public import TauCeti.Algebra.Cluster.CoefficientSemifield.Universal
+import TauCeti.Algebra.Cluster.CoefficientSemifield.Universal
 public import TauCeti.Algebra.MvPolynomial.Laurent.FractionRing
 
 /-!

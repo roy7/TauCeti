@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Ray
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Finite-order directed wall spaces

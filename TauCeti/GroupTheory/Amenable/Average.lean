@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Amenable.Content
-public import TauCeti.GroupTheory.Amenable.Finite
+import TauCeti.GroupTheory.Amenable.Finite
 public import TauCeti.GroupTheory.Amenable.Foelner
 public import TauCeti.GroupTheory.Amenable.WeakStar
 public import TauCeti.MeasureTheory.Group.Foelner.AddContent
 import TauCeti.Analysis.Normed.Group.FiniteSum
 import TauCeti.MeasureTheory.Group.Foelner.Count
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Averages over finite sets and amenability from Følner sets

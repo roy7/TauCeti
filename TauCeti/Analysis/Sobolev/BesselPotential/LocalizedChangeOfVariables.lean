@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.BesselPotential.ChangeOfVariables
 import TauCeti.Analysis.Distribution.ChangeOfVariables.Localized
 import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.Analysis.Sobolev.BesselPotential.MatrixMultiplier
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # Localized changes of variables in Bessel-potential spaces

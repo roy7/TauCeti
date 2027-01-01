@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 import Mathlib.Analysis.Complex.HalfPlane
 import Mathlib.Analysis.ODE.Gronwall
@@ -14,6 +14,8 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Topology.EMetricSpace.Lipschitz
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
 import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The complex Burgers equation for resolvent transforms

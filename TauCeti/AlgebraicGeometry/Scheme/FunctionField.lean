@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 public import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # The function field of an integral scheme of finite type over a field

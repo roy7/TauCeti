@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Isocrystal
-public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
-public import TauCeti.RingTheory.Etale.Torsor.Tower.Colimit
+import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import TauCeti.RingTheory.Etale.Torsor.Tower.Colimit
 public import TauCeti.RingTheory.Isocrystal.DecentBasis
 import Mathlib.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.AdicCompletion.DiagonalGauge
 import TauCeti.RingTheory.Etale.ArtinSchreier
 import TauCeti.RingTheory.Etale.Torsor.Tower.Canonical
 import TauCeti.RingTheory.WittVector.FractionRing
+public import TauCeti.RingTheory.Etale.Torsor.Tower.Basic
 
 /-!
 # Diagonal Frobenius gauges over Witt vectors

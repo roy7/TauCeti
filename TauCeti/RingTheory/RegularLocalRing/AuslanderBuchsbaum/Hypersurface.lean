@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.Hypersurface
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.CohenMacaulay.Hypersurface
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+public import Mathlib.RingTheory.Depth.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Auslander–Buchsbaum depth criterion over a local hypersurface

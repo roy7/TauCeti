@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 
 /-!
 # Finite flat commutative group schemes

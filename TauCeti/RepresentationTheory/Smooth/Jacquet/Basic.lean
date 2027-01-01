@@ -7,9 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import TauCeti.RepresentationTheory.Smooth.Coinvariants
-public import TauCeti.RepresentationTheory.Smooth.Res.Exact
+import TauCeti.RepresentationTheory.Smooth.Res.Exact
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Jacquet functor

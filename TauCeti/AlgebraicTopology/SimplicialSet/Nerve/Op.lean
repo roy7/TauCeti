@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 public import Mathlib.AlgebraicTopology.SimplicialSet.Op
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # The nerve of the opposite category

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.Rat
-public import TauCeti.RingTheory.Polynomial.Resultant.LinearSubst
+import TauCeti.RingTheory.Polynomial.Resultant.LinearSubst
+public import TauCeti.RingTheory.Polynomial.Resultant.BinaryForm
+public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 
 /-!
 # Checks for the resultant under linear changes of variables

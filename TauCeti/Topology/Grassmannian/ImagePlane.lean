@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
 public import TauCeti.Topology.Grassmannian.StarProjection.Basic
 import TauCeti.Analysis.InnerProductSpace.PartialIsometry
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Image planes in the projection-form Grassmannian

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tree.LocallyFinite
-public import TauCeti.Combinatorics.Tree.Plane.Address
+import TauCeti.Combinatorics.Tree.Plane.Address
 public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.MeasureTheory.MeasurableSpace.Option

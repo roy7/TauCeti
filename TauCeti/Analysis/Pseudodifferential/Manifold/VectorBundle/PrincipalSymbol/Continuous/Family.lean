@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Continuous
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Family
 import TauCeti.Topology.UniformSpace.HeineCantor
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous families of continuous homogeneous symbols

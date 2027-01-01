@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.GradedSimple
+import TauCeti.Algebra.NilHecke.GradedSimple
 public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
 import Mathlib.Algebra.Central.TensorProduct
+public import TauCeti.Algebra.NilHecke.Grading
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import Mathlib.CategoryTheory.Simple
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Symmetric augmentation on graded simple parabolic nilHecke modules

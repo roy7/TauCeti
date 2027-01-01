@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Monoidal.Basic
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # The monoidal structure of homological complexes on homogeneous summands

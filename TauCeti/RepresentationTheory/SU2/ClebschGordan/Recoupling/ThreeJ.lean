@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SixJ
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SixJ
 public import TauCeti.RepresentationTheory.SU2.ClebschGordan.ThreeJ.Basic
 import Mathlib.Tactic.LinearCombination
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Basic
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Basic
 
 /-!
 # The 6-j symbol through 3-j symbols

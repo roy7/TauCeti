@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Basic
 public import TauCeti.Topology.VectorBundle.Radial
+import TauCeti.Topology.VectorBundle.Smul
 
 /-!
 # Shrinking tubular coordinates to a star-convex domain

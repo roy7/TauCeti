@@ -14,6 +14,7 @@ public import TauCeti.Algebra.Category.FrobeniusModuleCat.SkewLaurent
 public import TauCeti.Algebra.Homology.Ext.Equivalence
 public import TauCeti.Algebra.Ring.EqLocus
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Ext
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
 
 /-!
 # Extension groups and difference cohomology for invertible difference modules

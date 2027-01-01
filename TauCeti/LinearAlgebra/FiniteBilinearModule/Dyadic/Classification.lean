@@ -10,6 +10,9 @@ import TauCeti.Data.ZMod.UnitSquare
 import TauCeti.Data.Int.LinearCongruence
 import Mathlib.Data.ZMod.Units
 import Mathlib.Algebra.Ring.Int.Parity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Classification of cyclic dyadic quadratic modules

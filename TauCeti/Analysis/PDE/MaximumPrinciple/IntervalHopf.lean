@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Hopf's boundary-point lemma for weak supersolutions on an interval

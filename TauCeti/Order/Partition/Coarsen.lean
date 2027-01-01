@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Coarsenings of a finite partition

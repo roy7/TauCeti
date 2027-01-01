@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Algebra.Homology.ComplexShape.Signs
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
-public import TauCeti.AlgebraicTopology.SimplicialSet.EilenbergZilber
+import TauCeti.AlgebraicTopology.SimplicialSet.EilenbergZilber
+public import TauCeti.AlgebraicTopology.SimplicialSet.Shuffle
+public import TauCeti.AlgebraicTopology.SimplicialSet.AlexanderWhitney.Basic
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.Algebra.Homology.Homotopy
 
 /-!
 # The Alexander–Whitney and shuffle maps and the interchange of factors

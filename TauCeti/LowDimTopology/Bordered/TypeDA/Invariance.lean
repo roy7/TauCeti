@@ -8,6 +8,9 @@ module
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Composition
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Data.Matrix.Mul
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of the box tensor product with a type `DA` bimodule in the type `D` structure

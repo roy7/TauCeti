@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Quotient
 public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The generalized normal bundle of a pseudoholomorphic curve

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LambdaTree.Basic
-import Mathlib.Order.Interval.Set.ProjIcc
+public import Mathlib.Order.Interval.Set.ProjIcc
 import Mathlib.Order.Setoid.Basic
 import TauCeti.GroupTheory.LambdaTree.GromovProduct
+import TauCeti.GroupTheory.LambdaTree.ZeroHyperbolic
+import Mathlib.Algebra.Order.Group.Defs
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # The `Λ`-tree spanned by a `0`-hyperbolic pseudometric

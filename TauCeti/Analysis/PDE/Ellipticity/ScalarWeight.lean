@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Uniform ellipticity under a scalar weight

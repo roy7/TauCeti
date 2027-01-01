@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PositiveDefinite.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weighted closure for positive-definite functions

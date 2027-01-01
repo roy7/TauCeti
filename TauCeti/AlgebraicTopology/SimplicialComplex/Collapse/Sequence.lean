@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Deformation
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Deformation
+import TauCeti.Topology.Homotopy.DeformationRetract
 public import Mathlib.Topology.Homotopy.Contractible
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Geometric deformation along finite collapse sequences

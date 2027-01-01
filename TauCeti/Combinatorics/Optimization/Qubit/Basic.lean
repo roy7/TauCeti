@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import TauCeti.Combinatorics.Optimization.QuadraticBinary.Cuts
-public import TauCeti.Logic.Equiv.BitFlip
+import TauCeti.Logic.Equiv.BitFlip
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis

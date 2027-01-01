@@ -11,6 +11,12 @@ public import TauCeti.Geometry.Symplectic.Liouville.SlopeHamiltonian
 import Mathlib.Analysis.Convex.Deriv
 import TauCeti.Geometry.Contact.Flat
 import TauCeti.Geometry.Manifold.Flow.ClosedOrbit
+import TauCeti.Geometry.Symplectic.Liouville.OrbitAction
+import TauCeti.Geometry.Symplectic.Liouville.RadialHamiltonian
+import TauCeti.Geometry.Symplectic.Liouville.RadialFunction
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Out
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The transfer Hamiltonian of a Liouville subdomain

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
 public import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Lp.ProdLp.Topology
 import Mathlib.LinearAlgebra.TensorProduct.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The completed tensor product of two Hilbert sums and its even and odd parts

@@ -8,13 +8,14 @@ module
 public import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Count
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
-public import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
-public import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
-public import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Gluing
-public import TauCeti.Topology.EMetricSpace.Rpow
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.Topology.EMetricSpace.Rpow
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 
 /-!
 # The Wasserstein distance of two measures

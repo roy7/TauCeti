@@ -6,7 +6,8 @@ Authors: Claude
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.Topology.Algebra.MvPolynomial.SignSets
+import TauCeti.Topology.Algebra.MvPolynomial.SignSets
+public import TauCeti.Algebra.MvPolynomial.SignSets
 
 /-!
 # Measurability of the sign sets and zero sets of multivariate polynomials

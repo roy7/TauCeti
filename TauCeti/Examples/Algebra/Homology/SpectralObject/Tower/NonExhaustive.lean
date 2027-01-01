@@ -9,11 +9,13 @@ public import TauCeti.Algebra.Homology.SpectralObject.Tower.Terminal
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.Algebra.Homology.SingleHomology
-import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
 import TauCeti.Algebra.Homology.Subobject
 import TauCeti.CategoryTheory.Subobject.Image
 import TauCeti.CategoryTheory.Subobject.Limits
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The boundary-side condition can fail for a filtration that is not exhaustive

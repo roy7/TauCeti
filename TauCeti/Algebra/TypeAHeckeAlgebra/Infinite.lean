@@ -9,7 +9,7 @@ public import Mathlib.Algebra.FreeAlgebra
 public import Mathlib.Algebra.RingQuot
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import TauCeti.Algebra.Algebra.Subalgebra.Prefix
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.StrongApproximation.Basic
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Topology
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.StrongApproximation
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Strong approximation for `𝔾ₐ`

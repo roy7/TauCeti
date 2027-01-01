@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.DirectLimit
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
 import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Category.ModuleCat.Colimits
 import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 
 /-!
 # Convergence of the index spectral sequence of a continuation system

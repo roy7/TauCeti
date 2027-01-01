@@ -8,13 +8,17 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
-public import TauCeti.Topology.Covering.Pi
-public import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import TauCeti.Topology.Covering.Pi
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
 public import TauCeti.Topology.Algebra.Module.Matrix
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Topology.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.RCLike.Lemmas
+public import TauCeti.LinearAlgebra.Matrix.Module
 
 /-!
 # Integral linear automorphisms of a torus

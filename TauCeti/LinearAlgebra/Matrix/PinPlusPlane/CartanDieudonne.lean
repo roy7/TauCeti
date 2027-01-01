@@ -8,7 +8,8 @@ module
 public import Mathlib.FieldTheory.IsSepClosed
 public import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Generation
-import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Reflection
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Reflection
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
 
 /-!
 # Every orthogonal matrix of the plane has a `Pin⁺` lift

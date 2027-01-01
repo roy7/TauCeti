@@ -10,6 +10,16 @@ public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import TauCeti.RingTheory.MvPowerSeries.InitialDiagram
 import Mathlib.LinearAlgebra.Projection
+public import TauCeti.RingTheory.MvPowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Hironaka's formal division theorem for multivariate power series

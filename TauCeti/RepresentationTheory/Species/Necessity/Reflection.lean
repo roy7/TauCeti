@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.AdjointReflection
+import TauCeti.RepresentationTheory.Species.AdjointReflection
 public import TauCeti.RepresentationTheory.Species.Necessity.Order
 public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflection of the set of indecomposable dimension vectors

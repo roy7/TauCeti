@@ -7,6 +7,10 @@ module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 import TauCeti.Algebra.Algebra.SMulMem
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Multiples by powers of `-v^d` in submodules over `ℤ[v, v⁻¹]`

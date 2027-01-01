@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Extension
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Kernel
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.RootCompatibility
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Elementary
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Extension
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Kernel
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.RootCompatibility
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Comparison
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Chevalley's comparison theorem on the elementary subgroups

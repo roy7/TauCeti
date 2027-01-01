@@ -10,10 +10,11 @@ public import Mathlib.RingTheory.LocalRing.RingHom.Basic
 public import Mathlib.RingTheory.QuotSMulTop
 public import Mathlib.RingTheory.Regular.RegularSequence
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RingTheory.Flat.Extensions
-public import TauCeti.RingTheory.Flat.FiniteLength
-public import TauCeti.RingTheory.Length
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Flat.Extensions
+import TauCeti.RingTheory.Flat.FiniteLength
+import TauCeti.RingTheory.Length
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Regular elements on the closed fibre of a flat module

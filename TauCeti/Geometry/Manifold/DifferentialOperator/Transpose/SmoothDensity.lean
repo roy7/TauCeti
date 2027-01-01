@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Existence
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Restrict
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Existence
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Restrict
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Geometry.Manifold.ContMDiff.Log
 import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Restrict.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Formal transposes for a smooth positive density

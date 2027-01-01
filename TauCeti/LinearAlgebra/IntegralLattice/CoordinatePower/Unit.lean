@@ -6,9 +6,11 @@ Authors: Wentao Li
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Coordinate powers of the rank-one root lattice

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Concatenation.Limit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Concatenation.Limit
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Limit
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.TransmissionLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the concatenation law of the infinite-time scattering data

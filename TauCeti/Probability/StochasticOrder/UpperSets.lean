@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.StochasticOrder.Integral
+import TauCeti.Probability.StochasticOrder.Integral
 public import Mathlib.Order.UpperLower.Basic
 import TauCeti.Topology.Order.OrderClosed
 import Mathlib.MeasureTheory.Measure.Regular
+import TauCeti.Probability.StochasticOrder.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Coupling
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Stochastic order on preordered measurable spaces

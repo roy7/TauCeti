@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.Analysis.Convex.Gauge.Translate
+import TauCeti.Analysis.Convex.Gauge.Translate
+import TauCeti.Analysis.LocallyConvex.Bounded
+import TauCeti.Topology.Algebra.Group.Neighborhood
+public import Mathlib.Analysis.LocallyConvex.Bounded
 
 /-!
 # Pushing a convex body onto its frontier away from an interior point

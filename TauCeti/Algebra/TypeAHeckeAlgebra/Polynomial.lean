@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Laurent.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Algebra.Algebra.Bilinear
+import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # The polynomial representation of the type-A Hecke algebra

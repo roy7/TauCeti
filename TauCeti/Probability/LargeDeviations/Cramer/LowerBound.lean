@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Probability.LargeDeviations.GartnerEllis.Steep
 import TauCeti.Topology.Instances.EReal
 import TauCeti.Topology.Semicontinuity.EpiConvergence
+import TauCeti.Analysis.Convex.FenchelMoreau
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The lower bound in Cramér's theorem

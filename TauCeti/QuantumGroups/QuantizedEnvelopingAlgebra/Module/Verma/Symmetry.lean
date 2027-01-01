@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Dominant
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BraidOperator.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.LowDegree
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The multiplicities of Verma modules and simple reflections

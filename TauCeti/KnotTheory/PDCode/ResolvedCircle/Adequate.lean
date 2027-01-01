@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Adjacent
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Adequate diagrams

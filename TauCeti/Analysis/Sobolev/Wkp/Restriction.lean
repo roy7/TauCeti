@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Wkp.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Restriction of arbitrary-order Sobolev functions

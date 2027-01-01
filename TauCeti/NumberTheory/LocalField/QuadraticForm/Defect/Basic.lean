@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.FieldTheory.Finite.Basic
-public import TauCeti.Algebra.Group.Units.Basic
-public import TauCeti.NumberTheory.LocalField.FractionalIdeal
-public import TauCeti.NumberTheory.LocalField.NatCastValuation
+import TauCeti.Algebra.Group.Units.Basic
+import TauCeti.NumberTheory.LocalField.FractionalIdeal
+import TauCeti.NumberTheory.LocalField.NatCastValuation
 public import TauCeti.NumberTheory.LocalField.Squares
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
-public import TauCeti.NumberTheory.LocalField.Uniformizer
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # The quadratic defect

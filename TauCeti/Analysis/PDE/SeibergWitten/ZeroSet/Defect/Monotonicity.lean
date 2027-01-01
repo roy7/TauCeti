@@ -8,10 +8,13 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Monotonicity
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Monotonicity
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Taubes's monotonicity inequality from the projected curvature equation

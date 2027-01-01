@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral
-public import TauCeti.Algebra.HopfAlgebra.Opposite
+import TauCeti.Algebra.HopfAlgebra.Integral
+import TauCeti.Algebra.HopfAlgebra.Opposite
+public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+public import TauCeti.Algebra.HopfAlgebra.Cointegral.Basic
+import TauCeti.Algebra.Coalgebra.MulOpposite
+import TauCeti.Algebra.Coalgebra.Basic
 
 /-!
 # Basis-free Frobenius dual-basis reconstruction from integrals and cointegrals

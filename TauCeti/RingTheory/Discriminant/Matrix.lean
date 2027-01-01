@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Discriminant.Regular
-public import TauCeti.RingTheory.Trace.Regular.Matrix
+import TauCeti.RingTheory.Trace.Regular.Matrix
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.LinearAlgebra.Matrix.Permutation
 import TauCeti.GroupTheory.Perm.ProdCongr
+public import Mathlib.Data.Matrix.PEquiv
 
 /-!
 # The regular discriminant of a matrix algebra

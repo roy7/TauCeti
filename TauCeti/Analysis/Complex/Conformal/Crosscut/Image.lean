@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.CutDiameter
+import TauCeti.Analysis.Complex.Conformal.CutDiameter
 public import TauCeti.Topology.UniformlyLocallyConnected
 import TauCeti.Analysis.Complex.Conformal.ClusterSet
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Endpoints
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+public import TauCeti.Topology.ClusterSet
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # How a circle splits the image of a domain, and its boundary

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
+import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.ZeroEndomorphism
+import TauCeti.LinearAlgebra.Eigenspace.ZeroEndomorphism
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Lie.Sl2.Centralizer
 import TauCeti.Algebra.Lie.Sl2.Lefschetz
@@ -15,6 +15,10 @@ import TauCeti.Algebra.Lie.Sl2.RangeKer
 import TauCeti.Algebra.Lie.Sl2.Spectrum
 import TauCeti.Algebra.Lie.Sl2.WeightMultiplicity
 import TauCeti.LinearAlgebra.Eigenspace.Trace
+import TauCeti.LinearAlgebra.Eigenspace.Finite
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The raising and lowering operators of a zero-inclusive triple between eigenspaces

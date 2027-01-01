@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convolution
 public import Mathlib.Analysis.Distribution.Distribution
 public import TauCeti.Analysis.Distribution.ComplexPairing
-public import TauCeti.Analysis.Distribution.TestFunction.Translation
+import TauCeti.Analysis.Distribution.TestFunction.Translation
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.LocallyConvex.HahnBanach

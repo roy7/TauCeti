@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
-public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Lie.InvariantVectorField.Distribution
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Topology.Algebra.Group.Quotient.RightRel
+import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Topology.Algebra.Group.Quotient.RightRel
 import TauCeti.Geometry.Lie.IntegralCurve
 import TauCeti.Geometry.Lie.RightInvariantVectorField
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
@@ -21,6 +21,7 @@ import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Diffeomorph
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
 import TauCeti.GroupTheory.Coset.Basic
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Homogeneous spaces of Lie groups

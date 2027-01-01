@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.GradedMatrixCancellation
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.GradedMatrixCancellation
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Torsion
 
 /-!

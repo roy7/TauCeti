@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Group.Rounding
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.Padics.Complex.Basic
+public import Mathlib.NumberTheory.Padics.Complex
 
 /-!
 # Rounding the norm on `ℂ_p` does not preserve the scalar inequality

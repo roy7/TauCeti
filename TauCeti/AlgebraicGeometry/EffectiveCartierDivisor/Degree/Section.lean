@@ -5,12 +5,20 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.ZeroLocus
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.ZeroLocus
 public import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonvanishing
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+import TauCeti.AlgebraicGeometry.IdealSheaf.Section
 import TauCeti.AlgebraicGeometry.Curves.Degree.Dual
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.One
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.ZeroLocus
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fixed-degree divisors from fibrewise nonzero sections

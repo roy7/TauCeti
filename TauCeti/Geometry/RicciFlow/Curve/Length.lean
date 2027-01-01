@@ -5,12 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curve
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.MetricVariation
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curve
+import TauCeti.Geometry.Manifold.Riemannian.Curve.MetricVariation
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.MovingMetric
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
 
 /-!
 # Fixed-curve length and energy under Ricci flow

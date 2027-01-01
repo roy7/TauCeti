@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuity of Kronecker products of operators

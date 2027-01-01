@@ -10,6 +10,7 @@ import TauCeti.Algebra.Order.Floor.Semifield
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Topology.EMetricSpace.Basic
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action of a limit of piecewise constant interpolants

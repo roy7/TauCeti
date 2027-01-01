@@ -9,6 +9,9 @@ public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.StandardAut
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.LinearAlgebra.Dual.Basis
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The diagonal extension of a code loop with its standard automorphisms on the monomial module

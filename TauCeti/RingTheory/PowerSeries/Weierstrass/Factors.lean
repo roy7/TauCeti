@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DivMod
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Polynomial
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass factors through division

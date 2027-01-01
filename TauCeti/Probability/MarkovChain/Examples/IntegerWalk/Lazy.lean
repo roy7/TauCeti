@@ -7,11 +7,15 @@ module
 
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
-public import TauCeti.Probability.MarkovChain.Period
-public import TauCeti.Probability.MarkovChain.Convergence
-public import TauCeti.Topology.UnitInterval.Half
+import TauCeti.Probability.MarkovChain.Period
+import TauCeti.Probability.MarkovChain.Convergence
+import TauCeti.Topology.UnitInterval.Half
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Invariant
+public import TauCeti.Probability.MarkovChain.Recurrence
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Distributions.Binomial.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The lazy symmetric walk on the integers

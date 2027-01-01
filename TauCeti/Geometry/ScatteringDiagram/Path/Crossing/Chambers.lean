@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralComplex.Chamber
+import TauCeti.Geometry.Convex.PolyhedralComplex.Chamber
 public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
 import TauCeti.LinearAlgebra.AffineSpace.Ordered
 import TauCeti.LinearAlgebra.AffineSpace.Span
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
 
 /-!
 # Chambers of an isolated wall crossing

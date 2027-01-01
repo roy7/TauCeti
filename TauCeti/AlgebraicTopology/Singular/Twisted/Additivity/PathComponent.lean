@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Basic
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Additivity of singular homology with local coefficients over path components

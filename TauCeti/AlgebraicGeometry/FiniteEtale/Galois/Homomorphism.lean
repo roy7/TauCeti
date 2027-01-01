@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
-public import TauCeti.CategoryTheory.Galois.Homomorphism
-public import TauCeti.CategoryTheory.Galois.Transport
+import TauCeti.CategoryTheory.Galois.Homomorphism
+import TauCeti.CategoryTheory.Galois.Transport
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.Endomorphism
 import TauCeti.CategoryTheory.Retract.Whiskering
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Quotient
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Surjectivity, injectivity and image of homomorphisms of étale fundamental groups

@@ -18,6 +18,7 @@ import TauCeti.Probability.Kernel.Composition.IntegralCompProd
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Topology.Algebra.Module.ExtendByZero
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The top quadric by the last entry of its vectors

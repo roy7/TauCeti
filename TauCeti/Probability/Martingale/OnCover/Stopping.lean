@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.OnCover
-public import TauCeti.Probability.Martingale.LeafDistribution
-public import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Martingale.LeafDistribution
+import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Norm
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Process.Stopping
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Stopped and started martingales on a cover

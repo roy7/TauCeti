@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Section
-import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Section
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Interpolation with a local pullback metric

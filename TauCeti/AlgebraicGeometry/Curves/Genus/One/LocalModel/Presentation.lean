@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Cubic.Fiber
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Cubic.Fiber
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.StructureSheaf
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.LocalModelReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Cubic.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation.Coordinates
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Weierstrass models of genus-one families over Noetherian local rings

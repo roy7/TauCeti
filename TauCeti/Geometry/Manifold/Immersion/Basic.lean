@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Comp
 import TauCeti.Geometry.Manifold.MFDeriv.OfCompLeft
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Composing immersions with diffeomorphisms, and immersions into finite dimensions

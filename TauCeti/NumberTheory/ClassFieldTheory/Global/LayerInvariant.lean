@@ -8,10 +8,12 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Layer.Inflation
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleLocalization
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Transitivity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The local invariants of an idele layer and their sum

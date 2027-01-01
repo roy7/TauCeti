@@ -7,13 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
-public import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
 -- Proof-only: regularity of local rings and codimension bounds.
 import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model of a function field is a regular curve

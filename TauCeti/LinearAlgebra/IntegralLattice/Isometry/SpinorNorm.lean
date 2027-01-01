@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Sign
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The real spinor norm of a lattice isometry

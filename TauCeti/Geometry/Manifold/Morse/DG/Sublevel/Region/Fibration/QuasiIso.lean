@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Fibration
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.MoorePath
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Kunneth
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.LowerPair
 import TauCeti.LinearAlgebra.Finsupp.Supported
 import TauCeti.Topology.Connected.PathConnected
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration theorem for the DG Morse complex of a region

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Subresultant.DegreeDrop.Basic
+import TauCeti.RingTheory.Polynomial.Subresultant.DegreeDrop.Basic
 import TauCeti.Data.Nat.Choose.Basic
+public import TauCeti.RingTheory.Polynomial.Subresultant.Basic
 
 /-!
 # Signed principal subresultant coefficients

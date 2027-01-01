@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.Glaisher
 public import TauCeti.RingTheory.QCalculus.FormalProgression
+import TauCeti.RingTheory.PowerSeries.PiTopology
 
 /-!
 # Partitions with parts in residue classes

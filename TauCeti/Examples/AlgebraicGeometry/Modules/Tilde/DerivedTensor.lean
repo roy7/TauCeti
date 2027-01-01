@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.DerivedTensor
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.DerivedTensor
 
 /-!
 # Checks for the affine derived tensor comparison

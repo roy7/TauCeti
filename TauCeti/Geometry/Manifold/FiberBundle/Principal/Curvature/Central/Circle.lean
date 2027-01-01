@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
-public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Tangent.Bracket
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The curvature two-form of a circle connection

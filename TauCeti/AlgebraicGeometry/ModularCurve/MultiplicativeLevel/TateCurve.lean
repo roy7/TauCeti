@@ -6,17 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Laurent
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Laurent
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Diamond
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Restrict
-public import TauCeti.RingTheory.LaurentSeries.PeriodQuotient
-public import TauCeti.RingTheory.LaurentSeries.Ramified
+import TauCeti.RingTheory.LaurentSeries.PeriodQuotient
+import TauCeti.RingTheory.LaurentSeries.Ramified
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.GammaSet
 import TauCeti.RingTheory.LaurentSeries.AutomaticContinuity
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Homomorphism
+public import TauCeti.RingTheory.LaurentSeries.Norm
 
 /-!
 # Multiplicative markings of the Tate curve

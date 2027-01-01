@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sard.Region
+import TauCeti.Geometry.Manifold.Sard.Region
+import TauCeti.Geometry.Manifold.Corners.Depth
+public import TauCeti.Geometry.Manifold.Measure
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # Sard's theorem for manifolds with corners

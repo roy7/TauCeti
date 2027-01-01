@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Geometric
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Opposite
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Opposite
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Deck transformations of the universal cover

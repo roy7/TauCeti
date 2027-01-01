@@ -11,6 +11,10 @@ public import TauCeti.Algebra.Group.Action.Basic
 public import TauCeti.Algebra.Jordan.Spectral
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Algebra.Ring.IsFormallyReal
+import TauCeti.Algebra.Jordan.PowerAssoc
+import TauCeti.Algebra.Group.NatPowAssoc
+import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Regular.SMul
 
 /-!
 # Functional calculus in a formally real Jordan algebra

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite normal generation of closed normal subgroups with commutative quotient

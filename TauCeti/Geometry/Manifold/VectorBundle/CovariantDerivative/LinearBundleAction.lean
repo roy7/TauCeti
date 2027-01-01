@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.LinearAction
+import TauCeti.Geometry.Manifold.VectorBundle.LinearAction
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import TauCeti.Topology.VectorBundle.LinearAction
 
 /-!
 # Moving a connection by a linear action on a vector bundle

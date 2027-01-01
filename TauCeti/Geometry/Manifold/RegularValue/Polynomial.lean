@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Inclusion
-public import TauCeti.Analysis.MvPolynomial.Jacobian
-public import TauCeti.Geometry.Manifold.Complex.SquaredDistance
-public import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
+import TauCeti.Analysis.Fredholm.LevelSet.Inclusion
+import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.Geometry.Manifold.Complex.SquaredDistance
+import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
 
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Topology.Maps.Proper.Metric
+import TauCeti.Analysis.Fredholm.LevelSet.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth affine complete intersections

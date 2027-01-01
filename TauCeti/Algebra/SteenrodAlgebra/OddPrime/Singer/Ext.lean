@@ -10,6 +10,8 @@ public import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Singer.Graded
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Singer.Tor
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
 
 /-!
 # The Singer augmentation at an odd prime is an `Ext`-equivalence

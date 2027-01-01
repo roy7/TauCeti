@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Rank
-public import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus.Dilation
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LineFrame
+import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus.Dilation
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LineFrame
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Uniformization
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Coefficient
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.LineFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The label of an embedded pseudoholomorphic torus

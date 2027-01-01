@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Abelian
-public import TauCeti.Algebra.Lie.Weights.BaseChange
+import TauCeti.Algebra.Lie.Weights.BaseChange
+import TauCeti.Algebra.Lie.Weights.Basic
+public import Mathlib.Algebra.Lie.BaseChange
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Invariant vectors under extension of scalars

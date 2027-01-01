@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Continuous
-public import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
+import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
 public import Mathlib.MeasureTheory.Group.Circle
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Dominated limits of operator-valued Fourier symbols

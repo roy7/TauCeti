@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.RingTheory.DedekindDomain.Factorization
 import TauCeti.RingTheory.DedekindDomain.Ideal.Squarefree
 import TauCeti.RingTheory.RamificationInertia.ConjugateFactors
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 
 /-!
 # Prime factorization of the theta-lift level factor

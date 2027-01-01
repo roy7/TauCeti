@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
+import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
 import Mathlib.Analysis.Calculus.DerivativeTest
+import TauCeti.Geometry.Manifold.Morse.Sphere.Bott
+public import TauCeti.Dynamics.Flow.Stable
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stable and unstable sets of the critical points of a function of the height

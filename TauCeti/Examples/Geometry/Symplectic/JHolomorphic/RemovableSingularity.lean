@@ -8,12 +8,15 @@ module
 public import Mathlib.Analysis.Complex.OperatorNorm
 public import Mathlib.Analysis.SpecialFunctions.PolarCoord
 public import TauCeti.Geometry.Symplectic.Complex.Line
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
+import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
 public import TauCeti.Geometry.Symplectic.Lagrangian.NormalPrimitive.Basic
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.SpecialFunctions.Integrability.Rpow
 import TauCeti.Analysis.Sobolev.Local.HalfPlane
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Examples: the boundary primitive of `ℝ ⊂ ℂ` and finite energy at a puncture

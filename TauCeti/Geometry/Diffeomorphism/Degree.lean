@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Covered
-public import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.LinearEquiv
+import TauCeti.Geometry.Manifold.Degree.Boundaryless
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Covering a manifold by diffeomorphisms of prescribed smooth degree

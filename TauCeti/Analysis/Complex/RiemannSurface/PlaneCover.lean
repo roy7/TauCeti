@@ -21,6 +21,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Fiber.Basic
 import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 import TauCeti.Topology.Algebra.Module.CompactQuotient
 import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Holomorphic coverings by the complex plane

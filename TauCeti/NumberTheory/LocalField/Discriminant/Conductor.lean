@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.Duality
-public import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.GroupTheory.FiniteAbelian.Duality
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
 public import TauCeti.NumberTheory.LocalField.Herbrand.ArtinConductor
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.NumberTheory.LocalField.InertiaDegree
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # The local conductor–discriminant formula

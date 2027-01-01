@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GeneratingVector.Basic
-public import TauCeti.GroupTheory.GeneratingVector.Hurwitz
+import TauCeti.GroupTheory.GeneratingVector.Hurwitz
 import TauCeti.Data.List.Finite
 import TauCeti.GroupTheory.FiniteGroupFamily
 import Mathlib.Tactic.Linarith
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finiteness of the actions in a given genus

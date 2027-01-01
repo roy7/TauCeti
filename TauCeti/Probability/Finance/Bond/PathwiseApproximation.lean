@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.Bond.Trading
-public import TauCeti.Probability.Finance.SimpleStrategy.PathwiseApproximation
+import TauCeti.Probability.Finance.SimpleStrategy.PathwiseApproximation
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Approximating pathwise-integrable bond holdings

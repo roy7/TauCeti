@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Coordinates
-public import TauCeti.Data.ZMod.GCD
+import TauCeti.Data.ZMod.GCD
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.Data.Int.Round
 

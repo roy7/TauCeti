@@ -10,6 +10,9 @@ import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.RingTheory.Etale.Basic
+import TauCeti.RingTheory.Etale.Idempotent
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import Mathlib.RingTheory.TensorProduct.Pi
 
 /-!
 # Finite étale algebras of constant rank, and splitting after a faithfully flat extension

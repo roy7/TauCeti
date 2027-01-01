@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.MarkovChain.Filtered.Basic
 import TauCeti.Probability.Kernel.Condexp
 import TauCeti.Probability.Process.Filtration.Comp
+public import TauCeti.Probability.Process.PathLaw.ProcessShift
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Future-path laws relative to a filtration

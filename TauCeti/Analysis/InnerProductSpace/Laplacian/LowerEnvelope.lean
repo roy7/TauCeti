@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Comparison
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.Order.LocalExtr
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The minimum principle for lower envelopes and least eigenvalues

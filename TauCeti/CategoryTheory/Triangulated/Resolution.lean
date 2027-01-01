@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
 import Mathlib.CategoryTheory.ObjectProperty.ClosureShift
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Generation bounds from finite resolutions

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
-public import TauCeti.Analysis.PDE.Parabolic.SolutionOperator
-public import TauCeti.Analysis.Sobolev.EvolutionSpace.InitialValue
+import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
+import TauCeti.Analysis.PDE.Parabolic.SolutionOperator
+import TauCeti.Analysis.Sobolev.EvolutionSpace.InitialValue
 import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.Normed.Operator.EssentialLimit
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.EvolutionSpace.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The pivot space is the sharp target of the energy space

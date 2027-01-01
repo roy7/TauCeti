@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Simple
+import TauCeti.Algebra.Category.FiniteIsocrystal.Simple
 public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock
 public import TauCeti.RingTheory.Isocrystal.DecentBasis
 import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.LinearAlgebra.Pi.Descent
+import TauCeti.Algebra.Category.FiniteIsocrystal.Abelian
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # Simplicity of the standard blocks `D(s, r)`

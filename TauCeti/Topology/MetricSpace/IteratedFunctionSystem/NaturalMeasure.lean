@@ -11,6 +11,7 @@ public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.SelfSimilarMea
 import TauCeti.Analysis.SpecialFunctions.Pow.MoranEquation
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.DimensionUpperBound
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.WordMass
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Dimension
 
 /-!
 # The natural measure of an attractor

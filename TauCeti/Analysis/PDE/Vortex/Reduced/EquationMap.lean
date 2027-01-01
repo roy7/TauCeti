@@ -9,7 +9,7 @@ public import TauCeti.Analysis.PDE.Vortex.Existence
 public import TauCeti.Analysis.PDE.Vortex.Reduced.Regularity
 public import TauCeti.Analysis.Sobolev.BesselPotential.Exp
 public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
-public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import TauCeti.Analysis.Polynomial.AtInfinity
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
@@ -19,6 +19,9 @@ import TauCeti.Analysis.PDE.Vortex.Reduced.Sobolev
 import TauCeti.Analysis.Polynomial.Sobolev
 import TauCeti.Analysis.Sobolev.BesselPotential.Laplacian.Basic
 import TauCeti.Topology.ContinuousMap.Bounded.Normed
+public import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The reduced vortex equation as a smooth map between Sobolev spaces

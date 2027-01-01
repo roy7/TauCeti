@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Perfectoid.Untilt
-public import TauCeti.Algebra.Ring.NonZeroDivisors
-public import TauCeti.RingTheory.AdicCompletion.Frobenius
-public import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.Algebra.Ring.NonZeroDivisors
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.Jacobson.Associated
 public import TauCeti.RingTheory.Perfection
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Approximation and divisibility along the untilt map

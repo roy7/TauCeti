@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.Bott.Family
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
 public import TauCeti.Geometry.Manifold.Projectivization.Map
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Moment functions on projective space are Morse–Bott

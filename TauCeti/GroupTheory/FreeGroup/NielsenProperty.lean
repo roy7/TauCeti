@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.Reduce
+public import Mathlib.GroupTheory.FreeGroup.Reduce
 
 /-!
 # The Nielsen property of a homomorphism of free groups

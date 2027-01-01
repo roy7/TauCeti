@@ -20,6 +20,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Straightening
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
+import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.FieldTheory.Tower
 
 /-!
 # Forced holomorphic discs of small energy

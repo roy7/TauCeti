@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.AlgebraicCocycle.Cohomology
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Extension.Basic
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.CrossedCocycle
+import Mathlib.Algebra.CharZero.Infinite
 
 /-!
 # The Kottwitz set of an archimedean local field

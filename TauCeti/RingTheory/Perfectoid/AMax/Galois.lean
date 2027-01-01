@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.ACris.Galois
-public import TauCeti.RingTheory.Perfectoid.AMax.ACris
+import TauCeti.RingTheory.Perfectoid.AMax.ACris
 public import TauCeti.RingTheory.Perfectoid.AMax.Action
 public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod
-public import TauCeti.RingTheory.Perfectoid.AMax.MuUnit
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Galois
+import TauCeti.RingTheory.Perfectoid.AMax.MuUnit
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Galois
+import TauCeti.RingTheory.Perfectoid.AMax.Uniqueness
+import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
 
 /-!
 # The Galois action on `A_max` and `B⁺_max`: comparison with `A_cris` and the period

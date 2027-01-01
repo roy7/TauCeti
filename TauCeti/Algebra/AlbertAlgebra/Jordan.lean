@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlbertAlgebra.Determinant
+import TauCeti.Algebra.AlbertAlgebra.Determinant
+public import Mathlib.Algebra.Jordan.Basic
+public import TauCeti.Algebra.AlbertAlgebra.Basic
 
 /-!
 # The Jordan identity of the split Albert algebra

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Affinoid
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Mono
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Affinoid
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Mono
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Hom.Basic
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Ring.Ideal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The factorisation property of closed immersions

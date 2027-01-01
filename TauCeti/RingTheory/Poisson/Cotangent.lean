@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 public import TauCeti.RingTheory.Kaehler.LieDeriv
 public import TauCeti.RingTheory.Poisson.Basic
 import TauCeti.Algebra.LieRinehartAlgebra.Hom
+import TauCeti.RingTheory.Kaehler.Basic
 
 /-!
 # The cotangent Lie–Rinehart algebra of a Poisson algebra

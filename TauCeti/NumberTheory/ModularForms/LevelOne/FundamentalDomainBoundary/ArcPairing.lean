@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Basic
-public import TauCeti.NumberTheory.ModularForms.STransform
+import TauCeti.NumberTheory.ModularForms.STransform
 
 import TauCeti.Analysis.Contour.Curve.ExcisionMeasure
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Deriv
+public import Mathlib.NumberTheory.ModularForms.SlashInvariantForms
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
+public import Mathlib.Analysis.Calculus.LogDeriv
 
 /-!
 # The arc self-pairing of the logarithmic-derivative integrand

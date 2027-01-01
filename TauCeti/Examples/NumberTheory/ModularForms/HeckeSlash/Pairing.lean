@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Integral.Hecke.Pairing
 import TauCeti.Examples.NumberTheory.ModularForms.Newforms.Nebentypus
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Checks of the first-coefficient Hecke pairing in weight two

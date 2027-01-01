@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Derivation
-public import TauCeti.Algebra.Lie.Current.Positive
+import TauCeti.Algebra.Lie.Current.Positive
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 public import TauCeti.RingTheory.JetAlgebra.Differential
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.RingTheory.Derivation.TwistedLeibniz
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The symmetric algebra of a congruence quotient is an arc algebra

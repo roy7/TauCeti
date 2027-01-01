@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fourier.Pontryagin.Measure
 public import Mathlib.MeasureTheory.Measure.Tight
 import Mathlib.MeasureTheory.Integral.Bochner.Set
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
 
 /-!
 # Continuity of the Fourier–Stieltjes transform on a Pontryagin dual

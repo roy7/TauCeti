@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
 
 /-!
 # Cochains vanishing on a family of subspaces

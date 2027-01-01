@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
-public import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # The native compact Spin group as a Lie group

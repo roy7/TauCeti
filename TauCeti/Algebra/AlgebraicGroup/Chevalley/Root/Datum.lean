@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
-public import TauCeti.LinearAlgebra.RootSystem.EquivComp
-public import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
-public import TauCeti.LinearAlgebra.RootSystem.Sublattice
+import TauCeti.LinearAlgebra.RootSystem.EquivComp
+import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
+import TauCeti.LinearAlgebra.RootSystem.Sublattice
 import TauCeti.LinearAlgebra.RootSystem.Base.PairingInvariance
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 
 /-!
 # The root datum of a Chevalley datum

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Topology.Category.TopCat.Monoidal
+import TauCeti.Topology.Category.TopCat.Monoidal
 import TauCeti.AlgebraicTopology.Cohomology.Additivity.Basic
 
 /-!

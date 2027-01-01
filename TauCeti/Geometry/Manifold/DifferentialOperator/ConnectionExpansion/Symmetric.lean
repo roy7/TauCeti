@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Coefficient
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Uniqueness
+import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Uniqueness
 
 /-!
 # The symmetric coefficients of the expansion `∑ A_j ∘ ∇ʲ`

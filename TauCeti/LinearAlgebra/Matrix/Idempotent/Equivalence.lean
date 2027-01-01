@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.InvariantBasisNumber
 public import TauCeti.Algebra.Module.StableEquivalent
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.RightRange
+import TauCeti.LinearAlgebra.Matrix.Idempotent.RightRange
 
 import TauCeti.Data.Matrix.Block
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # Further calculus of equivalence of idempotent matrices

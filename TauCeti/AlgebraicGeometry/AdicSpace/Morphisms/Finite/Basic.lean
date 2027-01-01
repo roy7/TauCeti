@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.TargetLocally
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
 public import TauCeti.RingTheory.Huber.Pair.Finite.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
 
 /-!
 # Finite morphisms of adic spaces

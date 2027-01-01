@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Dual
-public import TauCeti.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Geometry.Manifold.ModelWithCorners.LinearEquiv
+import TauCeti.Analysis.InnerProductSpace.ProdL2
+import TauCeti.Geometry.Manifold.ModelWithCorners.LinearEquiv
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+public import Mathlib.Geometry.Manifold.Diffeomorph
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # The Euclidean product model and product charts

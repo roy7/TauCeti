@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.NumberTheory.Cyclotomic.Adjoin
+import TauCeti.NumberTheory.Cyclotomic.Adjoin
 public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.Action
 import TauCeti.Data.ZMod.Units
 import TauCeti.NumberTheory.Cyclotomic.Aut

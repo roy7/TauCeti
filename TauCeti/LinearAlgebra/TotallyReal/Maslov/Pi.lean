@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.LinearAlgebra.Pi.Map
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Maslov index of a finite product of loops

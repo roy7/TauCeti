@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Distribution.Basic
-public import TauCeti.RepresentationTheory.Compact.Haar
-import TauCeti.RepresentationTheory.Compact.Averaging
+import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Compact.Averaging
 
 /-!
 # Densities on a compact subgroup as distributions

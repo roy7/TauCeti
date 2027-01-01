@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Dynamics.Flow.Generator
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The generator and the flow of a complete vector field

@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Finiteness of Tate cohomology for finitely generated representations

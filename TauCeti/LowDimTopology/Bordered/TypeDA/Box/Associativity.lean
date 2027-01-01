@@ -8,6 +8,9 @@ module
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Tensor
 import TauCeti.Algebra.BigOperators.Fin.ProdPath
 import TauCeti.LinearAlgebra.Pi.Prod
+public import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the box tensor product of type `DA` bimodules

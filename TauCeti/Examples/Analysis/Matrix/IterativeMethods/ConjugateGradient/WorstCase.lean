@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient.WorstCase
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient.WorstCase
 import Mathlib.Tactic.NormNum
+public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Check for the worst case of conjugate gradients

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
+import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
 public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
 import TauCeti.Analysis.Distribution.SchwartzSpace.Barrelled
 import TauCeti.Analysis.LocallyConvex.Barrelled
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Pseudodifferential.Adjoint.Continuity
 import TauCeti.Analysis.Pseudodifferential.Quantization.Continuity
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Complete
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity in the symbol of operators on tempered distributions

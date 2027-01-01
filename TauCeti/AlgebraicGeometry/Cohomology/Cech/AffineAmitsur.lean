@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.AffineTensor
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.SmallEtale
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.SmallEtale
 public import TauCeti.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.RingTheory.Flat.Amitsur.Indexed
+import TauCeti.RingTheory.Flat.Amitsur.Indexed
 
 import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
 

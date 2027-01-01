@@ -7,7 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import TauCeti.Data.ZMod.IntUnitsPower
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The local Hilbert symbol as a nondegenerate symmetric bilinear form

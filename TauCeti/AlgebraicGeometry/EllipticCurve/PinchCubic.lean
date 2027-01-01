@@ -8,6 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Basic
 public import TauCeti.RingTheory.Polynomial.Pinch.Hypersurface
 public import TauCeti.RingTheory.Polynomial.Pinch.InfinityChart
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The quadratic pinching cubic

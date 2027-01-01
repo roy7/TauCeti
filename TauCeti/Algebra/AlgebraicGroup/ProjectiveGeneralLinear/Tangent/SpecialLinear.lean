@@ -8,6 +8,14 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+import TauCeti.Algebra.Lie.Sl2.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Differential of the central isogeny `SLₙ → PGLₙ`

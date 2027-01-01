@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Sections
-public import TauCeti.RingTheory.Etale.HartogsLifting
+import TauCeti.AlgebraicGeometry.FiniteEtale.Sections
+import TauCeti.RingTheory.Etale.HartogsLifting
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+public import TauCeti.AlgebraicGeometry.PuncturedSpectrum
+public import Mathlib.RingTheory.Depth.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Lifting morphisms into covers of a punctured spectrum along adic thickenings

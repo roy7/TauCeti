@@ -11,9 +11,9 @@ public import Mathlib.RingTheory.RegularLocalRing.Defs
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.RingTheory.Regular.RegularSequence
 import Mathlib.RingTheory.Regular.Flat
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
-public import TauCeti.RingTheory.Smooth.Section
+import TauCeti.RingTheory.Smooth.Section
 import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
@@ -24,6 +24,7 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
 import TauCeti.RingTheory.RegularLocalRing.Retraction
+public import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-!
 # Sections of smooth morphisms and the smooth locus

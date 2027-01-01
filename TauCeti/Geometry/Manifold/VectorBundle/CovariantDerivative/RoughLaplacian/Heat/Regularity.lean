@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLa
 import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
 import TauCeti.Analysis.Semigroups.Generator.Smoothing
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Positive-time regularity of bundle heat

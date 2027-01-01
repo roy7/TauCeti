@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.MeasureTheory.Function.Lp.Young
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Off-diagonal estimates for the heat semigroup

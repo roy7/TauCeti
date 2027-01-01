@@ -11,6 +11,77 @@ public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
 public import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
 public import TauCeti.RepresentationTheory.Symmetric.Modular.Three.Irreducible
 import TauCeti.RepresentationTheory.BrauerCharacter.Permutation
+import Mathlib.RingTheory.Henselian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Criterion
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.LinearAlgebra.Basis.AlgHom
+import TauCeti.RepresentationTheory.Augmentation.BaseChange
+import TauCeti.RepresentationTheory.Augmentation.Projection
+import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.RepresentationTheory.PGroupInvariants
+import TauCeti.GroupTheory.Perm.SwapFactors
+import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.Coset
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.RingTheory.Idempotents.Primitive.Central
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.LinearAlgebra.Eigenspace.Split
+import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.Algebra.MonoidAlgebra.Eigenvector
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Algebra.PPowerCommutator.Split
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.Logic.Equiv.Option
+import TauCeti.RingTheory.KrullSchmidt.Exchange
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.Order.SupIndep
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Examples: the simple modules and Brauer tables of `S₃` at `p = 3` and `p = 2`

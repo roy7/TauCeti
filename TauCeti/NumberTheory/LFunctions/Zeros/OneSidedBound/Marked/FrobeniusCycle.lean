@@ -13,6 +13,7 @@ public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.DivisorConstant
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.ExceptionalPrimes.ResidueField
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.ConjugateFixed
 import TauCeti.RingTheory.Ideal.LiesOver
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Frobenius cycle of a marked prime

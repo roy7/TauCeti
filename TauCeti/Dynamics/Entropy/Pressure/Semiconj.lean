@@ -6,7 +6,7 @@ Authors: Claude
 module
 
 public import TauCeti.Dynamics.Entropy.Pressure
-public import TauCeti.Dynamics.TopologicalEntropy.Semiconj
+import TauCeti.Dynamics.TopologicalEntropy.Semiconj
 public import Mathlib.Topology.UniformSpace.Equiv
 
 /-!

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Filling.Checks
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.Filling.Checks
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 import TauCeti.AlgebraicTopology.Singular.Lipschitz.Volume.Checks
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import Mathlib.MeasureTheory.Measure.Hausdorff
 import TauCeti.Topology.EMetricSpace.Lipschitz.TruncatedDistance
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Filling.Volume
+import TauCeti.MeasureTheory.Integral.Hausdorff.FiberCardinality
+import TauCeti.MeasureTheory.Integral.FiberCardinality
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The filling volume of a pair of points

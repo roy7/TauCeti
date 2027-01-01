@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
+import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
 public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 
 import TauCeti.Algebra.Group.FreeAbelianCharacter
 import Mathlib.Tactic.Group

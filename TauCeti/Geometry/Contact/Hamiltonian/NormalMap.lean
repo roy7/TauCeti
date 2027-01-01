@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Contact.Hamiltonian.TimeDependent
 public import TauCeti.LinearAlgebra.BilinearForm.Contact.HamiltonianHessian
 import TauCeti.Analysis.ODE.Caratheodory
+public import TauCeti.Geometry.Contact.Hamiltonian
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Contact Hamiltonian flows with a prescribed normal map

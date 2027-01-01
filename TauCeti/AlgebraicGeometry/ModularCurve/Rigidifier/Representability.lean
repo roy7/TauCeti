@@ -10,6 +10,13 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Quotient
 import TauCeti.AlgebraicGeometry.ModularCurve.YOne.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
 import TauCeti.AlgebraicGeometry.Sites.Big.Representability
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Descent
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import Mathlib.AlgebraicGeometry.Morphisms.WeaklyEtale
+import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Rigid, relatively representable, affine moduli problems are representable

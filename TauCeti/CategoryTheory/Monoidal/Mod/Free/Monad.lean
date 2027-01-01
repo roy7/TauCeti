@@ -6,7 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Basic
-public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+import TauCeti.CategoryTheory.Monoidal.Mod.Basic
 public import Mathlib.CategoryTheory.Monad.Adjunction
 
 /-!

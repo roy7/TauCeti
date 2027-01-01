@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfIsStack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfIsStack
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Pseudofunctor
+public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
 
 /-!
 # The quasi-coherent pseudofunctor is a stack that is not in groupoids

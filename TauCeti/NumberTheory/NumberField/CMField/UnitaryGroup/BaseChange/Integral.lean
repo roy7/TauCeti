@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseChange
-public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
+import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension

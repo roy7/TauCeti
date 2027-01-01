@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Structural equivalences of completed Hilbert tensor products

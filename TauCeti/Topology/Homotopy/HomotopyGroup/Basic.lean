@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Homotopy.Cube.Basic
 import TauCeti.Topology.Homotopy.GenLoop.Homotopic
 
 /-!

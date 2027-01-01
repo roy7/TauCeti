@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Topology.MetricSpace.GromovHausdorff.RealTree
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.RealTree
+import TauCeti.Examples.Topology.MetricSpace.GromovHausdorff.RealTree
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.RealTree
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.UnitIntervalGrid
 import TauCeti.Topology.MetricSpace.RealTree.AddCircle
 import TauCeti.Topology.MetricSpace.RealTree.FourPoint

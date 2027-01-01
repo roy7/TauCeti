@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
 import Mathlib.Analysis.Convex.Continuous
 import TauCeti.Geometry.Manifold.Riemannian.Trudinger
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential integrability on the completed Sobolev space of a closed surface

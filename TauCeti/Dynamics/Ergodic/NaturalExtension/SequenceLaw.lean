@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProjectiveLimit.StandardBorel
+import TauCeti.MeasureTheory.Measure.ProjectiveLimit.StandardBorel
+public import Mathlib.MeasureTheory.Constructions.Projective
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 
 /-!
 # The natural-extension law on the sequence space

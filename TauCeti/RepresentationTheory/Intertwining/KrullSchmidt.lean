@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RingTheory.KrullSchmidt.Existence
+public import Mathlib.RepresentationTheory.Intertwining
+import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-!
 # Summands of representations with local endomorphism rings

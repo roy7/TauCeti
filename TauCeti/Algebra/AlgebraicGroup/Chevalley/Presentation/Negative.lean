@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The negative subgroup of Steinberg's presented group

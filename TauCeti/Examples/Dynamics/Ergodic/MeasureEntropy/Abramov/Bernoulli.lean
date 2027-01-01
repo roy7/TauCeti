@@ -12,6 +12,7 @@ import TauCeti.Dynamics.Ergodic.MeasureEntropy.InducedMap
 import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Generator
 import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Information
 import TauCeti.Probability.Ergodic.Bernoulli.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Abramov's formula for induced maps: the one-sided fair shift

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Northcott
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.Fredholm
 import TauCeti.Geometry.Manifold.ContMDiffMap.L2
 import TauCeti.Geometry.Manifold.Sobolev.Smooth
 import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 
 /-!
 # The spectrum of an elliptic operator on a compact manifold

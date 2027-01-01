@@ -7,13 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.KleinBottle
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
-public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
-public import TauCeti.Geometry.Manifold.Morse.Bott.RankDegreeHomology
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
+import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.RankDegreeHomology
 public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.Basic
+import TauCeti.Topology.VectorBundle.Orientation.Basic
 public import TauCeti.Topology.VectorBundle.Subbundle
 import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.NormalOrientation
@@ -24,6 +24,13 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotie
 import TauCeti.RingTheory.Ideal.Quotient.LinearEquiv
 import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.VectorBundle.Orientation.ZeroSectionCompl
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The height function on the Klein bottle is Morse–Bott

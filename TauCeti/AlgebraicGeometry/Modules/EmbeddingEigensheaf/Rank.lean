@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.Modules.Products
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Frame
 import TauCeti.AlgebraicGeometry.VectorBundle.Rank.Biproduct
 import TauCeti.LinearAlgebra.Basis.Pi
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 
 /-!
 # Ranks of the embedding eigensheaves

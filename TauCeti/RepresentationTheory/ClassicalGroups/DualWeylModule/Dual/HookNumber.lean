@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Dual.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Dual.Pairing.Basic
 import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.Data.Matrix.Mul
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Denominator
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
 
 /-!
 # The hook number of the dual weight and the invariant pairing of dual weights

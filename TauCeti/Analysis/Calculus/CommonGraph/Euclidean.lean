@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.CommonGraph.ManifoldSource
+import TauCeti.Analysis.Calculus.CommonGraph.ManifoldSource
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.ApplyEq
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.ApplyEq
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+public import TauCeti.Analysis.Calculus.CommonGraph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # An adapted chart for two touching hypersurfaces

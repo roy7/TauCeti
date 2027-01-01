@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Sum.Slack
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.ZetaSumPartition
+import TauCeti.Algebra.Order.BigOperators.Sum.Slack
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ZetaSumPartition
 public import TauCeti.NumberTheory.NumberField.DirichletDensityBounds
 import Mathlib.Algebra.BigOperators.Field
 

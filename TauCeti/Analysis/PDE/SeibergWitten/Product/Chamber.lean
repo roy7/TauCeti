@@ -5,13 +5,30 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.ChernNumber
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.LightCone
+import TauCeti.Analysis.PDE.SeibergWitten.Product.ChernNumber
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.LightCone
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.SmoothSingular.AddCircleProd.CupPairing
 import TauCeti.Geometry.Manifold.SmoothSingular.AddCircleProd.IntersectionForm
 import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
+public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The chamber of the zero perturbation on `(ℝ / pℤ) × Y` when `b₁(Y) = 1`

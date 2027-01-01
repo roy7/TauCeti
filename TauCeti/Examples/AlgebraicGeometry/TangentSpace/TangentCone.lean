@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.AlgebraicGeometry.TangentSpace.TangentCone.Affine
+import TauCeti.AlgebraicGeometry.TangentSpace.TangentCone.Affine
 public import TauCeti.Examples.AlgebraicGeometry.TangentSpace.FormalCurve
 import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+public import TauCeti.AlgebraicGeometry.TangentSpace.TangentCone.Basic
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks: tangent cones of a node and a reducible surface

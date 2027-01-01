@@ -5,8 +5,10 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Skew.Basic
-public import TauCeti.Algebra.CharP.Invertible
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Skew.Basic
+import TauCeti.Algebra.CharP.Invertible
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Bracket
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Alternation of the mode bracket

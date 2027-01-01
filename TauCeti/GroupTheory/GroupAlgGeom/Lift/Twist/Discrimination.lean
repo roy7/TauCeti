@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
-public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Twist.Map
+import TauCeti.GroupTheory.GroupAlgGeom.Lift.Twist.Map
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
 import TauCeti.Data.List.TakeDrop
+public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Twist.Tower
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Twist towers are discriminated along dominated exponents

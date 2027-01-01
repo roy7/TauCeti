@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 
 /-!
 # The inverse function theorem at boundary points

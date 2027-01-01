@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 
 /-!
 # Smooth morphisms are geometrically reduced

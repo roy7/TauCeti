@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.KOneSuspension
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.Algebra.Algebra.Unitization.Matrix
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # A unitary lift of `diag(u, u⋆)` over the cone

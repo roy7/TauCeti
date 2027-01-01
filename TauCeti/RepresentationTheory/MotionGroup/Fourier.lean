@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.MotionGroup
+import TauCeti.Analysis.Fourier.MotionGroup
 public import TauCeti.RepresentationTheory.MotionGroup.CircleModel
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Circle
+public import Mathlib.Analysis.Fourier.FourierTransform
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Fourier picture of the quasi-regular representation of the plane motion group

@@ -5,12 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ThreeDimensional
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ThreeDimensional
 import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
 import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.RicciPinching
 import TauCeti.Analysis.InnerProductSpace.BilinearForm.Spectrum
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Basic
 
 /-!
 # Strict inward reaction for three-dimensional Ricci pinching

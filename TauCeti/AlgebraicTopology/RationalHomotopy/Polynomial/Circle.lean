@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Interval
+import TauCeti.Algebra.Polynomial.Derivative
 
 /-!
 # Periodic polynomial functions and their periods

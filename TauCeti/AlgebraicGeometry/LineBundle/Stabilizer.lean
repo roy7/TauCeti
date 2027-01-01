@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.MulDistribMulAction
+import TauCeti.GroupTheory.GroupAction.Stabilizer.MulDistribMulAction
 
 /-!
 # Automorphisms acting on line-bundle classes, and their stabilizers

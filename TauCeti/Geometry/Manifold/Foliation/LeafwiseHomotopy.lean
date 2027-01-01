@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Foliation.LeafwisePath
+import TauCeti.Geometry.Manifold.Foliation.LeafwisePath
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Geometry.Manifold.Foliation.Leaf
+public import TauCeti.Geometry.Manifold.ContMDiff.Curve
 
 /-!
 # Leafwise homotopies

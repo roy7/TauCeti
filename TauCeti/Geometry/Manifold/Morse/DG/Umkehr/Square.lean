@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Composition
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Continuation
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Composition
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Continuation
+public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Continuation
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation naturality of the DG Morse Umkehr map

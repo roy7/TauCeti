@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Homological
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The fundamental class of a disconnected oriented manifold

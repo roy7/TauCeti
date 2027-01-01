@@ -10,12 +10,17 @@ public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.Algebra.Module.Submodule.Map
 public import Mathlib.Algebra.Module.Submodule.Equiv
-public import TauCeti.KnotTheory.Grid.Cycles
+import TauCeti.KnotTheory.Grid.Cycles
 public import TauCeti.KnotTheory.Grid.Differential.Square.Zero
 public import TauCeti.Algebra.Homology.SquareZero
 import Mathlib.LinearAlgebra.Dimension.RankNullity
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+import TauCeti.KnotTheory.Grid.Chain.Cardinality
+public import TauCeti.KnotTheory.Grid.BasicCycles
+import TauCeti.KnotTheory.Grid.StateCardinality
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fully blocked grid homology

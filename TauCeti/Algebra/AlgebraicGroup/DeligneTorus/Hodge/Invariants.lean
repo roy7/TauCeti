@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
 import TauCeti.Algebra.TensorProduct.Galois
 import TauCeti.FieldTheory.Galois.Complex
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariants of a representation of the Deligne torus

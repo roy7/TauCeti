@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
 public import TauCeti.LinearAlgebra.Matrix.Krylov
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.LinearAlgebra.Vandermonde
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+import TauCeti.Analysis.Matrix.Spectrum
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Krylov spaces and the support of the scalar spectral measure

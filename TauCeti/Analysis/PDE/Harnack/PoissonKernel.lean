@@ -9,6 +9,9 @@ public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 public import TauCeti.Analysis.PDE.GreenFunction.Ball
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Normed.Module.Ball
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Harnack's inequality on balls with the Poisson-kernel constant

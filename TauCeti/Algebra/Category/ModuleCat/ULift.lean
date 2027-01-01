@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 public import Mathlib.Algebra.Module.ULift
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Module.LocalizedModule.Map
+import TauCeti.Algebra.Module.LocalizedModule.Map
 import Mathlib.Algebra.Category.Grp.Ulift
 import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.RingTheory.Finiteness.Small
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # Universe lifts of modules

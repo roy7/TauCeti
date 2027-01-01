@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Geometric.Splitting
+import TauCeti.Analysis.ODE.Geometric.Splitting
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic.Bounds
+public import TauCeti.Dynamics.Flow.OfLipschitz
 
 /-!
 # Examples: the Strang splitting

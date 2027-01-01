@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 
 import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.Basic
+import TauCeti.Topology.Algebra.Group.Connected
 
 /-!
 # Totally positive elements times norms on finite ideles

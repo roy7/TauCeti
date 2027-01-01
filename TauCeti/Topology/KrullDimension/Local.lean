@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Topology.KrullDimension.Basic
 import Mathlib.Topology.LocalAtTarget
+public import Mathlib.Topology.KrullDimension
 
 /-!
 # Local Krull dimension of topological spaces

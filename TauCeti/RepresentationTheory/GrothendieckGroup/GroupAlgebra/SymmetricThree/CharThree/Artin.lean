@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree.Simple
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.Artin
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.Artin
 import TauCeti.RepresentationTheory.Induction.Artin.Modular
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The characteristic-three Artin identity for S₃

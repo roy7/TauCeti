@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.Basic
-public import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+public import TauCeti.Analysis.CStarAlgebra.Homotopy.Basic
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orientation reversal on `K₁` of suspensions

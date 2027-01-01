@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.WeylMajorant
+import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.WeylMajorant
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+public import TauCeti.LinearAlgebra.Charpoly.EigenvalueModuli
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Eigenvalues of a product of positive operators

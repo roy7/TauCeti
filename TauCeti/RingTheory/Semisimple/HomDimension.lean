@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.RingTheory.Semisimple.Schur
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Module.Equiv.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Symmetry of hom-space dimensions for semisimple modules

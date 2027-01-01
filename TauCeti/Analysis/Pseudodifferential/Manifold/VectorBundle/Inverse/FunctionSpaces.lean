@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPo
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov.BundleDistribution
 import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invertible pseudodifferential operators between function spaces of distributional sections

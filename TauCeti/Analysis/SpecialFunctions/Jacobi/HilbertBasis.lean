@@ -9,6 +9,8 @@ public import TauCeti.Analysis.SpecialFunctions.Jacobi.Orthogonality
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.InnerProductSpace.PolynomialCompleteness
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hilbert bases for the Jacobi measure

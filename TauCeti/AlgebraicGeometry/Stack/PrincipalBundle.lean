@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClassifyingStack.Fiber
 import TauCeti.CategoryTheory.Comma.Over.Post
 import TauCeti.CategoryTheory.Sites.Descent.Precomposition
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The stack of `𝒢`-bundles on a scheme over a base

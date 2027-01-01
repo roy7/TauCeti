@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Relative.Basic
-public import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The long exact sequence of an open pair in de Rham cohomology

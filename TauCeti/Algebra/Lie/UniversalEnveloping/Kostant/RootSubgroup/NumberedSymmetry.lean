@@ -6,7 +6,8 @@ Authors: Claude
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
-public import TauCeti.RingTheory.Nilpotent.Conjugation
+import TauCeti.RingTheory.Nilpotent.Conjugation
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.InvariantRestrict
 
 /-!
 # Numbered symmetries of a Kostant elementary group

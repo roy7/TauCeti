@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
 public import Mathlib.Dynamics.SymbolicDynamics.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.Combinatorics.Tiling.Lozenge.FiniteChange
 
 /-!
 # Plane tilings without lozenges of type 2

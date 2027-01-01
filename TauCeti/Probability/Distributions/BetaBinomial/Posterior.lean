@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Kernel.Posterior
-public import TauCeti.Probability.Distributions.BetaBinomial.Basic
+import TauCeti.Probability.Distributions.BetaBinomial.Basic
 import TauCeti.Probability.Kernel.Posterior
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The beta–binomial conjugate update

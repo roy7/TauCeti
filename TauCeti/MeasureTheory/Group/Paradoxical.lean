@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Action.Equipartition
+import TauCeti.Algebra.Group.Action.Equipartition
 public import TauCeti.Algebra.Group.Action.Paradoxical
-public import TauCeti.MeasureTheory.Measure.AddContent.Basic
+import TauCeti.MeasureTheory.Measure.AddContent.Basic
+public import Mathlib.MeasureTheory.Measure.AddContent
 
 /-!
 # Invariant contents and paradoxical sets

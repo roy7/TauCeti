@@ -6,7 +6,7 @@ Authors: the Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Data.Matrix.BirkhoffContraction
+import TauCeti.Data.Matrix.BirkhoffContraction
 public import TauCeti.Data.Matrix.Scaling.Basic
 
 /-!

@@ -6,12 +6,26 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FixedPoint.Existence
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.MonoidAlgebra
-public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FixedPoint.Existence
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.MonoidAlgebra
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Hypersurface
 import TauCeti.Topology.KrullDimension.Basic
 import Mathlib.RingTheory.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.HomogeneousIdeal
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Translation
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.RingTheory.PicardGroup
+public import TauCeti.LinearAlgebra.Unimodular
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+public import Mathlib.Topology.JacobsonSpace
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fixed points of a torus on a closed projective subset

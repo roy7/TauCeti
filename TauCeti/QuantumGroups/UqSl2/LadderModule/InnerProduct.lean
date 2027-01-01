@@ -8,7 +8,7 @@ module
 public import TauCeti.Basic.Complex.Basic
 public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
 public import TauCeti.QuantumGroups.UqSl2.Star
-public import TauCeti.QuantumGroups.QuantumInteger.Order
+import TauCeti.QuantumGroups.QuantumInteger.Order
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import Mathlib.Analysis.InnerProductSpace.Defs
 

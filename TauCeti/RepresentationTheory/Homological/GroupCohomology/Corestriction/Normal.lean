@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConj
 
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Conjugation
+import TauCeti.RepresentationTheory.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restriction to a normal subgroup of finite index

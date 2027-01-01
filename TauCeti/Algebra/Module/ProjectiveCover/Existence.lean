@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.Algebra.Module.LinearMap.EndQuotient
+import TauCeti.Algebra.Module.LinearMap.EndQuotient
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
-public import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.Jacobson.Semiprimary
 import TauCeti.RingTheory.Jacobson.TNilpotent
 import TauCeti.RingTheory.SimpleModule.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Existence of projective covers over a semiprimary ring

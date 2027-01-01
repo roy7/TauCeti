@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre
-public import TauCeti.QuantumGroups.QuantumInteger.Straightening
+import TauCeti.QuantumGroups.HalfAlgebra.Serre
+import TauCeti.QuantumGroups.QuantumInteger.Straightening
 
 import Mathlib.Tactic.Abel
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
+public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 /-!
 # Divided powers in the half quantum algebra for a pair of roots of type `A₂`

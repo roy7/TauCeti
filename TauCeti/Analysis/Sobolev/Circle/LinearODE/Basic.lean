@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContinuousMap.Basic
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Calculus.ContinuousMap.Basic
+import TauCeti.Analysis.Fredholm.CompactPerturbation
 public import TauCeti.Analysis.Sobolev.Circle.LoopMultiplication
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.LinearAlgebra.Complex.Module
 
 /-!
 # Periodic linear differential operators on the circle Sobolev spaces

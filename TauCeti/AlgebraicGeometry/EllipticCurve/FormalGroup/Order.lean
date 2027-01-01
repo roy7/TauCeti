@@ -19,6 +19,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Hom
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
 import TauCeti.RingTheory.PowerSeries.Order
+import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orders of multiplication series on Weierstrass formal groups

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Category.FGModuleCat.Cyclic
 public import TauCeti.Algebra.Category.FGModuleCat.Stable.Basic
 public import TauCeti.RingTheory.Noetherian.MulOpposite
 import TauCeti.Algebra.GroupWithZero.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # Stable morphisms between cyclic modules

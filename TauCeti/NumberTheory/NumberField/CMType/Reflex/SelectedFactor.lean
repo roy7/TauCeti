@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Etale.Reduced
 import TauCeti.RingTheory.Etale.Trace
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.IntegralClosure.Pi
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The tensor factor selected by a CM type

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Conjugation
+import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Conjugation
 public import TauCeti.RepresentationTheory.PolynomialPath
 import TauCeti.LinearAlgebra.End.Adjoin
 import TauCeti.Topology.Algebra.Group.Conjugacy
+public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Testing normalization along a polynomial path

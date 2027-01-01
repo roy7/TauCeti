@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
+import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
 public import TauCeti.Probability.Distributions.Poisson.Basic
 import TauCeti.Probability.Distributions.Tilted
+public import TauCeti.Statistics.ExponentialFamily.Basic
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # The Poisson natural exponential family

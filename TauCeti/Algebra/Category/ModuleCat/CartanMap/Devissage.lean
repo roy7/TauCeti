@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.FGModuleCat.PowTorsion
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.RestrictScalars
-public import TauCeti.CategoryTheory.GrothendieckGroup.Devissage
+import TauCeti.CategoryTheory.GrothendieckGroup.Devissage
 public import TauCeti.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.CategoryTheory.ObjectProperty.Small
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
 
 /-!
 # Dévissage for finitely generated modules

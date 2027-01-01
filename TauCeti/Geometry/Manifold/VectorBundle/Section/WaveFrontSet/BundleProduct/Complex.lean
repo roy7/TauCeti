@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleProduct
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
 public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.RealToComplex
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of distributional sections of complex vector bundles

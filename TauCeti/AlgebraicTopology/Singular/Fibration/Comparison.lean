@@ -5,18 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
 public import TauCeti.AlgebraicTopology.Singular.Acyclic.Space
-public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.Singular.SerreClass
-public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.ObjectProperty
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.SerreClass
+import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.ObjectProperty
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.Singular.Contractible
 import TauCeti.CategoryTheory.ObjectProperty.ArrowIso
 import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
 import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Maps of Serre fibrations which are homology isomorphisms on the fibres

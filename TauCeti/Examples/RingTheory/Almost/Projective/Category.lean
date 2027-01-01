@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.Almost.Projective.Category
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of internal projectivity for almost modules

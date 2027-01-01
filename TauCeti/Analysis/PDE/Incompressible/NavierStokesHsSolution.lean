@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Incompressible.EulerHsSolution
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.BesselPotential
-public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
+import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import TauCeti.Analysis.Calculus.Deriv.Norm.Sq
 import TauCeti.Analysis.Fourier.Laplacian.Symbol
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
@@ -15,6 +15,7 @@ import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # `Hˢ` solutions of the Navier–Stokes equations: uniqueness, stability and the inviscid rate

@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Raisi
 import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Analysis.Fourier.ZMod
 import Mathlib.Algebra.Divisibility.Prod
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.Analysis.Fourier.ZMod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Raised weight-one series as weighted series

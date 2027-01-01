@@ -9,6 +9,8 @@ public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
 public import TauCeti.RepresentationTheory.SU2.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Weyl group of `SU(2)`

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Basic
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.RootSubgroup
-public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Torus
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Torus
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Basic
 
 /-!
 # The pinning of the integral type-C carrier

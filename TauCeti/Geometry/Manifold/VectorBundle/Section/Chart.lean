@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ZeroChart
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ZeroChart
+public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+public import Mathlib.Topology.VectorBundle.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 /-!
 # Charts on regular zero sets of sections over Banach manifolds

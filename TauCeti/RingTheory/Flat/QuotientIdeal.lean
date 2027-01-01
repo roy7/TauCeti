@@ -14,6 +14,8 @@ import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Tensor products against projective modules over a quotient ring

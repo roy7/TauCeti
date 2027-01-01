@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Hom
-public import TauCeti.AlgebraicGeometry.MonoidAlgebra.Normal
+import TauCeti.Algebra.Module.Torsion.Hom
+import TauCeti.AlgebraicGeometry.MonoidAlgebra.Normal
 public import TauCeti.Geometry.Toric.Algebraic.AffineScheme
+public import TauCeti.AlgebraicGeometry.MonoidAlgebra.BaseChange
+import TauCeti.Algebra.MonoidAlgebra.IntegrallyClosed
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
 
 /-!
 # Normality of toric coordinate rings, integral models, and affine toric schemes

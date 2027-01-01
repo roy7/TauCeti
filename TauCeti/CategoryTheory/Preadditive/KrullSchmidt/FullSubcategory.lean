@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
-public import TauCeti.CategoryTheory.Functor.LocalEnd
+import TauCeti.CategoryTheory.Functor.LocalEnd
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Krull-Schmidt full subcategories

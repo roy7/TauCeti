@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Relation
 public import TauCeti.Analysis.Calculus.RightLineDeriv.Casimir
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Lie
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 import TauCeti.Analysis.Calculus.ContDiff.Gluing
+public import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf
 
 /-!
 # The chain rule for right derivatives on the unitary group of a Hermitian form

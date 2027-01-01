@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Levels
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Levels
 public import TauCeti.Topology.Instances.AddCircle.Coe
 public import TauCeti.Topology.PathSpace.Moore.Level
 import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.FirstVariation
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Moore path of a Floer cylinder, parametrized by the action

@@ -11,6 +11,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Type
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.QuantumGroups.Frobenius.SerreRelation
 import TauCeti.RingTheory.RootsOfUnity.Sign
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The antipode on weights in the modified lattice

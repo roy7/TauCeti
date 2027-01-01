@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Compactification
+import TauCeti.Geometry.Manifold.Morse.Gluing.Compactification
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
 import TauCeti.Geometry.Manifold.Morse.Stable.Trajectory.Space
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The boundary and the interior of the spaces of broken trajectories

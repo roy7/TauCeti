@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.Harnack
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.Analysis.PDE.Regularity.Harnack
 public import TauCeti.Analysis.PDE.Regularity.HigherIntegrability
-public import TauCeti.Analysis.PDE.Regularity.HolderContinuity
-public import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
+import TauCeti.Analysis.PDE.Regularity.HolderContinuity
+import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
 import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.Basic
 import TauCeti.Analysis.PDE.Regularity.LowerOrder
 import TauCeti.Analysis.PDE.Regularity.Supersolution.Lp
+import TauCeti.Analysis.PDE.Regularity.Supersolution.Basic
+import TauCeti.Analysis.PDE.Regularity.ReverseHolder
+import TauCeti.Analysis.PDE.Regularity.Oscillation
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # De Giorgi–Nash–Moser and Meyers under inverse-coercive ellipticity

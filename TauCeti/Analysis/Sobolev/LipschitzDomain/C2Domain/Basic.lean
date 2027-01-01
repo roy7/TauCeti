@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
+import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
 public import TauCeti.Analysis.InnerProductSpace.OuterUnitNormal
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.Calculus.Gradient.Prod
 import TauCeti.Analysis.InnerProductSpace.Graph.OuterUnitNormal
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 
 /-!
 # Domains with `C²` boundary and their outer unit normal

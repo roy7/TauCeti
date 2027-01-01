@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Splittings of the Clifford extension

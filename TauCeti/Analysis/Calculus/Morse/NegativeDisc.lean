@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.Analysis.Calculus.Morse.ChartRescaling
-public import TauCeti.Analysis.InnerProductSpace.Indefinite
+import TauCeti.Analysis.Calculus.Morse.ChartRescaling
+import TauCeti.Analysis.InnerProductSpace.Indefinite
 public import TauCeti.Analysis.InnerProductSpace.Polar.Deformation
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Comparing small negative discs of two Morse coordinate systems

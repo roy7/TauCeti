@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Composition
-public import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.LinearAlgebra.FreeAlgebra
+public import Mathlib.Algebra.FreeAlgebra
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Noncommutative symmetric functions

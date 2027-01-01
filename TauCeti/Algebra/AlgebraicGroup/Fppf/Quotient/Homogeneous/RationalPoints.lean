@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Map
-public import TauCeti.AlgebraicGeometry.Sites.FppfAlgClosed
+import TauCeti.AlgebraicGeometry.Sites.FppfAlgClosed
 import TauCeti.CategoryTheory.Sites.LocallyBijective
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Rational points of homogeneous quotients over an algebraically closed field

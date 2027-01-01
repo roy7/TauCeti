@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Dioph.Basic
+import TauCeti.NumberTheory.Dioph.Basic
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Algebra.BigOperators.Associated
@@ -15,6 +15,9 @@ import Mathlib.Data.Nat.Prime.Factorial
 import TauCeti.Data.Nat.Factorial.Coprime
 import TauCeti.NumberTheory.Dioph.Factorial
 import TauCeti.NumberTheory.Dioph.NormalForm
+import TauCeti.NumberTheory.Dioph.MvPolynomial
+public import Mathlib.NumberTheory.Dioph
+public import Mathlib.Data.Int.ModEq
 
 /-!
 # Diophantine sets are closed under bounded universal quantification

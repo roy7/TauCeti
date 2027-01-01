@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.QuotientGroup.Index
 import TauCeti.GroupTheory.Index.Comap
 import TauCeti.GroupTheory.Index.Map
+public import Mathlib.GroupTheory.Index
 
 /-!
 # The image index before and after quotienting

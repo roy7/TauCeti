@@ -9,7 +9,8 @@ public import Mathlib.RingTheory.Ideal.Operations
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 import Mathlib.RingTheory.Ideal.Quotient.Defs
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
-import TauCeti.LinearAlgebra.SymplecticGroup
+public import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.RingTheory.Ideal.BigOperators
 
 /-!
 # The symplectic similitude group `GSp`

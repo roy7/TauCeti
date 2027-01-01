@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.RingTheory.FittingIdeal.Projective.Basic
+import TauCeti.RingTheory.FittingIdeal.Matrix
+import TauCeti.RingTheory.FittingIdeal.BaseChange
 
 /-!
 # Finite projective patching data over an exact square

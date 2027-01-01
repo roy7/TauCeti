@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.ExtChartAt
+public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
 
 /-!
 # Extended charts of a manifold modelled on its model space

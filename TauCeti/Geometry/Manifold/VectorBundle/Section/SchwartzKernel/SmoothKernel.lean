@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.BundleDistribution
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Density
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.LineTrivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ParsevalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Localization
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators between vector bundles with a smooth Schwartz kernel

@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Tower
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Class
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Automorphism
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
-public import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
-public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
-public import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.Algebra.Algebra.Tower
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Class
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Automorphism
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
+import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
+import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+import TauCeti.FieldTheory.FunctionField.Place.Existence
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+import TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular
+public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation
+import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms of elliptic function fields

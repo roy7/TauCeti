@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.HilbertPairing
-public import TauCeti.NumberTheory.LocalField.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.TrivialAction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.ZMod
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+import TauCeti.NumberTheory.ClassFieldTheory.Local.HilbertPairing
+import TauCeti.NumberTheory.LocalField.Cohomology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.TrivialAction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
 import TauCeti.Algebra.Module.ZMod.Dual
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+import TauCeti.NumberTheory.LocalField.Kummer
+import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Local Tate duality for modules with trivial action

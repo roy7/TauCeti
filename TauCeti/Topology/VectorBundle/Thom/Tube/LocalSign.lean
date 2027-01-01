@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative.Coefficients
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative.Coefficients
 public import TauCeti.Topology.VectorBundle.Thom.Homology.Local
-public import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+public import TauCeti.AlgebraicTopology.Cohomology.Relative.ULift
+public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
 
 /-!
 # The shriek map of a tube read at one point of its core

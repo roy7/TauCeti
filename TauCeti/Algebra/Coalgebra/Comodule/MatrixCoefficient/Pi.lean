@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.Basis
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
 public import TauCeti.Algebra.Coalgebra.Comodule.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
 
 /-!
 # All matrix coefficients as the range of one comodule morphism

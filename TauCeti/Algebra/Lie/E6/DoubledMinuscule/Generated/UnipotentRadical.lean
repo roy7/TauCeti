@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.BaseChange
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 
 /-!
 # Triviality of the generated doubled E₆ subgroup's unipotent radical

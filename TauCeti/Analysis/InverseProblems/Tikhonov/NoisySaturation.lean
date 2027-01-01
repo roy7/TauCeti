@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InverseProblems.Tikhonov.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Saturation of Tikhonov regularization with noisy data

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.ElementaryEtale.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Stalk
-public import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.AlgebraicGeometry.Morphisms.ElementaryEtale.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Stalk
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-!
 # Finite local models of quasi-finite points

@@ -8,11 +8,11 @@ module
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 public import TauCeti.RingTheory.HahnSeries.Map
-public import TauCeti.RingTheory.HahnSeries.Multiplication
-public import TauCeti.RingTheory.HahnSeries.PowerSeries
-public import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.PowerSeries.Derivative
 public import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
-public import TauCeti.RingTheory.Valuation.Discrete.Basic
+import TauCeti.RingTheory.Valuation.Discrete.Basic
 
 import TauCeti.Algebra.Group.Units.Basic
 import Mathlib.RingTheory.Localization.Away.Basic

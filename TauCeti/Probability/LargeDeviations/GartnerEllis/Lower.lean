@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.LargestTerm
 import TauCeti.Probability.LargeDeviations.GartnerEllis.Basic
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The Gärtner–Ellis lower bound over exposed points

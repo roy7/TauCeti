@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
-public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
 public import Mathlib.FieldTheory.KrullTopology
-public import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.MulAction.Discrete
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.RingTheory.Valuation.Ramification.Group
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+public import Mathlib.RingTheory.Valuation.RamificationGroup
 
 /-!
 # Closedness of decomposition and inertia groups at a place of a fixed closure

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.ShortExact
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.ShortExact
 public import TauCeti.Geometry.Manifold.DeRham.Relative.Integration
 public import TauCeti.Geometry.Manifold.SmoothSingular.Relative
 public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The relative de Rham homomorphism

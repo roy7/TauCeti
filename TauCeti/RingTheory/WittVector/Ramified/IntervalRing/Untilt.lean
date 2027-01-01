@@ -21,6 +21,8 @@ import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.WittVector.Ramified.Complete
 import TauCeti.RingTheory.WittVector.Ramified.Quotient
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Algebra.Order.Ring.IsPowMul
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The interval ring modulo a distinguished element is the untilt

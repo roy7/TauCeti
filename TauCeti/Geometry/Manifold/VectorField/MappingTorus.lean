@@ -10,7 +10,8 @@ public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 public import TauCeti.Dynamics.Flow.Generator
 public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
-public import TauCeti.LinearAlgebra.Projection
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
 
 /-!
 # The suspension vector field of a smooth mapping torus

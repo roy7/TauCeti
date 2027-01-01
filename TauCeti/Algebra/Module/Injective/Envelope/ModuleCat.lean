@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Injective
-public import TauCeti.Algebra.Module.Injective.Envelope.Existence
+import TauCeti.Algebra.Module.Injective.Envelope.Existence
 public import TauCeti.CategoryTheory.Injective.Envelope
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.Algebra.Module.Submodule.Essential
 
 /-!
 # Injective envelopes in `ModuleCat`

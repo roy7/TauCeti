@@ -9,6 +9,8 @@ public import TauCeti.QuantumGroups.HalfAlgebra.Quotient
 
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import Mathlib.Algebra.Ring.GeomSum
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Powers of a generator over the kernel of a skew derivative

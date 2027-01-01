@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # Frames over a square glued from two maps

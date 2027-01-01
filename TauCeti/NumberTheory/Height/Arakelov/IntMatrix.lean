@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
-public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
+import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
 import TauCeti.LinearAlgebra.Matrix.Gram.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
+public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
+public import TauCeti.Algebra.Module.ZLattice.RationalSubspace
+public import Mathlib.Algebra.Module.ZLattice.Covolume
 
 /-!
 # The height of the row space and the kernel of an integer matrix

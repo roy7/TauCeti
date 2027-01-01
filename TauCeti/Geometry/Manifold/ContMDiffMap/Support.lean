@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 import TauCeti.Algebra.GroupWithZero.Indicator
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Operators on `C^n` functions that do not enlarge supports

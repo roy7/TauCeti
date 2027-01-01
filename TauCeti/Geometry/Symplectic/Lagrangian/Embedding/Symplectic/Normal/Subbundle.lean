@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Equiv
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Equiv
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Bundle
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Frame
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symplectic normal bundle as a subbundle of the ambient tangent bundle

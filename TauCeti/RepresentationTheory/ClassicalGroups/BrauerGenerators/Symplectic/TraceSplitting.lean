@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Harmonic
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.TensorPower
-public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 -- The entrywise identity `Matrix.sum_sum_J_mul_J` for the loop value.
 import TauCeti.LinearAlgebra.SymplecticGroup
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trace splitting of the symplectic tensor powers

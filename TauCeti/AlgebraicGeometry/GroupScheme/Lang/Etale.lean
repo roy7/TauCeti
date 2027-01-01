@@ -7,13 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Grp
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
 import TauCeti.AlgebraicGeometry.Frobenius.FixedPoints
 import TauCeti.AlgebraicGeometry.GroupScheme.Etale
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Section
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 
 /-!
 # Étaleness of the Lang map

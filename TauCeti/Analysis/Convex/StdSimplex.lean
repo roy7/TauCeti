@@ -21,6 +21,7 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The standard simplex as a join with its barycentre or a vertex

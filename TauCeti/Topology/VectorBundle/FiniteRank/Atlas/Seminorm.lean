@@ -9,6 +9,8 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
 public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
 
 import TauCeti.Analysis.Normed.Module.Seminorm.Comparison
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Continuous families of seminorms on the fibres of a bundle

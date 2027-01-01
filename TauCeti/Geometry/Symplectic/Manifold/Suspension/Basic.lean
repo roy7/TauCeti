@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.ClosedOrbit
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.ClosedOrbit
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.DeRham.Wedge
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
 
 /-!
 # The symplectic form of a symplectic suspension

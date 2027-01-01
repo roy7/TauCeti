@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
 public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
+import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Evaluating a tubular extension through local evaluations along a map

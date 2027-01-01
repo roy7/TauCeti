@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Contraction
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Torsion.Basic
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
 
 /-!
 # The Picard group under contraction of a `(-1)`-index

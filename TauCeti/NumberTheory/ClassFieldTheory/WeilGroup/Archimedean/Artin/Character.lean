@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Artin.Map
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Character
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Arithmetic reciprocity of characters at a real place

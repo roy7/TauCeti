@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Fixed points of the positive unipotent subgroup and twisted root groups

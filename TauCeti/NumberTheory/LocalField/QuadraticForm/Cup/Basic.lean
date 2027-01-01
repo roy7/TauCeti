@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.ZMod.IntUnitsPower
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.AnisotropicQuaternary
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.NumberTheory.LocalField.QuadraticForm.AnisotropicQuaternary
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Kummer cup products over a local field

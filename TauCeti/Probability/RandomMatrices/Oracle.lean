@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Algebra.BigOperators.Finset.SquaredDeviation
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Algebra.BigOperators.Finset.SquaredDeviation
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Finite-dimensional spectral oracle

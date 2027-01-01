@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.AffineChain
 import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # Barycentric subdivision is chain homotopic to the identity

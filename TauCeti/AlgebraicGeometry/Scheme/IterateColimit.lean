@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
-public import TauCeti.Topology.Sheaves.IterateColimit
+import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import TauCeti.Topology.Sheaves.IterateColimit
+public import TauCeti.Algebra.Category.Ring.IterateColimit
+public import Mathlib.AlgebraicGeometry.Sites.SmallAffineZariski
 
 /-!
 # Iterate colimits of sheaves of rings on a scheme

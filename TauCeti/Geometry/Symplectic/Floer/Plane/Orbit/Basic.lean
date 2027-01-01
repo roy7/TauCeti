@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Action
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Action
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Analysis.Complex.RealChart
 
 /-!
 # The asymptotic orbit at the end of a finite-energy PSS plane

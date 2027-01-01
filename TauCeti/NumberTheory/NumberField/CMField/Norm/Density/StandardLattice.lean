@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.AdelicGaussSum
 public import TauCeti.NumberTheory.NumberField.CMField.Norm.Density
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.IdealZeta
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
+import TauCeti.RingTheory.DedekindDomain.Countable
 
 /-!
 # The density of the standard lattice at an integral norm is close to `vol(Ô)^n`

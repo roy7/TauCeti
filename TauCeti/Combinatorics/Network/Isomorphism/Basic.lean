@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import TauCeti.Combinatorics.Network.Flow
 public import TauCeti.Combinatorics.Network.Shift
 public import TauCeti.Combinatorics.Network.Walk
+public import Mathlib.Combinatorics.Quiver.Cast
 
 /-!
 # Isomorphisms of bounded networks

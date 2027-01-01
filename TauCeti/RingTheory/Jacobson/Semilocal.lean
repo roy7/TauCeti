@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
-public import TauCeti.RingTheory.Jacobson.MulOpposite
-public import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.RingTheory.LocalRing.Residue
 public import TauCeti.RingTheory.TwoSidedIdeal.Quotient
 import TauCeti.RingTheory.Ideal.Quotient.Semilocal
 import TauCeti.RingTheory.Jacobson.Integral
 import TauCeti.RingTheory.Jacobson.Quotient
+public import Mathlib.RingTheory.LocalRing.Defs
+public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
+public import Mathlib.RingTheory.Jacobson.Semiprimary
+public import Mathlib.RingTheory.Spectrum.Maximal.Defs
 
 /-!
 # Semilocal rings

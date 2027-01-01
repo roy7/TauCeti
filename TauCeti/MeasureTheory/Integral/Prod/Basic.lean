@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Prod
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.MeasureTheory.Integral.PiSystem
+import TauCeti.MeasureTheory.Integral.PiSystem
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import Mathlib.Probability.HasLaw

@@ -12,6 +12,8 @@ import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.Group.Baire
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
 import TauCeti.Topology.UniformSpace.Equicontinuity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equicontinuity and separately continuous bilinear maps on barrelled spaces

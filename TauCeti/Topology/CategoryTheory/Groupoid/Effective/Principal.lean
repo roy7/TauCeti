@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Effective
-public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Topology
-public import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Effective
+import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Topology
+import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
+import TauCeti.Topology.CategoryTheory.Etale
 
 /-!
 # The principal stratum of a proper étale groupoid

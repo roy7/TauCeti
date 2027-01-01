@@ -12,6 +12,8 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Subbundle
 import TauCeti.AlgebraicGeometry.VectorBundle.DimensionOne
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
 import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Saturated subsheaves and saturated subbundles of a vector bundle

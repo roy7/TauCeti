@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.DiskFactorization
 public import TauCeti.Algebra.Homology.Curved.Exact
-public import TauCeti.CategoryTheory.Exact.Frobenius
+import TauCeti.CategoryTheory.Exact.Frobenius
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # Curved duplexes with the componentwise split exact structure are Frobenius

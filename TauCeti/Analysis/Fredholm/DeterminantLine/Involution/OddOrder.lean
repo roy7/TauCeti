@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Involution.Complex
 public import TauCeti.RingTheory.RootsOfUnity.OddOrder
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Canonical orientations of operators commuting with a symmetry of odd order

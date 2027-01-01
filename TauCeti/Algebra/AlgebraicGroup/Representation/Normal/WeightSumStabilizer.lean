@@ -5,8 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Character
+import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Character
 import Mathlib.RingTheory.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # A Chevalley line in the weight-sum representation

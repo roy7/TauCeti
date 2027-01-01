@@ -13,6 +13,7 @@ import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Analysis.Contour.Residue.Quotient
 import TauCeti.Analysis.Meromorphic.Basic
 import TauCeti.Analysis.Meromorphic.TrailingCoefficient
+import TauCeti.Analysis.Complex.ValueDistribution.Proximity.Basic
 
 /-!
 # The pivot rational function `x ^ N / (x ^ N - 1)`

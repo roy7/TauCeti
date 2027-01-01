@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Hopf
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
+import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Hopf
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hopf fibration in DG Morse homology

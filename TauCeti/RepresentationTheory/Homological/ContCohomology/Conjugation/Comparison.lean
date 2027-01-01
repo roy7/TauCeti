@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ComparisonDegreeTwo
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ComparisonDegreeTwo
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation in low degrees: the explicit model against the canonical object

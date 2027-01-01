@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.NumberTheory.NumberField.ResidueDegree
 import TauCeti.NumberTheory.RamificationInertia.Tower
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import Mathlib.NumberTheory.Padics.PadicVal.Basic
 
 /-!
 # Local degrees in cyclotomic extensions

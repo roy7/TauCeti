@@ -13,6 +13,11 @@ import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.RationalPoints
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.WeightSpace
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Weyl
 import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.RootDatum
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Relative positions on the affine root curves

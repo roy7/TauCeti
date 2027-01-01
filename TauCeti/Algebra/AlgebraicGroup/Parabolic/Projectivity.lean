@@ -5,8 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Projectivity
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Projectivity
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Projective quotients and parabolic subgroups

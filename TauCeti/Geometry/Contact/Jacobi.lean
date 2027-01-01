@@ -10,6 +10,9 @@ import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Jacobi bracket of a contact form

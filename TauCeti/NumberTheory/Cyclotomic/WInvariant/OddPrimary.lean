@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 public import Mathlib.NumberTheory.NumberField.Units.Basic
-public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
 public import TauCeti.RingTheory.RootsOfUnity.PPower
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.NumberTheory.Cyclotomic.Aut
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.Cyclotomic.WInvariant.Finite
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
 import TauCeti.NumberTheory.NumberField.Units.Torsion.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The odd primary parts of `w_i(F)`

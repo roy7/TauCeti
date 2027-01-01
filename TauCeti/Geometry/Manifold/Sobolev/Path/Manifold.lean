@@ -12,6 +12,7 @@ import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Banach manifold of Sobolev paths between two points

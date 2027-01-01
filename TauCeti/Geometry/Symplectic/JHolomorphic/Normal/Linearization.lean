@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Quotient
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Descent of the Cauchy–Riemann linearization to normal directions

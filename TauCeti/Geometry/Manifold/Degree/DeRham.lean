@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Global
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Map
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Map
 import TauCeti.Geometry.Manifold.DeRham.Integration.Exact
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Degrees of composites through the cohomology of the outer map

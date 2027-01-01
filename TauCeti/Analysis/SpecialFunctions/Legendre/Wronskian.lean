@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Analytic.Basic
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.ODE.Wronskian
+import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.Analysis.ODE.Complex.Wronskian
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Wronskians of solutions of the associated Legendre equation

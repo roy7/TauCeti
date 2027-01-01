@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Monodromy
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Monodromy
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Topology.Connected.LocallyPathConnected
 
 /-!
 # Regular connected covers and normal subgroups

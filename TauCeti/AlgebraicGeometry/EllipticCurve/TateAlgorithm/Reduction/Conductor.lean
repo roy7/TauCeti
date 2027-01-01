@@ -11,6 +11,10 @@ public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 public import Mathlib.RingTheory.Radical.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import TauCeti.RingTheory.DedekindDomain.Factorization
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Semistable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algorithmic conductor of an elliptic curve over a Dedekind domain

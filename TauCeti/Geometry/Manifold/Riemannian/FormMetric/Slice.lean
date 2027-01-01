@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
-public import TauCeti.Geometry.Manifold.Riemannian.FormMetric
+import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Analysis.Calculus.ParametricIntegral.CompactSupport
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import Mathlib.Topology.VectorBundle.Riemannian
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Pointwise inner products of the slices of a form on a product

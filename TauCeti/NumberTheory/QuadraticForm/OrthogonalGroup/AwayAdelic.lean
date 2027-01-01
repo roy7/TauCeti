@@ -7,6 +7,11 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.FiniteAdelic
 public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Basic
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Congr
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Orthogonal, special orthogonal, and Spin points of the adeles away from a set of primes

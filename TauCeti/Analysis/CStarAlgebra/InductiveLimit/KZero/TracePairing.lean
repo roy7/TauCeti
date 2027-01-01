@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.DirectLimit
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.Unitization
 public import TauCeti.Analysis.CStarAlgebra.TracePairing.Unitization
+import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trace pairing under C⋆-inductive limits

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
-public import TauCeti.RingTheory.Etale.BaseChange
+import TauCeti.RingTheory.Etale.BaseChange
 import Mathlib.RingTheory.Unramified.LocalStructure
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
 import TauCeti.RingTheory.Etale.Idempotent
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.QuasiFinite.ZariskisMainTheorem
 import TauCeti.RingTheory.Smooth.Lifting
 import TauCeti.RingTheory.TensorProduct.Quotient
+public import Mathlib.RingTheory.Etale.Finite
 
 /-!
 # Equivalence of categories of finite étale algebras for a Henselian pair

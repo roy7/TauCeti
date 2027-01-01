@@ -12,6 +12,7 @@ import Mathlib.Algebra.Group.Equiv.Opposite
 import Mathlib.Algebra.Group.Units.Opposite
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Order.Interval.Finset.Basic
+import TauCeti.Algebra.Colimit.CommonStage
 
 /-!
 # Steinberg groups over a ring

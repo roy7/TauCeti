@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Centralizer
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Existence
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.PointsHom
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
 
 /-!
 # The central Newton morphism over the completed maximal unramified extension

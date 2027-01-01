@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CyclicCover.CoordinateRing
-public import TauCeti.FieldTheory.FunctionField.Radical.Infinity
+import TauCeti.FieldTheory.FunctionField.Radical.Infinity
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 -- Proof-only: the genus of `y ^ n = f(x)` for `n` prime to `deg f`.
 import TauCeti.FieldTheory.FunctionField.Radical.Genus
@@ -14,6 +14,11 @@ import TauCeti.FieldTheory.FunctionField.Radical.Genus
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 -- Proof-only: `y ^ n - f` is irreducible when `n` is coprime to `deg f`.
 import TauCeti.FieldTheory.RatFunc.Polynomial.Separated
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The function field of a cyclic cover

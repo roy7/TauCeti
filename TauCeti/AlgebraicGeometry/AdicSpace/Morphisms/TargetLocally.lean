@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
 import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
+import TauCeti.Topology.Category.TopCat.Opens
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of adic spaces locally on the target induced by morphisms of Huber pairs

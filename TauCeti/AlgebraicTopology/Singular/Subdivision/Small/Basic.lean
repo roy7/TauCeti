@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.AffineChain
-public import TauCeti.Analysis.Normed.Affine.Centroid
-public import TauCeti.Geometry.Convex.ConvexSpace.Dist
+import TauCeti.Analysis.Normed.Affine.Centroid
+import TauCeti.Geometry.Convex.ConvexSpace.Dist
 
 /-!
 # Iterated barycentric subdivision produces small simplices

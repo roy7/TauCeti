@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Equality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Equality
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Functor
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 
 /-!
 # Rescaling of graded projective maps

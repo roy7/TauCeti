@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-public import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
 
 /-!
 # The compact perturbation `\bar∂ + 1` and its kernel

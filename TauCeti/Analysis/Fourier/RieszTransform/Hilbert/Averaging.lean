@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.RandomizedInterval
-public import TauCeti.Analysis.Fourier.Multiplier.Indicator
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Localized
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.OperatorLocalization
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.RandomizedInterval
+import TauCeti.Analysis.Fourier.Multiplier.Indicator
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Localized
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.OperatorLocalization
 import TauCeti.Probability.Distributions.Steinhaus.Product
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
+public import Mathlib.MeasureTheory.Group.Circle
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Randomized averages of interval projections

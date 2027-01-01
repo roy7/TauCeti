@@ -8,6 +8,8 @@ module
 import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Basic
 import TauCeti.LinearAlgebra.RootSystem.E8Coordinates
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The listed `E₈` coroots are all the norm-two vectors

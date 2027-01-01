@@ -6,6 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
+public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Decomposition
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Orientation
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.LinearAlgebra.Determinant.Complement
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The determinant line of the deformation operator in de Rham cohomology

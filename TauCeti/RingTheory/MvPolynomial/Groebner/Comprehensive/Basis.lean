@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Comprehensive.System
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Fiber
+import TauCeti.RingTheory.MvPolynomial.Groebner.Fiber
 
 /-!
 # Comprehensive Gröbner bases

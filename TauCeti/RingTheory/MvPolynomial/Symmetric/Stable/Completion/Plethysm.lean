@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Completion.LambdaRing
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.GradedCompletion
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.PowerSum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.GradedCompletion
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.PowerSum
 import TauCeti.RingTheory.Ideal.Operations.CauchyProduct
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Degree
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Plethysm by the completion of the symmetric functions and the plethystic exponential

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
+import TauCeti.Geometry.Manifold.DifferentialForm.Torus
 public import TauCeti.Geometry.Manifold.Diffeomorph.Pi
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
 public import TauCeti.Geometry.Manifold.Orientation.Sign
-public import TauCeti.Geometry.Manifold.Orientation.TopForm
+import TauCeti.Geometry.Manifold.Orientation.TopForm
 import TauCeti.LinearAlgebra.Basis.Fin
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+public import TauCeti.Geometry.Manifold.IsManifold.Pi
 
 /-!
 # The orientation of a torus

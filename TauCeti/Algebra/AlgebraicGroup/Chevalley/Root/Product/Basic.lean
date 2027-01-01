@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Ordered multiplication of Chevalley root morphisms

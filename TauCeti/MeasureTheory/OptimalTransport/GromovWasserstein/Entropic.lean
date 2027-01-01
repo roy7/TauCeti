@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Entropy
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Entropy
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Finite
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+public import TauCeti.Data.Matrix.Scaling.Basic
 
 /-!
 # Entropically regularized finite Gromov–Wasserstein problems

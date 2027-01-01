@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Quadratic.Orthogonal
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Quadratic.Orthogonal
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Quadratic.Dual
 
 /-!

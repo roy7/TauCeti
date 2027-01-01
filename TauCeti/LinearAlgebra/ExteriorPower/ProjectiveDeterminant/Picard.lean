@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.BaseChange
-public import TauCeti.RingTheory.PicardGroup.TensorPower
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.BaseChange
+import TauCeti.RingTheory.PicardGroup.TensorPower
 import TauCeti.Algebra.Module.Equiv.SpanEqTop
 import TauCeti.LinearAlgebra.Determinant.Projective.Operations
 import TauCeti.LinearAlgebra.Determinant.Projective.TensorProduct
 import TauCeti.LinearAlgebra.ExteriorPower.Determinant
 import TauCeti.LinearAlgebra.PiTensorProduct.Map
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.RingTheory.PicardGroup.RankOne
+public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
 
 /-!
 # The Picard class of the determinant line

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
-public import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Matrix
+import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl group of a rank-two root system is dihedral

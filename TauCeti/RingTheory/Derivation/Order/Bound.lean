@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.Derivation.Localization
 public import TauCeti.RingTheory.Ideal.Order.Basic
+public import TauCeti.RingTheory.Derivation.DerivationIdeal
 
 /-!
 # Order bound for derivative ideals

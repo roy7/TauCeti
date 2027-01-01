@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 import TauCeti.Algebra.AlgebraicGroup.FaithfullyFlatDescent
 import TauCeti.RingTheory.Flat.Amitsur.Basic
 import Mathlib.Algebra.Module.Projective
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Regular sections of extensions by vector groups

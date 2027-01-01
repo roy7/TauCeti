@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Chebyshev
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.FundamentalDiscriminant
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic.FundamentalDiscriminant
 import TauCeti.Algebra.BigOperators.Field
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.Order.BigOperators.Sum.Min
@@ -17,6 +17,10 @@ import TauCeti.Analysis.SpecialFunctions.Log.ProdPowDvd
 import TauCeti.NumberTheory.Chebyshev.FinitePrimeSums
 import TauCeti.NumberTheory.Chebyshev.PrimeTail
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.InertPrimeSum.Determinant
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 
 /-!
 # The Mertens sum over inert primes of a primitive quadratic character

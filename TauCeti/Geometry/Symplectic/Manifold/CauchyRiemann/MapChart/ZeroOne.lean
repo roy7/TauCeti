@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Basic
 import TauCeti.Analysis.Normed.Operator.FixedVector
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann section with values in the `(0,1)`-forms

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Nuclear
-public import TauCeti.Analysis.Matrix.Polar.Norm
+import TauCeti.Analysis.Matrix.Nuclear
+import TauCeti.Analysis.Matrix.Polar.Norm
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Maximizers
 import TauCeti.Analysis.Matrix.L2OpNorm
+public import TauCeti.Analysis.Matrix.Polar.Rectangular
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.KyFan
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The matrix polar factor in nuclear-norm trace duality

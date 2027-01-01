@@ -13,6 +13,7 @@ import Mathlib.Topology.Algebra.Valued.NormedValued
 import TauCeti.LinearAlgebra.Alternating.TopDegree
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.RingTheory.Valuation.Integers
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Non-archimedean good reduction of the quartic doubling forms

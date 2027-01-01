@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Conj
+import TauCeti.Analysis.Complex.Fuchsian.Conj
 public import TauCeti.Analysis.Complex.UpperHalfPlane.RatPSLAction
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup
+public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
 
 /-!
 # The quotients `Γ_{g,U}\ℍ` of the `GL₂` components

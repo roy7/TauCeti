@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Mathieu.Twelve.Simple
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Mathieu.Twelve.Simple
 import TauCeti.Algebra.Group.Subgroup.Finite
 import TauCeti.GroupTheory.Coset.SubgroupEnumeration
 import TauCeti.GroupTheory.Presentation.PowerConjugate.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Mathieu.Twelve.Basic
 
 /-!
 # Recognition and simplicity of the presented group of `M₁₂`

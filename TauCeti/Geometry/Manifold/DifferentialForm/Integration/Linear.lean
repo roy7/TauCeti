@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OrientationLift
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Operations
 
 /-!
 # Linearity of actual signed chart integrals

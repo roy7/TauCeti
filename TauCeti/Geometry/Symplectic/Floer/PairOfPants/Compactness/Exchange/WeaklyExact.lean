@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.WeaklyExact
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Bubble
+import TauCeti.Geometry.Symplectic.Floer.Compactness.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Bubble
 import TauCeti.Geometry.Symplectic.Floer.Tameness
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the input-exchange family in a closed weakly exact manifold

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.Circle
-public import TauCeti.Dynamics.Billiard.InvariantGraph.Lipschitz
+import TauCeti.Dynamics.Billiard.InvariantGraph.Lipschitz
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+public import TauCeti.Dynamics.TwistMap.OpenStrip.InvariantGraph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lipschitz bound for invariant graphs on the circular table: checks

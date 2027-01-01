@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
-public import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.Product
 import TauCeti.Algebra.AlgebraicGroup.Product.Homomorphism
 import TauCeti.Algebra.Group.Prod
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
 
 /-!
 # The two cocharacters of a map from a split two-dimensional torus

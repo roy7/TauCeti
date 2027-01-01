@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
 public import Mathlib.Topology.Separation.Regular
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
-public import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
 import Mathlib.Topology.Algebra.ClopenNhdofOne
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Action.ModuleSheaf
 public import TauCeti.CategoryTheory.Galois.Sheaf
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Sheaves of modules on finite continuous `G`-sets from representations

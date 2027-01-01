@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Basic
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 
 /-!
 # The diagonal of the classical modular polynomial

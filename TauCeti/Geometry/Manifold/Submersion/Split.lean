@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Geometry.Manifold.NormalForm.Submersion
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import Mathlib.Logic.Function.Const
 import TauCeti.LinearAlgebra.Dimension.Submodule
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Split differentials and submersion normal forms

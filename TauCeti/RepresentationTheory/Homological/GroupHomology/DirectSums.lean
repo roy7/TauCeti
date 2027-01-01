@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Products
-public import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 import Mathlib.Algebra.Category.ModuleCat.AB
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Group homology commutes with direct sums

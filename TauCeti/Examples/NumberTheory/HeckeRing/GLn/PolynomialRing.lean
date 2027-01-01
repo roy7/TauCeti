@@ -7,6 +7,37 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.MultiplicationTable
 public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Localization
+public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.LeadingExponent
+import TauCeti.NumberTheory.HeckeRing.GLn.ScalarMul
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.NumberTheory.HeckeRing.GL2.Degree
+import TauCeti.NumberTheory.HeckeRing.GL2.DiagonalCosetDegree
+import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Presentation
+import TauCeti.NumberTheory.HeckeRing.GLn.LeadingCoefficient
+import TauCeti.NumberTheory.HeckeRing.GLn.ProductSupport
+import TauCeti.NumberTheory.HeckeRing.Map.SubgroupExtension
+import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.Degree
+import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Action
+import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.GroupTheory.DoubleCoset.Normalizer
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Unit
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Checks: the polynomial presentation of the `p`-local Hecke ring of `GL_n`

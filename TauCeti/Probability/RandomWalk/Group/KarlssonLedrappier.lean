@@ -14,6 +14,7 @@ import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Group.IntegralConvolution
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.Sequences
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The speed of a random walk and additive functions (Karlsson–Ledrappier)

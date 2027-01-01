@@ -5,14 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Oper.Gauge
+import TauCeti.Algebra.AlgebraicGroup.Oper.Gauge
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
-public import TauCeti.Algebra.Module.SnakeLemma
+import TauCeti.Algebra.Module.SnakeLemma
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Tangent
 import TauCeti.Algebra.AlgebraicGroup.Oper.FormallySmooth
 import TauCeti.Algebra.Lie.Derivation.BaseChange
 import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
 import TauCeti.LinearAlgebra.LinearMap.RegularRestriction
+public import TauCeti.Algebra.AlgebraicGroup.Oper.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+public import Mathlib.Algebra.Lie.Sl2
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # The algebroid fibre of an oper and its anchor

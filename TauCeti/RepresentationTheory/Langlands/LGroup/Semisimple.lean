@@ -16,6 +16,9 @@ import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
 import TauCeti.Algebra.Group.Hom.Powers
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
 import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Semisimple elements of the L-group

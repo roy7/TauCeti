@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Basic
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The continuation homotopy of the mod-two Morse cup product

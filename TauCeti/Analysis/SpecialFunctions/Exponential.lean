@@ -13,6 +13,7 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.PowerSeries
+import TauCeti.Analysis.Analytic.OfScalars
 
 /-!
 # Duhamel formulas for the Banach-algebra exponential

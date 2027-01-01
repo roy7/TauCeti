@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.Unravelling
+import TauCeti.ModelTheory.RelationalConfiguration.Unravelling
+public import Mathlib.ModelTheory.Graph
+public import TauCeti.ModelTheory.RelationalConfiguration.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: unravelling a graph

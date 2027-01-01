@@ -14,6 +14,7 @@ import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.SpecialFunctions.Gamma.IntegralComplexRate
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Principal integral representation of the Lerch transcendent

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.PrescribedDerivative
-public import TauCeti.Geometry.Contact.Flat
+import TauCeti.Geometry.Contact.PrescribedDerivative
+import TauCeti.Geometry.Contact.Flat
 public import TauCeti.Geometry.Manifold.Distribution.Horizontal
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Riemannian
 import TauCeti.Geometry.Contact.Pullback
@@ -22,6 +22,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Contact.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Contact neighbourhood germs of isotropic submanifolds

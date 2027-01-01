@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
 
 /-!
 # Descent of local fullness and local faithfulness

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Mono
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Mono
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

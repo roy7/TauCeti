@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+import TauCeti.Probability.Martingale.MaximalInequality.Weighted
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Process.Adapted
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Doob's inequality in mixed norms `Lᵖ(ℓ^q)`

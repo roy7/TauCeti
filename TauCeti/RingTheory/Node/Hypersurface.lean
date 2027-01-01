@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Localization.Away.Quotient
 import TauCeti.RingTheory.Node.Cotangent.Relative
 import TauCeti.RingTheory.Smooth.Jacobian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Nodal relative curves are hypersurfaces in smooth relative surfaces

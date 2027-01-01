@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Additivity.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Cohomology.Additivity.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.SerreLocalSystem
-public import TauCeti.AlgebraicTopology.Cohomology.Triple
+import TauCeti.AlgebraicTopology.Cohomology.Triple
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.Basic
 import TauCeti.Analysis.Convex.Contractible
+public import TauCeti.AlgebraicTopology.Cohomology.Fibration.SkeletonPair
 
 /-!
 # The column `s = 0` of the second page of the cohomological Serre spectral sequence

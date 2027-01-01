@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.IteratedTensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 
 /-!
 # Matrix points of finite symplectic products

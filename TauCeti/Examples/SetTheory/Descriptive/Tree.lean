@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Descriptive.Tree.Descending
+import TauCeti.SetTheory.Descriptive.Tree.Descending
+public import TauCeti.SetTheory.Descriptive.Tree
 
 /-!
 # Regression examples: the rank convention for trees

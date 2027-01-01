@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.FunctionField
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
-public import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.FunctionField
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
+import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import Mathlib.Data.ZMod.ValMinAbs
 import Mathlib.RingTheory.Polynomial.IsIntegral
 import TauCeti.LinearAlgebra.Matrix.RationalVector
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Congruence
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Integrality of Siegel functions over `ℤ[j]`

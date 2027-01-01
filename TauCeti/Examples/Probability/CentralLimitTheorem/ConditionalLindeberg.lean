@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Bernoulli
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.CentralLimitTheorem.ConditionalVariance
+import TauCeti.Probability.CentralLimitTheorem.ConditionalVariance
 import Mathlib.Probability.HasLawExists
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
@@ -17,6 +17,9 @@ import TauCeti.Probability.Approximation.Poisson.LeCam
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Bernoulli.Uniform
 import TauCeti.Probability.Process.Filtration.Natural
+public import TauCeti.Probability.Martingale.Difference.Array
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Bernoulli rows: the conditional Lindeberg condition is needed

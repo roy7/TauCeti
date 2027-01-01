@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
 public import TauCeti.MeasureTheory.Function.LusinN.Basic
-public import TauCeti.MeasureTheory.Measure.Hausdorff
+import TauCeti.MeasureTheory.Measure.Hausdorff
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.LocallyNull

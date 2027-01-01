@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.SpectralProjection.Eigensystem
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.SpectralProjection.Eigensystem
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.Algebra.Polynomial.Reverse
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+public import TauCeti.Analysis.Normed.Operator.RowCompact.PrModule
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Eigensystems on Riesz–Coleman summands

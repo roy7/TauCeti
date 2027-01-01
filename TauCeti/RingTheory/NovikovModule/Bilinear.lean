@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovModule.KernelMap
+import TauCeti.RingTheory.NovikovModule.KernelMap
 public import TauCeti.RingTheory.NovikovModule.MapOfMatrix
-public import TauCeti.RingTheory.NovikovSeries.Topology
+import TauCeti.RingTheory.NovikovSeries.Topology
 public import Mathlib.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Bilinear products of completed combinations given by supported kernels

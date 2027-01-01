@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.TwoBody.Reversal
-public import TauCeti.Dynamics.HardSphere.TwoBody.Collision.Volume
+import TauCeti.Dynamics.HardSphere.TwoBody.Reversal
+import TauCeti.Dynamics.HardSphere.TwoBody.Collision.Volume
 import TauCeti.Dynamics.HardSphere.TwoBody.ExceptionalNull
 import TauCeti.MeasureTheory.Measure.Haar.Prod.LinearEquiv
 import TauCeti.Analysis.InnerProductSpace.Reflection
+public import TauCeti.Dynamics.HardSphere.TwoBody.Map
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # The two-body map preserves volume

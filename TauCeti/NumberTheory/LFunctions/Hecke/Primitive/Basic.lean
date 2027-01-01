@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Restrict
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Restrict
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Conductor
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # Primitive ray class characters and imprimitive Euler factors

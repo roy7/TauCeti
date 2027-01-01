@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Circle.Signed
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Circle.Signed
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.RotatingField
 import TauCeti.Algebra.AddCircle
 import TauCeti.Analysis.Normed.Group.AddCircle
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The integral continuation maps of the rotating continuation fields of the circle

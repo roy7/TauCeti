@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.NormalForm
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Radical
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Radical
 
 /-!
 # Reduced holomorphic node equations

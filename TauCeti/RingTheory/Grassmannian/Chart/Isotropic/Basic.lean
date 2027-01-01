@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Data.Sym.Card
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.Algebra.MvPolynomial.Lift
-public import TauCeti.LinearAlgebra.Matrix.Symmetric
-public import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.LinearAlgebra.SymplecticGroup
 public import TauCeti.RingTheory.Grassmannian.Chart.Basic
 public import TauCeti.RingTheory.Grassmannian.Isotropic
+public import Mathlib.LinearAlgebra.SymplecticGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard chart of the isotropic Grassmannian

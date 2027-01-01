@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Connection.BaseChange.Basic
+import TauCeti.RingTheory.Connection.BaseChange.Basic
 public import TauCeti.RingTheory.Derivation.PCurvature.Basic
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 public import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.Tactic.FinCases
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Degree.Defs
 
 /-!
 # Monic polynomials with prescribed reductions

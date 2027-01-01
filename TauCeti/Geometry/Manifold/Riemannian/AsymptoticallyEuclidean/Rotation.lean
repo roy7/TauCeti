@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.Euclidean.LinearIsometryEquiv
 import TauCeti.Analysis.InnerProductSpace.Euclidean.LinearMap
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Module.Ball.LinearIsometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rotating the coordinates of an asymptotically Euclidean end

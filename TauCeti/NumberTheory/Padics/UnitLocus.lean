@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Division
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.Division
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Algebra.Group.Units.Basic
+import TauCeti.Topology.ContinuousMap.Clopen
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The clopen unit locus of the p-adic integers

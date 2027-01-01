@@ -11,6 +11,9 @@ import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.GroupTheory.Perm.SigmaCongr
 import TauCeti.GroupTheory.Perm.SwapFactors
 import TauCeti.KnotTheory.PDCode.ResolvedCircle.Seifert
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Planar cube edges merge or split circles

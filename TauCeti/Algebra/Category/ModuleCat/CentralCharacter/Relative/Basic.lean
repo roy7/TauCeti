@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
-public import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
+import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Category.ModuleCat.Limits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Limits
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.TensorProduct
+import TauCeti.CategoryTheory.ObjectProperty.Inf
 
 /-!
 # Strict central characters with values in a coefficient algebra

@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Group.TypeTags.Finite
 public import TauCeti.NumberTheory.Chebotarev.Crossing.CrossingConstant
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.GroupTheory.SpecificGroups.Cyclic
 
 /-!
 # The four-element cyclic crossing test

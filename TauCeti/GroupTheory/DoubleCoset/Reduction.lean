@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.GroupTheory.QuotientGroup.Defs
-public import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.GroupTheory.Torsion.Basic
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Reduction of double-coset stabilizers

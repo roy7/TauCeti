@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Basic
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ModuleSheaf.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Galois.Stalk
+public import TauCeti.AlgebraicGeometry.Sites.EtaleSepClosed
+public import TauCeti.RingTheory.Etale.Field
+import TauCeti.RingTheory.QuasiFinite.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The stalk of the étale sheaf of a Galois representation

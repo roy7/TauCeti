@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Delzant.CornerChop
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.Basic
+import TauCeti.Geometry.Toric.Delzant.FacetRing.Basic
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
 
 import Mathlib.Algebra.BigOperators.Option

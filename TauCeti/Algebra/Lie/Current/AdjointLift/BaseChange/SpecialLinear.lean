@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Twist
+import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Twist
 public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Completion
 public import TauCeti.Algebra.Lie.Current.AdjointLift.SpecialLinear
 public import TauCeti.Algebra.Lie.Derivation.InnerCorrection
@@ -13,6 +13,10 @@ import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.Central.TensorProduct
 import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Center
 import TauCeti.Algebra.Lie.Killing.Perfect
+public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Loops of `SLₙ` with coefficients in an algebra fix the centre

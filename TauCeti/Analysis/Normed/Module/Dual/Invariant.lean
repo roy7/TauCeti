@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Submodule.Invariant
-public import TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator
-public import TauCeti.Analysis.Normed.Module.Annihilator
+import TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator
+import TauCeti.Analysis.Normed.Module.Annihilator
+import TauCeti.Analysis.LocallyConvex.Bipolar
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
 
 /-!
 # Invariant subspaces of adjoints

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Grid
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ConjFreeModulus
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ConjFreeModulus
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Nonempty
 
 /-!

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import TauCeti.Analysis.Sobolev.Leibniz
-public import TauCeti.Analysis.Sobolev.Wkp.SmoothCoefficients
-public import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Analysis.Sobolev.Wkp.SmoothCoefficients
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Transfer
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Transfer of chart data of Sobolev sections between charts

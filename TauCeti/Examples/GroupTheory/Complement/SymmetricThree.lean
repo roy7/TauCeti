@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Complement.Invariant.Internal
-public import TauCeti.GroupTheory.Complement.Sylow
-public import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
+import TauCeti.GroupTheory.Complement.Invariant.Internal
+import TauCeti.GroupTheory.Complement.Sylow
+import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
 public import TauCeti.GroupTheory.Perm.FinThree.CrossedTransfer
+import TauCeti.GroupTheory.Complement.Invariant.Basic
+public import TauCeti.GroupTheory.GroupExtension.Cohomology
+public import TauCeti.GroupTheory.GroupExtension.Quotient.Action
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Complements of `A₃` in `S₃`

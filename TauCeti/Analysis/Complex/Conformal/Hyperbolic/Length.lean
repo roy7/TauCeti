@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DensityLength
-public import TauCeti.Analysis.Complex.Conformal.Hyperbolic.ClosedForm
-public import TauCeti.Analysis.Complex.Conformal.Moebius
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.AutomorphismIsometry
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Derivative
-public import TauCeti.Analysis.SpecialFunctions.Artanh
+import TauCeti.Analysis.Calculus.DensityLength
+import TauCeti.Analysis.Complex.Conformal.Hyperbolic.ClosedForm
+import TauCeti.Analysis.Complex.Conformal.Moebius
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.AutomorphismIsometry
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Derivative
+import TauCeti.Analysis.SpecialFunctions.Artanh
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Complex.CauchyIntegral
+public import TauCeti.Analysis.Complex.Conformal.Hyperbolic.Distance
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The Poincaré metric is the length metric of its density

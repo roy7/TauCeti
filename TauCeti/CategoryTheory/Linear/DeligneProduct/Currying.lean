@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
 public import Mathlib.CategoryTheory.Preadditive.Opposite
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Currying contravariant additive functors on a tensor category

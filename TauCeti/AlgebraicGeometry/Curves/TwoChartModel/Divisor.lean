@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PicZero
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
 public import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Separated
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.UniversallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil divisors, the Picard group, and `Pic⁰` of the two-chart model

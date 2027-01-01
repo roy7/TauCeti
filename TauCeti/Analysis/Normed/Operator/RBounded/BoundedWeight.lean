@@ -15,6 +15,7 @@ import TauCeti.Probability.RandomSums.Norm.Integral
 import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
 import TauCeti.Probability.RandomSums.Norm.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Integral means of operator fields against bounded weights

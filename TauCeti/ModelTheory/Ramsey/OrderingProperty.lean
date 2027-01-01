@@ -10,6 +10,10 @@ public import TauCeti.ModelTheory.RelationalConfiguration.BinRel
 import Mathlib.Algebra.Group.Action.Pointwise.Finset
 import Mathlib.Data.Finset.Sort
 import Mathlib.Logic.Equiv.Fintype
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The ordering property and minimal orbit closures

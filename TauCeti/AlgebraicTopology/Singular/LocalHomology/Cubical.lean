@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.FundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.CollaredTop
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.FundamentalClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.CollaredTop
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Dense
-import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundamentalClass
 
 /-!
 # Generators of local cubical homology

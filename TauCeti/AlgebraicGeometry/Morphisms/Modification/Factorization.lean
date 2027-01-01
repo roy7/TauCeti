@@ -18,6 +18,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Modification.Lift
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Modifications separating the contracted curves factor through

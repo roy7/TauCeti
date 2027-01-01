@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # An explicit prime threshold for cyclotomic reconstruction

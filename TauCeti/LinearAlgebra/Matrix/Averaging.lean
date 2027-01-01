@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Centering
 public import TauCeti.LinearAlgebra.Projectivization.Projector
+import TauCeti.Data.Matrix.DotProduct
+import TauCeti.LinearAlgebra.Trace.Idempotent
 
 /-!
 # The averaging matrix

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.DegreeRatio
-public import TauCeti.RepresentationTheory.Induction.Mackey.Quaternion.Basic
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.Clifford.DegreeRatio
+import TauCeti.RepresentationTheory.Induction.Mackey.Quaternion.Basic
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
+public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Character
+public import TauCeti.RepresentationTheory.Induction.LiesOver
+public import TauCeti.RepresentationTheory.Induction.Inertia
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # The degree ratio over the centre of `Q₈`

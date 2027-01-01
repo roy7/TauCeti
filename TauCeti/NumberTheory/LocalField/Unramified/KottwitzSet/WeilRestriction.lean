@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedConj.WeilRestriction
-public import TauCeti.NumberTheory.LocalField.Unramified.Completion.Tower
+import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedConj.WeilRestriction
+import TauCeti.NumberTheory.LocalField.Unramified.Completion.Tower
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet
+public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
 
 /-!
 # Kottwitz's set of an unramified Weil restriction

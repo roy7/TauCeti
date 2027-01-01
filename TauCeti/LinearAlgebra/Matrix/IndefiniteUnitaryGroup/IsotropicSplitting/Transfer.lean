@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Star.SelfAdjoint
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Base change and pullback of isotropic splittings

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.BlockWeight
 public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Parabolic.Geometry
@@ -16,6 +16,8 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.TitsSystem
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Reduced closed overgroups of the upper-triangular subgroup of `GLₙ₊₁`

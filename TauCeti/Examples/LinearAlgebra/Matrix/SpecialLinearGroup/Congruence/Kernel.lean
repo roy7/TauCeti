@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Kernel
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Degenerate congruence kernels

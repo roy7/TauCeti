@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.BlochCorrection.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.BlochCorrection.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples
 public import TauCeti.FieldTheory.FunctionField.SymbolCandidate.Certificate
 -- Proof-only: `x - a` and `y - b` vanish at the place of the point `(a, b)`.
@@ -14,6 +14,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Line
 -- Proof-only: the tame value at the origin follows from the others.
 import TauCeti.FieldTheory.FunctionField.SymbolCandidate.Reciprocity
+public import TauCeti.FieldTheory.FunctionField.SymbolCandidate.BlochCorrection
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Worked example: Bloch's correction on the curve 11.a3

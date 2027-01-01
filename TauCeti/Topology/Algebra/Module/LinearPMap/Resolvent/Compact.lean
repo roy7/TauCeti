@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
 import Mathlib.Analysis.Real.Cardinality
 import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
 import TauCeti.Analysis.Normed.Operator.Compact.Spectrum
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectralMapping
+public import TauCeti.LinearAlgebra.LinearPMap.Conj
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Partial linear maps with compact resolvent

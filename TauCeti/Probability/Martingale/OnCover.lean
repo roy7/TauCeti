@@ -8,7 +8,7 @@ module
 public import Mathlib.Order.Interval.Finset.Basic
 public import Mathlib.Order.SuccPred.Archimedean
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Nonsplitting
 public import TauCeti.Probability.Process.Filtration.Comp
 public import TauCeti.Probability.Process.RunningMax

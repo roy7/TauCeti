@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pushforward.Basic
 import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.Pushforward
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Total direct image along a morphism of affine schemes

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Descent
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Gluing
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.HasColimits
-public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Descent
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.Gluing
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.HasColimits
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.Geometry.RingedSpace.OpenImmersion
+public import Mathlib.Geometry.RingedSpace.PresheafedSpace.Gluing
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing pre-adic spaces

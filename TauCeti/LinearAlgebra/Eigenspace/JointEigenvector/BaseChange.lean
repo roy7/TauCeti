@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Artinian.Socle
-public import TauCeti.RingTheory.Support.BaseChange
+import TauCeti.RingTheory.Artinian.Socle
+import TauCeti.RingTheory.Support.BaseChange
 public import Mathlib.RingTheory.Support
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import Mathlib.RingTheory.Flat.Basic
@@ -14,6 +14,11 @@ public import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.Algebra.Module.LocalizedModule.Lift
 import TauCeti.RingTheory.Finiteness.Action
 import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Algebra.Module.Torsion.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Joint eigenvectors of a commutative algebra after scalar extension to a field

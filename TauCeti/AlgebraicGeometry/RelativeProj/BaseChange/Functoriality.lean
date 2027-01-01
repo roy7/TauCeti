@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.RelativeProj.Map
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Functoriality of the base change of relative `Proj`

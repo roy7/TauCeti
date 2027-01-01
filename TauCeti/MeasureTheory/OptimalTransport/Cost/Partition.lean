@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Restrict.Basic
-public import TauCeti.MeasureTheory.Measure.Restrict.Partition
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
+import TauCeti.MeasureTheory.Measure.Restrict.Basic
+import TauCeti.MeasureTheory.Measure.Restrict.Partition
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 
 /-!
 # Transport costs along finite partitions

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Naturality
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralInvariant
 

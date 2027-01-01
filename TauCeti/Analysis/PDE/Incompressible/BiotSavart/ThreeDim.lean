@@ -7,9 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
-public import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Law
+import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Law
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Kernel
 
 /-!
 # The Biot–Savart law in three dimensions

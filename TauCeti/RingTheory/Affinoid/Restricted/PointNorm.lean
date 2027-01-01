@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.PowerBounded
-public import TauCeti.RingTheory.Affinoid.Restricted
+import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Affinoid.Restricted
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Classical points of quotients of restricted series

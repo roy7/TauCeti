@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # Finite vectors in the frames seen from a point

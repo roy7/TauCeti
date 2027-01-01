@@ -8,6 +8,10 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Stabilizer
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Representation
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Commutant
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The symmetric square of the Leech lattice restricted to `Co₂`

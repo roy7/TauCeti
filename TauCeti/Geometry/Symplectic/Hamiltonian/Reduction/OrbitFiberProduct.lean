@@ -8,13 +8,14 @@ module
 public import TauCeti.Algebra.Lie.Coadjoint
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
 public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
-public import TauCeti.Geometry.Manifold.FiberProduct.Manifold
+import TauCeti.Geometry.Manifold.FiberProduct.Manifold
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 
 import TauCeti.Geometry.Manifold.FiberProduct.Submersion
 import TauCeti.Geometry.Symplectic.Coadjoint.LiePoisson
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitLevel
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit fibre product `W_O` and the balanced product `G ×_{G_c} μ⁻¹(c)`

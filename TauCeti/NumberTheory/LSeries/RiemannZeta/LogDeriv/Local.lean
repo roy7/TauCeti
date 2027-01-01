@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 import TauCeti.NumberTheory.LSeries.DirichletEulerLog
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Growth
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The local expansion of the logarithmic derivative of the Riemann zeta function

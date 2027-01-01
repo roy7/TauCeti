@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
-public import TauCeti.Analysis.Sobolev.FiniteMeasure
-public import TauCeti.Analysis.SpecificLimits.Stampacchia
-public import TauCeti.MeasureTheory.Integral.Bochner.Holder
+import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import TauCeti.Analysis.SpecificLimits.Stampacchia
+import TauCeti.MeasureTheory.Integral.Bochner.Holder
 import TauCeti.Analysis.PDE.EnergyForm.Garding
 import TauCeti.Analysis.PDE.EnergyForm.SmallDrift
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Global boundedness of weak subsolutions (Stampacchia)

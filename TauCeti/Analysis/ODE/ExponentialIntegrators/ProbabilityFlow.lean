@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.ODE.ExponentialIntegrators.LogSNR
 public import TauCeti.Probability.ScoreBasedDiffusion.ExactVelocity
-public import TauCeti.Probability.ScoreBasedDiffusion.FokkerPlanck
+import TauCeti.Probability.ScoreBasedDiffusion.FokkerPlanck
+public import TauCeti.Probability.ScoreBasedDiffusion.NoisingPath
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Probability flow in log signal-to-noise time

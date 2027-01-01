@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaPrime.Moments
+import TauCeti.Probability.Distributions.BetaPrime.Moments
 
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.BetaPrime.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Random variables with a beta-prime law

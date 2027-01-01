@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Quartic.Examples
-public import TauCeti.FieldTheory.GaloisGroups.Reduction
+import TauCeti.FieldTheory.GaloisGroups.Quartic.Examples
+import TauCeti.FieldTheory.GaloisGroups.Reduction
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.SplittingField.Construction
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The eighth cyclotomic polynomial modulo primes

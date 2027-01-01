@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Extension.Class
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Extension.Class
 import TauCeti.Data.ZMod.Two
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Real
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Extension.Basic
 
 /-!
 # Recognition of the real Weil extension

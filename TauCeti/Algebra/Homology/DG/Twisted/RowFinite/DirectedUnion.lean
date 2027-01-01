@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Truncation
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.DerivedTensor
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
 
 /-!
 # Twisted complexes of directed unions of DG modules

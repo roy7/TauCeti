@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Basic
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.DirectedOpenCover
-public import TauCeti.AlgebraicGeometry.Modules.Gluing
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.DirectedOpenCover
+import TauCeti.AlgebraicGeometry.Modules.Gluing
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.HomGluing
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Gluing coherent formal modules along a locally directed open cover

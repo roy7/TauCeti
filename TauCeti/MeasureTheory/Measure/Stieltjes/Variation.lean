@@ -9,6 +9,8 @@ public import Mathlib.Topology.EMetricSpace.VariationOnFromTo
 public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 import TauCeti.Topology.EMetricSpace.BoundedVariation.RightContinuous
 import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Stieltjes measure of the cumulative variation

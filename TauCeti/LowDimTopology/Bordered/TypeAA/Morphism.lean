@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
 public import TauCeti.LowDimTopology.Bordered.TypeA.Morphism
 public import TauCeti.LowDimTopology.Bordered.TypeAA.BoxTypeD
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.MatrixPath
 import TauCeti.LinearAlgebra.Pi.Sum
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Opposite
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Opposite
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Functoriality of the type `AA` box tensor product in the type `D` structure

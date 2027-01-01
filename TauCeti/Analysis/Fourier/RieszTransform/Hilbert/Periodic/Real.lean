@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Periodic.Conjugation
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Transference
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Algebra
+import TauCeti.Analysis.Fourier.Multiplier.Periodic.Conjugation
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Transference
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Algebra
 import TauCeti.Probability.Distributions.Gaussian.Complexification.Integral
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Extension
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+public import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Real periodic Hilbert transforms

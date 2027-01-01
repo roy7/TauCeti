@@ -11,6 +11,8 @@ import TauCeti.Analysis.Matrix.Hermitian.Gram
 import TauCeti.Analysis.Matrix.PosDef.Measurable
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.Analysis.Matrix.Sqrt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The ratio and the sum of two matrix Gamma variables

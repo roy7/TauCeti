@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Closure
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Closure
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Common refinements of models

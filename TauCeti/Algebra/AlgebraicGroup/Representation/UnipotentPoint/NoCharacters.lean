@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Character
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Character
+import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 
 /-!
 # Characters of a unipotent affine group

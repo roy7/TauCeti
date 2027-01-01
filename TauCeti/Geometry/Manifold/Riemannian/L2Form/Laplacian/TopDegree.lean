@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Eigenbasis
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Eigenbasis
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Weak
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Regularity
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 
 /-!
 # The Hodge Laplacian on `L²` top forms: compact resolvent and eigenforms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Associated.Basic
+import TauCeti.Topology.VectorBundle.Associated.Basic
 public import TauCeti.Topology.VectorBundle.Associated.BilinMap
 public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 public import Mathlib.Analysis.InnerProductSpace.LinearMap

@@ -8,6 +8,9 @@ module
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.MeasureTheory.Measure.TotalVariation.Map
 public import Mathlib.Probability.UniformOn
+import Mathlib.Analysis.Complex.Trigonometric
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.Jordan
 
 /-!
 # Worked examples: event excess and total variation distance

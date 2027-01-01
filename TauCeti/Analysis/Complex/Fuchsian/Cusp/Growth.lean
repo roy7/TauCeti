@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Extension
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
-public import TauCeti.Analysis.Meromorphic.Order
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.Analysis.Meromorphic.Order
 public import Mathlib.Analysis.Meromorphic.Order
 import Mathlib.NumberTheory.ModularForms.Petersson
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Meromorphic extension of functions of controlled growth at a cusp

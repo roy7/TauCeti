@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
-public import TauCeti.NumberTheory.NumberField.Frobenius.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+import TauCeti.NumberTheory.NumberField.Frobenius.Tower
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.SeventhCyclotomic.Quadratic
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
+import TauCeti.NumberTheory.NumberField.Frobenius
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-!
 # Frobenius at three in the seventh cyclotomic field

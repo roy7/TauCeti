@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Strict
+import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Strict
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Basic
 public import TauCeti.Analysis.Normed.Lp.Shift
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology
+public import TauCeti.Analysis.InnerProductSpace.StrongStarTopology
 
 /-!
 # Multipliers of the compact operators on `ℓ²`

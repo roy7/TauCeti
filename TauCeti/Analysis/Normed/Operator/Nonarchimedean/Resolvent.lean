@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
-public import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
 import Mathlib.Topology.Algebra.InfiniteSum.ContinuousEval
 import TauCeti.Topology.Algebra.InfiniteSum.LinearRecurrence
 import TauCeti.Algebra.Ring.Commute
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.Analysis.SpecificLimits.ProductMajorant
+import TauCeti.Analysis.Matrix.Ultra.Basic
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Fredholm resolvent of a row-compact operator

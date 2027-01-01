@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Basic
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.ToLp
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 
 /-!

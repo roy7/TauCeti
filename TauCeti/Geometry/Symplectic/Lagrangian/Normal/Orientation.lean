@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Lagrangian.TotallyReal
 public import TauCeti.Geometry.Symplectic.Orientation
 public import TauCeti.LinearAlgebra.TotallyReal.Normal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The normal orientation of a Lagrangian subspace

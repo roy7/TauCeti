@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Restriction
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Restriction
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.RingTheory.Ideal.AssociatedGraded
+import TauCeti.RingTheory.Ideal.AssociatedGraded
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
@@ -20,6 +20,10 @@ import TauCeti.RingTheory.Ideal.AffineBlowup.StrictTransform
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
 import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 
 /-!
 # Multiplicities in total transforms of Cartier divisors

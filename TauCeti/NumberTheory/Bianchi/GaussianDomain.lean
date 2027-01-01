@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Volume
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Volume
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 public import TauCeti.NumberTheory.Bianchi.Basic
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.CatalanConstant
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
@@ -16,6 +16,11 @@ import TauCeti.Analysis.SpecialFunctions.Polylogarithm.LogSine
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.NumberTheory.Bianchi.Height
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The fundamental domain of the Picard group

@@ -11,6 +11,8 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import TauCeti.Algebra.Ring.Commute
 import TauCeti.Algebra.Ring.SpectralIdempotent
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Riesz projector of a row-compact operator at a good zero

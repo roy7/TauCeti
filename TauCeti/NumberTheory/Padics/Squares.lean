@@ -10,6 +10,9 @@ public import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.Henselian.SquareClasses
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Squares of `p`-adic units

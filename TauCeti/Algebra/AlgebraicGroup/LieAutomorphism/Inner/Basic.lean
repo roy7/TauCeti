@@ -5,15 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Points
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.ExpSubgroup
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Tangent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Tangent
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 public import TauCeti.Algebra.Lie.AdjointAction.Matrix
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The group scheme of inner automorphisms of a Lie algebra

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Analytic
+import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Analytic
 public import TauCeti.RepresentationTheory.SU2.Exhaustion
 public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
 
 /-!
 # Holomorphic extensions of the symmetric-power models

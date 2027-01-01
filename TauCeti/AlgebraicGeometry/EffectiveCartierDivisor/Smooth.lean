@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Multiplicities
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.SmoothFiber
@@ -22,6 +22,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.RingTheory.Flat.LocalCriterion
 import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 
 /-!
 # Smoothness along an effective Cartier divisor

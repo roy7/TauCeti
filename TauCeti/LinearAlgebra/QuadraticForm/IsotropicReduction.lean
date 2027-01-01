@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.Orthogonal.IteratedQuotient
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Submodule.Compl
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Isotropic reduction of maximal isotropic subspaces

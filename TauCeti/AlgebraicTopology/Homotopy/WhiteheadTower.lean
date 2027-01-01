@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.NConnectedCover
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Induction along the Whitehead tower

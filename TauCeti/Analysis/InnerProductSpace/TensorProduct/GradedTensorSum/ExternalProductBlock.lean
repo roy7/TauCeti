@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.OddBlock
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.OddBlock
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Prod
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
@@ -14,6 +14,12 @@ import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Core
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Index
 import TauCeti.LinearAlgebra.LinearPMap.Conj
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HermitianDilation
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
+import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The unbounded external product block of the graded tensor sum

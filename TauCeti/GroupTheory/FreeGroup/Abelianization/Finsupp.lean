@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
+import TauCeti.Algebra.FreeAbelianGroup.Basic
 
 /-!
 # Finitely supported abelianization coordinates for free groups

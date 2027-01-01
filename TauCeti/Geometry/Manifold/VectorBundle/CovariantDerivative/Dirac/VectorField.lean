@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.CliffordCompatible
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Square
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Square
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Basic
 
 /-!
 # The Dirac operator and Clifford multiplication by a vector field

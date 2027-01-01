@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
 public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Almost complex structures of order zero on Sobolev spaces

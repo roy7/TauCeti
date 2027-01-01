@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Precomp
+import TauCeti.Topology.ContinuousMap.Precomp
 public import TauCeti.Topology.Homotopy.GenLoop.Map
 
 /-!

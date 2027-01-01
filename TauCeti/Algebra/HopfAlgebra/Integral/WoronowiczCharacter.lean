@@ -20,6 +20,7 @@ import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.End.DiagonalAction
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The Woronowicz characters of an algebraic Haar functional

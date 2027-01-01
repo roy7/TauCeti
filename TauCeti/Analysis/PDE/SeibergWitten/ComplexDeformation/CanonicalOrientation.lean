@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
-public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Index
+import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Index
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealRealization
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Real.Congr
+public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Section
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+public import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Module.Submodule
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The canonical orientation of `δ₀` transported from `δ_ω`

@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Heegaard.HopfLink
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The maps between the generalized Floer complexes of the Hopf link on homology

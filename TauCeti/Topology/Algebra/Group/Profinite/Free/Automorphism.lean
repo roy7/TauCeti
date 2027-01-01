@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Quotient
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Surjective
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Surjective
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Continuous automorphisms of a free pro-`p` group of finite rank

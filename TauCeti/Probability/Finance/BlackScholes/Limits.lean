@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.BlackScholes.Greeks
+import TauCeti.Probability.Finance.BlackScholes.Greeks
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import TauCeti.Probability.Finance.BlackScholes.Basic
 
 /-!
 # Boundary and terminal behaviour of the Black–Scholes prices

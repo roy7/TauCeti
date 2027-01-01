@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Finite
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 import Mathlib.AlgebraicTopology.SimplicialSet.FiniteColimits
 import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEqu
 import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
 import TauCeti.AlgebraicTopology.SimplicialSet.Restrict
 import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import Mathlib.CategoryTheory.Adhesive.Basic
 
 /-!
 # Weak contractibility is detected by finite simplicial sets

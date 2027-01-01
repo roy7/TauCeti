@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Matrix.Invariance
-public import TauCeti.Probability.MarkovChain.AsymptoticCovariance
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.MarkovChain.AsymptoticCovariance
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.Probability.MarkovChain.AsymptoticVariance
 
 /-!
 # Example: an asymptotic covariance matrix

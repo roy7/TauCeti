@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Gray
+import TauCeti.Geometry.Contact.Gray
 import TauCeti.Geometry.Contact.Gray.Stationary
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
+import TauCeti.Geometry.Contact.Family
+public import TauCeti.Geometry.Contact.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Interpolating contact forms which agree along a set

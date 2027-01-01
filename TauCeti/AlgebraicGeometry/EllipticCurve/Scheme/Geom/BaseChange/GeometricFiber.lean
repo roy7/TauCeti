@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Poi
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
 import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nonvanishing of sections on geometric fibres

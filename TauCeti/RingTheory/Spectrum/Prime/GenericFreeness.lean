@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.Algebra.Polynomial.XPow.Span
-public import TauCeti.LinearAlgebra.Submodule.Quotient
-public import TauCeti.Order.CompleteLattice.Basic
-public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Algebra.Polynomial.XPow.Span
+import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.Order.CompleteLattice.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 import Mathlib.Algebra.Module.LocalizedModule.Exact
 import Mathlib.Algebra.Module.Torsion.Basic
@@ -25,6 +25,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.RingTheory.MvPolynomial.SpanUpToTorsion
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Generic freeness

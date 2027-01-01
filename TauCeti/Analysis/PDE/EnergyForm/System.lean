@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.PDE.EnergyForm.Garding
 import Mathlib.Algebra.Order.Chebyshev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Energy estimates for weakly coupled elliptic systems

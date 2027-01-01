@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.EckartYoung
 import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weighted proper orthogonal decomposition

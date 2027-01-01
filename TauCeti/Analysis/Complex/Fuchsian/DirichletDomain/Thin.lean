@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.Fuchsian.Cusp.DirichletDomain
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
 import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Thick
 import TauCeti.Analysis.Complex.Fuchsian.Systole
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The non-elliptic thin part of a Dirichlet domain of a cofinite group

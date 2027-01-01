@@ -7,12 +7,12 @@ module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Basic
 public import TauCeti.RingTheory.ReesAlgebra.AssociatedGraded
-public import TauCeti.RingTheory.Regular.AssociatedGraded
+import TauCeti.RingTheory.Regular.AssociatedGraded
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
@@ -20,6 +20,7 @@ import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Pullback
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
 
 /-!
 # The fibre of a blowup over its centre

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.PowerSeries.WellKnown
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import TauCeti.Data.Finset.Finsupp
 
 /-!
 # Four-twist multiplicity weights of square-zero pseudoholomorphic tori

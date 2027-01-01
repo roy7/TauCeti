@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.Interpolation
+import TauCeti.LinearAlgebra.ExponentialPolynomial.Interpolation
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.LinearAlgebra.Matrix.ToLin
+public import TauCeti.Algebra.ExponentialPolynomial.Regular
 
 /-!
 # A multiplicative family extending the powers of a matrix

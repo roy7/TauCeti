@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Span.Basic
 import TauCeti.Analysis.Calculus.TangentCone.Orthant
 import TauCeti.Analysis.Sobolev.Trace.Reflection.HalfSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finite-order extension from an orthant

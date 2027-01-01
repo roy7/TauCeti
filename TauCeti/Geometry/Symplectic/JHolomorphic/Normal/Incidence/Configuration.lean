@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence.Configuration
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign of a family of embedded pseudoholomorphic curves

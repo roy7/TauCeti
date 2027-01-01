@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FreeModule.CardQuotient
-public import TauCeti.RingTheory.Ideal.Quotient.Pi
-public import TauCeti.RingTheory.Ideal.Quotient.Regular
-public import TauCeti.RingTheory.Subring.FiniteIndex
+import TauCeti.LinearAlgebra.FreeModule.CardQuotient
+import TauCeti.RingTheory.Ideal.Quotient.Pi
+import TauCeti.RingTheory.Ideal.Quotient.Regular
+import TauCeti.RingTheory.Subring.FiniteIndex
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 public import Mathlib.LinearAlgebra.Matrix.ToLin
@@ -19,6 +19,7 @@ import TauCeti.GroupTheory.Index.Endomorphism
 import TauCeti.GroupTheory.Index.Pi
 import TauCeti.SetTheory.Cardinal.Finite
 import Mathlib.Data.ZMod.QuotientRing
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # Cokernels of square matrices: finite ideals, finite-index subrings, and orders

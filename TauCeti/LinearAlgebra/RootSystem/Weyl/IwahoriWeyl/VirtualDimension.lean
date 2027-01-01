@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Defect
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.FiniteFactor
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parity
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.FiniteFactor
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parity
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Straight
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NewtonPoint
 
 /-!
 # The virtual dimension of an affine Deligne–Lusztig variety

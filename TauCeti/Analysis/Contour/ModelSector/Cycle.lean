@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Contour.Cycle.Basic
 public import TauCeti.Analysis.Contour.ModelSector.Closed
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Model sectors as contour cycles

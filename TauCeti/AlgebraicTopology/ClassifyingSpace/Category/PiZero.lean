@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.PiZero
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
 import TauCeti.Topology.Homotopy.Path
+public import Mathlib.CategoryTheory.ConnectedComponents
 
 /-!
 # Path components of the classifying space of a category

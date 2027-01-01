@@ -11,6 +11,8 @@ import Mathlib.Analysis.Normed.Module.Alternating.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Consequences of Hadamard's inequality: entrywise bounded matrices and the adjugate

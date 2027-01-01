@@ -7,7 +7,12 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Different.Basic
 public import TauCeti.FieldTheory.FunctionField.Divisor.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.AlmostEverywhere
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.AlmostEverywhere
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different divisor of a finite separable extension

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
+import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Minimal
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomological units for `A∞` algebras

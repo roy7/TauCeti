@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Connected.Ends.Basic
 public import TauCeti.Topology.Homotopy.Proper
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # Proper maps on ends

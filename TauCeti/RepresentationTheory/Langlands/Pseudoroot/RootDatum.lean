@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Langlands.Pseudoroot.Basic
 public import TauCeti.RepresentationTheory.Langlands.WeylTwist
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Pseudoroots of a root datum

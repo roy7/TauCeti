@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.Complex.HessianEntropy
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Constant log-density in the complex Hessian entropy bound

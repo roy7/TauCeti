@@ -7,9 +7,14 @@ module
 
 public import TauCeti.NumberTheory.Height.Polynomial.Basic
 public import Mathlib.NumberTheory.Height.NumberField
-public import TauCeti.RingTheory.Polynomial.Gauss.Norm
+import TauCeti.RingTheory.Polynomial.Gauss.Norm
 import TauCeti.Analysis.Polynomial.SupNorm.Factor
 import Mathlib.Algebra.FiniteSupport.Basic
+import TauCeti.NumberTheory.Height.Finsupp
+public import Mathlib.RingTheory.Polynomial.GaussNorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Coefficient heights under factorization

@@ -5,13 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Fourier
+import TauCeti.Analysis.Complex.Poisson.Fourier
 public import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Complex.Poisson.Semigroup
 import TauCeti.Analysis.Fourier.Multiplier.Periodic
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.MeasureTheory.Function.Lp.Young
+public import TauCeti.Analysis.Complex.Poisson.Dilation
+import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Strong continuity of Poisson dilation

@@ -7,15 +7,16 @@ module
 
 public import Mathlib.Analysis.Complex.ReImTopology
 public import Mathlib.Topology.MetricSpace.HausdorffDimension
-public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Digits
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Digits
 public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.OpenSetCondition
-public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.SMulAdd
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.SMulAdd
 
 import TauCeti.Analysis.SpecialFunctions.Pow.MoranEquation
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.DimensionUpperBound
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.ExactOverlap
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Interior
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Schief
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Basic
 
 /-!
 # Examples for Schief's theorem

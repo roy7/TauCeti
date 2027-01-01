@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate
 public import Mathlib.NumberTheory.ModularForms.QExpansion
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Extension of invariant functions at a Fuchsian cusp

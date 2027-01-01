@@ -9,6 +9,9 @@ public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 public import TauCeti.Algebra.Bigraded.Stabilization
 public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
 public import TauCeti.KnotTheory.Grid.SmallGrid.Gradings
+import TauCeti.KnotTheory.Grid.Cycles
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # An explicit basis for small-grid homology

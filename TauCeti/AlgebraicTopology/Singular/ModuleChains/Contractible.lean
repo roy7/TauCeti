@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Homology.SingleHomology
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Contractible
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Acyclicity of the singular chains of a contractible space

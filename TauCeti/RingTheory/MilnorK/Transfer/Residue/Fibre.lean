@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.RingTheory.MilnorK.Transfer.Residue.PrimeDegree
+import TauCeti.RingTheory.MilnorK.Transfer.Residue.PrimeDegree
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 import TauCeti.FieldTheory.Galois.PrimeDegree
 import TauCeti.FieldTheory.MilnorK.RestrictionKernel
@@ -15,6 +15,8 @@ import TauCeti.RingTheory.Valuation.Discrete.HasExtension
 import TauCeti.RingTheory.Valuation.Galois
 import TauCeti.RingTheory.Valuation.Ramification.Immediate
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.RingTheory.MilnorK.Transfer.Tower
+public import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
 
 /-!
 # The residue formula for transfers over all extensions of a valuation

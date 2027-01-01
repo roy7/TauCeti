@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
 import TauCeti.Analysis.Normed.Module.UMD.ScalarField
 import TauCeti.Analysis.Normed.Module.UMD.SupNorm
 import TauCeti.Analysis.RCLike.Pi
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Mean reflection tests for UMD constants

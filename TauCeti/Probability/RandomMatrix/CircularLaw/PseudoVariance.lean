@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.Probability.Distributions.Gaussian.ComplexScalar
 public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
@@ -19,6 +19,9 @@ import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Interpolation
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
 import TauCeti.Probability.RandomMatrix.CircularLaw.Replacement.AlmostSure
+import TauCeti.Analysis.Matrix.Resolvent.Derivative
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Pseudo-variance and the singular-value limits of shifted Gaussian arrays

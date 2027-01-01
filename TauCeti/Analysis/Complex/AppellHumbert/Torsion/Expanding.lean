@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction.ThetaIdentity
-public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.MultiplicativeNorm
+import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction.ThetaIdentity
+import TauCeti.Analysis.Complex.AppellHumbert.Torsion.MultiplicativeNorm
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
 import Mathlib.Order.Filter.AtTopBot.ModEq
 import TauCeti.RingTheory.Algebraic.IntegerDivisors
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Sizes
+public import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The multiplicative theta norm from expanding multiplications

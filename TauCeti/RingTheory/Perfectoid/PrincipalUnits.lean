@@ -14,6 +14,8 @@ import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid Tate rings from `p`-th roots of principal units

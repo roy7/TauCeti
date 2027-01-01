@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Whittaker.W
 public import TauCeti.RepresentationTheory.TriangularGroup.Kernel
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Analysis.SpecialFunctions.Whittaker.M
 
 /-!
 # The Whittaker kernels of the triangular group

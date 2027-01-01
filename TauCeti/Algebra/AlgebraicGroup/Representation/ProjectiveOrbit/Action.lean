@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
-public import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translations of projective orbit schemes

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.CutLevi
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.CutLevi
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.NumberTheory.NumberField.Global.Adeles.StrongApproximation
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Support
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Invariance under adelic unipotent radicals from right invariance at a set of places

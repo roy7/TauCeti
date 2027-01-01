@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra
 public import TauCeti.CategoryTheory.Graded.ComposableWords
 public import TauCeti.CategoryTheory.Graded.Multilinear.Basic
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
 
 /-!
 # A-infinity categories

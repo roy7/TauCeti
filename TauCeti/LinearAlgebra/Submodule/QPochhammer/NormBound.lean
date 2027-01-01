@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Norm
-public import TauCeti.LinearAlgebra.Submodule.QPochhammer
+import TauCeti.LinearAlgebra.Submodule.QPochhammer
 import Mathlib.SetTheory.Cardinal.NatCard
 import TauCeti.Algebra.Ring.QPochhammer.Order
 import TauCeti.Analysis.SpecialFunctions.QPochhammer.Complex
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # A strict bound for weighted sums over the subspaces of a finite vector space

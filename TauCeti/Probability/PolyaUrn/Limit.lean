@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.ConvexSpace.WeightVector
-public import TauCeti.Probability.Distributions.Dirichlet.Measurability
+import TauCeti.Probability.Distributions.Dirichlet.Measurability
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
-public import TauCeti.Probability.PolyaUrn.Mixture
+import TauCeti.Probability.PolyaUrn.Mixture
 public import TauCeti.Probability.PolyaUrn.Predictive
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.MeasureTheory.Measure.Mixture.Injective
@@ -18,6 +18,10 @@ import TauCeti.Probability.DeFinetti.Theorem
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Congr
 import TauCeti.Probability.Exchangeability.ConditionallyIID.StrongLaw
 import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+import TauCeti.Probability.Process.Cylinder
+public import TauCeti.Probability.Distributions.Categorical.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
 
 /-!
 # Pólya urns: the Dirichlet limit and the draws given the limit

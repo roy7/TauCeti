@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Ideal
 import Mathlib.RingTheory.RootsOfUnity.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Finiteness of normalised CM lattices

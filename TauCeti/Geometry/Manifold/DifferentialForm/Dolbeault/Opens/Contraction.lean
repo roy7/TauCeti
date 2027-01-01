@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ModelSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ModelSpace
 import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Holomorphic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
 import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Opens.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
+public import TauCeti.Analysis.Normed.Module.Alternating.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic contraction on model spaces and open domains

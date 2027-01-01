@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import TauCeti.Data.ZMod.MulCastHom
-public import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
 import TauCeti.Algebra.Group.AddChar.Equiv
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 

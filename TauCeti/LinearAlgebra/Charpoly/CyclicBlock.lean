@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Polynomial.Expand
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-public import TauCeti.Data.ZMod.Periodic
+import TauCeti.Data.ZMod.Periodic
 
 /-!
 # The characteristic polynomial of a cyclic block endomorphism

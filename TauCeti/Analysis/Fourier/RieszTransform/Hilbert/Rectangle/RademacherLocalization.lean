@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.Randomized
-public import TauCeti.Analysis.Fourier.Multiplier.Indicator
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.Randomized
+import TauCeti.Analysis.Fourier.Multiplier.Indicator
 import TauCeti.Analysis.Normed.Lp.MeasurableSpace
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 
 /-!
 # Operator-valued averages of randomized rectangular projections

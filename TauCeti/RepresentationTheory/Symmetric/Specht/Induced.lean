@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.SumCongr
-public import TauCeti.RepresentationTheory.Induction.CharTwist
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.RepresentationTheory.Induction.CharTwist
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Symmetric.Specht.SignTranspose
 public import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.RepresentationTheory.Induction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Induced Specht modules and their transpose comparison

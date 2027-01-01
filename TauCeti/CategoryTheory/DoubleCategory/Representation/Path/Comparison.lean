@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Pseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Equivalence
 public import TauCeti.CategoryTheory.Bicategory.Biequivalence
 import TauCeti.CategoryTheory.Bicategory.Functor.Prelax

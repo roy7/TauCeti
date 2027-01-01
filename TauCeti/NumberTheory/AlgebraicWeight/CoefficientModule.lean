@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.Character.Twist
 public import TauCeti.RingTheory.MvPolynomial.Block.Dehomogenize
 public import TauCeti.RingTheory.MvPolynomial.Block.Subst
 import TauCeti.RingTheory.MvPolynomial.Box
+public import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 
 /-!
 # The algebraic coefficient modules `L_{n,s}` and the weight-`(n, s)` slash

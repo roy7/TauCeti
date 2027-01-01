@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Smooth
+import TauCeti.Geometry.Lie.Adjoint.Smooth
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import Mathlib.RepresentationTheory.Stabilizer
 

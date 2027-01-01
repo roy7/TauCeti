@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj.Dual
 public import TauCeti.RingTheory.Morita.FiniteProjective.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Duality of finitely generated projective modules over a ring and over `SingleObj Aᵐᵒᵖ`

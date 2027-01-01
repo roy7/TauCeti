@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.VirtualCharacter
+import TauCeti.RepresentationTheory.Induction.VirtualCharacter
 import Mathlib.GroupTheory.IndexNormal
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 
 /-!
 # Pairing with induction from a normal subgroup

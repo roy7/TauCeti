@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.OneExchange.Intersection
-public import TauCeti.Algebra.Cluster.Seed.Laurent.Basic
+import TauCeti.Algebra.Cluster.Seed.Laurent.Basic
+public import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
+import TauCeti.Algebra.Cluster.Seed.Exchange
+public import TauCeti.Algebra.Cluster.Seed.Mutation
 
 /-!
 # Intersections of adjacent seed charts

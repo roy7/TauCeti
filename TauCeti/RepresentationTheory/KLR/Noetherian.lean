@@ -7,10 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Scalars
-public import TauCeti.RepresentationTheory.KLR.Spanning
-public import TauCeti.RingTheory.Idempotents.Corner.Opposite
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import TauCeti.RepresentationTheory.KLR.Spanning
+import TauCeti.RingTheory.Idempotents.Corner.Opposite
+import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quiver Hecke algebras are finite over their central symmetric polynomials

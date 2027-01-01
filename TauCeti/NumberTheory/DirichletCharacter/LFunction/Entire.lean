@@ -14,6 +14,8 @@ import Mathlib.NumberTheory.LSeries.Nonvanishing
 import Mathlib.NumberTheory.LSeries.Dirichlet
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Contour.Residue.LogDeriv
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
 
 /-!
 # Dirichlet L-functions with the pole removed

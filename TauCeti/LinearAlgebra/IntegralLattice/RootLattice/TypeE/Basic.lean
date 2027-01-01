@@ -9,8 +9,12 @@ public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Cyclic
 public import TauCeti.LinearAlgebra.IntegralLattice.Level
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
-public import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import TauCeti.Algebra.AddCircle
 
 /-!
 # The exceptional root lattices `E₆`, `E₇`, `E₈` and their discriminant forms

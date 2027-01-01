@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.Algebraic.Integral
 public import Mathlib.RingTheory.Ideal.GoingUp
 public import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
-public import TauCeti.RingTheory.SplitAlgebra.Descent
+import TauCeti.RingTheory.SplitAlgebra.Descent
 
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.RingTheory.Ideal.GoingUp
+public import TauCeti.RingTheory.SplitAlgebra.Basic
 
 /-!
 # Trace splittings and the direct summand theorem over `ℚ`

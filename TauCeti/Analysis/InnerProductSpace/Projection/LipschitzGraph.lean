@@ -5,10 +5,11 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Chord
+import TauCeti.Analysis.InnerProductSpace.Projection.Chord
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Data.Set.Function
 import TauCeti.Analysis.Normed.Module.Ball.LipschitzExtension
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Orthogonal projection of sets with bounded normal chords

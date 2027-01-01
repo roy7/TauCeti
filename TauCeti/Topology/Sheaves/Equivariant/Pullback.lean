@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Equivariant.Invariants
-public import TauCeti.Topology.Sheaves.Functors
-public import TauCeti.Topology.Sheaves.Stalks.Pullback
+import TauCeti.Topology.Sheaves.Equivariant.Invariants
+import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Sheaves.Stalks.Pullback
 import TauCeti.CategoryTheory.Thin
+public import TauCeti.Topology.Sheaves.Equivariant
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The canonical action on an inverse image

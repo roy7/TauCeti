@@ -8,9 +8,9 @@ module
 public import Mathlib.Data.PNat.Defs
 public import TauCeti.NumberTheory.WeilNumber.TwistClass.Part
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Charpoly
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation.Core
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.Core
 
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 

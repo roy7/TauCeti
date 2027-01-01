@@ -7,12 +7,16 @@ module
 
 public import TauCeti.Analysis.PDE.Parabolic.Semigroup
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
-public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.Analysis.PDE.DirichletProblem.Exhaustion
 import TauCeti.Analysis.PDE.HeatKernel.Generator
 import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.Analysis.Semigroups.TrotterKato
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Dirichlet heat flows of an exhaustion of `ℝⁿ`

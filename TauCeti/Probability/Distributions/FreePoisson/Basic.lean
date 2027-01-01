@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Probability.Distributions.Affine
 
 /-!
 # The free Poisson law

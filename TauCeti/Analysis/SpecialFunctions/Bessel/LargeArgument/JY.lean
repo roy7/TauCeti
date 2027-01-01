@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.Hankel
+import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.Hankel
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Analysis.SpecialFunctions.Exp.ImaginaryGrowth
+public import TauCeti.Analysis.SpecialFunctions.SchlafliIntegral.Amplitude
+public import TauCeti.Analysis.SpecialFunctions.Bessel.Y
 
 /-!
 # Hankel's expansions of `J_ν` and `Y_ν` for large argument

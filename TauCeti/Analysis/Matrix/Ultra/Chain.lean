@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Ultra.Mul
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.LinearAlgebra.Matrix.MulVec.Chain
+import TauCeti.Analysis.Matrix.Ultra.Mul
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.LinearAlgebra.Matrix.MulVec.Chain
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.LinearAlgebra.LinearMap.Comp
 
 /-!
 # Ultrametric bounds along finite chains of matrix kernels

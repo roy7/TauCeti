@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Norm
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Norm
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm of a divisor along an extension of function fields

@@ -9,9 +9,12 @@ public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude
 import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Product
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Tangent vectors of the similitude group of a constant form

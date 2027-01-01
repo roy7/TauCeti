@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # The square loss of a linear autoencoder

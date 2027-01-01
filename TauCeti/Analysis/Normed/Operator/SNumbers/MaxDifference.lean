@@ -13,6 +13,8 @@ import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Determinant quantities and the maximal difference theorem

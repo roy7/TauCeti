@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat.CWComplex
 public import TauCeti.AlgebraicTopology.Sphere.ReducedSuspension
-public import TauCeti.Geometry.Sphere.LinearIsometry
-public import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
-public import TauCeti.Topology.CWComplex.Classical.ULift
+import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
+import TauCeti.Topology.CWComplex.Classical.ULift
 
 /-!
 # Spheres in the pointed homotopy category of pointed CW complexes

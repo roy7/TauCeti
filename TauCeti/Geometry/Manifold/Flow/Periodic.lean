@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.Compactness.Compact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Algebra.Module.PerfectSpace
 
 /-!
 # Periodic solutions of time-periodic vector fields on manifolds

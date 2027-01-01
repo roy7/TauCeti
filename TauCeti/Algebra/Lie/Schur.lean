@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Algebra.Lie.Weights.Central
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Weights.Central
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # The space of morphisms between irreducible Lie modules

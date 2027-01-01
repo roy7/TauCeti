@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity.Holder
-public import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Complex.Wirtinger.Regularity
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.Holder
+import TauCeti.Analysis.Sobolev.Local.Morrey
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous weak solutions of linear Cauchy–Riemann equations are classical

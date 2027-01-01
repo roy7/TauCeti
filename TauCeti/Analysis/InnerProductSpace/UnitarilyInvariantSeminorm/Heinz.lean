@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Symmetric.FunctionalCalculus
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Analysis.Convex.Midpoint.Basic
@@ -14,6 +14,9 @@ import TauCeti.Analysis.InnerProductSpace.HermitianDilation.KyFan
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Kittaneh
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.KyFan
 import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.BlockSum
+import TauCeti.Analysis.InnerProductSpace.FanDominance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Bhatia–Davis and Heinz inequalities

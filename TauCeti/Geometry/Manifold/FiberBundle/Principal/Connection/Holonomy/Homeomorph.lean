@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Image
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Topology
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Topology
 import TauCeti.AlgebraicTopology.UniversalCover.FiniteGeneration
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.Algebra.Pi
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Unive
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.CoveringLift
 import TauCeti.Geometry.Manifold.GroupAction.EquivariantFamily
 import TauCeti.Geometry.Manifold.IsManifold.Pi
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Map
+public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 
 /-!
 # The moduli spaces of flat connections are homeomorphic to the representation loci

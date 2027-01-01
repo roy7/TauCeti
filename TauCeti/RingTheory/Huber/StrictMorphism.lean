@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.FiniteModuleTopology
+import TauCeti.RingTheory.Huber.FiniteModuleTopology
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Huber.OpenMapping
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.Module.Finite
+import Mathlib.Topology.Baire.CompleteMetrizable
 
 /-!
 # Strict morphisms out of a finite module over a Tate ring

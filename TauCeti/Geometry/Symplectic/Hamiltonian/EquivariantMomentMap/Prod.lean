@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Prod
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Prod
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Lie.Tangent.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Equivariant moment maps for product actions

@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Differential
 public import TauCeti.Geometry.Manifold.Projectivization.Atlas
-public import TauCeti.Geometry.Manifold.Projectivization.Map
-public import TauCeti.Topology.Algebra.Projectivization.Veronese
-public import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
+import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Topology.Algebra.Projectivization.Veronese
+import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
 
 import Mathlib.Algebra.MvPolynomial.Funext
+public import TauCeti.LinearAlgebra.Projectivization.Veronese
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Veronese map is a closed analytic embedding

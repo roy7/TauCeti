@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Module
-public import TauCeti.Analysis.InnerProductSpace.Gram.Rigidity
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.Analysis.InnerProductSpace.Gram.Rigidity
 public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Davis's intertwining unitary

@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.CurvedBoundary
+import TauCeti.Analysis.PDE.Regularity.CurvedBoundary
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.PDE.DirichletProblem
 import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables.Bounds
-import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Analysis.PDE.Regularity.FlatBoundary.HigherOrderEstimate
 import TauCeti.Analysis.PDE.Regularity.Interior.HigherOrderEstimate
@@ -19,6 +19,11 @@ import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
 import TauCeti.Analysis.Sobolev.Wkp.Gluing
 import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `H^{m+2}` estimate up to a curved boundary, uniformly in the coefficients

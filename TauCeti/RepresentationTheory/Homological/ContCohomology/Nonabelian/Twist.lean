@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Group.TransferInstance
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisting continuous nonabelian first cohomology by a cocycle

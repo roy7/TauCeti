@@ -15,6 +15,13 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Surjective
 import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 import TauCeti.NumberTheory.QuadraticForm.Global.Transport.Basic
 import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.FieldTheory.Galois.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The global square theorem over a number field

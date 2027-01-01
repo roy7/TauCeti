@@ -12,6 +12,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Existence of Riemannian metrics

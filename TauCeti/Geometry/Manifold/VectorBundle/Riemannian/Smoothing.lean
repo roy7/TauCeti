@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.SectionTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Symmetric
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Smoothing
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Smooth Riemannian metrics are dense among metrics of finite regularity

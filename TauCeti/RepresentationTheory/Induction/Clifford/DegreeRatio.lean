@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.ProjectiveCorrespondence
-public import TauCeti.RepresentationTheory.Induction.Clifford.Surjectivity
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Degree
+import TauCeti.RepresentationTheory.Induction.Clifford.ProjectiveCorrespondence
+import TauCeti.RepresentationTheory.Induction.Clifford.Surjectivity
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Degree
+public import TauCeti.RepresentationTheory.Induction.LiesOver
+public import TauCeti.RepresentationTheory.Induction.Inertia
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The degree ratio over a normal subgroup divides the index

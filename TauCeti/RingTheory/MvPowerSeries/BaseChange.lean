@@ -12,9 +12,10 @@ public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.RingTheory.TensorProduct.Free
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import Mathlib.RingTheory.TensorProduct.Quotient
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 
 import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-!
 # Finite free base change of multivariate power series

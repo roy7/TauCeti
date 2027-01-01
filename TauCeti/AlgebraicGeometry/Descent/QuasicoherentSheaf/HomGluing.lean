@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Cover.Directed
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing morphisms of quasi-coherent modules along a covering family

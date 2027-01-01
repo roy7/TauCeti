@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Coxeter.Length
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Basic
 import TauCeti.GroupTheory.Coxeter.Basic
 import TauCeti.GroupTheory.Coxeter.Dihedral
 import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 import TauCeti.GroupTheory.Coxeter.Length
 import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CoxeterSystem
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Weyl group of a Kac–Moody realization is a Coxeter group

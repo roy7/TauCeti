@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Complement
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.Doubling.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
 import TauCeti.LinearAlgebra.Prod

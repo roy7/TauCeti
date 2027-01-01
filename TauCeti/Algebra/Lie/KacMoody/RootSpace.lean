@@ -15,6 +15,7 @@ import TauCeti.Algebra.Lie.Weights.Eigenvector
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
 import TauCeti.LinearAlgebra.Submodule.Independent
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Root-space grading of Kac–Moody Lie algebras

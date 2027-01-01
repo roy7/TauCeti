@@ -8,7 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.YOnePoints
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Fricke.Marking
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.Homeomorph
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.BaseChange
+import TauCeti.Topology.Algebra.PointTopology.Scheme.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The uniformisation of `Y_μ(N)`

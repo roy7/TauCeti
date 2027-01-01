@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Syzygy
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Syzygy
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 public import TauCeti.RingTheory.GlobalDimension
+public import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Objects of finite projective dimension are perfect

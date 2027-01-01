@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Isometry
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.OfHermitianLine
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Contraction
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Isometry
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.OfHermitianLine
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Contraction
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.TensorProduct
+import TauCeti.NumberTheory.NumberField.HermitianBundle.TensorProduct
 
 import TauCeti.RingTheory.FractionalIdeal.Operations
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Line
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Dual
+public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.HermitianLine
+import TauCeti.RingTheory.PicardGroup.Contraction
 
 /-!
 # The class of a hermitian line in the compactified Picard group

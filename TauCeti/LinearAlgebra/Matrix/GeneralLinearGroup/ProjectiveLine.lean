@@ -7,19 +7,19 @@ module
 
 -- `TauCeti.GL2Borel` is the subgroup every statement below is about, and this module re-exports
 -- the `GL` notation together with the coercion of an element of `GL n R` to its matrix.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 -- `TauCeti.GL2WeylElement` occurs in the statement of the inverse of the identification with
 -- `OnePoint`.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
 -- `Matrix.GeneralLinearGroup.diagonal` occurs in the statements below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.jordanGL` occurs in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 -- `TauCeti.GL2NonSplitTorusHom` occurs in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
 -- `TauCeti.stabilizer_quotientGroup_mk` is the fixed-coset criterion the counts below run on, and
 -- this module re-exports the action of a group on the cosets of a subgroup.
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 -- `OnePoint F` with its `GL (Fin 2) F` action is the model of the projective line used here.
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 -- `Set.ncard` occurs in the statements below.

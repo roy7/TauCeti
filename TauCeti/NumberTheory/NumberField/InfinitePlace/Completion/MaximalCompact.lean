@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 public import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The standard maximal compact subgroup of `GL ι` at an infinite place

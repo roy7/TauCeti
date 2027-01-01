@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Polynomial.Module.AEval
 public import TauCeti.LinearAlgebra.Matrix.SimilarityClass
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import Mathlib.Algebra.Polynomial.Module.FiniteDimensional
 import TauCeti.Algebra.Module.PID
 import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Similarity classes with indecomposable module

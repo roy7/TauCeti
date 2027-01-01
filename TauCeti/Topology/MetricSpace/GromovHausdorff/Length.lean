@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
-public import TauCeti.Topology.MetricSpace.Length.Proper
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+import TauCeti.Topology.MetricSpace.Length.Proper
 import TauCeti.Topology.MetricSpace.Length.CompactLimit
+public import Mathlib.Topology.MetricSpace.GromovHausdorff
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Length structure of Gromov–Hausdorff limits

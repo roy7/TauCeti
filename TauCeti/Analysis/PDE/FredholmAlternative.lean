@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.Compatibility
-public import TauCeti.Analysis.InnerProductSpace.Variational.Fredholm
+import TauCeti.Analysis.InnerProductSpace.Variational.Compatibility
+import TauCeti.Analysis.InnerProductSpace.Variational.Fredholm
 public import TauCeti.Analysis.PDE.DirichletProblem
-public import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
-public import TauCeti.Analysis.Sobolev.RellichKondrachov
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.Analysis.Sobolev.RellichKondrachov
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Fredholm alternative for the Dirichlet problem

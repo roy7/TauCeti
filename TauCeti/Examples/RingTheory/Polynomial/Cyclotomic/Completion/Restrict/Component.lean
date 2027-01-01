@@ -7,6 +7,12 @@ module
 
 import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Component
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
+import TauCeti.RingTheory.Polynomial.FamilyLimit.AdicCompletion
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Cofinal
+import TauCeti.Algebra.Polynomial.Module.Regular
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.Algebra.Polynomial.Module.Basic
 
 /-!
 # Restriction and comaximal components: examples

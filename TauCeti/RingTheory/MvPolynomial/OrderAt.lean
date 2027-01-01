@@ -12,14 +12,17 @@ public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 import Mathlib.RingTheory.MvPolynomial.Tower
 public import TauCeti.Algebra.MvPolynomial.AffineMap
-public import TauCeti.Algebra.MvPolynomial.Equiv
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Derivative
-public import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.MvPowerSeries.Order
 import TauCeti.Algebra.MvPolynomial.Additive
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Data.Finsupp.Weight
+public import TauCeti.Data.Finsupp.Fin
+public import Mathlib.RingTheory.MvPowerSeries.Substitution
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # The order of vanishing of a multivariate polynomial at a point

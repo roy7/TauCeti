@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.TwistedInequalities
+import TauCeti.Geometry.Manifold.Morse.Bott.TwistedInequalities
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse–Bott inequalities for a compact band with untwisted coefficients

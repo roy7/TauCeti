@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Splitting off the vectors of norm one

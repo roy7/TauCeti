@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.RepresentationTheory.Irreducible.Density
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Absolute simplicity of Schurian simple modules under scalar extension

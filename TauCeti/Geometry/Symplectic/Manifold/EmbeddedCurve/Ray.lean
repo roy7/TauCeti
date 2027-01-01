@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The ray count of embedded pseudoholomorphic curves

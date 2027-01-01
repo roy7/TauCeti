@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.BandEquivalence
-public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.BandEquivalence
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
+public import TauCeti.CategoryTheory.Sites.Descent.Banding
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Band-preserving morphisms of gerbes are equivalences

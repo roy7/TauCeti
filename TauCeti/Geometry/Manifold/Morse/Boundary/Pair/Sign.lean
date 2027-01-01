@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
-public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
+import TauCeti.LinearAlgebra.Orientation.LinearMapSign
 import TauCeti.Data.Set.Card
+import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signed counts for a Morse–Smale pair of pseudo-gradients

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.Linking
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Over-linking numbers of the Hopf link and of the virtual Hopf link

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
+import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
+public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # Right and left fibrations via Cartesian edges

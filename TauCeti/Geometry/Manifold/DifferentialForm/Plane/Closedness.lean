@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Opens
+import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Opens
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Complex
 
 /-!
 # Closed complex-valued `(0,1)`-forms on a planar domain

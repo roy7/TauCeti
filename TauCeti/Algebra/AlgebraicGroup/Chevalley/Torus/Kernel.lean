@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Comparison
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.FiniteKernel
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Quotient
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.FiniteKernel
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Quotient
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Finite central kernels of restriction between Chevalley tori

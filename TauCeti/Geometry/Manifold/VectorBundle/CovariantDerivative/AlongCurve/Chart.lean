@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Change
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Tangent
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Change
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Tangent
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
 
 /-!
 # The along-curve covariant derivative read in an arbitrary chart

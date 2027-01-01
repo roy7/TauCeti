@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.HahnSeries.Multiplication
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
-public import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # Twisting Hahn series by a character of the exponent monoid

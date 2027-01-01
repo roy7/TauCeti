@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.CategoryTheory.Skeletal
+public import Mathlib.CategoryTheory.Skeletal
 
 /-!
 # Adjoining a single isomorphism class

@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
-public import TauCeti.Geometry.Lie.Exponential.DiscreteQuotient
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
-public import TauCeti.Geometry.Toric.Delzant.Stabilizer
+import TauCeti.Algebra.AddCircle
+import TauCeti.Geometry.Lie.Exponential.DiscreteQuotient
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
+import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
+import TauCeti.Geometry.Toric.Delzant.Stabilizer
 import Mathlib.LinearAlgebra.Countable
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The residual torus of a Delzant quotient

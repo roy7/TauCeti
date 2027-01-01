@@ -8,7 +8,11 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Monoidal
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
-import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The tensor functor from representations to isocrystals defined by a point

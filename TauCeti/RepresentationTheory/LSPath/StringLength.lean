@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.Data.Option.Iterate
+import TauCeti.Data.Option.Iterate
 public import TauCeti.RepresentationTheory.LSPath.RootOperator
 
 import TauCeti.RepresentationTheory.LSPath.PartialInverse

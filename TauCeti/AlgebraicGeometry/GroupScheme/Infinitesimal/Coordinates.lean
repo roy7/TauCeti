@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Coordinates
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
 import TauCeti.Algebra.TrivSqZeroExt.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Unit coordinates of infinitesimal points

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.CentralLimitTheorem.Multivariate
+import TauCeti.Probability.CentralLimitTheorem.Multivariate
 import Mathlib.Probability.StrongLaw
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Integral.Average.InnerProduct
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Statistics.Asymptotic.Euclidean.DeltaMethod
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import TauCeti.Probability.Moments.Covariance.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 /-!
 # Extrinsic means

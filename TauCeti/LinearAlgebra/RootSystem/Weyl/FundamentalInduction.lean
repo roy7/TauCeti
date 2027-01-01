@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Dominance.WellFounded
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+import TauCeti.LinearAlgebra.RootSystem.Dominance.WellFounded
+import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Barycenter
+public import TauCeti.LinearAlgebra.RootSystem.Dominance.Rational
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Induction on dominant weights by adding fundamental weights

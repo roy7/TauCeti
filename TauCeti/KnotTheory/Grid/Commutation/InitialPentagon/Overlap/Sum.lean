@@ -7,11 +7,15 @@ module
 
 public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Initial.Basic
 public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.RightLeft.Basic
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.SameSum
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.SameSum
 public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Terminal.Basic
 public import TauCeti.KnotTheory.Grid.Commutation.TurnCut
 import Mathlib.Algebra.CharP.Two
 import Mathlib.RingTheory.MvPolynomial.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.LeftRight.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.SameSum
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The rectangle--initial-pentagon overlap terms of the commutation chain-map equation

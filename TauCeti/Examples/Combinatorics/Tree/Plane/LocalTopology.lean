@@ -6,6 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Combinatorics.Tree.Plane.WeakConvergence
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+import TauCeti.Data.List.Commutation
+import TauCeti.Algebra.FreeMonoid.Basic
+import TauCeti.Algebra.Group.Hom.Defs
 
 /-!
 # Examples: the local topology on plane trees

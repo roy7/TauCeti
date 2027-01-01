@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Topology.Sheaves.Cech.Pushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Topology.Sheaves.Cech.Pushforward
+public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!
 # Holomorphic sections and their cohomology under a biholomorphism of the base

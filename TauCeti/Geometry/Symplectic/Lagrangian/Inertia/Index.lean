@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 public import TauCeti.Geometry.Symplectic.Prod.Basic
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The inertia index of three Lagrangian subspaces

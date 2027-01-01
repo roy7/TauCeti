@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.SelfInjective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.SelfInjective
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+public import Mathlib.Algebra.Module.Injective
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Self-injectivity of the preprojective algebras of finite ADE diagrams

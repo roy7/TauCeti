@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Divisible.Basic
-public import TauCeti.Algebra.Group.Primary.Basic
+import TauCeti.Algebra.Group.Primary.Basic
 
 import TauCeti.GroupTheory.Divisible.Prime
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Torsion subgroups of divisible abelian groups

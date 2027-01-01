@@ -10,6 +10,8 @@ public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
 import TauCeti.Geometry.Manifold.LocallyContractible
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.Morse.Deformation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Lusternik–Schnirelmann bound on critical points

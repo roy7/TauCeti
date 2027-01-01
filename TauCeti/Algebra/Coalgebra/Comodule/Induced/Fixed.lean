@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Hom
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Fixed
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Fixed
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.MonoidAlgebra
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.MonoidAlgebra
+public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Functor
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
 
 /-!
 # Invariants and induction

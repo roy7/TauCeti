@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.AlgebraicGeometry.Modules.Biprod
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 public import TauCeti.CategoryTheory.Monoidal.Subcategory
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 
 /-!
 # Finite locally free sheaves on a scheme

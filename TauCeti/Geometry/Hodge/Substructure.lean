@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Hodge.Decomposition
 public import TauCeti.Geometry.Hodge.Morphism
-public import TauCeti.LinearAlgebra.Submodule.Compl
+import TauCeti.LinearAlgebra.Submodule.Compl
 
 /-!
 # Sub-Hodge structures and the strictness of Hodge morphisms

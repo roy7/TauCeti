@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormEightVectors
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Arf
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormEightVectors
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Arf
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Frame
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Frame
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The order of the Conway groups

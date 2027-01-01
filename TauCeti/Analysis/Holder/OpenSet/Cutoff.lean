@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Localization
+import TauCeti.Analysis.Holder.Localization
 public import TauCeti.Analysis.Holder.OpenSet.Basic
 import Mathlib.Topology.MetricSpace.Thickening
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Multiplication of `C^{k,α}(Ω)` by smooth cutoffs

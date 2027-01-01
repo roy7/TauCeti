@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
-public import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
+import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Second countability of spaces of continuous alternating maps

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 public import TauCeti.CategoryTheory.Preadditive.Telescope
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Telescopes mapped to modules

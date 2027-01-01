@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
-public import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
 public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.RepresentationTheory.Continuous.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import Mathlib.RepresentationTheory.Stabilizer
 
 /-!
 # Adjoint orbits meet the Lie algebra of a maximal torus in Weyl orbits

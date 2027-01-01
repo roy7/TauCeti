@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Restriction
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Restriction
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Comparison
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Comparison
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Restriction of exterior powers on schemes

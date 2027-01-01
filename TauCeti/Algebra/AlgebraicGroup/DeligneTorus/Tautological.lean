@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
-public import TauCeti.Algebra.AlgebraicGroup.Representation.WeilRestriction
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.AlgebraicGroup.Representation.WeilRestriction
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 import TauCeti.RingTheory.TensorProduct.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tautological representation of the Deligne torus

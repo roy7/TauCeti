@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Bijective
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Bijective
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.Module.ZLattice.BilinFormDual
 import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates.Dense
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Integral
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
 
 /-!
 # Theta coordinates along a dense linear family of points

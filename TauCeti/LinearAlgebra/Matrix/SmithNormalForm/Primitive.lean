@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
-public import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int
+import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int
 import TauCeti.Algebra.Module.Primitive.Matrix
 
 /-!

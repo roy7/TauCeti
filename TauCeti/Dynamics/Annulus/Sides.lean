@@ -22,6 +22,8 @@ import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.Topology.Instances.AddCircle.PolarMap
 import TauCeti.Topology.Order.OrderEmbedding
+import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # The two sides of a rotational invariant curve

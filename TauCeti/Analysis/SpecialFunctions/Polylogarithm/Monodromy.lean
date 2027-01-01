@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
 public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Tower
 import Mathlib.Algebra.Group.Action.End
 import Mathlib.Algebra.Group.Subgroup.Pointwise
@@ -19,6 +19,8 @@ import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.Analysis.Complex.Conformal.Continuation.Log
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
 
 /-!
 # Peripheral monodromy of the polylogarithm tower

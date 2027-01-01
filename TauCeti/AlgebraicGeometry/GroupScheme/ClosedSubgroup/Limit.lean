@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
-public import TauCeti.AlgebraicGeometry.Limits.GrpObj
+import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
+import TauCeti.AlgebraicGeometry.Limits.GrpObj
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Spreading out closed subgroup schemes along cofiltered limits

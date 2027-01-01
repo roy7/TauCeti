@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Maximizers
 import TauCeti.Analysis.Matrix.L2OpNorm
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.KyFan
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Matrix nuclear-norm trace duality, orthogonal additivity, and low-rank decomposition

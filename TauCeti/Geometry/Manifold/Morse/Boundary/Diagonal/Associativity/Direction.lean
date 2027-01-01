@@ -11,6 +11,9 @@ import TauCeti.Analysis.Normed.Operator.BoundedLinearMaps
 import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.SourceBroken
 import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.TargetBroken
 import TauCeti.LinearAlgebra.Orientation.SplitLine
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orientation of a tree slice near trees broken at the root or at a leaf

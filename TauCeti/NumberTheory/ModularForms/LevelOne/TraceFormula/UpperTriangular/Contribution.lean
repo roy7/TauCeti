@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Basic
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.UpperTriangular.Basic
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.UpperTriangular.Basic
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
+import TauCeti.RingTheory.MvPolynomial.Trace
 
 /-!
 # Upper-triangular contributions to the level-one trace formula

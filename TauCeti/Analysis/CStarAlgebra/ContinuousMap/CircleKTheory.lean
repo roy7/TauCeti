@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Homotopy
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Homotopy
 public import TauCeti.Analysis.Complex.Circle.CoordinateUnit
 public import TauCeti.Analysis.Fourier.Winding.Units
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
@@ -17,6 +17,7 @@ import TauCeti.Analysis.CStarAlgebra.Cone.KOneSuspension
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
 import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Circle
+public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 
 /-!
 # The `K`-theory of `C(S¹, ℂ)`

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.Bialgebra
-public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 
 /-!

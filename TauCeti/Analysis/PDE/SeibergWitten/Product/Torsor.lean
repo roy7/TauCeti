@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Twist
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Pullback
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Twist
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.AddCircleProd
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 
 /-!
 # The torsor of `Spinᶜ` structures on `(ℝ / pℤ) × Y` with pulled-back first Chern class

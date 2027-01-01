@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
 public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
-public import TauCeti.RingTheory.CompositionSeries.Regular
+import TauCeti.RingTheory.CompositionSeries.Regular
 -- Identify the induced structures locally while keeping their bodies hidden from consumers.
 import all TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.GradedDimension
 
 /-!
 # Forgetting grading in the Cartan map

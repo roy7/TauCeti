@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Even
 public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
-public import TauCeti.Topology.FiberBundle.Associated.Homotopy
+import TauCeti.Topology.FiberBundle.Associated.Homotopy
 public import TauCeti.Topology.FiberBundle.Associated.TrivialAction
 public import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.Bundle
 import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Equivariant cohomology

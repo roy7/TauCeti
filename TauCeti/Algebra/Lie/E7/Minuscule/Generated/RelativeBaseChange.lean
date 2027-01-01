@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Relative base change of the generated E₇ subgroup

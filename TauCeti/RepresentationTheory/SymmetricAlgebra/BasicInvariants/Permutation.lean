@@ -11,6 +11,10 @@ import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.AlgHom
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Basic invariants of the symmetric group

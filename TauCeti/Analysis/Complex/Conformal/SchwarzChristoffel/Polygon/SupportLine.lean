@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.GlobalTurning
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.GlobalTurning
 import TauCeti.Analysis.Complex.Angle
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.LongTurn
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TurningChain
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import Mathlib.Analysis.Complex.ReImTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounded Schwarz--Christoffel sides are supporting lines

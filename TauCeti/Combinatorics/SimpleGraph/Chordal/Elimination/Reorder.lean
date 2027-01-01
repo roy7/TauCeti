@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Chordal.Elimination.Tree
+import TauCeti.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Equivalent reorderings of an elimination

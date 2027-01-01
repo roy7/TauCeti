@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.Analysis.Matrix.SpectralMeasure.SingularValues
 public import TauCeti.Probability.Distributions.CircularLaw
 import TauCeti.Analysis.Matrix.L2OpNorm
@@ -20,6 +20,8 @@ import TauCeti.Probability.RandomMatrix.ColumnDistance.AlmostSure
 import TauCeti.Probability.RandomMatrix.Frobenius
 import TauCeti.Probability.RandomMatrix.LeastSingularValue.FiniteSecondMoment
 import Mathlib.Probability.Moments.CovarianceBilinDual
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The circular law for matrices with i.i.d. entries

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.SchurWeyl
-public import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.SchurWeyl
+import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The character of a Weyl module is a Schur polynomial

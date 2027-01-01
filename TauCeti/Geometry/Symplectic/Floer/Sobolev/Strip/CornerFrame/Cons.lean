@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.Holomorphic
 import TauCeti.Analysis.Normed.Module.FiniteDimension.RangeAddSpan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Adjoining a member to a holomorphic corner frame

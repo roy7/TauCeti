@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.Algebra.MvPolynomial.Monomial
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Algebra.CharP.Defs
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # Normal-crossing polynomial quotients

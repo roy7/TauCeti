@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
+import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
 public import TauCeti.Geometry.Symplectic.Floer.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Parametrix
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 
 /-!
 # The linearized Floer operator of the model data along the interpolating cylinder

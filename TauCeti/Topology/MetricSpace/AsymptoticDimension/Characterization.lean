@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.AsymptoticDimension.Basic
-public import TauCeti.Topology.MetricSpace.AsymptoticDimension.Cover
+import TauCeti.Topology.MetricSpace.AsymptoticDimension.Cover
+public import Mathlib.Data.Set.Card
 
 /-!
 # Cover characterizations of asymptotic dimension

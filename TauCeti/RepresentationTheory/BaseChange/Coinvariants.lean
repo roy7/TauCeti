@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Coinvariants
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Rep.CoefficientChange
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coinvariants commute with scalar extension

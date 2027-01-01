@@ -9,7 +9,7 @@ public import Mathlib.Algebra.QuadraticAlgebra.Discriminant
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.ZMod
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Algebra.QuadraticAlgebra.Ideal
+import TauCeti.Algebra.QuadraticAlgebra.Ideal
 import TauCeti.Algebra.QuadraticAlgebra.Discriminant
 
 /-!

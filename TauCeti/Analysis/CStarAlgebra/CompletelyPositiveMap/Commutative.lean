@@ -15,6 +15,7 @@ import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 import TauCeti.Analysis.CStarAlgebra.GelfandDuality
+import TauCeti.Analysis.Normed.Algebra.Character.Basic
 
 /-!
 # Positive maps with commutative domain or commutative codomain are completely positive

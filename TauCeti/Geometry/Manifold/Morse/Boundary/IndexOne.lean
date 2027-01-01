@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.UniqueExtremum
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.Geometry.Manifold.Morse.Boundary.UniqueExtremum
 import TauCeti.Geometry.Manifold.Morse.Stable.OneDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse boundary of a critical point of index one

@@ -13,6 +13,7 @@ public import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Data.Finset.Card
 import TauCeti.Probability.LovaszLocalLemma.VariableModel
 import TauCeti.Probability.ProductMeasure
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Satisfiability of formulas with sparse clause overlaps

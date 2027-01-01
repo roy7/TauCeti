@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
-public import TauCeti.RingTheory.CompositionSeries.Regular
+import TauCeti.RingTheory.CompositionSeries.Regular
 public import Mathlib.CategoryTheory.IsomorphismClasses
 
 /-!

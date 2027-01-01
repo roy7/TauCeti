@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence.BandChart
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Near a broken PSS plane, the orthonormal jets of `w_k - w_{R_k}` tend to zero

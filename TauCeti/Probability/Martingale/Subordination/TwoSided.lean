@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Subordination.Basic
+import TauCeti.Probability.Martingale.Subordination.Basic
 public import TauCeti.Probability.Martingale.Subordination.Truncation
 import TauCeti.Probability.Process.Filtration.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integer-time Hilbert-space differential subordination

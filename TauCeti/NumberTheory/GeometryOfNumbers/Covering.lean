@@ -14,6 +14,12 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.NumberTheory.GeometryOfNumbers.Gaussian.Deviation
 import TauCeti.NumberTheory.GeometryOfNumbers.Gaussian.Mass
 import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Covering a Euclidean space by a lattice and the first minimum of its dual

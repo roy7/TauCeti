@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.Sobolev.W1p.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
-public import TauCeti.MeasureTheory.Function.Lp.Integral.Caratheodory
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.MeasureTheory.Function.Lp.Integral.Caratheodory
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import Mathlib.Data.EReal.Operations
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Analysis.Convex.StrictConvexSpace
 import TauCeti.Topology.Semicontinuity.Sequences
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev integral functionals, relaxation, and the Lavrentiev gap

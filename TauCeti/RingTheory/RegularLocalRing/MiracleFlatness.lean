@@ -17,6 +17,7 @@ import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
 
 import TauCeti.RingTheory.Regular.Pair
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.RingTheory.RegularLocalRing.Basic
 
 /-!
 # Miracle flatness

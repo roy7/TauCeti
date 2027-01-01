@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weingarten map of the unit sphere bounding the closed unit ball

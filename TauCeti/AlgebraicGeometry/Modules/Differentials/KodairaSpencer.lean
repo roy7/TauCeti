@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Sequence
 public import TauCeti.AlgebraicGeometry.Modules.Linear
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The Kodaira–Spencer class of a morphism

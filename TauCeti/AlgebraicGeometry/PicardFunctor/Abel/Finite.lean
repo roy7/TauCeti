@@ -5,10 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PointSeparation
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PointSeparation
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
 import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Universal injectivity of the represented Abel–Jacobi morphism

@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundlePullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Restriction.Scalar
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Opens
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero.WaveFrontSet
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Opens
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero.WaveFrontSet
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pullback.Opens
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Restriction
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restriction of distributional sections to open subsets as a pullback

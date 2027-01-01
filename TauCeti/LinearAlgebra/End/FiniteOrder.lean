@@ -26,6 +26,7 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.RingTheory.RootsOfUnity.Complex
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Endomorphisms of finite order

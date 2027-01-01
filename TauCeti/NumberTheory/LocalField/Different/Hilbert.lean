@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Minpoly
-public import TauCeti.NumberTheory.LocalField.Different.Monogenic
-public import TauCeti.NumberTheory.LocalField.Monogenic
+import TauCeti.FieldTheory.Galois.Minpoly
+import TauCeti.NumberTheory.LocalField.Different.Monogenic
+import TauCeti.NumberTheory.LocalField.Monogenic
 public import TauCeti.NumberTheory.LocalField.RamificationGroup
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.NumberTheory.LocalField.Different.Basic
 
 /-!
 # Hilbert's formula for the different exponent

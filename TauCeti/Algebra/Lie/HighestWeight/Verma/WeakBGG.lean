@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.ExteriorPower.LieModule
-public import TauCeti.Algebra.Lie.HighestWeight.Verma.Flag
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Flag
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.FrobeniusReciprocity
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
 import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.MultiplicityOne
 import TauCeti.Algebra.Lie.Weights.Diagonalizable
+public import TauCeti.Algebra.Module.Filtration.Factors
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The terms of the weak Bernstein–Gelfand–Gelfand resolution

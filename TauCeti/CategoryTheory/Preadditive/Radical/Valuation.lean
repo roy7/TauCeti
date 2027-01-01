@@ -16,6 +16,7 @@ import TauCeti.CategoryTheory.Preadditive.Endomorphism
 import TauCeti.RingTheory.Jacobson.Quotient
 import TauCeti.RingTheory.Length.Free
 import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.RingTheory.LocalRing.Residue
 
 /-!
 # The valuation of a space of irreducible morphisms

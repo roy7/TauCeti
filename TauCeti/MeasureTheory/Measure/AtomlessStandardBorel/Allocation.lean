@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
 import Mathlib.MeasureTheory.Integral.Indicator
 import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Allocating disjoint sets of prescribed mass in a laminar family

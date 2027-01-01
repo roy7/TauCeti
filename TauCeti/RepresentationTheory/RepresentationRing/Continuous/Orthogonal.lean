@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.FDRep.Continuous.LinearCharacter
-public import TauCeti.RepresentationTheory.RepresentationRing.Compact
+import TauCeti.RepresentationTheory.RepresentationRing.Compact
 public import TauCeti.RepresentationTheory.RepresentationRing.Finrank
 public import TauCeti.Topology.Algebra.Matrix.OrthogonalGroup.BlockSubgroup
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Basic
 import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RingTheory.SimpleModule.Basic
 
 /-!
 # The representation ring of the orthogonal group

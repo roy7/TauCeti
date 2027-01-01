@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.TypeA.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.SplitTitsSystem
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The split Tits system on the Steinberg fixed points of `A_r(q)`

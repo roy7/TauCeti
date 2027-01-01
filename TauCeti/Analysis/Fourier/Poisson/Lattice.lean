@@ -7,11 +7,17 @@ module
 
 public import Mathlib.Analysis.Fourier.AddCircleMulti
 public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Algebra.Module.ZLattice.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+import TauCeti.Algebra.Module.ZLattice.ChangeOfVariables
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import TauCeti.Algebra.Module.ZLattice.Dual
+import TauCeti.Algebra.Module.ZLattice.Basic
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Poisson summation over a lattice

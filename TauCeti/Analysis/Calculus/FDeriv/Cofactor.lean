@@ -8,13 +8,15 @@ module
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 public import TauCeti.Analysis.Calculus.FDeriv.EuclideanMatrix
-public import TauCeti.Analysis.Matrix.DesignCol
+import TauCeti.Analysis.Matrix.DesignCol
 
 import TauCeti.Analysis.Calculus.ContDiff.FDeriv.Apply
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Calculus.FDeriv.Adjugate
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Matrix.DeterminantBound.Hadamard
+import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Cofactor rows of the Jacobian matrix and the Piola identity

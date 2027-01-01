@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Topology.VectorBundle.Associated.BilinMap
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smoothness of invariant bilinear maps on associated vector bundles

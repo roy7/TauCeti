@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Polynomial.Module.AEval
+public import Mathlib.Algebra.Polynomial.Module.AEval
 
 /-!
 # Polynomial evaluation modules of square matrices

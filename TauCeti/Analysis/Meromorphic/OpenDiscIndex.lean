@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Divisor
+import TauCeti.Analysis.Polynomial.Divisor
+public import Mathlib.Analysis.Meromorphic.Divisor
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # The open-disc index of a rational function

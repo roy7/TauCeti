@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.SummatoryTail
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.SummatoryTail
 public import Mathlib.Analysis.Asymptotics.Lemmas
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.NumberTheory.AbelSummation
 import TauCeti.Analysis.SpecialFunctions.Integrals.Log.Tail
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Logarithmic decay of the first Riesz remainder

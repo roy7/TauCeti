@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Basic
-public import TauCeti.RingTheory.PiTensorProduct.Equiv
+import TauCeti.RingTheory.PiTensorProduct.Equiv
 
 import Mathlib.Data.Fintype.Option
+public import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Étale indexed tensor products

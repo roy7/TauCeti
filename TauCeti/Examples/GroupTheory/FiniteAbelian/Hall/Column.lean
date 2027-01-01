@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.Hall.Column
+import TauCeti.GroupTheory.FiniteAbelian.Hall.Column
+public import TauCeti.GroupTheory.FiniteAbelian.Hall.Number
+import TauCeti.Combinatorics.Young.Partitions
 
 /-!
 # Examples of Hall coefficients with elementary abelian subgroup type

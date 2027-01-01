@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Quotient
+import TauCeti.MeasureTheory.Measure.Haar.Quotient
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The constant term along an isotropic splitting

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The formal adjoint of a connection as an operator on smooth sections

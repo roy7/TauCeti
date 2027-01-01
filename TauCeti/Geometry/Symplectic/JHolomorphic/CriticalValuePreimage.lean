@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Polynomial
+import TauCeti.Analysis.Complex.RiemannSurface.Polynomial
 public import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
 import TauCeti.Analysis.Complex.RiemannSurface.CriticalPoint
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Algebra.Polynomial.CriticalValues
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The preimage of the critical values of a polynomial map of the sphere

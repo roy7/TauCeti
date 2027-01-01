@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Uniqueness
+import TauCeti.Algebra.Category.ModuleCat.Projective.MinimalResolution.Uniqueness
 public import TauCeti.Algebra.Homology.Periodic.Resolution
+public import TauCeti.Algebra.Homology.ModuleCat.Minimal.Basic
 
 /-!
 # Homotopy invariance of minimal periodic tails

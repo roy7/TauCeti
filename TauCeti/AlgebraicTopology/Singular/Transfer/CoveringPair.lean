@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 public import TauCeti.AlgebraicTopology.Singular.Transfer.PermutationLocalSystem
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative homology of a pair whose subspace covers a weak model of the ambient space

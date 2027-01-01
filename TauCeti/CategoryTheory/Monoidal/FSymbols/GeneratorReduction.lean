@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reach
 import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.TensorFunctor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reducing the pentagon equations of F-matrices to generators

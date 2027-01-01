@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
 
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
 import TauCeti.CategoryTheory.Groupoid.SingleObj
 import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # Based van Kampen for neighborhood covers

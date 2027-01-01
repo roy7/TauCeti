@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.ReesAlgebra.Grading
 import TauCeti.Algebra.Algebra.Operations
 import TauCeti.RingTheory.ReesAlgebra.AffineBlowup
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The two-chart Čech sequence of an affine blowup

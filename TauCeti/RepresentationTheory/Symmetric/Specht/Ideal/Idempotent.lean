@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Trace
-public import TauCeti.LinearAlgebra.Trace.Idempotent
-public import TauCeti.RepresentationTheory.Symmetric.Factorization
+import TauCeti.Algebra.MonoidAlgebra.Trace
+import TauCeti.LinearAlgebra.Trace.Idempotent
+import TauCeti.RepresentationTheory.Symmetric.Factorization
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic
 
 /-!

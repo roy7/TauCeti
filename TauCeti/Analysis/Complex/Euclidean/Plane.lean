@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Analysis.Complex.Euclidean.Prod
+import TauCeti.Analysis.Complex.Euclidean.Prod
 
 /-!
 # The complex plane as the Euclidean product `ℝ × ℝ`

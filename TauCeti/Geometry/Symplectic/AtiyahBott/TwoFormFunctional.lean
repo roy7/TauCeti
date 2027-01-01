@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
+import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 import TauCeti.Geometry.Manifold.DeRham.Integration.Localization
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.LocalFrame
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.Nondegenerate
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Exact
+public import TauCeti.Geometry.Symplectic.AtiyahBott.PrincipalBundle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Frame
 
 /-!
 # Functionals on tensorial two-forms and primitives of `d_A`-closed one-forms

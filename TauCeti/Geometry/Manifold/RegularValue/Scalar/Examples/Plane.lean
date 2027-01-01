@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
-public import TauCeti.Geometry.Manifold.RegularValue.NormSq
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Boundary
+import TauCeti.Geometry.Manifold.RegularValue.NormSq
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Boundary
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regular levels and sublevels of functions on the plane

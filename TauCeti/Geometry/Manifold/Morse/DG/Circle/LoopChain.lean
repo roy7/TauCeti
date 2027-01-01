@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
-public import TauCeti.AlgebraicTopology.DGLocalSystem.CircleResolution
-public import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
-public import TauCeti.Algebra.Homology.DG.Twisted.Complex
-public import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.CircleResolution
+import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import TauCeti.Algebra.Homology.DG.Twisted.Complex
+import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Units
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # DG Morse homology of the circle with coefficients in its loop chains

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Module
-public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Tame.Basic
+import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Module
+import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Tame.Basic
 
 import TauCeti.Algebra.Ring.Units
 import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Tame
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
+public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+public import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # Tame generator families and the removal of ramification

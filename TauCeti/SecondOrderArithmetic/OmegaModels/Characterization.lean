@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SecondOrderArithmetic.OmegaModels.Axioms
-public import TauCeti.SecondOrderArithmetic.OmegaModels.Definability
+import TauCeti.SecondOrderArithmetic.OmegaModels.Axioms
+import TauCeti.SecondOrderArithmetic.OmegaModels.Definability
 public import TauCeti.SecondOrderArithmetic.OmegaModels.JumpIdeal
-public import TauCeti.SecondOrderArithmetic.Subsystems.Separation
+import TauCeti.SecondOrderArithmetic.Subsystems.Separation
 import TauCeti.Computability.Primrec.List
 import TauCeti.SecondOrderArithmetic.OmegaModels.PA
+public import TauCeti.SecondOrderArithmetic.Subsystems.Basic
 
 /-!
 # `ω`-models of `RCA₀`, `Σ⁰₁` separation, and `ACA₀`

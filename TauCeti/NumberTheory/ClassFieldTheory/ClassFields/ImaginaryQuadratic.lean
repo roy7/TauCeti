@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
-public import TauCeti.NumberTheory.NumberField.Quadratic.ResidueUnits
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
+import TauCeti.NumberTheory.NumberField.Quadratic.ResidueUnits
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
 import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.NumberTheory.NumberField.Global.RayClass.ImaginaryQuadratic
 import TauCeti.NumberTheory.NumberField.Quadratic.Units
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ray class field degrees for imaginary quadratic fields

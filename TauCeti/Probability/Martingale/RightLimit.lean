@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.RightLimit
+import TauCeti.Probability.Process.RightLimit
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Probability.Martingale.Convergence
 import TauCeti.Probability.Martingale.MaximalInequality.Basic
@@ -14,6 +14,7 @@ import TauCeti.Probability.Martingale.Quasimartingale
 import TauCeti.Probability.Martingale.TotallyBounded
 import TauCeti.Probability.Process.Filtration.RightCont
 import TauCeti.Topology.Order.LeftRight
+public import TauCeti.Topology.Order.LimWithin
 
 /-!
 # One-sided limits of martingales along a countable set of times

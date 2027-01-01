@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Category.ManifoldCat
 public import TauCeti.Geometry.Manifold.Groupoid.Action
+public import TauCeti.CategoryTheory.Groupoid.Action.Equivariant
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The category of smooth actions of a Lie groupoid

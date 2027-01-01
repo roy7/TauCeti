@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
 import Mathlib.CategoryTheory.Comma.CardinalArrow
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 
 /-!
 # Finite diagrams of line bundles over inverse limits

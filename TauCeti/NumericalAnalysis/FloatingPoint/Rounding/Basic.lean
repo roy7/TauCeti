@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.EReal.Operations
-public import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 import Mathlib.Data.Set.Finite.Lemmas
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
+public import TauCeti.NumericalAnalysis.FloatingPoint.Format
+public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 
 /-!
 # Rounding functions of a floating-point format

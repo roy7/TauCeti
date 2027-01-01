@@ -13,6 +13,7 @@ import TauCeti.Analysis.MellinTransform.Beta
 import TauCeti.Analysis.MellinTransform.Convolution
 import TauCeti.Analysis.MellinTransform.StripBounds
 import TauCeti.Analysis.MellinTransform.Uniqueness
+import TauCeti.Analysis.MellinTransform.Basic
 
 /-!
 # The Mellin transform of the Weyl integral

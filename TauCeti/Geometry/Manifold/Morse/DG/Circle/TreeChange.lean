@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
 public import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changing the tree changes the Barraud–Cornea cocycle of the circle by a gauge transformation

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.GaloisConjugate
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Endomorphism
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.GaloisConjugate
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Endomorphism
 import TauCeti.Algebra.Field.Subfield.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Galois conjugates of division values of `℘`

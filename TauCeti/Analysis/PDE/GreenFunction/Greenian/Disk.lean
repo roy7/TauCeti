@@ -16,6 +16,8 @@ import TauCeti.Analysis.PDE.GreenFunction.Representation.PlanarL1
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The Green function of a disc in the plane

@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Convolution
 public import Mathlib.Analysis.Calculus.ParametricIntegral
 public import Mathlib.MeasureTheory.Group.Integral
-public import TauCeti.Analysis.Calculus.ContDiff.Integrable
-public import TauCeti.Analysis.Convolution.Basic
+import TauCeti.Analysis.Calculus.ContDiff.Integrable
+import TauCeti.Analysis.Convolution.Basic
 
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import Mathlib.Topology.MetricSpace.Thickening

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.BigOperators.Finset.Range
 public import TauCeti.Combinatorics.Young.LittlewoodRichardson.Basic
 public import TauCeti.Combinatorics.Young.Yamanouchi
+public import TauCeti.Combinatorics.Young.BenderKnuth
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Littlewood–Richardson tableaux and Yamanouchi tableaux

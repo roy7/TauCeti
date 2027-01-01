@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Besov
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The little Besov spaces of a square chart partition as closures of smooth functionals

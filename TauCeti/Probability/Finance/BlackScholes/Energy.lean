@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Geometric.Integrable
-public import TauCeti.Probability.Finance.BlackScholes.Predictable
+import TauCeti.Probability.BrownianMotion.Geometric.Integrable
+import TauCeti.Probability.Finance.BlackScholes.Predictable
+public import TauCeti.Probability.Finance.BlackScholes.Basic
+public import TauCeti.Probability.BrownianMotion.Geometric.Basic
+public import TauCeti.Probability.BrownianMotion.Integral.Integrable
 
 /-!
 # Expected square energy of the Black–Scholes delta hedges

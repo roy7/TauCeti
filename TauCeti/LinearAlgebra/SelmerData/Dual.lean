@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SelmerData.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.ZMod
+import TauCeti.LinearAlgebra.SesquilinearForm.ZMod
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
 
 /-!
 # Dual local conditions on Selmer data

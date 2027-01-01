@@ -11,6 +11,8 @@ import TauCeti.Algebra.Algebra.Bilinear
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.LinearAlgebra.Trace.Nilpotent
 import TauCeti.RingTheory.Jacobson.Basic
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The regular trace form and semisimplicity

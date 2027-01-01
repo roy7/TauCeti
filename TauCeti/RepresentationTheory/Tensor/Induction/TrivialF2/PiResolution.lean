@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.GradedAlgebra
 public import TauCeti.RepresentationTheory.Tensor.Induction.PiResolution
 public import TauCeti.RepresentationTheory.Tensor.Pi.TrivialF2
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Products of norm classes with trivial `𝔽₂` coefficients

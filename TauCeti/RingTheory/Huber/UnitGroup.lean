@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Henselian.Basic
-public import TauCeti.RingTheory.Huber.RingOfDefinition
-public import TauCeti.Topology.Algebra.Ring.MaximalIdeals
+import TauCeti.RingTheory.Huber.Henselian.Basic
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Topology.Algebra.Ring.MaximalIdeals
 import TauCeti.RingTheory.Jacobson.Basic
+public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # The unit group of a henselian Huber ring is open, and proper ideals stay proper

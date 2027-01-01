@@ -9,6 +9,9 @@ public import TauCeti.Analysis.PDE.Wave.Operator
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski.Boost
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski.Orthochronous
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Lorentz invariance of the wave operator

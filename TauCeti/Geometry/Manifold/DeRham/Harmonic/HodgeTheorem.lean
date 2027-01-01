@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # The Hodge theorem for de Rham cohomology

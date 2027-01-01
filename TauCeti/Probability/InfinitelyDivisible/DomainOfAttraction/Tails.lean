@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Stable.SpectrallyPositive
 public import TauCeti.Probability.Distributions.Stable.Tails
-public import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Stable.Classification
 import TauCeti.Probability.Distributions.Stable.Mean
@@ -16,6 +16,9 @@ import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
 import TauCeti.Probability.InfinitelyDivisible.ScaledRoot
 import TauCeti.Probability.Moments.Tail.Basic
 import TauCeti.Topology.Order.Monotone.JointContinuity
+import TauCeti.Probability.Distributions.Stable.LevyMeasure.Triplet
+public import TauCeti.Probability.InfinitelyDivisible.Stable
+import TauCeti.Probability.InfinitelyDivisible.Representation
 
 /-!
 # The tails of the summands and the skewness of the limit law

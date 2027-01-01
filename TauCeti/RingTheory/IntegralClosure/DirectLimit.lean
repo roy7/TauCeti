@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.Algebra.Colimit.CommonStage
 import TauCeti.Algebra.Colimit.Ring.Basic
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.Polynomial.ScaleRoots

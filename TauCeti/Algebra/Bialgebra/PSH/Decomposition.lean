@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.PSH.Weight
 import TauCeti.Data.Finset.Update
+public import Mathlib.Data.Finset.Update
 
 /-!
 # Zelevinsky's decomposition theorem on the level of bases

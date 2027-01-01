@@ -13,6 +13,7 @@ import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.LocalLimit.RealLattice
 import TauCeti.Probability.Moments.Bernstein.Basic
+import TauCeti.Probability.LocalLimit.Lattice.Basic
 
 /-!
 # Bounds for the point probabilities of lattice sums

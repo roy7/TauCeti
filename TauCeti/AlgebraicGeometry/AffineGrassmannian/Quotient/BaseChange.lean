@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.BaseChange
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.RestrictScalars
-public import TauCeti.CategoryTheory.Sites.CosetSheaf.Restriction
+import TauCeti.CategoryTheory.Sites.CosetSheaf.Restriction
 
 /-!
 # The loop Grassmannian and extension of the base ring

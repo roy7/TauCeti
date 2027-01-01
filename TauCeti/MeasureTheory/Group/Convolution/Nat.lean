@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Group.Convolution
 public import TauCeti.MeasureTheory.Group.Convolution.Power
-public import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
+import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 import TauCeti.MeasureTheory.Group.Convolution.Countable
 
 /-!

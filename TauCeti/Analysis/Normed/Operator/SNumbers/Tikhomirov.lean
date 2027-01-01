@@ -12,6 +12,8 @@ import TauCeti.Topology.BorsukUlam
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Topology.EMetricSpace.Paracompact
 import Mathlib.Topology.Semicontinuity.Michael
+import TauCeti.Analysis.Normed.Module.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tikhomirov's theorem and Bernstein numbers

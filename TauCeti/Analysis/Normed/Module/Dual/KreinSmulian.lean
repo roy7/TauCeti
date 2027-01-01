@@ -11,6 +11,7 @@ import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Basic
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # The Krein–Šmulian theorem

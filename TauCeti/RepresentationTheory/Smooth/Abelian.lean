@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Subcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.RepresentationTheory.Smooth.Category
 
 /-!

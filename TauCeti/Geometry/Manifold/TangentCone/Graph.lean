@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Slice charts at the points of the graph of a smooth map

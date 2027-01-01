@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.BaseChange
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 
 /-!
 # Base change of Pfister classes

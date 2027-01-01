@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Group.FundamentalDomain
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Topology.Bases
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Fundamental domains of properly discontinuous actions

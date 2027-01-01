@@ -11,6 +11,9 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
 import TauCeti.AlgebraicGeometry.Sites.Etale.GermExt
 public import TauCeti.CategoryTheory.Sites.LocallyConstant.SheafCompose
 public import TauCeti.RepresentationTheory.Smooth.Category
+public import TauCeti.CategoryTheory.Galois.Topology
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Monodromy of locally constant sheaves of finite modules

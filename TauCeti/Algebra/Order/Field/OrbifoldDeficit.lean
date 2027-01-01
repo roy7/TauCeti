@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.BigOperators.Group.Multiset.Basic
 public import Mathlib.Data.Multiset.Filter
-public import TauCeti.Algebra.BigOperators.Finprod
-public import TauCeti.Algebra.Order.Field.HurwitzTriangle
-public import TauCeti.Data.Set.Multiset
+import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.Order.Field.HurwitzTriangle
+import TauCeti.Data.Set.Multiset
 import Mathlib.Algebra.Order.BigOperators.Group.Multiset
 import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Data.Nat.Cast.Order.Field
@@ -17,6 +17,9 @@ import Mathlib.Data.Rat.BigOperators
 import Mathlib.Data.Rat.Cast.CharZero
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.BigOperators.Finprod
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # Sharp lower bounds and equality cases for hyperbolic orbifold signature deficits

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import Mathlib.Analysis.Convex.Contractible
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Vanishing on spheres descends along coverings

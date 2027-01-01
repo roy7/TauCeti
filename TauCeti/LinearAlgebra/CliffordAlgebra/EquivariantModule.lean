@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Basic
-public import TauCeti.RepresentationTheory.LinHom.EndTensor
+import TauCeti.RepresentationTheory.LinHom.EndTensor
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+public import TauCeti.RepresentationTheory.BaseChange
+public import TauCeti.LinearAlgebra.LinearMap.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Equivariant Clifford modules and invariant Clifford tensors

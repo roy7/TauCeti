@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
 import Mathlib.Data.Nat.Prime.Int
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # The double coset of `diag(1, p)` is stable under conjugation by `Γ₀(N)`

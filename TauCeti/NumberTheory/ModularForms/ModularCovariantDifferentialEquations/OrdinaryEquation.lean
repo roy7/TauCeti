@@ -6,8 +6,10 @@ Authors: jcguu95@gmail.com
 module
 
 public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.OrdinaryIterate
-public import TauCeti.Analysis.ODE.Complex.Continuation
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.ODE.Complex.Continuation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+public import TauCeti.Analysis.ODE.Complex.LinearEquation
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Ordinary equations for Serre iterates

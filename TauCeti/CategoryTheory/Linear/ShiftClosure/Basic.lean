@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.Grading
+public import TauCeti.Algebra.Module.GradedModule.Shift
 
 /-!
 # Formal shifts in internally graded linear categories

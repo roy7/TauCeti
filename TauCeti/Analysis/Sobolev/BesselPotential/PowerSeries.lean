@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Algebra
+import TauCeti.Analysis.Sobolev.BesselPotential.Algebra
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Series
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+public import TauCeti.Analysis.Distribution.Sobolev
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Power series of `H^s` functions, `s > n / 2`

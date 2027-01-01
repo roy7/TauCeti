@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 public import TauCeti.AlgebraicTopology.Cohomology.Kunneth
 public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Zero
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Singular.Sphere
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 
 /-!
 # Singular cohomology of spheres and of products with spheres

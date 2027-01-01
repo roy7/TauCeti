@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.IdentityComponent
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Reductive.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Connected
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Center.Lie
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Unipotent subgroups of reductive groups in characteristic zero

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Continuity
 public import Mathlib.Analysis.Normed.Ring.Basic
-public import TauCeti.Topology.ApproximateUnit
-public import TauCeti.Topology.MetricSpace.SimultaneousApproximation
+import TauCeti.Topology.ApproximateUnit
+import TauCeti.Topology.MetricSpace.SimultaneousApproximation
 import Mathlib.Analysis.Normed.Ring.Lemmas
 import Mathlib.Topology.MetricSpace.Equicontinuity
+public import Mathlib.Topology.ApproximateUnit
 
 /-!
 # Bounded approximate identities in normed rings

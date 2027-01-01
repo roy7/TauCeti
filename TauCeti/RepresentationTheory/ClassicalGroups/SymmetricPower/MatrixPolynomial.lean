@@ -7,13 +7,16 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Action
-public import TauCeti.LinearAlgebra.SymmetricPower.Algebra
+import TauCeti.LinearAlgebra.SymmetricPower.Algebra
 public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
 public import TauCeti.RepresentationTheory.SymmetricPower
 public import TauCeti.RepresentationTheory.Tensor.External
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symmetric powers and forms on rectangular matrices

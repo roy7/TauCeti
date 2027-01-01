@@ -8,10 +8,11 @@ module
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
-public import TauCeti.Data.Rat.NumDenDvd
-public import TauCeti.RingTheory.Valuation.LinearIndependent
+import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.RingTheory.Valuation.LinearIndependent
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.GroupTheory.Archimedean
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Denominators of values of an extended valuation and the integral normalisation

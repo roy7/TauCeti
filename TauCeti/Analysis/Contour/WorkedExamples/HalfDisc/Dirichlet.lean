@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.JordanLemma
-public import TauCeti.Analysis.Contour.Residue.SimplePole
-public import TauCeti.Analysis.Contour.WorkedExamples.HalfDisc.HalfResidue
+import TauCeti.Analysis.Contour.JordanLemma
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.WorkedExamples.HalfDisc.HalfResidue
+public import TauCeti.Analysis.Contour.Residue.Basic
+public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.On
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # An improper integral evaluated by the generalized residue theorem

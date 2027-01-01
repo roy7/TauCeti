@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Normalize
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Twist
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Twist
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 import TauCeti.Topology.Separation.Hausdorff
 import TauCeti.Topology.Sheaves.Cech.ClosedEmbedding
+import TauCeti.LinearAlgebra.Projectivization.OnePoint
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Basic
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The first cohomology of `𝒪(k)` on the complex projective line

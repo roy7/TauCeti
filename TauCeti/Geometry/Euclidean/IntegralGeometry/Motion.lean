@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Euclidean.IntegralGeometry.Rotation
 public import TauCeti.Geometry.Euclidean.Volume.UnitBall
-public import TauCeti.Topology.Algebra.Group.Shear
+import TauCeti.Topology.Algebra.Group.Shear
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The invariant measure on rigid motions

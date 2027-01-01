@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.AlmostComplexType
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.AlmostComplexType
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ComplexContraction.Basic
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Complex
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
 public import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
-public import TauCeti.Topology.Algebra.Module.Alternating.Complex
+import TauCeti.Topology.Algebra.Module.Alternating.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Hermitian Gram product and Hodge star of complex-valued forms, and their types

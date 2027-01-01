@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Convexity
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Convexity
 public import Mathlib.Analysis.Convex.Extreme
 
 import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
@@ -16,6 +16,16 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Curve
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Invariance
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Kirwan's theorem: the moment polytope of a compact Hamiltonian space

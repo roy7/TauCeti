@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Complement
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group of the function field of an elliptic curve

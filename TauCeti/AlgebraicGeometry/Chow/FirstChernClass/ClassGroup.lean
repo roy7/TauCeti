@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.DivisorClass
+import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.ChowGroup
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
+import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
+import TauCeti.AlgebraicGeometry.CartierDivisor.Principal
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # The first Chern class detects line bundles on normal schemes

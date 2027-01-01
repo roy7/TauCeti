@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Arcsine.Basic
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Arcsine.Basic
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 public import TauCeti.Probability.FreeProbability.Law.Cumulant
 public import Mathlib.RingTheory.PowerSeries.Expand
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.PowOf
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.Probability.Distributions.Arcsine.Basic
 
 /-!
 # The free convolution of two symmetric Bernoulli laws is the arcsine law

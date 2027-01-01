@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Data.DedekindZeta
-public import TauCeti.NumberTheory.LFunctions.Data.DedekindZeta.Rat
-public import TauCeti.NumberTheory.LFunctions.Data.Growth
-public import TauCeti.NumberTheory.LFunctions.Data.Series
+import TauCeti.NumberTheory.LFunctions.Data.DedekindZeta.Rat
+import TauCeti.NumberTheory.LFunctions.Data.Growth
+import TauCeti.NumberTheory.LFunctions.Data.Series
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Conductor
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Harmonic
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Inverse
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
+public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
+import TauCeti.NumberTheory.LSeries.CoefficientGrowth
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The analytic card of a Grossencharacter

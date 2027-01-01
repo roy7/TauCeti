@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Quasiregular.Dilatation.Basic
 import TauCeti.Analysis.InnerProductSpace.Radial.Stretch
 import TauCeti.Analysis.Quasiregular.RadialStretch
 import TauCeti.Analysis.Sobolev.WeakDeriv.NormRpow
+import TauCeti.Analysis.InnerProductSpace.NormPow
 
 /-!
 # Dilatations of the radial stretch

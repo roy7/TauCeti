@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.YangMills.Rough.Energy
+import TauCeti.Analysis.PDE.YangMills.Rough.Energy
 public import TauCeti.MeasureTheory.Function.LpSeminorm.ConcentrationRadius
 import TauCeti.MeasureTheory.Function.LpSeminorm.HilbertSchmidt
+public import TauCeti.Analysis.PDE.YangMills.Rough.Curvature
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Bilinear
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Concentration radii of rough connection potentials

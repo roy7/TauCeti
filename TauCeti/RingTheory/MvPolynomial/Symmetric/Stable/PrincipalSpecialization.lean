@@ -16,6 +16,9 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HookContent
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The stable principal specialization

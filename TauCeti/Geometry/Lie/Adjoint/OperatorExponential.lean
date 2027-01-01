@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Analysis.Normed.Operator.Mul
+import TauCeti.Analysis.Normed.Operator.Mul
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Operator.Exponential
 

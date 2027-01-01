@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteLength
-public import TauCeti.Algebra.Lie.CategoryO.HighestWeight
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import TauCeti.Algebra.Lie.CategoryO.HighestWeight
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 -- Non-public: the central-character orbit theorem, the finite-dimensionality of the weight spaces
 -- of highest weight modules, the lifting of weight vectors, the quotient bridge and the
 -- chain-condition criterion, used only in the proofs.
@@ -16,6 +16,12 @@ import TauCeti.Algebra.Lie.HighestWeight.Multiplicity
 import TauCeti.Algebra.Lie.Quotient
 import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.Order.ModularLattice.ChainCondition
+public import TauCeti.Algebra.Lie.CategoryO.Basic
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.Algebra.Lie.Submodule.Atom
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Objects of the category `O` have finite length

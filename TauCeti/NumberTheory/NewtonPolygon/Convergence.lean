@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Radius
+import TauCeti.NumberTheory.NewtonPolygon.Radius
 public import TauCeti.RingTheory.PowerSeries.Convergence
 import TauCeti.Analysis.Normed.Ring.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import Mathlib.Analysis.Asymptotics.LinearGrowth
+public import Mathlib.Analysis.SpecialFunctions.Log.ERealExp
 
 /-!
 # Pointwise convergence radius from the Newton polygon

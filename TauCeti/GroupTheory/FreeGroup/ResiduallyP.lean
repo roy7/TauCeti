@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Syllables
-public import TauCeti.LinearAlgebra.Matrix.UnitriangularP
-public import TauCeti.NumberTheory.Binomial.PadicVal
+import TauCeti.GroupTheory.FreeGroup.Syllables
+import TauCeti.LinearAlgebra.Matrix.UnitriangularP
+import TauCeti.NumberTheory.Binomial.PadicVal
 public import Mathlib.GroupTheory.ResiduallyFinite
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.GroupTheory.PGroup
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Free groups are residually `p`

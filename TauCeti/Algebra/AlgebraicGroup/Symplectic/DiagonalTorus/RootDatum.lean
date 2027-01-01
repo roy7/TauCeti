@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Opposite
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Classical
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Classical
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Datum
 
 /-!
 # The root datum of the symplectic group relative to its diagonal torus

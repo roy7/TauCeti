@@ -5,12 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Commutator
+import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Commutator
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The derived subgroup of the general linear group

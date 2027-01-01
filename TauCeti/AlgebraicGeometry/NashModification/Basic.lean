@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Restrict
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
 
 /-!
 # The Nash modification of a sheaf

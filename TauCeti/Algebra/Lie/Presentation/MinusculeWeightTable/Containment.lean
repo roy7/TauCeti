@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import Mathlib.RingTheory.Localization.FractionRing
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral containment of minuscule rank-one maps

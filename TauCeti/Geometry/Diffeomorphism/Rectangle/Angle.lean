@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Rectangle
+import TauCeti.Geometry.Diffeomorphism.Rectangle
 public import TauCeti.Geometry.Diffeomorphism.Rectangle.Pushforward
 public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
-public import TauCeti.Analysis.Normed.Module.Ball.Opens
+import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.PlaneAngle
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smale's angle map on the diffeomorphisms of a rectangle

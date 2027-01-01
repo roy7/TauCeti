@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.CharacterTable.Determined
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 import Mathlib.Algebra.CharP.Algebra
 

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
 import TauCeti.NumberTheory.NumberField.Embeddings
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Embeddings labelling the Hodge–Tate weights at a finite place

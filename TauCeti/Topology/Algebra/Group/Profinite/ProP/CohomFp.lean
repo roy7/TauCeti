@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # `H¹(G, 𝔽_p)` of a pro-`p` group and its generator rank

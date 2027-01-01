@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Extension.Cotangent.Basic
 import TauCeti.RingTheory.Ideal.Cotangent.Basic
 import TauCeti.RingTheory.Ideal.Cotangent.LinearIndependent
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The conormal module of a weakly regular sequence

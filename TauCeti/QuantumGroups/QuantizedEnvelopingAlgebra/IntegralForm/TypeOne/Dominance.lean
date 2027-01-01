@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.HighestWeight
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.DividedPower
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Shift
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dominance of highest weights under eventual vanishing of divided powers

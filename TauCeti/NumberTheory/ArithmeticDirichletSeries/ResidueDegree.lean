@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.PSeries
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.NumberTheory.NumberField.DirichletDensity
-public import TauCeti.Analysis.PSeries
+import TauCeti.Analysis.PSeries
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 public import TauCeti.NumberTheory.NumberField.ResidueDegree
 

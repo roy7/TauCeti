@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Quotient
+import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Quotient
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.EffectiveEpi.Over
@@ -16,6 +16,10 @@ import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.AlgebraicGeometry.Quotient.EquivalenceRelation.Relative
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.EquivalenceRelation
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Quotients of group schemes by translations

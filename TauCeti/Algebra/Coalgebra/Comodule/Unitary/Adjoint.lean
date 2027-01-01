@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
 
 /-!
 # Adjoints of intertwiners of unitary comodules

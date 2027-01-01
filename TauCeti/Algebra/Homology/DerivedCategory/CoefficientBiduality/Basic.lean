@@ -17,6 +17,9 @@ import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.CategoryTheory.MorphismProperty.Basic
 import TauCeti.Algebra.Homology.LinearHomComplex.Biduality
 import TauCeti.Algebra.Homology.LinearHomComplex.KInjective
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Derived biduality over self-injective coefficients

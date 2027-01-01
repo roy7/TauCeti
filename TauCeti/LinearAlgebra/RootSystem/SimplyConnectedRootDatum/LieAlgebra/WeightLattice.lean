@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.RootLattice
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.RootLattice
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The root lattice lies in the weight lattice of a faithful representation

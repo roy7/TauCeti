@@ -13,6 +13,10 @@ import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace.FullColumns
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.MultiInvertible
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Product
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dual Weyl modules of a product of general linear groups as induced modules

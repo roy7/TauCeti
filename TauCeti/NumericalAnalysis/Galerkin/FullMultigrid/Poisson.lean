@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Galerkin.FullMultigrid.Basic
+import TauCeti.NumericalAnalysis.Galerkin.FullMultigrid.Basic
 public import TauCeti.NumericalAnalysis.Parabolic.RitzError
+public import TauCeti.Analysis.Matrix.IterativeMethods.FullMultigrid
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Full multigrid for the Dirichlet Laplacian

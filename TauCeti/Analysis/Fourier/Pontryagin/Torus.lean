@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
-public import TauCeti.Topology.Algebra.PontryaginDual
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Topology.Algebra.PontryaginDual
 import Mathlib.Algebra.BigOperators.Pi
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.Module.Submodule.Union
+public import Mathlib.Topology.Algebra.PontryaginDual
 
 /-!
 # Integer characters of finite-dimensional tori

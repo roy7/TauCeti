@@ -8,13 +8,15 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Sign
 import TauCeti.Geometry.Manifold.Morse.Sphere.GradientFlow
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spherical caps

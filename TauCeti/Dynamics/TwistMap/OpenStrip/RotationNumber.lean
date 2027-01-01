@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Circle.RotationNumber.Displacement
+import TauCeti.Dynamics.Circle.RotationNumber.Displacement
 public import TauCeti.Dynamics.TwistMap.OpenStrip.InvariantGraph
+public import Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber
 
 /-!
 # Rotation numbers of invariant graphs of twist lifts

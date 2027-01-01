@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.Adjoint.Module
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
 import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The infinitesimal adjoint action

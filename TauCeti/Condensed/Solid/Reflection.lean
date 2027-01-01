@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Condensed.Solid.Discrete
+import TauCeti.Condensed.Solid.Discrete
 
 import Mathlib.CategoryTheory.Presentable.OrthogonalReflection
 import TauCeti.CategoryTheory.ObjectProperty.Reflective
 import TauCeti.Condensed.Presentable
+import TauCeti.Condensed.Solid
+public import Mathlib.Condensed.Solid
 
 /-!
 # Solidification

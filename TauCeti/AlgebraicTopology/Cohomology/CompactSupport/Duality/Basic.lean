@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.DirectedUnion
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
-public import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.DirectedUnion
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
+import TauCeti.AlgebraicTopology.Cohomology.Point
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeClassFamily
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
 
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
 import TauCeti.Order.SupClosed
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The duality map of a compatible family of relative classes

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 public import TauCeti.Topology.Algebra.Matrix.ConjTranspose.Action
 public import TauCeti.Topology.Algebra.Star.SelfAdjoint.ConjugateAction
 public import TauCeti.Topology.Instances.Matrix
@@ -14,6 +14,7 @@ import TauCeti.Algebra.Group.Units.Prod
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
 import TauCeti.Topology.Algebra.Star.SelfAdjoint
 import TauCeti.Topology.Algebra.Star.SelfAdjoint.SkewUnit
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # Haar measure under `X ↦ g X aᴴ`

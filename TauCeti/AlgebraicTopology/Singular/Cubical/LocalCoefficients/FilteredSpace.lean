@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.Twisted.FilteredSpace
 import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
+public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Basic
 
 /-!
 # The spectral sequence of a filtered space with local coefficients on cubical chains

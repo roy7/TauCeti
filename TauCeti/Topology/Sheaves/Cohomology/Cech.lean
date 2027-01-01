@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Topology.Sheaves.Cech.Resolution
 public import TauCeti.Topology.Sheaves.Cohomology.Godement.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Čech cohomology computes derived global sections on compact Hausdorff spaces

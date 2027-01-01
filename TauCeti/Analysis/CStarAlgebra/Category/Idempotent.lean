@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Idempotents.Basic
 public import TauCeti.Analysis.CStarAlgebra.Category.Basic
-public import TauCeti.Analysis.CStarAlgebra.Idempotent
+import TauCeti.Analysis.CStarAlgebra.Idempotent
+public import TauCeti.Algebra.Star.Projection.Idempotent
 
 /-!
 # Idempotents and their range projections in C*-categories

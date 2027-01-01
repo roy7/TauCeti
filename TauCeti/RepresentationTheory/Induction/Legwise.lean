@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.Group.Pi.Lemmas
 public import TauCeti.Algebra.Group.Subgroup.Pi
-public import TauCeti.GroupTheory.Index.Pi
+import TauCeti.GroupTheory.Index.Pi
 public import TauCeti.GroupTheory.SemidirectProduct
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 public import TauCeti.RepresentationTheory.Induction.Mackey.Homomorphism
 import TauCeti.RepresentationTheory.Induction.InnerConjugation
 import TauCeti.RepresentationTheory.Induction.Transitivity
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Legwise induction and fusion

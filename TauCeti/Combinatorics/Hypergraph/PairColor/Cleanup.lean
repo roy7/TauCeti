@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.PairColor.Recoloring
+import TauCeti.Combinatorics.Hypergraph.PairColor.Recoloring
 public import TauCeti.Combinatorics.Hypergraph.PairColor.Regularization
-public import TauCeti.Combinatorics.Hypergraph.PairColor.Diagonal
+import TauCeti.Combinatorics.Hypergraph.PairColor.Diagonal
 import TauCeti.Data.Finset.Basic
 import Mathlib.Data.Rat.BigOperators
 

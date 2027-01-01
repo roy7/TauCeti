@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Quantale
-public import TauCeti.Data.EReal.Operations
+import TauCeti.Algebra.Order.Quantale
+import TauCeti.Data.EReal.Operations
 import Mathlib.Order.GaloisConnection.Basic
+public import Mathlib.Algebra.Order.Quantale
+public import Mathlib.Data.EReal.Operations
 
 /-!
 # Additive residuation on extended real numbers

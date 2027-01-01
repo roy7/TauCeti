@@ -7,10 +7,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
 import TauCeti.AlgebraicGeometry.ValuativeCriterion.Pi
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generic-ring points of proper schemes on `p`-adic tests

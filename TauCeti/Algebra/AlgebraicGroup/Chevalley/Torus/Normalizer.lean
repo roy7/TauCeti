@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # The torus normalizer in the extended elementary Chevalley group

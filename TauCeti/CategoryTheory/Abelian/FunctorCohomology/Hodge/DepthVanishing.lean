@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ExteriorModule
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ExteriorModule
 public import Mathlib.RingTheory.Regular.RegularSequence
 public import Mathlib.RingTheory.RingHom.Flat
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
@@ -17,6 +17,14 @@ import TauCeti.RingTheory.RingHom.Flat
 import TauCeti.CategoryTheory.Elements
 import TauCeti.CategoryTheory.Limits.Shapes.IsTerminal
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Basic
+public import Mathlib.Algebra.Category.Grp.Adjunctions
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
+public import Mathlib.Algebra.Category.Grp.Abelian
+public import Mathlib.CategoryTheory.Subfunctor.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Vanishing of Hodge cohomology below the depth

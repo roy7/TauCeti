@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.Algebra.Module.Torsion.Finite
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.RingTheory.PowerBasis
 public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
@@ -14,6 +14,7 @@ public import Mathlib.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.AdjoinRoot.Minpoly
 import TauCeti.RingTheory.PowerBasis
 import TauCeti.RingTheory.QuotSMulTop
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Multiplication by `X` on a quotient of a power series ring

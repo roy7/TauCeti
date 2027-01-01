@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Operator
 public import TauCeti.LinearAlgebra.Projection.SplittingEquiv
 import TauCeti.Geometry.Manifold.VectorBundle.Complementary.EquivOfIsCompl
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal Cauchy–Riemann operator on a complement of the generalized tangent bundle

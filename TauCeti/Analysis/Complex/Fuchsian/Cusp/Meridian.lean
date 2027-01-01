@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate
 public import Mathlib.Topology.Path
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Cusp meridians and their lifts

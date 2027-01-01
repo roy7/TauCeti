@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
-public import TauCeti.CategoryTheory.Sites.Point.DerivedTensor
+import TauCeti.CategoryTheory.Sites.Point.DerivedTensor
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
+public import TauCeti.CategoryTheory.Sites.Monoidal.KFlat
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+public import TauCeti.CategoryTheory.Sites.Point.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+public import Mathlib.CategoryTheory.Sites.Point.Conservative
+public import Mathlib.CategoryTheory.Sites.Point.Skyscraper
+public import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 
 /-!
 # Tor amplitude is tested on stalks

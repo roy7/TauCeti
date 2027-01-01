@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Adjoint
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HigherOrder.Basic
-public import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Adjoint
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HigherOrder.Basic
+import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
 public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Sobolev.WeakDeriv.IntegrationByParts
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Interior
+public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev regularity of the annihilator of a real Cauchy–Riemann operator

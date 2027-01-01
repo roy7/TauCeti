@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Unramified
+import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Unramified
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 
 /-!
 # Finite multiplication on group schemes

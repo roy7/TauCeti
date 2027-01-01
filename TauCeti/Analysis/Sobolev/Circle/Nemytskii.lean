@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.PowerSeries.Polydisc
 import TauCeti.GroupTheory.Perm.FiberSubgroup
 import TauCeti.Algebra.Order.Antidiag.Pi
 import TauCeti.Analysis.Fourier.Decay
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 
 /-!
 # Holomorphic Nemytskii maps on the circle Sobolev spaces

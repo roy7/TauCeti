@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
+public import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
 
 /-!
 # Positive real parts in a diagonalizable group

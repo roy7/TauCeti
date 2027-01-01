@@ -8,6 +8,11 @@ module
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.BalmerFavi.Idempotent
 
 import TauCeti.CategoryTheory.Triangulated.Triangle.Tensor
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Spectral
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Balmer–Favi support

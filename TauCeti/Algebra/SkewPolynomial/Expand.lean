@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.SkewPolynomial.TwistedEval
 import Mathlib.Algebra.Group.Nat.TypeTags
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Expansion of skew polynomials

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
 public import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
 import TauCeti.Analysis.Matrix.Eigenvalues.Order
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Ordered eigenvalues of Gram matrices

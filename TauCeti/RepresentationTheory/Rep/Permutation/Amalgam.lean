@@ -11,6 +11,8 @@ public import TauCeti.GroupTheory.GroupAction.Quotient.Hom
 public import TauCeti.RepresentationTheory.Rep.Permutation.Graph
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.PushoutI.Basic
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 /-!
 # The chain sequence of an amalgamated product

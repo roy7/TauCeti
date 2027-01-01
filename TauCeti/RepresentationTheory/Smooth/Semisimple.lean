@@ -15,6 +15,7 @@ import TauCeti.RepresentationTheory.Subrepresentation.RelativeMaschke
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 import TauCeti.RingTheory.Semisimple.Criteria
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Semisimplicity of smooth representations of a group that is compact modulo a normal subgroup

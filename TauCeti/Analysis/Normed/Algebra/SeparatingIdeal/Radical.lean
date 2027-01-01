@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Primitive
-public import TauCeti.Analysis.Normed.Ring.Primitive
-public import TauCeti.Topology.Algebra.Module.Baire
+import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Primitive
+import TauCeti.Analysis.Normed.Ring.Primitive
+import TauCeti.Topology.Algebra.Module.Baire
 import Mathlib.Topology.Baire.CompleteMetrizable
+public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Basic
+public import TauCeti.RingTheory.Ideal.Primitive
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Separating ideals modulo the radical

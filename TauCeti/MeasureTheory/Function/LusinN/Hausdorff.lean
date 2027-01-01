@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.MeasureTheory.Function.LusinN.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Lusin's property (N) for normalized Hausdorff measure

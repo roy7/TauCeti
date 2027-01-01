@@ -6,9 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Basic
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 public import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Equivariance of the crystalline logarithm

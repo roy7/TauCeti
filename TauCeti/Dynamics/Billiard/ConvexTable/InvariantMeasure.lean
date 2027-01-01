@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.Comparison
-public import TauCeti.Dynamics.Billiard.ConvexTable.Exit
-public import TauCeti.Dynamics.Billiard.ConvexTable.OrientedLine.Measure
+import TauCeti.Dynamics.Billiard.ConvexTable.Exit
+import TauCeti.Dynamics.Billiard.ConvexTable.OrientedLine.Measure
 import TauCeti.MeasureTheory.Measure.Subtype
+public import TauCeti.Dynamics.Billiard.ConvexTable.PhaseMeasure
+import TauCeti.Analysis.Complex.OrientedLine.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard ball map of a convex table preserves `sin δ dδ ds`

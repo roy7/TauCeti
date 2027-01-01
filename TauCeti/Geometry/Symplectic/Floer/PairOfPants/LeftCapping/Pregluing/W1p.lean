@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Coefficient
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p.Convergence
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Gluing.W1p
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 
 /-!
 # Uniformly bounded right inverses on `W^{1,p}` on the capped surface pre-glued at its input end

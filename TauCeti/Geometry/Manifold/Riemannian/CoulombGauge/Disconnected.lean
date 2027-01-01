@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.CoulombGauge
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Codifferential
+import TauCeti.Geometry.Manifold.Riemannian.CoulombGauge
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Codifferential
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Coulomb gauge on manifolds with compact connected components

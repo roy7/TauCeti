@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.Fibration.SerreLocalSystem
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.FlatSection
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
+import TauCeti.Topology.Homotopy.TopCat.Path
 
 /-!
 # Evaluation at the points of the fibres of a Serre fibration

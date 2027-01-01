@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.Distribution.Support
 public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
-public import TauCeti.Analysis.Distribution.TestFunction.TopDegree
+import TauCeti.Analysis.Distribution.TestFunction.TopDegree
 import TauCeti.Analysis.Distribution.Constancy.Basic
 import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
 
 /-!
 # The constancy theorem for top-degree currents

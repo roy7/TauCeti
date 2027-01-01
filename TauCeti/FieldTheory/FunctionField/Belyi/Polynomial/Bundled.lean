@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Belyi.Bundled
-public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Basic
-public import TauCeti.FieldTheory.RatFunc.Substitution
+import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Basic
+import TauCeti.FieldTheory.RatFunc.Substitution
+public import TauCeti.Algebra.Polynomial.CriticalValues
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bundled polynomial Belyi pairs

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Finiteness of `H¹` with roots-of-unity coefficients over a local field

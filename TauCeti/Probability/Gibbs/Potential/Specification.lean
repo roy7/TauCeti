@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Data.Finset.Update
 public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.Probability.Gibbs.Existence
+import TauCeti.Probability.Gibbs.Existence
 public import TauCeti.Probability.Gibbs.Potential
 import TauCeti.Topology.Constructions.Pi
+public import TauCeti.Probability.Gibbs.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Gibbsian specification of a potential

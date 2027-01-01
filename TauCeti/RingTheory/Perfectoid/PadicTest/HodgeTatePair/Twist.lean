@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.FunctorCocycle
-public import TauCeti.Algebra.Homology.Ext.YonedaPower
+import TauCeti.Algebra.Homology.Ext.FunctorCocycle
+import TauCeti.Algebra.Homology.Ext.YonedaPower
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Comparison
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ContractionPow
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Twist
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Twisting Hodge–Tate pairs and invariance of contraction Yoneda powers

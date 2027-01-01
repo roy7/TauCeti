@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.G2.ShortPair
+public import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+import TauCeti.Algebra.Ring.Commutator.G2
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral short-root insertion in the positive G₂ algebra

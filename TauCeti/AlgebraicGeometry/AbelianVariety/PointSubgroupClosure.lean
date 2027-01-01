@@ -9,11 +9,19 @@ public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Closure
 public import TauCeti.AlgebraicGeometry.GroupScheme.IdentityComponent
 import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.IdentityComponent
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 public import TauCeti.GroupTheory.Divisible.Basic
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.Topology.KrullDimension.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The identity component of the closure of a subgroup of abelian variety points

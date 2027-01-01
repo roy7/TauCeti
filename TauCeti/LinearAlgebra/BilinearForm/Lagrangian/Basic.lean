@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
+import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 import TauCeti.Algebra.DirectSum.IsCompl
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Lagrangians of bilinear forms over rings

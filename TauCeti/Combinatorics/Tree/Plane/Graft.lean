@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+public import TauCeti.Combinatorics.Tree.Plane.LocallyFinite
+public import TauCeti.Combinatorics.Tree.Cutset
+public import Mathlib.MeasureTheory.MeasurableSpace.Embedding
+public import Mathlib.MeasureTheory.PiSystem
 
 /-!
 # Grafting on locally finite plane trees

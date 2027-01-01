@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
-public import TauCeti.Algebra.Category.CommAlgCat.DirectLimit
+import TauCeti.Algebra.Category.CommAlgCat.DirectLimit
 import Mathlib.CategoryTheory.Category.ULift
 import TauCeti.Algebra.Category.CommAlgCat.BaseChange
 import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
@@ -17,6 +17,7 @@ import TauCeti.Algebra.Colimit.Ring.Basic
 import TauCeti.Algebra.Colimit.Ring.Ideal
 import TauCeti.RingTheory.Flat.Colimit
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Faithful flatness of filtered colimits of algebras

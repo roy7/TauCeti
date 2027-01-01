@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerCharacter.CoeffTwist
+import TauCeti.RepresentationTheory.BrauerCharacter.CoeffTwist
 import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.RingTheory.LittleWedderburn
 import TauCeti.RepresentationTheory.OfModule
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Finite fields with enough roots of unity split finite groups

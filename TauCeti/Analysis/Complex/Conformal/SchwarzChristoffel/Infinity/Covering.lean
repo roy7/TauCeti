@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Covering
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 
 /-!
 # The Schwarz--Christoffel primitive onto an unbounded polygon

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.HNNExtension.Basic
+public import Mathlib.GroupTheory.HNNExtension
+public import TauCeti.GroupTheory.TrivialIntersection
 
 /-!
 # Centralizers of base elements in an HNN extension

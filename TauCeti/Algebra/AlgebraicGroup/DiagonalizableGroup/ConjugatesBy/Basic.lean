@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.Algebra.Tower
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 
 /-!
 # Points that act on a diagonalizable group through its characters

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Matrix.JacobiSOR
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.Analysis.Matrix.DiscreteLyapunov
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # The theorem of Ostrowski and Reich

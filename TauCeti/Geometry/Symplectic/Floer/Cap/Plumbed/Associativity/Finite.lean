@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity.Area
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity.Area
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
 import TauCeti.Geometry.Symplectic.Floer.Cap.Finite
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Members of the associativity family represent finitely many cap classes

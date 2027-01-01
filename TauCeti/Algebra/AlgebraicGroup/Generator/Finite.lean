@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Generator.Basic
-public import TauCeti.Algebra.Bialgebra.Hom.Finite
+import TauCeti.Algebra.Bialgebra.Hom.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finiteness of the scheme of generators

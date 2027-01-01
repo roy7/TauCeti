@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
 import TauCeti.Analysis.Distribution.ChangeOfVariables.Localized
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 
 /-!
 # Localized changes of variables in Besov spaces

@@ -9,14 +9,17 @@ import Mathlib.AlgebraicTopology.SimplicialSet.HoFunctorMonoidal
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Square
 public import Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat
 public import Mathlib.AlgebraicTopology.SimplicialSet.ProdStdSimplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
-public import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Associator
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
 public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.One
 public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
-public import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # The square as a cone and as a cocone

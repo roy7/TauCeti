@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Real.Sqrt
-public import TauCeti.InformationTheory.KullbackLeibler.Tilted
+import TauCeti.Analysis.Real.Sqrt
+import TauCeti.InformationTheory.KullbackLeibler.Tilted
 import TauCeti.InformationTheory.KullbackLeibler.Variational
 public import TauCeti.Probability.Moments.SubGamma
 import TauCeti.Probability.Moments.Basic
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
 
 /-!
 # The transportation lemma

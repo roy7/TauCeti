@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Classical.Finite
-public import TauCeti.AlgebraicTopology.Disk
+import TauCeti.AlgebraicTopology.Disk
 public import TauCeti.Topology.CWComplex.Classical.Pushout
-public import TauCeti.Topology.CWComplex.Classical.Sigma
+import TauCeti.Topology.CWComplex.Classical.Sigma
 import TauCeti.Topology.Homotopy.Sigma
 
 /-!

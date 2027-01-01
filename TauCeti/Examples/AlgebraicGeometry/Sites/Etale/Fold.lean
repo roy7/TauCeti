@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
 import TauCeti.AlgebraicGeometry.Sites.Etale.DisjointCover
 import TauCeti.AlgebraicGeometry.Sites.Etale.Localization
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # The fold counterexample to cocontinuity of small étale base change

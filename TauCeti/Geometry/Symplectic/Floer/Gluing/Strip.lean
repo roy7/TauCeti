@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import TauCeti.Topology.UniformSpace.UniformConvergence.Rate
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
+public import TauCeti.Analysis.Gluing.Coefficient
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Gluing Floer strips broken at a chord

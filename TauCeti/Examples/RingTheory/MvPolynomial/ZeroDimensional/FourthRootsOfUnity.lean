@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.FourthRootsOfUnity
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.FourthRootsOfUnity
 public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.TraceForm
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus

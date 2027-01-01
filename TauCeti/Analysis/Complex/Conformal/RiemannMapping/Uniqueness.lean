@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Classification
+import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Classification
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Uniqueness in the Riemann mapping theorem

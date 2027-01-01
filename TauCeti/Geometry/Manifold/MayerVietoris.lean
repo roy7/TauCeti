@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Convex
 public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
-public import TauCeti.Topology.MayerVietoris
-public import TauCeti.Topology.OpenPartialHomeomorph.Basic
+import TauCeti.Topology.MayerVietoris
+import TauCeti.Topology.OpenPartialHomeomorph.Basic
 
 import Mathlib.Order.Zorn
 import TauCeti.Order.SupClosed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Mayer–Vietoris induction over convex chart domains

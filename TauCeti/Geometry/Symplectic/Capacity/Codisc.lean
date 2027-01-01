@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
 import TauCeti.Geometry.Symplectic.Capacity.Retract
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Thom
 import TauCeti.Topology.Homeomorph.SetCongr
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Capacities of unit codisc bundles under fibre dilation and change of metric

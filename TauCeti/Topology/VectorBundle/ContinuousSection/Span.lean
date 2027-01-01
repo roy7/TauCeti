@@ -16,6 +16,7 @@ import TauCeti.Topology.VectorBundle.Section.Basic
 import TauCeti.Topology.VectorBundle.Splitting
 import TauCeti.Topology.VectorBundle.Trivial
 import TauCeti.Topology.VectorBundle.TrivialEmbedding
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Finitely many continuous sections spanning every fibre

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.BasedChart.Specialization
 public import TauCeti.Algebra.Cluster.Seed.CentralFrozenExtension
-public import TauCeti.Algebra.Cluster.Seed.Mutation
+import TauCeti.Algebra.Cluster.Seed.Mutation
 public import TauCeti.Algebra.QuantumTorus.Specialization
 
 import TauCeti.Algebra.Cluster.BasedChart.Subalgebra

@@ -10,6 +10,8 @@ public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Spectrum
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Eigenspace.Quadratic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # Restricted eigenvalues and strongly regular graphs

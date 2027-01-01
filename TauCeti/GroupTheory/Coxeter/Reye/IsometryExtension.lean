@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Pointwise.Stabilizer
 public import TauCeti.GroupTheory.Coxeter.Reye.Lattice
-public import TauCeti.LinearAlgebra.FreeModule.ModN
+import TauCeti.LinearAlgebra.FreeModule.ModN
 import TauCeti.GroupTheory.Coxeter.Reye.RadicalFixing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isometries of the Reye lattice extend to the lattice of the sequence

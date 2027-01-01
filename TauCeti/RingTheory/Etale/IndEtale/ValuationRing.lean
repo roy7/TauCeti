@@ -12,6 +12,9 @@ import Mathlib.RingTheory.PrincipalIdealDomain
 import TauCeti.RingTheory.Etale.IndEtale.Normal
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.Valuation.ValuationRing.Criterion
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Valuation rings along ind-étale maps

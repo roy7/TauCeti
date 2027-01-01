@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.RingTheory.Flat.Extensions
 import TauCeti.RingTheory.Flat.Fiber.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Projective dimension and the closed fibre

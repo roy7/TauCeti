@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.RelativeCellComplex.Basic
-public import TauCeti.AlgebraicTopology.RelativeCellComplex.AttachCells
+import TauCeti.AlgebraicTopology.RelativeCellComplex.AttachCells
 
 /-!
 # Functoriality and reindexing of relative cell complexes

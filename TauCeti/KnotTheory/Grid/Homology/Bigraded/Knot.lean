@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.NonTorsion
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.NonTorsion
 import TauCeti.KnotTheory.Grid.Homology.Bigraded.Finite
+public import TauCeti.KnotTheory.Grid.Homology.NonTorsion
+public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Basic
 
 /-!
 # The Maslov--Alexander bigrading on knot grid homology over `R[U]`

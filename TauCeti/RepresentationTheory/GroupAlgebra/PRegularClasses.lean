@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
-public import TauCeti.Algebra.Algebra.PPowerCommutator.Split
+import TauCeti.Algebra.Algebra.PPowerCommutator.Split
 public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basic
 import Mathlib.Algebra.Group.ConjFinite
@@ -17,6 +17,7 @@ import TauCeti.Algebra.Group.Conj
 import TauCeti.Algebra.MonoidAlgebra.ConjClasses
 import TauCeti.Algebra.MonoidAlgebra.NotReduced
 import TauCeti.GroupTheory.OrderOfElement.Basic
+public import TauCeti.Algebra.Algebra.PPowerCommutator.Basic
 
 /-!
 # The `p`-power commutator subspace of a group algebra and the `p`-regular classes

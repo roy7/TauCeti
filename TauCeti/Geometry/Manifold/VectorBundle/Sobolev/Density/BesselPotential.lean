@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
 import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reconstruction and density in the Sobolev spaces of a square chart partition

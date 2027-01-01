@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Expand
-public import TauCeti.NumberTheory.Padics.BinomialSeries
+import TauCeti.NumberTheory.Padics.BinomialSeries
 public import TauCeti.RingTheory.PowerSeries.Frobenius.Basis
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.OneAddXPow
+public import Mathlib.NumberTheory.Padics.MahlerBasis
+import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.PowerSeries.Binomial
 
 /-!
 # The cyclotomic operators `φ` and `γ_a` on `𝒪⟦π⟧`

@@ -8,6 +8,7 @@ module
 public import Mathlib.InformationTheory.Hamming
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.InformationTheory.Coding.ReedSolomon
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The BCH bound

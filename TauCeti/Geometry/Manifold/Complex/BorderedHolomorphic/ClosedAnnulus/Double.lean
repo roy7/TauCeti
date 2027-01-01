@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
+import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedAnnulus
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
-import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Topology.Constructions.DoubleAlong.EulerCharacteristic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # The analytic double of a round annulus

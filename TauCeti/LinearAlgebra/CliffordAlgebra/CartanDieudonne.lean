@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ReflectionLift
-public import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.ReflectionLift
+import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
 
 /-!
 # Cartan--Dieudonné for Lipschitz and Pin actions

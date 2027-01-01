@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
-public import TauCeti.LowDimTopology.Handlebody.HomotopyType
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
+import TauCeti.LowDimTopology.Handlebody.HomotopyType
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.AlgebraicTopology.Singular.Contractible
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.LowDimTopology.Handlebody.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The higher homology of a handlebody vanishes

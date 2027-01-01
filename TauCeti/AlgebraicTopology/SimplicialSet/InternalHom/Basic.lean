@@ -10,12 +10,13 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Pu
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct
 public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
 public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
-public import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
-public import TauCeti.CategoryTheory.Monoidal.Closed.Curry
-public import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
+import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
 import Mathlib.CategoryTheory.LiftingProperties.ParametrizedAdjunction
 import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 import TauCeti.CategoryTheory.Monoidal.Closed.Unit
+public import Mathlib.CategoryTheory.Monoidal.Closed.InternalCurrying
 
 /-!
 # Simplices of internal homs and functors over a base

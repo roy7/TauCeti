@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Factorization
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Garnir
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Composition
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Factorization
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Garnir
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Composition
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Symmetrizer
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Composition
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Composition
+public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Basic
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral Garnir relations retaining the outside rows

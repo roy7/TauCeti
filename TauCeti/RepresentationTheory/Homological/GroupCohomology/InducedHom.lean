@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
 public import TauCeti.RepresentationTheory.Induction.IndHom
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Cohomology of the maps out of an induced representation

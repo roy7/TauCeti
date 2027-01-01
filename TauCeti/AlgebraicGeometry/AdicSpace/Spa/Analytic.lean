@@ -6,19 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
 public import TauCeti.RingTheory.Huber.AdicHom.Basic
 import TauCeti.RingTheory.Huber.AdicHom.Localization
-public import TauCeti.RingTheory.Huber.Continuous.Coarsen
+import TauCeti.RingTheory.Huber.Continuous.Coarsen
 import TauCeti.RingTheory.Huber.Continuous.PowerBounded
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
-public import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
+import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Microbial
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 public import TauCeti.RingTheory.Valuation.Microbial
+public import TauCeti.RingTheory.Valuation.Coarsen
 
 /-!
 # Analytic points and the analytic locus of `Spa(A, A⁺)`

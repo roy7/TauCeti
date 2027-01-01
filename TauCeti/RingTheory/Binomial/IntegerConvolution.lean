@@ -5,7 +5,8 @@ Authors: jcguu95
 -/
 module
 
-public import TauCeti.RingTheory.Binomial.Convolution
+import TauCeti.RingTheory.Binomial.Convolution
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # Integer-weighted convolution in additive groups

@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.Polyhedron.Face
 import Mathlib.Data.Finset.Sum
+public import Mathlib.Analysis.Convex.Exposed
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
 
 /-!
 # Faces of intersections of polyhedra

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Operator.AffineExponential
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.SobolevCoefficient
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.PointwiseLimit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential gauge transformations of one-forms of Sobolev class

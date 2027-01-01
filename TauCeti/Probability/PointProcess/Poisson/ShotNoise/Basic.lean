@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.Intensity
+import TauCeti.Probability.PointProcess.Poisson.Intensity
 public import TauCeti.Probability.RandomMeasure.ShotNoise.Basic
 public import TauCeti.Probability.RandomField.Stationary
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Probability.PointProcess.Poisson.GaussianLimit
 import TauCeti.Probability.PointProcess.Poisson.Law
+public import TauCeti.Probability.PointProcess.Poisson.Basic
 
 /-!
 # Marked Poisson shot noise

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Quotient
-public import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Grading
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Grading
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 
 import TauCeti.Algebra.DirectSum.Lowering
+public import TauCeti.RingTheory.GradedAlgebra.Generators
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The multidegree on quotients of the free algebra

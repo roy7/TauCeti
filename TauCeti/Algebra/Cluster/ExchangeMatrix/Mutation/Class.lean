@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
 public import Mathlib.Data.Set.Card
-public import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Mutation classes: block diagonal decomposition and relabelling

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 public import Mathlib.RingTheory.Kaehler.Basic
-public import TauCeti.RingTheory.DeRham.Presentation
+import TauCeti.RingTheory.DeRham.Presentation
 import TauCeti.RingTheory.Kaehler.MultilinearLift
 
 /-!

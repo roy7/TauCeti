@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.PELDatum.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Rational PEL data and promotion of integral data

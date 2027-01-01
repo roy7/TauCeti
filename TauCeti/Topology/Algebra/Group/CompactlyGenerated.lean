@@ -13,6 +13,10 @@ import Mathlib.Algebra.Group.Subgroup.Finite
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Group.Quotient.Compact
 import TauCeti.Topology.Algebra.Group.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Compactly generated topological groups

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.Frame
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.RingTheory.IntegralOrder.Conductor
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of the conductor of a double cover

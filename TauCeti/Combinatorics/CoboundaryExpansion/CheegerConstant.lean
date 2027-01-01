@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Invariance
+import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Invariance
 public import TauCeti.GroupTheory.Perm.MovedNorm
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Basic
+public import TauCeti.Combinatorics.Hypergraph.Complex.TwoComplex.Relabel
 
 /-!
 # First coboundary Cheeger constants of a two-complex

@@ -12,6 +12,29 @@ public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
 import TauCeti.GroupTheory.Coxeter.Matsumoto
 import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.TitsCone
 import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
+import TauCeti.Algebra.Module.Submodule.GroupAction
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # The affine Weyl group is a Coxeter group

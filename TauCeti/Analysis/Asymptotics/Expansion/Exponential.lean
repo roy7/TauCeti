@@ -9,6 +9,7 @@ public import Mathlib.Analysis.RCLike.Sqrt
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 
 import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Exponentially small functions and non-uniqueness of Poincaré expansions

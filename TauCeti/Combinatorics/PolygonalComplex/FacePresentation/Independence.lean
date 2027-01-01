@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.PolygonalComplex.FaceReindex
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 import TauCeti.Data.List.ProdOfFn
 import TauCeti.Data.List.Rotate
+import TauCeti.GroupTheory.PresentedGroup
 
 /-!
 # Independence of the face presentation from the auxiliary choices

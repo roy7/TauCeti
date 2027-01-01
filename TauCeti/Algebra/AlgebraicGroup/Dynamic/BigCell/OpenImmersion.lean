@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.FormallyEtale
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.FormallyEtale
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 import TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.RingTheory.RingHom.Etale
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic big cell is open

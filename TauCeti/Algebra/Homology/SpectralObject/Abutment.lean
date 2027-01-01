@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.Basic
+import TauCeti.Algebra.Homology.SpectralObject.Basic
 public import TauCeti.Algebra.Homology.SpectralObject.Stabilization
-public import TauCeti.Algebra.Homology.ShortComplex.SubquotientPresentation
+import TauCeti.Algebra.Homology.ShortComplex.SubquotientPresentation
+public import TauCeti.CategoryTheory.Abelian.SubquotientPresentation
 
 /-!
 # The abutment of a spectral object indexed by `EInt` and its filtration

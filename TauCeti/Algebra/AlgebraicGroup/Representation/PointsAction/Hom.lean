@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Product
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 
 /-!

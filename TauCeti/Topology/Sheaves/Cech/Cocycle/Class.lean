@@ -11,6 +11,7 @@ public import Mathlib.Topology.DiscreteSubset
 import Mathlib.CategoryTheory.Limits.ConcreteCategory.WithAlgebraicStructures
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.Topology.Sets.OpenCover
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Classes of degree one Čech cocycles in the Čech cohomology of a space

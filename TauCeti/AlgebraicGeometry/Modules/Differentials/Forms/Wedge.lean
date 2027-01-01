@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.DeRham
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Mul
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Mul
 import all TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Mul
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 
 /-!
 # Wedge products of relative algebraic differential forms

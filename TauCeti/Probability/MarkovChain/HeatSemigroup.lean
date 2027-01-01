@@ -22,6 +22,7 @@ import TauCeti.Analysis.ODE.Gronwall
 import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The heat semigroup of a finite Markov chain

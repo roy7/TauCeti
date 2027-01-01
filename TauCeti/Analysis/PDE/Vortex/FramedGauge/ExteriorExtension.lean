@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.Analysis.Sobolev.BesselPotential.Plancherel
 import TauCeti.Analysis.Sobolev.Wkp.Classical
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical fields and exterior extensions in the Sobolev space of framed vortex fields

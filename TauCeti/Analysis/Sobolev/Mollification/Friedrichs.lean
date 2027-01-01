@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.Rescale
-public import TauCeti.Analysis.Calculus.ContDiff.Convolution
-public import TauCeti.Analysis.Convolution.Commutator
-public import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.Rescale
+import TauCeti.Analysis.Calculus.ContDiff.Convolution
+import TauCeti.Analysis.Convolution.Commutator
+import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
 import TauCeti.Analysis.Calculus.ContDiff.FDeriv.Apply
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LpSeminorm.FDeriv
 import TauCeti.Topology.Algebra.Support
 import Mathlib.Analysis.Normed.Lp.SmoothApprox
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # Friedrichs' lemma on commutators with mollifiers

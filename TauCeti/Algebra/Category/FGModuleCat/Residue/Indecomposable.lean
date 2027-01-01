@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 
 /-!
 # Indecomposable modules over a local ring with square-zero principal maximal ideal

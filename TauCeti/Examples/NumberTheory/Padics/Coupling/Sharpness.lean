@@ -6,6 +6,28 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.Padics.Coupling.Sharpness
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.NumberTheory.Padics.Coupling.SelectedCoefficient
+import TauCeti.NumberTheory.Padics.Coupling.Derivative
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Subst
+import TauCeti.RingTheory.MvPowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Exp.Ultra.Coefficient
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.PowerSeries.Exp.Basic
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Order
 
 /-!
 # The selected coupling coefficient with a nonunit factorial

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.GeneralLinear
+import TauCeti.Geometry.Lie.Subgroup.GeneralLinear
 public import TauCeti.Geometry.Lie.Subgroup.Radical.Filtration
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Commutation on the quotients of the upper central series

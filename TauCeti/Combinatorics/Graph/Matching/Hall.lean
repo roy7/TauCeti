@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Matching.Capacitated
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The capacitated Kőnig–Ore formula and Hall's theorem

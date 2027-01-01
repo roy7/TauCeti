@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Tactic.LinearCombination
-public import TauCeti.Combinatorics.Young.BetaNumbers
+import TauCeti.Combinatorics.Young.BetaNumbers
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+public import TauCeti.Combinatorics.Young.Interlacing
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Ring.GeomSum
 
 /-!
 # Jacobi's bialternant formula

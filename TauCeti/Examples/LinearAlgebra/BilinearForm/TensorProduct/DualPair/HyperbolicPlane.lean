@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
-public import TauCeti.LinearAlgebra.BilinearForm.TensorProduct.DualPair
+import TauCeti.LinearAlgebra.BilinearForm.TensorProduct.DualPair
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.TensorProduct.Congr
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The hyperbolic plane over `𝔽₃` and mutual centralizers of the dual pair

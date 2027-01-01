@@ -11,6 +11,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FrameComplex
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FrameComplex.Semilocal
+import TauCeti.LinearAlgebra.Matrix.RowCol
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Tuples of vectors in general position

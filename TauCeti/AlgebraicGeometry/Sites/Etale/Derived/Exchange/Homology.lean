@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Exchange
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Exchange
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.Exchange
 public import TauCeti.AlgebraicGeometry.Sites.Etale.DirectImage.BaseChange
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Homology
 
 /-!
 # Degree-zero comparison for derived exchange on small étale sites

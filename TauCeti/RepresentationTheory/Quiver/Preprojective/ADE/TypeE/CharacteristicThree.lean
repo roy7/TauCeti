@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.InducedSubgraph
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.InducedSubgraph
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Necklace
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
 import Mathlib.Algebra.CharP.Basic
 import Mathlib.Data.List.Rotate
 import Mathlib.Data.ZMod.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Degree-six cyclic classes from `E₆` in characteristic three

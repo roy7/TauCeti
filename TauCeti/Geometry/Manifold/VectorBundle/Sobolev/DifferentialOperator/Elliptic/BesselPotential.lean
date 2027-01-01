@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DifferentialOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.ContMDiffSection
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Operator.Banach.APriori
 import TauCeti.Geometry.Manifold.DifferentialOperator.LocalRegularity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
 import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.Elliptic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The elliptic estimate on the spaces `H^{s,p}` of distributional sections

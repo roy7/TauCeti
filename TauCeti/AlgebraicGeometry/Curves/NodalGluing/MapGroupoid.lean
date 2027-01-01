@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.FiniteAutomorphisms
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.UnstableComponent
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.FiniteAutomorphisms
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.UnstableComponent
 public import Mathlib.CategoryTheory.Elements
+import TauCeti.Geometry.Manifold.Instances.OnePoint.FixingSubgroup
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentAut
+import TauCeti.Geometry.Diffeomorphism.RelativeCongr
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.CategoryTheory.Endomorphism
 
 /-!
 # Maps out of marked nodal curves: isotropy groups and the map groupoid

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Order.Interval.Finset.Nat
 public import TauCeti.NumberTheory.Padics.BilinearForm.Classification.Invariants
-public import TauCeti.NumberTheory.Padics.BilinearForm.JordanGaussSum
+import TauCeti.NumberTheory.Padics.BilinearForm.JordanGaussSum
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Algebraic partial signed oddity invariants of dyadic Jordan splittings

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Laurent.Sieve
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Restrict
-public import TauCeti.CategoryTheory.Sites.IsSheafForTrans
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Restrict
+import TauCeti.CategoryTheory.Sites.IsSheafForTrans
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.IsSheafFor
 import TauCeti.RingTheory.Huber.LocalizationTopology.StronglyNoetherian
+import TauCeti.RingTheory.Huber.OpenIdeal
+public import Mathlib.CategoryTheory.Sites.IsSheafFor
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The sheaf condition for Laurent covers

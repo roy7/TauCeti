@@ -12,9 +12,13 @@ import TauCeti.NumberTheory.LocalField.IntegerRing.Quotient
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.SquareClass
 import TauCeti.NumberTheory.LocalField.Squares
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Square
-import TauCeti.NumberTheory.LocalField.UnitFiltration.Quotient
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Quotient
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Valuation.Irreducible
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Counting Eisenstein unit-norm square classes

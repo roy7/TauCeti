@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Complex.Complexification
-public import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Eigenspace.ComplexStructure
 
 /-!
 # Type projections of an almost complex structure

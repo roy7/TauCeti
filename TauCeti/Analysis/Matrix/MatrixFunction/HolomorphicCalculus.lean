@@ -12,6 +12,7 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly
 import TauCeti.Analysis.Analytic.HermiteInterpolation
 import TauCeti.Analysis.Calculus.Deriv.Polynomial
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Matrix functions and the holomorphic functional calculus

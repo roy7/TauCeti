@@ -12,6 +12,7 @@ import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.Condensed.Light.Basic
 import TauCeti.Condensed.Light.Monoidal
 import TauCeti.Topology.Category.LightProfinite.Cartesian
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 /-!
 # Families of null sequences as sections

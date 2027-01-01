@@ -10,6 +10,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
 import TauCeti.AlgebraicGeometry.Descent.Fpqc
 import TauCeti.CategoryTheory.EffectiveEpi.Representable
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of moduli problems along flat covers of the base

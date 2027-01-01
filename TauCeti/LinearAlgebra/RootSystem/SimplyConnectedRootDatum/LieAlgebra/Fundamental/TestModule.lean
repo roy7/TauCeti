@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.TestModule
+import TauCeti.Algebra.Lie.Weights.TestModule
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Fundamental.Basic
+public import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.TestNode
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Module.LinearMap.Rat
 
 /-!
 # The adjoint module and the test fundamental modules detect zero

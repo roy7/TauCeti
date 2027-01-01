@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sol.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Sol.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Topology.Order.IntermediateValue
 -- The global coordinate calculation uses Sol's inherited model-space chart.
 import all TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
 
 /-!
 # Height rigidity of isometries of Sol

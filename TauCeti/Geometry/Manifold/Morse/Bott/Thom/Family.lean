@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
+import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
-public import TauCeti.Topology.VectorBundle.Thom.Attachment.Basic
+import TauCeti.Topology.VectorBundle.Thom.Attachment.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The characteristic maps of several Morse–Bott submanifolds on one level

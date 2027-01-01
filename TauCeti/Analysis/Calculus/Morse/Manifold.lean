@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.GlobalChart
-public import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Analysis.Calculus.Morse.GlobalChart
+import TauCeti.Geometry.Manifold.LinearSlice
 
 import Mathlib.Analysis.Normed.Module.Complemented
+public import TauCeti.Analysis.Calculus.Morse.FlowExistence
+public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Manifold structures on Morse stable and unstable sets

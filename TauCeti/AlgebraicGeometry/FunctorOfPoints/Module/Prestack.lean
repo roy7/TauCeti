@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Functional
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.FiniteProjective
-public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
 
 import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 import TauCeti.CategoryTheory.Sites.Descent.DescentData

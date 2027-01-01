@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.IsomSheaf
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
 
 /-!
 # The sheaf of automorphisms of a torsor

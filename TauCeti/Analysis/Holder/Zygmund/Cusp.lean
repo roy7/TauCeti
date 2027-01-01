@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Little.Cusp
-public import TauCeti.Analysis.Holder.Zygmund.Basic
+import TauCeti.Analysis.Holder.Little.Cusp
+import TauCeti.Analysis.Holder.Zygmund.Basic
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
+import TauCeti.Analysis.Calculus.FDeriv.HolderQuotient
 
 /-!
 # Smooth functions are not dense in the Hölder–Zygmund space `𝒞^α`

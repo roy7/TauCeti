@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.Product.Presented
+import TauCeti.CategoryTheory.GrothendieckGroup.Product.Presented
 public import TauCeti.CategoryTheory.Exact.Product
 public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
 public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
 public import TauCeti.CategoryTheory.Triangulated.Prod
+import TauCeti.Algebra.Group.Prod
 
 /-!
 # Grothendieck groups of product categories

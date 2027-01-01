@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.FrobeniusRiesz.GainComparison
+import TauCeti.NumberTheory.FrobeniusRiesz.GainComparison
 import TauCeti.NumberTheory.FrobeniusRiesz.LargePrimeTail
 import TauCeti.NumberTheory.FrobeniusRiesz.Unserved
 import TauCeti.RepresentationTheory.LinearCharacter.QuadraticCoset
+public import TauCeti.NumberTheory.FrobeniusRiesz.PrimeSide
+public import Mathlib.NumberTheory.PrimeCounting
 
 /-!
 # From local gain bounds to the Frobenius Riesz inequality

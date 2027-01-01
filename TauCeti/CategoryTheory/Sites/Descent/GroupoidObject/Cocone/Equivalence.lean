@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Cocone
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 
 /-!
 # Strong transformations from a groupoid object are cocones

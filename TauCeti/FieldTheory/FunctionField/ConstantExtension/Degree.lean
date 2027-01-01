@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntermediateField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntermediateField
 public import Mathlib.FieldTheory.PurelyInseparable.Tower
 public import Mathlib.FieldTheory.RatFunc.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.RatFunc.Map
 import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Degrees over subfields after extending constants

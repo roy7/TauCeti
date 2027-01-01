@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Coherent.ArtinRees
+import TauCeti.RingTheory.Coherent.ArtinRees
 public import TauCeti.RingTheory.Ideal.BoundedPowTorsion
-public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Kernel
-public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
+import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Kernel
+import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 
 import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.RingTheory.Coherent.Bezout
@@ -16,6 +16,12 @@ import TauCeti.RingTheory.Localization.Tower
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Truncated.Coherent
 import TauCeti.RingTheory.WittVector.Truncated.Ghost
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+public import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coherence of truncated Witt vectors of perfectoid rings

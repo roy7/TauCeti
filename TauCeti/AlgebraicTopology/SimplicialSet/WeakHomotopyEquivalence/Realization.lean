@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.PrismRealization
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex
+import TauCeti.AlgebraicTopology.SimplicialSet.PrismRealization
 import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Weak homotopy equivalences realize to homotopy equivalences

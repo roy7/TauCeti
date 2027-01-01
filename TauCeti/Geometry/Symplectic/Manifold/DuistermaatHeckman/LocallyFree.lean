@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicForm
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Transport
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicForm
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Transport
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Geometry.Manifold.Instances.Real
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation for locally free reduction

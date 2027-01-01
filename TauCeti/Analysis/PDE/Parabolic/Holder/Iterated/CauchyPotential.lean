@@ -9,6 +9,12 @@ public import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Differentiation
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Iterate
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Contraction
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy heat potential in the parabolic Hölder spaces of every order

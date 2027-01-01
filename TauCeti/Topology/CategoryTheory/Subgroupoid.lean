@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Groupoid.Subgroupoid
-public import TauCeti.Topology.CategoryTheory.Functor.Groupoid
+import TauCeti.Topology.CategoryTheory.Functor.Groupoid
+public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
 
 /-!
 # Subspace topologies on subgroupoids

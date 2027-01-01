@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Transform
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Product
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Positive definiteness of Laplace--Fourier transforms

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Reindex
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Projective
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Projective
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
 
 /-!
 # Representations of the powers of an affine group along maps of finite sets

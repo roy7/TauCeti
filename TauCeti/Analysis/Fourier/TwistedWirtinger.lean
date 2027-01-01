@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.AddCircle
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.Algebra.Order.Round
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Fourier.AbsolutelyContinuous
 import TauCeti.Analysis.Fourier.Wirtinger
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Wirtinger's inequality for twisted periodic functions

@@ -15,6 +15,7 @@ import TauCeti.Probability.RandomSums.Norm.Realification
 import TauCeti.Probability.RandomSums.Norm.Symmetric
 import TauCeti.Probability.RandomSums.Norm.Universe
 import TauCeti.Probability.RandomSums.SignCube
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Optimal lower comparison of circular coefficients with real signs

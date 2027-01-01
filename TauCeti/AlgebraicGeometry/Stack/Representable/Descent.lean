@@ -7,12 +7,16 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
-public import TauCeti.AlgebraicGeometry.Stack.Representable.EssImage
-public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+import TauCeti.AlgebraicGeometry.Stack.Representable.EssImage
+import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
 import TauCeti.AlgebraicGeometry.Descent.QuasiFinite.Representable
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.AlgebraicGeometry.Stack.Yoneda
+public import TauCeti.AlgebraicGeometry.Stack.FullyFaithful
+public import TauCeti.AlgebraicGeometry.Stack.Representable.Property
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fppf descent of representable properties of fully faithful morphisms

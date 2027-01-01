@@ -7,17 +7,18 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.SingularValues
 public import Mathlib.LinearAlgebra.Eigenspace.Matrix
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
-public import TauCeti.Analysis.InnerProductSpace.RangeProjection
-public import TauCeti.Data.Finsupp.Antitone
-public import TauCeti.Data.Finsupp.Card
-public import TauCeti.LinearAlgebra.Eigenspace.Comp
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Data.Finsupp.Antitone
+import TauCeti.Data.Finsupp.Card
+import TauCeti.LinearAlgebra.Eigenspace.Comp
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 
 import Mathlib.Analysis.InnerProductSpace.Trace
+public import TauCeti.Analysis.InnerProductSpace.BasisSpan
 
 /-!
 # Singular values, the two Gram spectra, and the singular system

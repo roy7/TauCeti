@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
+import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
 public import TauCeti.Combinatorics.Graph.Serre.Parallel
-public import TauCeti.GroupTheory.Coprod.Finiteness
+import TauCeti.GroupTheory.Coprod.Finiteness
 public import TauCeti.GroupTheory.GraphOfGroups.GraphPresentation
-public import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
-public import TauCeti.GroupTheory.FreeGroup.Rank
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+import TauCeti.GroupTheory.FreeGroup.Rank
+public import TauCeti.GroupTheory.GraphOfGroups.Path
+public import Mathlib.GroupTheory.Rank
 
 /-!
 # Rank of graph path groups in spanning-tree coordinates

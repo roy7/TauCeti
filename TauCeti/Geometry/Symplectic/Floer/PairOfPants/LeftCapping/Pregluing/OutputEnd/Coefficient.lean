@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Linearization
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.OutputEnd
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The coefficient field on the capped surface pre-glued at its recentred output end

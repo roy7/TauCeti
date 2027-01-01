@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.Definite
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ModEq
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
 
 /-!
 # Separation of rational columns at principal level

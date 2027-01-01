@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.Algebra.MonoidAlgebra.Finite
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
+import TauCeti.Algebra.MonoidAlgebra.Finite
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
 public import TauCeti.Geometry.Toric.Algebraic.FaceLocalization
-public import TauCeti.Geometry.Toric.Algebraic.Normal
+import TauCeti.Geometry.Toric.Algebraic.Normal
+public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Affine toric charts under a change of lattice

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.LadderModule.TensorBasis
+import TauCeti.QuantumGroups.UqSl2.LadderModule.TensorBasis
 
 import Mathlib.LinearAlgebra.Basis.SMul
+public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
+import TauCeti.QuantumGroups.UqSl2.TensorProduct
 
 /-!
 # Tensoring signed ladder modules with the sign representation

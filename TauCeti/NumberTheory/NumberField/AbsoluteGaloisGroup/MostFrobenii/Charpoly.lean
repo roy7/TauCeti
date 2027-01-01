@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Basic
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+import TauCeti.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Charpoly.Trace
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 
 /-!
 # Characteristic polynomial and trace limits along most Frobenii

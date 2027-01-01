@@ -7,9 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.Fin.Interleave
 public import TauCeti.Topology.Grassmannian.Tautological
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Topology.Grassmannian.DirectSum
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.Grassmannian.DirectSum
+import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.VectorBundle.Constructions
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Interleaved Whitney sums of finite Grassmannians

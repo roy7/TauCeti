@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.SpecificDegree
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.RegularLocalRing.Hypersurface
+import TauCeti.RingTheory.RegularLocalRing.Hypersurface
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The coordinate ring of the circle

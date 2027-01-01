@@ -9,6 +9,7 @@ public import TauCeti.Probability.LineEnsemble.Airy
 public import TauCeti.Probability.Percolation.LastPassage.Semidiscrete
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.Probability.HasLaw
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Airy sheet and its one-point law

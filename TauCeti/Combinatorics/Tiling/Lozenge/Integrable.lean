@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
-public import TauCeti.MeasureTheory.Integral.InvNondegenerateZero
+import TauCeti.MeasureTheory.Integral.InvNondegenerateZero
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # Integrability of `1 / P_w` for liquid weights

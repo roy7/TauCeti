@@ -10,6 +10,12 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicF
 
 import TauCeti.MeasureTheory.Function.Lp.LeftTranslation
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Right convolution over the real points of bounded measurable functions

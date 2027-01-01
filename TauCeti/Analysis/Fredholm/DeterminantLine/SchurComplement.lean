@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
+import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
 public import TauCeti.Analysis.Fredholm.SchurComplement
 public import TauCeti.Analysis.Normed.Operator.SchurComplement
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.SchurComplement.DetLine
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
 import TauCeti.LinearAlgebra.Determinant.DirectSum.Bijective
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Normed.Operator.Prod
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Determinant lines of block operators and of their Schur complements

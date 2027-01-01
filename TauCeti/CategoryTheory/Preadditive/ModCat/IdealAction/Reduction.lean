@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
 public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
 
 import Mathlib.CategoryTheory.Adjunction.Additive
 import TauCeti.CategoryTheory.Subobject.Limits
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reduction of modules modulo a morphism ideal

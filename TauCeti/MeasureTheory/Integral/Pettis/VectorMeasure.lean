@@ -7,8 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation
 public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
-public import TauCeti.Analysis.Normed.Module.OrliczPettis
-public import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
+import TauCeti.Analysis.Normed.Module.OrliczPettis
+import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
 public import TauCeti.MeasureTheory.Integral.Pettis.Basic
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable

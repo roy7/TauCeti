@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.NormDet
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Comparison
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Rauch and Jacobian comparison for the Riemannian exponential map

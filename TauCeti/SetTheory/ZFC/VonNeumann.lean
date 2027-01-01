@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Regular
-public import TauCeti.SetTheory.ZFC.Ordinal
-public import TauCeti.SetTheory.ZFC.Rank
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.SetTheory.ZFC.Rank
 import TauCeti.SetTheory.ZFC.Cardinal
+public import Mathlib.SetTheory.ZFC.VonNeumann
 
 /-!
 # Closure properties and cardinalities of the cumulative hierarchy

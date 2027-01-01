@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.Killing
 public import Mathlib.RingTheory.Complex
-public import TauCeti.LinearAlgebra.Trace.RestrictScalars
+import TauCeti.LinearAlgebra.Trace.RestrictScalars
 
 /-!
 # The Killing form under restriction of scalars

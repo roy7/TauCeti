@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
-public import TauCeti.Analysis.Complex.ContinuousLog.Circle
+import TauCeti.Analysis.Complex.ContinuousLog.Circle
 public import TauCeti.Analysis.Complex.ZeroMultiplicity
-public import TauCeti.Topology.Sym.Metric
+import TauCeti.Topology.Sym.Metric
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Data.Multiset.Filter
 import TauCeti.Data.Multiset.Rel
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+public import TauCeti.Topology.Sym.Basic
 
 /-!
 # Rouché's and Hurwitz's theorems for functions with local power factorizations

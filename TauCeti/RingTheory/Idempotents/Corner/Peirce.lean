@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Data.Matrix.Mul
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
-public import TauCeti.RingTheory.Idempotents.LinearIndependent
+import TauCeti.RingTheory.Idempotents.LinearIndependent
 import TauCeti.Algebra.BigOperators.Ring.Finset
 
 /-!

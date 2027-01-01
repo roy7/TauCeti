@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Coinvariants
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.LinearAlgebra.Isomorphisms
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm of a finite group into the invariants

@@ -6,9 +6,10 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.PoleRemoved
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Poles of the Riesz remainder Mellin expression for Dirichlet characters

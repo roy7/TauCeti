@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.OddPart
+import TauCeti.NumberTheory.GaloisRepresentation.Selmer.OddPart
 public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Tame.GeneratorFamily
 public import TauCeti.RingTheory.FittingIdeal.TriangleCost
 import TauCeti.NumberTheory.Cyclotomic.Inertia
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Cyclotomic
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.EvenOddCocycles
+import TauCeti.RingTheory.Length
 
 /-!
 # Prime triangles and the triangle cost of the Tate twists

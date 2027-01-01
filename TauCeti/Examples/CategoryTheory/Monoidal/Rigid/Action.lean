@@ -7,6 +7,10 @@ module
 
 import TauCeti.Algebra.Category.FGModuleCat.Pivotal
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Action
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for exact pairings under monoidal functors

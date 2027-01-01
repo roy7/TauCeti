@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Basic
+import TauCeti.Analysis.Semigroups.Basic
 public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
-public import TauCeti.Analysis.Semigroups.Generator.Basic
-public import TauCeti.Analysis.Semigroups.GrowthBound
-public import TauCeti.Analysis.Semigroups.Similarity
-import Mathlib.Analysis.Normed.Lp.lpSpace
+import TauCeti.Analysis.Semigroups.Generator.Basic
+import TauCeti.Analysis.Semigroups.GrowthBound
+import TauCeti.Analysis.Semigroups.Similarity
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Semigroups.Generation.BoundedPerturbation
 import TauCeti.Analysis.Semigroups.Generator.Similarity
 import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 import TauCeti.Order.Fin.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stable families of strongly continuous semigroups

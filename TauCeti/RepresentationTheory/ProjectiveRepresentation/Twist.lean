@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+public import Mathlib.RepresentationTheory.Intertwining
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Projective representations implementing a group of automorphisms

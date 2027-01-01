@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Hierarchy.Basic
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Closure and quantifier contraction for arithmetical pointclasses

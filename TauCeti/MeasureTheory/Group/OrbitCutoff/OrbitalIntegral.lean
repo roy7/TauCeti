@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Coset.Conjugacy
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Scaling
+import TauCeti.MeasureTheory.Group.Coset.Conjugacy
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Scaling
 public import TauCeti.MeasureTheory.Group.QuotientMeasure.Basic
-public import TauCeti.MeasureTheory.Group.Conjugation
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Group.Conjugation
+import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Group.Arithmetic
+public import Mathlib.MeasureTheory.Measure.Support
+public import TauCeti.GroupTheory.Coset.Conjugacy.Orbit
+public import TauCeti.GroupTheory.Subgroup.Centralizer
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orbital integrals with centralizer Haar measure

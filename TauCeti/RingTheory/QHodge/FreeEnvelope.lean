@@ -26,6 +26,8 @@ import TauCeti.RingTheory.PowerSeries.RegularSequence
 import TauCeti.RingTheory.WittVector.Units
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.RingTheory.QHodge.LiftObstruction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The naive `q`-Hodge filtration for the quotient by a variable is not a `q`-deformation

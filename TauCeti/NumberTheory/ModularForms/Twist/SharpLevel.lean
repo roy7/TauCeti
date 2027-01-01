@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.Twist.Basic
 
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # Twists at the level of Atkin–Li

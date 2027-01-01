@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
 public import Mathlib.Algebra.Order.ToIntervalMod
+public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 
 /-! # Canonical representatives in a period strip
 

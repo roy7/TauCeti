@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.Annihilator
-public import TauCeti.Geometry.Manifold.Distribution.Quotient.Dual
+import TauCeti.Geometry.Manifold.Distribution.Annihilator
+import TauCeti.Geometry.Manifold.Distribution.Quotient.Dual
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 public import Mathlib.LinearAlgebra.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.Topology.VectorBundle.Orientation.PositiveSection
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+public import TauCeti.Geometry.Manifold.Distribution.Quotient
+import TauCeti.Topology.VectorBundle.Section.Basic
 
 /-!
 # Coorientations of hyperplane fields and global defining forms

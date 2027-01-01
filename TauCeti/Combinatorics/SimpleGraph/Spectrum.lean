@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
-public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Signless.Basic
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Signless.Basic
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.RingTheory.Idempotents
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Matrix.Eigenvalues.Multiplicity
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.Rank
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adjacency, Laplacian and signless Laplacian spectra of a graph

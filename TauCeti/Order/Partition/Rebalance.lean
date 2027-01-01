@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise
-public import TauCeti.Order.Partition.Equiv
-public import TauCeti.Data.Fintype.Matching
+import TauCeti.Order.Partition.Equiv
+import TauCeti.Data.Fintype.Matching
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Rebalancing a finite partition

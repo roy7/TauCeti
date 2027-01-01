@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.CondExpPartitionEntropy
+import TauCeti.InformationTheory.CondExpPartitionEntropy
 public import Mathlib.MeasureTheory.Measure.Count
 
 /-!

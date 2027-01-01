@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Simple
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Simple
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simplicity of the Suzuki groups on the classification list

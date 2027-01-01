@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
+import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Pushforward
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Tensor
 
 /-!
 # External tensor products of distribution densities on manifolds

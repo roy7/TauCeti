@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Subresultant.CauchyIndex
+import TauCeti.RingTheory.Polynomial.Subresultant.CauchyIndex
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
+public import TauCeti.RingTheory.Polynomial.Subresultant.Signed
+public import TauCeti.Data.List.PermanencesMinusVariations
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Specializing Tarski queries for monic polynomials

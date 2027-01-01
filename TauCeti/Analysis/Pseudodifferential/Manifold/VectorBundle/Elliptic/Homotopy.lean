@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Family
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Family
 import TauCeti.Algebra.Order.Floor.UniformMesh
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Approximation
 import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Reading
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Jointly smooth homotopies of elliptic symbols on bundles

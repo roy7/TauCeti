@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Category
+import TauCeti.Algebra.Homology.DG.Module.Right.Category
 public import TauCeti.Algebra.Homology.DG.Module.Right.Regular
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Aspherical
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
 public import Mathlib.RepresentationTheory.Intertwining
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The regular DG local system of an aspherical space

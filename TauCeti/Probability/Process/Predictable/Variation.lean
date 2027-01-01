@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Process.Variation
 import TauCeti.Topology.EMetricSpace.BoundedVariation.LeftApproximation
 import TauCeti.Topology.Order.LeftStep.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 
 /-!
 # Predictability of the variation of a predictable process

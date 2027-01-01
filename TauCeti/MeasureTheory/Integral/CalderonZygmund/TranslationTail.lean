@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.Analysis.Normed.Group.BallSphere
+import TauCeti.Analysis.Normed.Group.BallSphere
 
 /-!
 # Hörmander's condition from the integrable tail of a kernel

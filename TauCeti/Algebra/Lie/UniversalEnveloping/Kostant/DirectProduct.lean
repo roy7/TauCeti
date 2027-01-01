@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Prod
+import TauCeti.Algebra.Lie.UniversalEnveloping.Prod
 import Mathlib.RingTheory.Flat.Domain
+public import Mathlib.Algebra.Lie.Prod
 
 /-!
 # Kostant forms of products of Lie algebras

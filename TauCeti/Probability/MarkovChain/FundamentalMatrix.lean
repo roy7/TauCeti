@@ -6,7 +6,7 @@ Authors: Claude Code
 module
 
 public import TauCeti.Probability.Kernel.Lazy
-public import TauCeti.Probability.Kernel.Reachability
+import TauCeti.Probability.Kernel.Reachability
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.LinearAlgebra.Matrix.DetailedBalance
 

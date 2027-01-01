@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
+import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
 
 /-!
 # Fundamental classes with coefficients in a ring in which two vanishes

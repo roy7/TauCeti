@@ -14,6 +14,7 @@ import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import TauCeti.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
 
 /-!
 # Erdős's lower bound for Ramsey numbers

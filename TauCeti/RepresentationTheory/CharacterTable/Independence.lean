@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.SetTheory.Cardinal.Finite
-public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.RepresentationTheory.CharacterTable.Pairing
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 import Mathlib.LinearAlgebra.Dimension.Finite
+public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Irreducible characters are linearly independent

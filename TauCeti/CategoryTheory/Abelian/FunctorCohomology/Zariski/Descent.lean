@@ -13,7 +13,7 @@ public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import TauCeti.Algebra.Category.CommAlgCat.Away.Points
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
-public import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.CategoryTheory.Subfunctor.Basic
 public import TauCeti.CategoryTheory.Subfunctor.Ulift
 
 /-!

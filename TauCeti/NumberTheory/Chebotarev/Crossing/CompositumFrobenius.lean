@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Frobenius fibres in a cyclotomic compositum

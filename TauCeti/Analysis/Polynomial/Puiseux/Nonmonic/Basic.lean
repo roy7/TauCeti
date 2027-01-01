@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Branches
-public import TauCeti.Analysis.Polynomial.Puiseux.Extension
-public import TauCeti.Analysis.Polynomial.Monic.Normalization
-public import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.Analysis.Polynomial.Puiseux.Branches
+import TauCeti.Analysis.Polynomial.Puiseux.Extension
+import TauCeti.Analysis.Polynomial.Monic.Normalization
+import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.Topology.Covering.PowerSubstitution
+import TauCeti.RingTheory.Polynomial.Monic.Normalization
+import TauCeti.RingTheory.Polynomial.SymmetricPower
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Nonmonic Puiseux branches and pole removal

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Chart
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Chart
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Analysis.Sobolev.W1p.CompactSupport
 import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # `H¹(M)` is the space of functions that are `W^{1,2}` in charts

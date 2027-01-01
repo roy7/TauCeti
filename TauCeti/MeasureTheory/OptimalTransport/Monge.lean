@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
-public import TauCeti.Probability.HasLaw
+import TauCeti.Probability.HasLaw
 import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # The Monge problem

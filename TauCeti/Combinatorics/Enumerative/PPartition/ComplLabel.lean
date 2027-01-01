@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Data.Fintype.Card
 public import TauCeti.Combinatorics.Enumerative.PPartition
-public import TauCeti.Order.Preorder.StrictRank
+import TauCeti.Order.Preorder.StrictRank
 import Mathlib.Order.Interval.Finset.Fin
+public import TauCeti.Order.Preorder.Finite
 
 /-!
 # The complementary labelling of a finite poset

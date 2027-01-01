@@ -8,13 +8,14 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-public import TauCeti.Analysis.Matrix.Eigenvalues.Gram
+import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 public import TauCeti.LinearAlgebra.Matrix.Compound
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Analysis.CStarAlgebra.Basic
 import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Data.Finset.Sort
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Compound matrices over the real and complex numbers

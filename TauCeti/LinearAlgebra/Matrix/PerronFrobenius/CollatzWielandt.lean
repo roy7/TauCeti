@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Spectrum
-public import TauCeti.Analysis.Matrix.MulVecNorm
+import TauCeti.Analysis.Matrix.MulVecNorm
 import TauCeti.Algebra.Order.GroupWithZero.Pi
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Invariance
+import TauCeti.KnotTheory.Grid.Homology.Invariance
 public import TauCeti.KnotTheory.Grid.Move.Unknot
-public import TauCeti.KnotTheory.Grid.TorusLink.Tau
+import TauCeti.KnotTheory.Grid.TorusLink.Tau
+public import TauCeti.KnotTheory.Grid.Homology.Tau
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The invariant `τ` of grid knots

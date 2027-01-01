@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Coordinates
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Averaging operators of order `-∞` between bundles over a compact group

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EdgeResistance
+import TauCeti.Examples.Combinatorics.ElectricalNetwork.EdgeResistance
 import TauCeti.Examples.Combinatorics.ElectricalNetwork.EscapeProbability
+public import TauCeti.Examples.Combinatorics.ElectricalNetwork.CommuteTime
+public import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
+import TauCeti.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Combinatorics.ElectricalNetwork.Complete
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Escape and round trips on small networks

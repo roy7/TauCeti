@@ -12,10 +12,10 @@ public import Mathlib.GroupTheory.PGroup
 public import Mathlib.GroupTheory.Solvable
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import Mathlib.GroupTheory.Subgroup.Centralizer
-public import TauCeti.GroupTheory.NoncommPiCoprod.Basic
+import TauCeti.GroupTheory.NoncommPiCoprod.Basic
 public import TauCeti.GroupTheory.NormalSubgroup.Lattice
-public import TauCeti.Order.Atoms
-public import TauCeti.Order.SupIndep
+import TauCeti.Order.Atoms
+import TauCeti.Order.SupIndep
 import TauCeti.GroupTheory.Index.Coatom
 
 /-!

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Uncut
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.BlockApproximation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.BlockApproximation
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Adjoint.FormalAdjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical approximants of the external product block of two elliptic operators

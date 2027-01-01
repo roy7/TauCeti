@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
 import TauCeti.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The lattice `2ℤ × ℤ`

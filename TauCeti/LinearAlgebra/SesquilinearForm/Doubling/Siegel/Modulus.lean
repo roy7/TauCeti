@@ -8,6 +8,11 @@ module
 public import TauCeti.LinearAlgebra.SesquilinearForm.Doubling.Siegel.Parabolic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.SkewAdjoint
 import TauCeti.Algebra.Star.Basic
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Dual
+import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
+public import Mathlib.RingTheory.Norm.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The modulus character of the Siegel parabolic of a doubled hermitian space

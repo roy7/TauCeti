@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BranchingRandomWalk.BranchingProperty
+import TauCeti.Probability.BranchingRandomWalk.BranchingProperty
 import TauCeti.Probability.GaltonWatson.Extinction
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.Probability.BranchingRandomWalk.Basic
 
 /-!
 # Extinction of a branching random walk

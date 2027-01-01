@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.Ring.PadicCompletion
 public import TauCeti.RingTheory.Etale.FrobeniusLift.Basic
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The completed Frobenius on étale algebras over `Λ`-rings

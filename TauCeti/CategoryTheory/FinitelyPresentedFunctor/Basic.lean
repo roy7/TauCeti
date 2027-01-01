@@ -13,12 +13,13 @@ public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteLimits
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
-public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
 public import TauCeti.CategoryTheory.Preadditive.Yoneda
 
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import Mathlib.CategoryTheory.Limits.FunctorCategory.BinaryBiproducts
 
 /-!
 # Finitely presented functors

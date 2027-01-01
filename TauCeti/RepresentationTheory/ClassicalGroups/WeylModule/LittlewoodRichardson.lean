@@ -6,13 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Multiplicity
-public import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Differential
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Character
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.LittlewoodRichardson
+import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Differential
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.LittlewoodRichardson
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
+public import TauCeti.Combinatorics.Young.Yamanouchi
+public import TauCeti.Combinatorics.Young.LittlewoodRichardson.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Algebra.Lie.Schur
+import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Tensor products of Weyl modules: the Littlewood–Richardson rule for `GL n ℂ` and `𝔤𝔩ₙ`

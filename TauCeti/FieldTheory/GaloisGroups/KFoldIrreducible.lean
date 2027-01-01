@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
-public import TauCeti.FieldTheory.GaloisGroups.TupleRootField
+import TauCeti.FieldTheory.GaloisGroups.TupleRootField
 
 import TauCeti.GroupTheory.GroupAction.MultipleTransitivity
+public import TauCeti.FieldTheory.GaloisGroups.RootTuple
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # Higher irreducibility of polynomials

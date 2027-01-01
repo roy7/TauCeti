@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Integrable
-public import TauCeti.Algebra.Lie.Weights.Integrable
-public import TauCeti.Algebra.Lie.Weights.Reflection
+import TauCeti.Algebra.Lie.HighestWeight.Integrable
+import TauCeti.Algebra.Lie.Weights.Integrable
+import TauCeti.Algebra.Lie.Weights.Reflection
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.Algebra.Lie.HighestWeight.Module
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weights of an irreducible highest weight module are stable under the Weyl group

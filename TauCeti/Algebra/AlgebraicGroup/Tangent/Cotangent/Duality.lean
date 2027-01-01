@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.FittingIdeal
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.FittingIdeal
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 import TauCeti.Algebra.HopfAlgebra.Cointegral.Trace
 import TauCeti.Algebra.HopfAlgebra.FiniteDual.BaseChange.Basic
 import TauCeti.Algebra.HopfAlgebra.Frobenius
 import TauCeti.RingTheory.FittingIdeal.Cotangent
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
+public import TauCeti.RingTheory.FiniteType.EqualizerIdeal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fitting ideals of invariant differentials and Cartier duality

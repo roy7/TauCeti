@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Quiver.Representation.StableFlag
 import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.Quotient.Lift
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # The restriction diagram of a quiver representation space

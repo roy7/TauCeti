@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Test functions obtained by inflation

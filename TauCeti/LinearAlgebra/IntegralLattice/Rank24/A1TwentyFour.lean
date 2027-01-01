@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Golay
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Quadratic
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ConstructionA
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Golay
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Quadratic
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ConstructionA
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.CosetMinimum
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Labels
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
-public import TauCeti.LinearAlgebra.Monomial
-public import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Labels
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import TauCeti.LinearAlgebra.Monomial
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Glued
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.CoordinateDiscriminant
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Naturality
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Niemeier lattice `A₁²⁴` and the extended binary Golay code

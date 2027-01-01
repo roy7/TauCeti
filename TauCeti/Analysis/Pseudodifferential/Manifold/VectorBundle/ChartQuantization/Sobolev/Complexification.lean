@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification.Frame
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification.Frame
+public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart quantizations of matrix symbols on the Sobolev scale of a complexified bundle

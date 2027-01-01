@@ -6,13 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Action.Limits
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Simple
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
-public import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Simple
+import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
+import TauCeti.RepresentationTheory.Character.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Basic
-public import TauCeti.RepresentationTheory.FDRep.Invariants
-public import TauCeti.RepresentationTheory.FDRep.Pivotal
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.FDRep.Invariants
+import TauCeti.RepresentationTheory.FDRep.Pivotal
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Action.Pivotal
+import TauCeti.Algebra.Category.FGModuleCat.Pivotal
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Symmetric
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Frobenius–Schur indicators in `FDRep k G`

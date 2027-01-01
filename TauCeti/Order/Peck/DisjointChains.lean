@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade
+import TauCeti.Order.Grade
 public import TauCeti.Order.Peck.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import TauCeti.Algebra.BigOperators.Intervals

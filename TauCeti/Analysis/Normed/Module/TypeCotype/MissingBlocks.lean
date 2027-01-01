@@ -11,6 +11,9 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.Block
 import TauCeti.Analysis.Normed.Module.TypeCotype.Dyadic
 import TauCeti.Analysis.Normed.Module.TypeCotype.NearExtremizer
 import TauCeti.Analysis.SpecificLimits.PowerSaving
+import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Comparison
+import TauCeti.Analysis.Normed.Module.TypeCotype.Length
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quantitative type and cotype from a missing finite block

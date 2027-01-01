@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Multilinear.Curry
-public import TauCeti.RingTheory.CyclicCohomology.Cochain
+import TauCeti.RingTheory.CyclicCohomology.Cochain
 import TauCeti.Algebra.BigOperators.AlternatingSum
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Data.Fin.Tuple.Basic

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.Filter.Cofinite
 public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Transverse
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
 
 /-!
 # Generic loci and finite affine arrangements

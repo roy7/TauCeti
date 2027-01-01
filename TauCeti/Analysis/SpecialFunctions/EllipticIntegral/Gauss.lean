@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.Real.Sqrt
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.AGM.Basic
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Trigonometric
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Gauss's AGM formula for the complete elliptic integral of the first kind

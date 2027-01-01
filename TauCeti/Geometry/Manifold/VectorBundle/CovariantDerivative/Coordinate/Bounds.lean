@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Calculus.UniformJets
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Derivative bounds from coordinate connection transformations

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.AdditiveFunction
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Dévissage for the Grothendieck group of an abelian category

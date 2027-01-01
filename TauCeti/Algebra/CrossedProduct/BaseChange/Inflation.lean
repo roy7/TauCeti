@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.CrossedProduct.Inflation
 public import TauCeti.FieldTheory.GaloisCohomology.Units.Restriction
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Subextension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Subextension
 
 /-!
 # Inflation of compatible cocycles and field-extension restriction

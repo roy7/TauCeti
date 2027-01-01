@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Restriction of integral lattice isometries

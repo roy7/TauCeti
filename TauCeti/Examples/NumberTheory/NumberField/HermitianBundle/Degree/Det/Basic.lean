@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Dual
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Prod
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Dual
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Prod
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Prod
 
 /-!
 # The Arakelov degree and slope of a hermitian vector bundle: checks

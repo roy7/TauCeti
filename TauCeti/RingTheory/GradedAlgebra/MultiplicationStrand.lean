@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.PieceActions
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
 import Mathlib.LinearAlgebra.TensorProduct.Submodule
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
 
 /-!
 # Multiplication strands of an internally graded algebra

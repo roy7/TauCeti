@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Basic
-public import TauCeti.RepresentationTheory.Irreducible.FiniteIndex
+import TauCeti.RepresentationTheory.Irreducible.FiniteIndex
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Dimensions of the irreducible representations of the archimedean Weil groups

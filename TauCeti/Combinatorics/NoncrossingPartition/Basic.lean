@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Order.Interval.Finset.Defs
 public import TauCeti.Order.Partition.Finpartition
-public import TauCeti.Data.Finset.Basic
+import TauCeti.Data.Finset.Basic
 import TauCeti.Order.Partition.Cover
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Data.Finset.Max
 
 /-!
 # Noncrossing partitions

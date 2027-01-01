@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Data.List.Chain
 import TauCeti.Data.List.Rotate
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The Chvátal-Erdős theorem

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Lifting.Relative
+import TauCeti.Topology.Homotopy.Lifting.Relative
 public import TauCeti.Topology.Homotopy.Extension.NDRPair
 public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 

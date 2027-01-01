@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 public import TauCeti.RingTheory.WittVector.Ramified.Teichmuller
 
 import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 import TauCeti.RingTheory.WittVector.Ramified.Isobaric
+public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 
 /-!
 # Gauss norms on ramified Witt vectors

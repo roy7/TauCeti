@@ -11,6 +11,8 @@ import TauCeti.Topology.Constructions.SumProd
 
 import TauCeti.Topology.FiberBundle.Sigma
 import TauCeti.Topology.LocallyConstant.Fiber
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Small variable-rank vector-bundle atlases

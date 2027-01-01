@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.UniformVanishing
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.RepresentationTheory.Homological.ContCohomology.UniformVanishing
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
 import Mathlib.FieldTheory.Galois.Profinite
 import TauCeti.GroupTheory.GroupAction.Effective
@@ -20,6 +20,10 @@ import TauCeti.NumberTheory.NumberField.RestrictedRamification.Cohomology
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import Mathlib.Topology.LocallyConstant.Basic
+import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Uniform vanishing of cocycles of bounded exponent on `G_{K,S}`

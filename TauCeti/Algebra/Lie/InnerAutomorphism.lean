@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Lie.Derivation.TaylorExp
 public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 import Mathlib.Algebra.Ring.Action.ConjAct
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # The inner automorphisms `exp (ad x)`

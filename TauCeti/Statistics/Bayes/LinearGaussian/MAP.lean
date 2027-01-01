@@ -11,6 +11,7 @@ import Mathlib.Analysis.CStarAlgebra.Matrix
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.Control.Isotropic
 import TauCeti.LinearAlgebra.Matrix.QuadraticForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The MAP estimator of a linear Gaussian inverse problem

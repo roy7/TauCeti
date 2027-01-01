@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.DirectSum
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.DirectSum
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Monoidal
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 

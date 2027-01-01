@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Exterior powers of the continuous dual as continuous alternating forms

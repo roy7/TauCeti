@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.InvariantBasisNumber
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
 public import TauCeti.LinearAlgebra.Unimodular.List.Basic
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Range

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.StableSubspace
-public import TauCeti.Geometry.Manifold.LinearSlice
-public import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.LinearAlgebra.ExtendByZero
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import Mathlib.Analysis.Normed.Module.Complemented
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Stable and unstable manifolds of an adapted pseudo-gradient

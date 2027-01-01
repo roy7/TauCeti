@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Noncompact
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.WholeBundle.Basic
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Noncompact
+import TauCeti.Geometry.Manifold.TubularNeighborhood.WholeBundle.Basic
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Whole normal bundles over noncompact Euclidean submanifolds

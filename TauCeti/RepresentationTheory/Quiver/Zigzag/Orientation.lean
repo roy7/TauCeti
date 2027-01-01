@@ -8,13 +8,14 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
 public import TauCeti.Combinatorics.Quiver.Reorient
 public import TauCeti.Combinatorics.Quiver.UnderlyingGraph
-public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
+import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
 public import TauCeti.Combinatorics.SimpleGraph.Maps
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
 public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 public import TauCeti.RepresentationTheory.Quiver.Symmetrify
 import Mathlib.Combinatorics.Quiver.Cast
 import TauCeti.Order.Extension.Linear
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Orienting a simple graph and recovering its doubled quiver

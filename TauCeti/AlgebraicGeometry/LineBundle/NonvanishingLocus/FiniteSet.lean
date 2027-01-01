@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import Mathlib.Topology.JacobsonSpace
 import TauCeti.Algebra.Module.Submodule.Union
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Sections of line bundles on finite sets of points

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
 import TauCeti.NumberTheory.RamificationInertia.Splitting
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Complete splitting in subfields of cyclotomic fields

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.LocallyFree.Transfer
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Inclusion
+import TauCeti.RingTheory.DedekindDomain.LocallyFree.Transfer
+import TauCeti.RingTheory.DedekindDomain.SInteger.Inclusion
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Transfer.BaseChange
+public import TauCeti.RingTheory.DedekindDomain.SInteger.IntegralClosure
+public import TauCeti.RingTheory.DedekindDomain.LocallyFree.K0
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Transfer.Basic
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The transfer on projective `K₀` of rings of `S`-integers

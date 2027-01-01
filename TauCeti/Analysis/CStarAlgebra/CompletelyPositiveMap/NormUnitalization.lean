@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Defect
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Defect
 public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RoundProjection
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
 import TauCeti.Algebra.Ring.Idempotent.Basic
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.InvSqrt
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.CStarAlgebra.Matrix.ProjectionCorner
+public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
+import Mathlib.Analysis.CStarAlgebra.Hom
 
 /-!
 # The norm unitalization of a completely positive contraction

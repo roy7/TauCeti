@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.Matrix.Block
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The monomial and Schur bases of the symmetric homogeneous polynomials

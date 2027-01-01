@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Gap
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Gap
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # At most as many low-energy forms of the Witten Laplacian as Morse charts of index `k`

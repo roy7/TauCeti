@@ -7,14 +7,19 @@ module
 
 public import Mathlib.Data.Set.Finite.Range
 public import Mathlib.Order.Setoid.Partition
-public import TauCeti.Data.Set.Card
-public import TauCeti.Data.Setoid.Basic
+import TauCeti.Data.Set.Card
+import TauCeti.Data.Setoid.Basic
 public import TauCeti.ModelTheory.BackAndForth.Graph
-public import TauCeti.ModelTheory.BackAndForth.Karp
-public import TauCeti.ModelTheory.Scott.ExtensionPair
-public import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.BackAndForth.Karp
+import TauCeti.ModelTheory.Scott.ExtensionPair
+import TauCeti.ModelTheory.Scott.PotentialIso
 
 import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+public import TauCeti.ModelTheory.Scott.Rank
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
+public import TauCeti.ModelTheory.Scott.Sentence
 
 /-!
 # Scott analysis of equivalence relations

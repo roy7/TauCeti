@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # The positive normal moment of sphere measure

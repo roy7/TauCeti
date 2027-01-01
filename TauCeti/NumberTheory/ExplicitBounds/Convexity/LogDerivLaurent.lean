@@ -18,6 +18,8 @@ import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Growth
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The alternating Laurent expansion of `-ζ′/ζ` at `1`

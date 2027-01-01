@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
+import TauCeti.Analysis.PDE.Parabolic.Holder.Two
 public import TauCeti.Analysis.PDE.Parabolic.Holder.One
-public import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Topology.EMetricSpace.Lipschitz
 public import Mathlib.Analysis.Calculus.Deriv.Comp
 
 /-!

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.SmulLeft
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
+import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Distribution.TestFunction.Basic

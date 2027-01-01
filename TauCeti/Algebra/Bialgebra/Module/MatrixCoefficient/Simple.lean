@@ -7,8 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Contraction
 public import TauCeti.Algebra.Bialgebra.Module.MatrixCoefficient
-public import TauCeti.RingTheory.Semisimple.Burnside
+import TauCeti.RingTheory.Semisimple.Burnside
 import TauCeti.Algebra.DirectSum.Module
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import TauCeti.RingTheory.SimpleModule.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Matrix coefficients of non-isomorphic split simple modules are linearly independent

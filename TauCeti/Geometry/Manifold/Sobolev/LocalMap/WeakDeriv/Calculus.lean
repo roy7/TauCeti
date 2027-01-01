@@ -19,6 +19,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Gluing
 import TauCeti.Geometry.Manifold.Sobolev.Map.ChartChange
+public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
+import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Chart independence, chain rules, and existence of the weak differential

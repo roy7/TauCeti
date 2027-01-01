@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Counting.Scattered.Vaught
+import TauCeti.ModelTheory.Counting.Scattered.Vaught
 public import TauCeti.ModelTheory.RelationalConfiguration.FragmentSpectrum
 import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Spectrum
+import TauCeti.ModelTheory.Counting.Scattered.Thin
+public import TauCeti.ModelTheory.Counting.Vaught
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Fragment-spectrum characterizations of scattered classes and sentences

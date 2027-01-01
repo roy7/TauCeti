@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Compactification
+import TauCeti.Geometry.Manifold.Morse.Gluing.Compactification
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Data.Fin.Basic
 import TauCeti.Dynamics.Flow.Lyapunov
+import TauCeti.Geometry.Manifold.Morse.Stable.SequentialCompactness
+public import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactified unstable manifolds, recorded on countably many levels

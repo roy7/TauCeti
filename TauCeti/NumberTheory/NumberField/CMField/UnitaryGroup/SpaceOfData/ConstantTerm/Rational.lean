@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Ba
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.MovedSpace
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RationalInvariance
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Rational
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Constant terms under rational isometries

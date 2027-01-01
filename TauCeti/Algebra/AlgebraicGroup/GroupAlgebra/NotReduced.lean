@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
-public import TauCeti.Algebra.MonoidAlgebra.NotReduced
+import TauCeti.Algebra.MonoidAlgebra.NotReduced
 
 /-!
 # The coordinate ring of `μ_p` is non-reduced in characteristic `p`

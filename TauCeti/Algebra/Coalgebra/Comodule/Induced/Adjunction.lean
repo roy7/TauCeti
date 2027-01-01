@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Basic
 public import Mathlib.CategoryTheory.Adjunction.Limits
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
 
 /-!
 # Cotensor induction as a right adjoint

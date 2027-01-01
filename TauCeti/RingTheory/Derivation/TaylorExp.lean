@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.Derivation
 public import Mathlib.Algebra.Polynomial.Taylor
 public import TauCeti.Algebra.Polynomial.Derivative
-public import TauCeti.LinearAlgebra.End.Exp
-public import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.LinearAlgebra.End.Exp
+import TauCeti.RingTheory.Derivation.Basic
 public import TauCeti.RingTheory.Derivation.LocallyNilpotent
 import Mathlib.Algebra.Module.Rat
 import Mathlib.Tactic.FieldSimp

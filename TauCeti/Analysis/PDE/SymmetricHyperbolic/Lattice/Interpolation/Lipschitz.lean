@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Hat
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Hat
 public import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Basic
 
 /-!
 # The Lipschitz bound for multilinear interpolation

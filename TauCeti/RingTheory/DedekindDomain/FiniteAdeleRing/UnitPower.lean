@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 import TauCeti.RingTheory.DedekindDomain.SInteger.Power
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Elements with an everywhere integral unit as a power

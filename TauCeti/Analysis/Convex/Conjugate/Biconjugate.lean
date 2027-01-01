@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.FenchelMoreau
+import TauCeti.Analysis.Convex.FenchelMoreau
 public import TauCeti.Topology.Semicontinuity.Regularization
+public import TauCeti.Analysis.Convex.Conjugate.Basic
 
 /-!
 # The biconjugate of a convex function is its lower semicontinuous regularization

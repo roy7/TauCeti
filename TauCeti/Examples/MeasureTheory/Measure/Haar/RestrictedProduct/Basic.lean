@@ -12,6 +12,9 @@ public import Mathlib.Topology.Instances.ZMod
 
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Examples.MeasureTheory.Measure.Haar.ConvergentHaarProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks for normalized restricted Haar products

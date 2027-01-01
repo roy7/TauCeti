@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteLimits
-public import TauCeti.CategoryTheory.ObjectProperty.LimitsOfShape
+import TauCeti.CategoryTheory.ObjectProperty.LimitsOfShape
 
 /-!
 # Closure properties of the intersection of two object properties
